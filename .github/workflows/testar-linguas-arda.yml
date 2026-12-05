@@ -1,0 +1,69 @@
+name: Testar integração de línguas de Arda
+on:
+  push:
+    branches: [modulo-linguas-arda]
+    paths:
+      - tools/linguas_arda.py
+      - .github/workflows/testar-linguas-arda.yml
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar navegador
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Integrar sem modificar imagens
+        run: |
+          python tools/linguas_arda.py
+          python tools/linguas_arda.py
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          old = subprocess.check_output(['git', 'show', 'HEAD:index.html'])
+          new = Path('index.html').read_bytes()
+          marker = b'<style id="atlas-linguas-css">'
+          start = new.index(marker) - 1
+          end = new.index(b'</script>', new.index(b'id="atlas-linguas-script"')) + len(b'</script>') + 1
+          assert new[:start] + new[end:] == old, 'Alterações fora do bloco de línguas'
+          PY
+      - name: Testar módulo em tela móvel
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={'width':360,'height':800}, offline=True)
+              errors=[]
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              page.goto(Path('index.html').resolve().as_uri())
+              page.locator('#atlasLinguas').evaluate('(d)=>d.showModal()')
+              assert page.locator('#atlasLinguas').is_visible()
+              assert page.locator('#alResultado article').count()==35
+              page.locator('#alBusca').fill('Sindarin')
+              assert page.locator('#alResultado article').count()>0
+              page.get_by_role('button',name='Dicionário',exact=True).click()
+              page.locator('#alBusca').fill('mellon')
+              assert page.locator('#alResultado article').count()==1
+              page.get_by_role('button',name='Pronúncia',exact=True).click()
+              assert page.get_by_text('Ouvir leitura aproximada',exact=True).is_visible()
+              page.locator('#atlasLinguasFechar').click()
+              assert not page.locator('#atlasLinguas').is_visible()
+              assert not errors, errors
+              browser.close()
+          PY
+      - name: Teste de fumaça oficial
+        run: python tools/teste_fumaca.py
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: atlas-integrado-linguas
+          path: index.html
