@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Em desenvolvimento — Línguas e Dialetos de Arda
+- Preparado módulo de consulta offline com 35 registros linguísticos, dicionário, personagens, origens, sistemas de escrita e leitura aproximada por voz local.
+- Script de integração pontual preserva o arquivo original fora do bloco inserido. Validação automatizada restrita à branch de desenvolvimento; publicação não realizada.
+
 ## 12.13 — 17/11/2026 — uma barra só no topo
 - A barra com "seção / Buscar seção / 🎙️ / 🔊" ficava no meio da página. Por isso aparecia no fim do conteúdo, perto do rodapé, em Personagens e em outras abas, além de repetir a escolha de seção do rodapé.
 - Agora fica uma barra fina no topo de todas as abas, com as abas da seção (Galeria/Fichas, Linha do tempo/Calendário, Mapa/Teia…) e os botões 🎙️ e 🔊. A escolha de seção ficou só no rodapé. No Início a barra não aparece: a busca e o 🎙️ já estão na tela.
