@@ -1,731 +1,541 @@
-# Retratos pendentes
+# Retratos que faltam — prompts
 
-Levantamento de 14/11/2026 (v8.7). De 190 personagens, **47 têm imagem de verdade** e **143 não têm**:
+124 personagens ainda estão com desenho provisório (rosto vetorial ou estudo simples). Cada item tem um prompt pronto, no mesmo estilo dos retratos novos de Frodo e Sam.
 
-- **Prioridade 1 — 15 sem desenho nenhum** (silhueta vazia com as iniciais).
-- **Prioridade 2 — 128 com desenho simples provisório** (rosto vetorial genérico).
+**Como usar**: copie o prompt, gere a imagem e salve com o nome do arquivo indicado (ex.: `beregond.png`). Mande em lotes aqui no chat; eu recorto, comprimo e coloco no Atlas.
 
-Cada item tem um texto pronto para gerar a imagem (Gemini, ChatGPT ou outro). Salve cada imagem com o nome da coluna **arquivo** (ex.: `eradan.png`) e mande em lotes; o importador recorta em 3:4, comprime e coloca no Atlas.
+Se o gerador escrever o nome na imagem, acrescente no fim: "no text, no letters, no caption".
 
-A mesma lista, para marcar o andamento, está em `retratos_pendentes.csv` (abre no Excel/Planilhas).
+Ficaram de fora 4 itens que não são personagens: Seregost (região), Orcs do sistema Nêmesis, Gollum (versão LEGO) e Senhor Luminoso (título).
 
 
-## Prioridade 1 — sem desenho (silhueta vazia)
+## Hobbits do Condado
 
-### Arwen (Battle for Middle-earth II) — `game-27.png`
-Meio-elfa · Personagem ou versão de videogame · The Battle for Middle-earth II
+### 1. Rosinha Villa — `rosinha-villa.png`
 
-> Arwen (Battle for Middle-earth II), meio-elfa do universo de Tolkien, de Personagem ou versão de videogame. Versão jogável da personagem dos livros. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Rosinha Villa, jovem hobbit de rosto redondo e corado, olhos castanhos alegres, cabelo castanho-claro cacheado preso com fita, vestido simples de linho com avental, sorriso gentil. Fundo desfocado: jardim florido do Condado e porta redonda verde.
 
-### Castamir (Shadow of War) — `game-6.png`
-Homem · Minas Ithil · Middle-earth: Shadow of War
+### 2. Hamfast Gamgi (o Feitor) — `hamfast-gamgee.png`
 
-> Castamir (Shadow of War), homem do universo de Tolkien, de Minas Ithil. General gondoriano e pai de Idril, cuja atuação na defesa de Minas Ithil integra a narrativa original de Shadow of War. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Hamfast Gamgi (o Feitor), hobbit idoso jardineiro, rosto enrugado e queimado de sol, costeletas grisalhas, olhar sábio e teimoso, chapéu de palha gasto, camisa de linho com suspensórios. Fundo desfocado: horta e canteiros de batatas no Condado.
 
-### Eradan — `game-15.png`
-Homem · Norte da Terra-média · The Lord of the Rings: War in the North
+### 3. Lobélia Sacola-Bolseiro — `lob-lia-sacola-bolseiro.png`
 
-> Eradan, homem do universo de Tolkien, de Norte da Terra-média. Patrulheiro dúnadan e um dos três heróis jogáveis de War in the North, ao lado de Farin e Andriel. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Lobélia Sacola-Bolseiro, hobbit idosa de nariz empinado, lábios finos e expressão desconfiada, cabelo grisalho preso em coque, vestido escuro abotoado até o pescoço, segurando um guarda-chuva. Fundo desfocado: sala de toca hobbit com papel de parede florido.
 
-### Eärnur (Battle for Middle-earth II) — `game-24.png`
-Homem · Personagem ou versão de videogame · The Battle for Middle-earth II
+### 4. Lotho Sacola-Bolseiro (Espinha) — `lotho-sacola-bolseiro.png`
 
-> Eärnur (Battle for Middle-earth II), homem do universo de Tolkien, de Personagem ou versão de videogame. Personagem histórico de Tolkien representado em adaptações de jogos; distinguir a versão do jogo. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Lotho Sacola-Bolseiro (Espinha), hobbit de meia-idade com rosto cheio de espinhas e sorriso ganancioso, cabelo escuro penteado para trás, colete caro de veludo e corrente de relógio. Fundo desfocado: escritório escuro com papéis e moedas.
 
-### Farin — `game-16.png`
-Anão · Norte da Terra-média · The Lord of the Rings: War in the North
+### 5. Fredegar Bolger (Gordo) — `fredegar-bolger.png`
 
-> Farin, anão do universo de Tolkien, de Norte da Terra-média. Guerreiro anão e um dos três protagonistas jogáveis de War in the North, especializado em combate físico. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Fredegar Bolger (Gordo), hobbit jovem e gorducho, rosto bonachão e um pouco assustado, cabelo castanho cacheado, colete amarelo e casaco curto. Fundo desfocado: interior aconchegante de Cricôncavo à luz de lareira.
 
-### Glorfindel (Battle for Middle-earth II) — `game-25.png`
-Elfo · Personagem ou versão de videogame · The Battle for Middle-earth II
+### 6. Déagol — `d-agol.png`
 
-> Glorfindel (Battle for Middle-earth II), elfo do universo de Tolkien, de Personagem ou versão de videogame. Personagem dos livros com representação própria no jogo de estratégia. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Déagol, hobbit Grado (Stoor) de séculos atrás, magro e queimado de sol, cabelo castanho molhado, roupas simples de pescador, olhando surpreso para algo dourado na mão fechada. Fundo desfocado: margem de rio com juncos nos Campos de Lis.
 
-### Haldir (Battle for Middle-earth II) — `game-26.png`
-Elfo · Personagem ou versão de videogame · The Battle for Middle-earth II
+### 7. Bandobras Tûk (Berratouro) — `bandobras-t-k.png`
 
-> Haldir (Battle for Middle-earth II), elfo do universo de Tolkien, de Personagem ou versão de videogame. Personagem literário representado como herói no jogo de estratégia. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Bandobras Tûk (Berratouro), hobbit muito alto e forte para sua raça, barba curta rara entre hobbits, ombros largos, armadura leve de couro, porrete de madeira no ombro, olhar destemido. Fundo desfocado: campo de batalha das Verdes Colinas ao entardecer.
 
-### Ranger (Olog-hai) — `game-8.png`
-Olog-hai · Mordor · Middle-earth: Shadow of War
+### 8. Prímula Brandebuque — `primula-brandebuque.png`
 
-> Ranger (Olog-hai), olog-hai do universo de Tolkien, de Mordor. Olog-hai chamado Ranger, associado ao orc Ratbag em Shadow of War. Não confundir com os patrulheiros humanos de Gondor ou do Norte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Prímula Brandebuque, jovem hobbit de olhos azuis e cabelo castanho-escuro cacheado, rosto delicado parecido com o de Frodo, vestido azul de linho, xale tricotado. Fundo desfocado: Rio Brandevin ao entardecer, com um pequeno barco.
 
-### The Black Hand of Sauron — `game-11.png`
-Servo de Sauron · Personagem ou versão de videogame · Middle-earth: Shadow of Mordor
+### 9. Drogo Bolseiro — `drogo-bolseiro.png`
 
-> The Black Hand of Sauron, servo de sauron do universo de Tolkien, de Personagem ou versão de videogame. Antagonista criado para Shadow of Mordor. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Drogo Bolseiro, hobbit adulto de rosto gentil, cabelo castanho-escuro cacheado, colete marrom e paletó curto, ar tranquilo. Fundo desfocado: Terra-dos-Buques com o rio ao fundo.
 
-### The Hammer of Sauron — `game-13.png`
-Servo de Sauron · Personagem ou versão de videogame · Middle-earth: Shadow of Mordor
 
-> The Hammer of Sauron, servo de sauron do universo de Tolkien, de Personagem ou versão de videogame. Capitão negro enfrentado por Talion em Shadow of Mordor. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Rohan e Gondor
 
-### The Tower of Sauron — `game-12.png`
-Servo de Sauron · Personagem ou versão de videogame · Middle-earth: Shadow of Mordor
+### 10. Gríma Língua de Cobra — `gr-ma-l-ngua-de-cobra.png`
 
-> The Tower of Sauron, servo de sauron do universo de Tolkien, de Personagem ou versão de videogame. Um dos capitães negros do jogo Shadow of Mordor. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Gríma Língua de Cobra, homem pálido e magro, olhos pesados e desconfiados, cabelo preto oleoso e escorrido, sobrancelhas grossas, manto preto de pele, expressão bajuladora e traiçoeira. Fundo desfocado: salão escuro de Meduseld com colunas de madeira entalhada.
 
-### Eaoden — `game-23.png`
-Homem · Rohan; The Third Age · The Lord of the Rings: The Third Age
+### 11. Beregond — `beregond.png`
 
-> Eaoden, homem do universo de Tolkien, de Rohan; The Third Age. Cavaleiro de Rohan que integra a companhia de The Third Age. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Beregond, soldado da Guarda da Cidadela de Minas Tirith, homem de cabelos escuros e olhos cinzentos leais, armadura negra com a Árvore Branca bordada em prata e elmo alado de prata. Fundo desfocado: muralhas brancas de Minas Tirith.
 
-### Elegost — `game-20.png`
-Homem · Terra-média; The Third Age · The Lord of the Rings: The Third Age
+### 12. Príncipe Imrahil de Dol Amroth — `imrahil.png`
 
-> Elegost, homem do universo de Tolkien, de Terra-média; The Third Age. Patrulheiro élfico e integrante do grupo jogável de The Third Age. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Príncipe Imrahil de Dol Amroth, senhor nobre de Gondor com sangue élfico, alto, belo e altivo, cabelo escuro, olhos cinza-mar, armadura azul e prata com o emblema do cisne-navio. Fundo desfocado: costa de Dol Amroth com o mar ao pôr do sol.
 
-### Idrial — `game-19.png`
-Elfa · Terra-média; The Third Age · The Lord of the Rings: The Third Age
+### 13. Halbarad — `halbarad.png`
 
-> Idrial, elfa do universo de Tolkien, de Terra-média; The Third Age. Elfa que integra o grupo de aventureiros em The Third Age. Personagem original da adaptação em videogame. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Halbarad, guardião dúnadan do Norte, homem alto e austero, barba curta grisalha, capa cinza-escuro com broche de estrela de prata, segurando um estandarte enrolado. Fundo desfocado: charneca escura do Norte ao entardecer.
 
-### Morwen (The Third Age) — `game-22.png`
-Humana · Rohan; The Third Age · The Lord of the Rings: The Third Age
+### 14. Bard, o Arqueiro — `b-rd-o-arqueiro.png`
 
-> Morwen (The Third Age), humana do universo de Tolkien, de Rohan; The Third Age. Guerreira humana e integrante da companhia de The Third Age; personagem do jogo, distinta de outras personagens chamadas Morwen no legendário. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Bard, o Arqueiro, homem alto e sério de Valle, cabelo preto, rosto severo e determinado, arco longo de teixo e a Flecha Negra na mão, capa escura de viagem. Fundo desfocado: Cidade do Lago em chamas e o lago escuro.
 
 
-## Prioridade 2 — desenho simples provisório
+## Primeira Era — Homens
 
-### Dirhael (Shadow of Mordor) — `dirhael-shadow-of-mordor.png`
-Homem · A confirmar na obra · Middle-earth: Shadow of Mordor
+### 15. Beren Erchamion — `beren.png`
 
-> Dirhael (Shadow of Mordor), homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Middle-earth: Shadow of Mordor. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Beren Erchamion, homem jovem de cabelo escuro desgrenhado, rosto marcado pelo sofrimento e pela coragem, roupas rasgadas de andarilho, uma mão enfaixada, olhar intenso. Fundo desfocado: floresta de Doriath ao luar.
 
-### Hirgon — `hirgon.png`
-Homem · A confirmar na obra · Middle-earth: Shadow of Mordor
+### 16. Túrin Turambar — `t-rin-turambar.png`
 
-> Hirgon, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Middle-earth: Shadow of Mordor. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Túrin Turambar, guerreiro de cabelo preto e olhos cinzentos, rosto belo e trágico, elmo de dragão de Dor-lómin, espada negra Gurthang com brilho pálido. Fundo desfocado: ravina sombria com névoa.
 
-### Ioreth (Shadow of War) — `ioreth-shadow-of-war.png`
-Homem · A confirmar na obra · Middle-earth: Shadow of War
+### 17. Tuor — `tuor.png`
 
-> Ioreth (Shadow of War), homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Middle-earth: Shadow of War. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Tuor, homem alto de cabelo dourado e barba curta, olhos claros, armadura élfica dada por Ulmo, manto cinza-azulado e um grande escudo. Fundo desfocado: costa selvagem do Mar com ondas.
 
-### Lithariel — `lithariel.png`
-Homem · A confirmar na obra · Middle-earth: Shadow of Mordor
+### 18. Húrin Thalion — `h-rin.png`
 
-> Lithariel, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Middle-earth: Shadow of Mordor. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Húrin Thalion, senhor de Dor-lómin de ombros largos, cabelo dourado, barba curta, olhar indomável, armadura gasta de batalha e machado de guerra. Fundo desfocado: campo de batalha das Nírnaeth com fumaça.
 
-### Marwen (Shadow of Mordor) — `marwen-shadow-of-mordor.png`
-Homem · A confirmar na obra · Middle-earth: Shadow of Mordor
+### 19. Huor — `huor.png`
 
-> Marwen (Shadow of Mordor), homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Middle-earth: Shadow of Mordor. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Huor, homem jovem e nobre da Casa de Hador, cabelo dourado, rosto sério, armadura leve, segurando uma espada com determinação. Fundo desfocado: vale escondido nas montanhas.
 
-### Orcs do sistema Nêmesis — `orc-nemesis-shadow-of-war.png`
-Grupo / mecânica de jogo · A confirmar na obra · Middle-earth: Shadow of War
+### 20. Morwen Eledhwen — `morwen-eledhwen.png`
 
-> Orcs do sistema Nêmesis, grupo / mecânica de jogo do universo de Tolkien, de A confirmar na obra. Conjunto variável de capitães orcs gerados pelo sistema Nêmesis; não corresponde a um personagem individual fixo. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Morwen Eledhwen, mulher nobre e orgulhosa de cabelo escuro, pele clara, olhos cinzentos firmes, vestido escuro simples com manto de lã, porte altivo e triste. Fundo desfocado: salão de pedra fria de Dor-lómin.
 
-### Senhor Luminoso (identidade nos jogos) — `the-bright-lord-game.png`
-Identidade / título · A confirmar na obra · Middle-earth: Shadow of War
+### 21. Nienor Níniel — `nienor-n-niel.png`
 
-> Senhor Luminoso (identidade nos jogos), identidade / título do universo de Tolkien, de A confirmar na obra. Título associado à representação de Celebrimbor e ao arco do Senhor Luminoso na série Shadow. Não é uma pessoa distinta de Celebrimbor. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Nienor Níniel, jovem mulher de cabelo dourado, rosto belo e perdido, olhos assustados, vestido claro simples. Fundo desfocado: floresta de Brethil com cachoeira ao fundo.
 
-### Seregost (região de Shadow of War) — `seregost-shadow-of-war.png`
-Localidade · A confirmar na obra · Middle-earth: Shadow of War
 
-> Seregost (região de Shadow of War), localidade do universo de Tolkien, de A confirmar na obra. Região gelada de Mordor explorável em Middle-earth: Shadow of War. Não é um personagem individual. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Meio-elfos e Númenor
 
-### Torvin — `torvin.png`
-Anão · A confirmar na obra · Middle-earth: Shadow of Mordor
+### 22. Eärendil, o Marinheiro — `e-rendil.png`
 
-> Torvin, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Middle-earth: Shadow of Mordor. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Eärendil, o Marinheiro, marinheiro meio-elfo de cabelo dourado, olhos brilhantes, armadura de malha branca, a Silmaril brilhando na testa como uma estrela. Fundo desfocado: céu noturno sobre o mar e o navio Vingilot.
 
-### Adar — `adar.png`
-Elfo · A confirmar na obra · The Rings of Power
+### 23. Elros Tar-Minyatur — `elros-tar-minyatur.png`
 
-> Adar, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Elros Tar-Minyatur, primeiro rei de Númenor, homem alto de cabelo escuro e olhos cinzentos com traços élficos, coroa de prata simples, manto azul-escuro. Fundo desfocado: porto branco de Númenor.
 
-### Alatar — `alatar.png`
-Maia / Istar · A confirmar na obra · Contos Inacabados
+### 24. Isildur — `isildur.png`
 
-> Alatar, maia / istar do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Contos Inacabados. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Isildur, príncipe númenoriano alto, cabelo escuro e barba curta, olhar orgulhoso, armadura de Gondor com a Árvore Branca, espada partida Narsil nas mãos. Fundo desfocado: encosta vulcânica do Monte da Perdição.
 
-### Aldarion — `aldarion.png`
-Homem · A confirmar na obra · Contos Inacabados
+### 25. Elendil, o Alto — `elendil.png`
 
-> Aldarion, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Contos Inacabados. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Elendil, o Alto, rei muito alto dos Dúnedain, cabelo escuro com fios grisalhos, barba curta, olhar nobre, elmo alado e armadura de prata, a estrela Elendilmir na testa. Fundo desfocado: torres de Annúminas ao entardecer.
 
-### Alfrid Lickspittle — `alfrid-lickspittle.png`
-Homem · A confirmar na obra · Filmes de O Hobbit
+### 26. Anárion — `an-rion.png`
 
-> Alfrid Lickspittle, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Filmes de O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Anárion, filho de Elendil, homem alto de cabelo escuro e olhar firme, armadura de Gondor e manto com o sol nascente bordado. Fundo desfocado: cidade de Minas Anor em construção.
 
-### Amras — `amras.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 27. Ar-Pharazôn, o Dourado — `ar-pharaz-n.png`
 
-> Amras, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Ar-Pharazôn, o Dourado, último rei de Númenor, homem poderoso e arrogante, cabelo escuro, coroa dourada pesada, mantos dourados e negros, olhar sombrio e ambicioso. Fundo desfocado: templo de Sauron em Armenelos com fumaça.
 
-### Amrod — `amrod.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 28. Tar-Míriel — `tar-m-riel.png`
 
-> Amrod, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Tar-Míriel, rainha de Númenor, mulher de beleza serena, cabelo escuro longo, olhos tristes, coroa de prata e vestido branco e azul. Fundo desfocado: grande onda escura se erguendo sobre Númenor.
 
-### Ancalagon, o Negro — `ancalagon-o-negro.png`
-Dragão · A confirmar na obra · O Silmarillion
+### 29. Tar-Aldarion — `aldarion.png`
 
-> Ancalagon, o Negro, dragão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Tar-Aldarion, rei marinheiro de Númenor, homem robusto queimado de sol, cabelo escuro preso, barba curta, roupas de capitão com manto azul. Fundo desfocado: convés de navio no mar aberto.
 
-### Anárion — `an-rion.png`
-Homem · A confirmar na obra · O Silmarillion
+### 30. Erendis — `erendis.png`
 
-> Anárion, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Erendis, mulher nobre de Númenor, cabelo escuro, olhos firmes e magoados, vestido verde simples do interior. Fundo desfocado: pastagens das colinas de Númenor.
 
-### Ar-Pharazôn — `ar-pharaz-n.png`
-Homem · A confirmar na obra · O Silmarillion
 
-> Ar-Pharazôn, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Elfos da Terceira e Segunda Era
 
-### Aredhel — `aredhel.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 31. Celebrían — `celebr-an.png`
 
-> Aredhel, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Celebrían, elfa de beleza serena, cabelo prateado longo, olhos cinzentos, vestido branco e prata, delicada e luminosa. Fundo desfocado: floresta dourada de Lórien.
 
-### Arondir — `arondir.png`
-Elfo · A confirmar na obra · The Rings of Power
+### 32. Thranduil, Rei-elfo — `thranduil.png`
 
-> Arondir, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Thranduil, Rei-elfo, rei elfo silvestre de cabelo dourado-claro, coroa de folhas vermelhas e frutos silvestres, manto vermelho e dourado de outono, olhar orgulhoso. Fundo desfocado: salões subterrâneos da Floresta das Trevas iluminados por tochas.
 
-### Aulë — `aul.png`
-Vala · A confirmar na obra · O Silmarillion
+### 33. Glorfindel — `glorfindel.png`
 
-> Aulë, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Glorfindel, senhor elfo de cabelo dourado brilhante, rosto belo e radiante, armadura branca e dourada, aura de luz. Fundo desfocado: vau de rio ao entardecer em Valfenda.
 
-### Azog — `azog.png`
-Orc · A confirmar na obra · O Hobbit
+### 34. Círdan, o Armador — `c-rdan.png`
 
-> Azog, orc do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Círdan, o Armador, elfo muito antigo, alto, com barba prateada (raro entre elfos), olhos como estrelas, manto cinza-mar. Fundo desfocado: Portos Cinzentos com navios élficos.
 
-### Bandobras Tûk — `bandobras-t-k.png`
-Hobbit · A confirmar na obra · O Hobbit
+### 35. Haldir de Lórien — `haldir.png`
 
-> Bandobras Tûk, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Haldir de Lórien, elfo guardião de Lórien, cabelo louro-claro, capa cinza-esverdeada élfica, arco longo, olhar vigilante. Fundo desfocado: galhos de mallorn dourados.
 
-### Barbárvore — `barb-rvore.png`
-Ent · A confirmar na obra · O Senhor dos Anéis
+### 36. Elladan — `elladan.png`
 
-> Barbárvore, ent do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Elladan, meio-elfo gêmeo, filho de Elrond, cabelo escuro, olhos cinzentos, armadura leve e capa cinza dos Guardiões. Fundo desfocado: charneca selvagem do Norte.
 
-### Beleg Cúthalion — `beleg-c-thalion.png`
-Elfo · A confirmar na obra · Os Filhos de Húrin
+### 37. Elrohir — `elrohir.png`
 
-> Beleg Cúthalion, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Os Filhos de Húrin. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Elrohir, meio-elfo gêmeo idêntico ao irmão, cabelo escuro, olhos cinzentos, armadura de malha prateada e capa cinza. Fundo desfocado: Valfenda com cachoeiras.
 
-### Beregond — `beregond.png`
-Homem · A confirmar na obra · O Senhor dos Anéis
 
-> Beregond, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Elfos da Primeira Era
 
-### Beren — `beren.png`
-Homem · A confirmar na obra · O Silmarillion
+### 38. Fëanor — `f-anor.png`
 
-> Beren, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Fëanor, o maior artífice dos Noldor, cabelo negro, olhos ardentes como fogo, rosto belo e feroz, avental de ferreiro sobre túnica vermelha, martelo na mão. Fundo desfocado: forja iluminada por brasas em Tirion.
 
-### Bifur — `bifur.png`
-Anão · A confirmar na obra · O Hobbit
+### 39. Fingolfin — `fingolfin.png`
 
-> Bifur, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Fingolfin, Grande Rei dos Noldor, cabelo escuro, olhar corajoso, armadura de prata, escudo azul com estrelas, espada Ringil brilhando como gelo. Fundo desfocado: planície de Ard-galen coberta de cinzas.
 
-### Bofur — `bofur.png`
-Anão · A confirmar na obra · O Hobbit
+### 40. Finarfin — `finarfin.png`
 
-> Bofur, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Finarfin, senhor élfico gentil e sábio, cabelo dourado (herança Vanyar), túnica branca e dourada, expressão serena. Fundo desfocado: Tirion em Aman com luz suave.
 
-### Bombur — `bombur.png`
-Anão · A confirmar na obra · O Hobbit
+### 41. Finrod Felagund — `finrod-felagund.png`
 
-> Bombur, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Finrod Felagund, rei élfico de cabelo dourado, rosto bondoso e nobre, coroa de prata, harpa ao lado. Fundo desfocado: salões subterrâneos de Nargothrond.
 
-### Bregalad — `bregalad.png`
-Ent · A confirmar na obra · O Senhor dos Anéis
+### 42. Maedhros — `maedhros.png`
 
-> Bregalad, ent do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Maedhros, elfo muito alto de cabelo ruivo-acobreado, rosto marcado e determinado, sem a mão direita, armadura vermelha e escura, espada na mão esquerda. Fundo desfocado: colina de Himring com vento.
 
-### Bronwyn — `bronwyn.png`
-Homem · A confirmar na obra · The Rings of Power
+### 43. Maglor — `maglor.png`
 
-> Bronwyn, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Maglor, elfo cantor de cabelo escuro, rosto melancólico, harpa nas mãos, roupas escuras e simples. Fundo desfocado: praia solitária com ondas ao entardecer.
 
-### Bárd, o Arqueiro — `b-rd-o-arqueiro.png`
-Homem · A confirmar na obra · O Hobbit
+### 44. Celegorm, o Belo — `celegorm.png`
 
-> Bárd, o Arqueiro, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Celegorm, o Belo, elfo caçador de cabelo louro-prateado, rosto belo e arrogante, roupas de caça verdes, ao lado de um enorme cão de caça cinzento (Huan). Fundo desfocado: floresta escura de Beleriand.
 
-### Caranthir — `caranthir.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 45. Curufin, o Habilidoso — `curufin.png`
 
-> Caranthir, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Curufin, o Habilidoso, elfo de cabelo escuro parecido com Fëanor, olhar astuto e frio, túnica escura com detalhes de ferreiro, faca élfica no cinto. Fundo desfocado: forja escura.
 
-### Celebrían — `celebr-an.png`
-Elfo · A confirmar na obra · O Senhor dos Anéis
+### 46. Caranthir, o Escuro — `caranthir.png`
 
-> Celebrían, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Caranthir, o Escuro, elfo de cabelo negro, rosto severo e impaciente, olhos escuros, armadura escura e manto vermelho-escuro. Fundo desfocado: colinas de Thargelion.
 
-### Celegorm — `celegorm.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 47. Amrod — `amrod.png`
 
-> Celegorm, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Amrod, elfo jovem caçador de cabelo ruivo, gêmeo de Amras, roupas de caça marrons, arco nas costas. Fundo desfocado: florestas de Ossiriand.
 
-### Curufin — `curufin.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 48. Amras — `amras.png`
 
-> Curufin, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Amras, elfo jovem de cabelo ruivo, gêmeo idêntico de Amrod, roupas de caça verdes, olhar gentil. Fundo desfocado: florestas de Ossiriand ao amanhecer.
 
-### Círdan — `c-rdan.png`
-Elfo · A confirmar na obra · O Senhor dos Anéis
+### 49. Turgon — `turgon.png`
 
-> Círdan, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Turgon, rei de Gondolin, elfo alto de cabelo escuro, coroa e armadura brancas e prateadas, olhar sábio e preocupado. Fundo desfocado: cidade branca de Gondolin entre montanhas.
 
-### Dior Eluchíl — `dior-eluch-l.png`
-Meio-elfo · A confirmar na obra · O Silmarillion
+### 50. Idril Celebrindal — `idril-celebrindal.png`
 
-> Dior Eluchíl, meio-elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Idril Celebrindal, princesa élfica de cabelo dourado, olhos cinzentos, pés descalços (seu traço conhecido), vestido branco e prata. Fundo desfocado: torres brancas de Gondolin.
 
-### Disa — `disa.png`
-Anã · A confirmar na obra · The Rings of Power
+### 51. Lúthien Tinúviel — `l-thien-tin-viel.png`
 
-> Disa, anã do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Lúthien Tinúviel, a mais bela dos Filhos de Ilúvatar, cabelo negro longo como sombra, olhos brilhantes, vestido azul-claro, flores brancas (niphredil) ao redor. Fundo desfocado: clareira de Doriath ao luar.
 
-### Dori — `dori.png`
-Anão · A confirmar na obra · O Hobbit
+### 52. Thingol (Elu Thingol) — `thingol.png`
 
-> Dori, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Thingol (Elu Thingol), Rei de Doriath, elfo altíssimo de cabelo prateado longo, coroa de prata, manto cinza-prata, olhar majestoso. Fundo desfocado: salões de Menegroth com colunas como árvores.
 
-### Drogo Bolseiro — `drogo-bolseiro.png`
-Hobbit · A confirmar na obra · O Senhor dos Anéis
+### 53. Melian, a Maia — `melian.png`
 
-> Drogo Bolseiro, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Melian, a Maia, Maia de beleza sobrenatural, cabelo escuro, olhos profundos, vestido azul-escuro com luz suave, ar sereno e sábio. Fundo desfocado: floresta de Neldoreth com rouxinóis.
 
-### Durin IV (série) — `durin-iv-s-rie.png`
-Anão · A confirmar na obra · The Rings of Power
+### 54. Beleg Cúthalion (Arco-forte) — `beleg-c-thalion.png`
 
-> Durin IV (série), anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Beleg Cúthalion (Arco-forte), guardião élfico de Doriath, cabelo escuro, rosto experiente, arco longo negro Belthronding, roupas verdes e marrons de floresta. Fundo desfocado: floresta de Brethil.
 
-### Durin, o Flagelo — `durin-o-flagelo.png`
-Balrog · A confirmar na obra · O Senhor dos Anéis
+### 55. Gwindor — `gwindor.png`
 
-> Durin, o Flagelo, balrog do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Gwindor, elfo de Nargothrond envelhecido e marcado pela escravidão, cabelo grisalho precoce, rosto cansado e sábio, capa cinza. Fundo desfocado: margens do rio Narog.
 
-### Durin, o Imortal — `durin-o-imortal.png`
-Anão · A confirmar na obra · O Senhor dos Anéis
+### 56. Orodreth — `orodreth.png`
 
-> Durin, o Imortal, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Orodreth, rei élfico de Nargothrond, cabelo dourado-escuro, rosto gentil e indeciso, coroa simples. Fundo desfocado: portões de Nargothrond.
 
-### Déagol — `d-agol.png`
-Hobbit · A confirmar na obra · O Senhor dos Anéis
+### 57. Gil-galad — `gil-galad.png`
 
-> Déagol, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Gil-galad, Grande Rei dos Noldor na Segunda Era, cabelo escuro, armadura de prata e branco, escudo com estrelas, lança Aeglos brilhante. Fundo desfocado: Lindon com o mar ao fundo.
 
-### Dís — `d-s.png`
-Anã · A confirmar na obra · O Hobbit
+### 58. Eöl, o Elfo Escuro — `e-l.png`
 
-> Dís, anã do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Eöl, o Elfo Escuro, elfo sombrio e solitário, cabelo negro, olhos escuros, armadura negra de galvorn, manto escuro. Fundo desfocado: floresta escura de Nan Elmoth.
 
-### Elanor Brandyfoot — `elanor-brandyfoot.png`
-Hobbit · A confirmar na obra · The Rings of Power
+### 59. Maeglin — `maeglin.png`
 
-> Elanor Brandyfoot, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Maeglin, elfo pálido de cabelo negro, olhos escuros penetrantes, rosto belo e frio, armadura negra. Fundo desfocado: minas de Gondolin com lanternas.
 
-### Elendil — `elendil.png`
-Homem · A confirmar na obra · O Silmarillion
+### 60. Aredhel, a Branca — `aredhel.png`
 
-> Elendil, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Aredhel, a Branca, elfa alta de cabelo escuro, pele muito clara, vestido branco e prata, olhar livre e aventureiro, cavalo branco ao fundo. Fundo desfocado: floresta de Nan Elmoth.
 
-### Elladan — `elladan.png`
-Meio-elfo · A confirmar na obra · O Senhor dos Anéis
+### 61. Dior Eluchíl — `dior-eluch-l.png`
 
-> Elladan, meio-elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Dior Eluchíl, meio-elfo, filho de Beren e Lúthien, cabelo escuro, rosto belo, coroa com a Silmaril brilhando. Fundo desfocado: Doriath restaurada.
 
-### Elrohir — `elrohir.png`
-Meio-elfo · A confirmar na obra · O Senhor dos Anéis
+### 62. Nimloth — `nimloth.png`
 
-> Elrohir, meio-elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Nimloth, elfa de Doriath, cabelo prateado, vestido branco, olhar sereno. Fundo desfocado: floresta de prata de Doriath.
 
-### Elros Tar-Minyatur — `elros-tar-minyatur.png`
-Meio-elfo · A confirmar na obra · O Silmarillion
 
-> Elros Tar-Minyatur, meio-elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Anões
 
-### Erendis — `erendis.png`
-Homem · A confirmar na obra · Contos Inacabados
+### 63. Fíli — `f-li.png`
 
-> Erendis, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Contos Inacabados. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Fíli, anão jovem de cabelo e barba louros com bigode trançado, olhar alegre e valente, cota de malha e capa azul. Fundo desfocado: Montanhas Sombrias.
 
-### Estrid — `estrid.png`
-Homem · A confirmar na obra · The Rings of Power
+### 64. Kíli — `k-li.png`
 
-> Estrid, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Kíli, anão jovem de cabelo castanho-escuro e barba curta, olhar animado, arco nas costas, capa azul. Fundo desfocado: Montanhas Sombrias.
 
-### Eärendil — `e-rendil.png`
-Meio-elfo · A confirmar na obra · O Silmarillion
+### 65. Óin — `-in.png`
 
-> Eärendil, meio-elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Óin, anão idoso de barba castanha grisalha, rosto gentil, capuz marrom, bolsa de ervas. Fundo desfocado: Erebor.
 
-### Eärien — `e-rien.png`
-Homem · A confirmar na obra · The Rings of Power
+### 66. Glóin — `gl-in.png`
 
-> Eärien, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Glóin, anão de barba ruiva longa e trançada, rosto orgulhoso, capuz branco, cinto de ouro. Fundo desfocado: Erebor.
 
-### Eöl — `e-l.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 67. Bifur — `bifur.png`
 
-> Eöl, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Bifur, anão de barba trançada amarelada, capuz amarelo, rosto rústico, com um machado. Fundo desfocado: Montanhas Sombrias.
 
-### Finarfin — `finarfin.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 68. Bofur — `bofur.png`
 
-> Finarfin, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Bofur, anão sorridente de bigode longo, capuz amarelo, rosto simpático. Fundo desfocado: Montanhas Sombrias.
 
-### Fingolfin — `fingolfin.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 69. Bombur — `bombur.png`
 
-> Fingolfin, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Bombur, anão muito gordo de barba ruiva longa, capuz verde-claro, rosto cansado e bem-humorado. Fundo desfocado: acampamento na floresta.
 
-### Finrod Felagund — `finrod-felagund.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 70. Nori — `nori.png`
 
-> Finrod Felagund, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Nori, anão de barba castanha penteada em estrela, capuz roxo, olhar esperto. Fundo desfocado: Montanhas Sombrias.
 
-### Fredegar Bolger — `fredegar-bolger.png`
-Hobbit · A confirmar na obra · O Senhor dos Anéis
+### 71. Dori — `dori.png`
 
-> Fredegar Bolger, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Dori, anão forte de barba grisalha trançada, capuz roxo, rosto calmo e protetor. Fundo desfocado: Montanhas Sombrias.
 
-### Fruta d'Ouro — `fruta-d-ouro.png`
-Ser misterioso · A confirmar na obra · O Senhor dos Anéis
+### 72. Ori — `ori.png`
 
-> Fruta d'Ouro, ser misterioso do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Ori, anão jovem de barba curta castanha, capuz cinza, rosto tímido, livro e pena nas mãos. Fundo desfocado: salão de Moria iluminado por tochas.
 
-### Fëanor — `f-anor.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 73. Durin, o Imortal — `durin-o-imortal.png`
 
-> Fëanor, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Durin, o Imortal, o primeiro e mais antigo dos Pais dos Anões, barba longuíssima branca, coroa de estrelas sobre a cabeça, olhar sábio. Fundo desfocado: espelho d'água do Kheled-zâram com estrelas.
 
-### Fíli — `f-li.png`
-Anão · A confirmar na obra · O Hobbit
+### 74. Thrór — `thr-r.png`
 
-> Fíli, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Thrór, Rei sob a Montanha, anão idoso de barba branca longa, coroa de ouro, manto vermelho e dourado, olhar orgulhoso. Fundo desfocado: salão do tesouro de Erebor.
 
-### Gil-galad — `gil-galad.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 75. Thráin II — `thr-in-ii.png`
 
-> Gil-galad, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Thráin II, anão idoso de barba grisalha, olhar atormentado, capa escura de viagem, um anel no dedo. Fundo desfocado: estrada de terra ao entardecer.
 
-### Glaurung — `glaurung.png`
-Dragão · A confirmar na obra · O Silmarillion
+### 76. Dís — `d-s.png`
 
-> Glaurung, dragão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Dís, anã nobre da linhagem de Durin, barba curta trançada com contas de ouro, olhar firme, vestido de lã escura com bordado dourado. Fundo desfocado: salão de pedra iluminado por lamparinas.
 
-### Glorfindel — `glorfindel.png`
-Elfo · A confirmar na obra · O Senhor dos Anéis
 
-> Glorfindel, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Ents e seres antigos
 
-### Glóin — `gl-in.png`
-Anão · A confirmar na obra · O Hobbit
+### 77. Barbárvore — `barb-rvore.png`
 
-> Glóin, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Barbárvore, ent altíssimo parecido com uma árvore, pele de casca cinza-esverdeada, barba de musgo e galhos, olhos castanho-esverdeados profundos e brilhantes (enquadramento da cabeça e do tronco). Fundo desfocado: Floresta de Fangorn.
 
-### Gollum (versão LEGO) — `golum-lego.png`
-Hobbit · A confirmar na obra · LEGO The Lord of the Rings
+### 78. Tronquesperto (Bregalad) — `bregalad.png`
 
-> Gollum (versão LEGO), hobbit do universo de Tolkien, de A confirmar na obra. Representação de Gollum na adaptação LEGO The Lord of the Rings; não é outro personagem independente. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Tronquesperto (Bregalad), ent jovem esguio como uma sorveira, pele de casca lisa, folhas e frutos vermelhos nos cabelos, olhos alegres (enquadramento da cabeça e do tronco). Fundo desfocado: sorveiras na colina.
 
-### Gorbag — `gorbag.png`
-Orc · A confirmar na obra · O Senhor dos Anéis
+### 79. Tom Bombadil — `tom-bombadil.png`
 
-> Gorbag, orc do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Tom Bombadil, homenzinho alegre de barba castanha, rosto vermelho e enrugado de riso, olhos azuis brilhantes, chapéu velho com pena azul, casaco azul e botas amarelas. Fundo desfocado: Floresta Velha às margens do Voltavime.
 
-### Gothmog (Balrog) — `gothmog-balrog.png`
-Balrog · A confirmar na obra · O Silmarillion
+### 80. Fruta d'Ouro — `fruta-d-ouro.png`
 
-> Gothmog (Balrog), balrog do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Fruta d'Ouro, mulher de beleza encantadora, longos cabelos dourados, vestido verde-prata como juncos, coroa de lírios-d'água, ar sereno. Fundo desfocado: casa de Tom Bombadil com flores.
 
-### Gríma Língua de Cobra — `gr-ma-l-ngua-de-cobra.png`
-Homem · A confirmar na obra · O Senhor dos Anéis
 
-> Gríma Língua de Cobra, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Istari e Valar
 
-### Gwindor — `gwindor.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 81. Alatar, o Mago Azul — `alatar.png`
 
-> Gwindor, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Alatar, o Mago Azul, mago idoso de barba branca, manto azul-escuro e chapéu pontudo azul, cajado de madeira, olhar sábio. Fundo desfocado: montanhas do Leste distante.
 
-### Halbarad — `halbarad.png`
-Homem · A confirmar na obra · O Senhor dos Anéis
+### 82. Pallando, o Mago Azul — `pallando.png`
 
-> Halbarad, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Pallando, o Mago Azul, mago idoso de barba grisalha, manto azul-claro, cajado com cristal, olhar misterioso. Fundo desfocado: desertos do Leste.
 
-### Haldir — `haldir.png`
-Elfo · A confirmar na obra · O Senhor dos Anéis
+### 83. Manwë, Rei dos Valar — `manw-.png`
 
-> Haldir, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Manwë, Rei dos Valar, ser divino de aparência majestosa, cabelo branco-azulado, olhos azuis luminosos, vestes azuis como o céu, cetro de safira, águias ao redor. Fundo desfocado: pico nevado de Taniquetil.
 
-### Hamfast Gamgee — `hamfast-gamgee.png`
-Hobbit · A confirmar na obra · O Senhor dos Anéis
+### 84. Varda Elentári — `varda.png`
 
-> Hamfast Gamgee, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Varda Elentári, rainha das estrelas, beleza radiante, cabelo escuro com estrelas, vestes brancas brilhantes. Fundo desfocado: céu estrelado.
 
-### Huor — `huor.png`
-Homem · A confirmar na obra · O Silmarillion
+### 85. Ulmo, Senhor das Águas — `ulmo.png`
 
-> Huor, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Ulmo, Senhor das Águas, senhor das águas majestoso, cabelo e barba como ondas, coroa de espuma, armadura de escamas verde-prata. Fundo desfocado: fundo do mar luminoso.
 
-### Húrin — `h-rin.png`
-Homem · A confirmar na obra · O Silmarillion
+### 86. Aulë, o Ferreiro — `aul-.png`
 
-> Húrin, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Aulë, o Ferreiro, ferreiro divino forte, barba castanha, braços musculosos, martelo e bigorna, avental de couro. Fundo desfocado: forja divina com metal incandescente.
 
-### Idril Celebrindal — `idril-celebrindal.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 87. Yavanna Kementári — `yavanna.png`
 
-> Idril Celebrindal, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Yavanna Kementári, senhora da terra, vestes verdes como folhas, cabelo castanho com flores e trigo, olhar maternal. Fundo desfocado: as Duas Árvores de Valinor.
 
-### Imrahil — `imrahil.png`
-Homem · A confirmar na obra · O Senhor dos Anéis
+### 88. Mandos (Námo) — `mandos.png`
 
-> Imrahil, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Mandos (Námo), juiz dos mortos, figura sombria e solene, manto cinza-escuro com capuz, olhar severo e imparcial. Fundo desfocado: salões sombrios de Mandos.
 
-### Isildur — `isildur.png`
-Homem · A confirmar na obra · O Silmarillion
+### 89. Nienna — `nienna.png`
 
-> Isildur, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Nienna, senhora da piedade, manto cinza com capuz, rosto belo e triste, lágrimas suaves, luz suave ao redor. Fundo desfocado: muros de Valinor ao entardecer.
 
-### Kemen — `kemen.png`
-Homem · A confirmar na obra · The Rings of Power
+### 90. Oromë, o Caçador — `orom-.png`
 
-> Kemen, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Oromë, o Caçador, caçador divino, cabelo dourado, armadura de couro e ouro, trompa de caça Valaróma, cavalo branco Nahar ao fundo. Fundo desfocado: florestas da Terra-média sob as estrelas.
 
-### Khamûl — `kham-l.png`
-Nazgûl · A confirmar na obra · Contos Inacabados
+### 91. Tulkas, o Forte — `tulkas.png`
 
-> Khamûl, nazgûl do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Contos Inacabados. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Tulkas, o Forte, guerreiro divino ruivo de barba curta, rosto alegre e destemido, sem armas, braços fortes. Fundo desfocado: Valinor sob luz dourada.
 
-### Kíli — `k-li.png`
-Anão · A confirmar na obra · O Hobbit
 
-> Kíli, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Senhores do mal
 
-### Lobélia Sacola-Bolseiro — `lob-lia-sacola-bolseiro.png`
-Hobbit · A confirmar na obra · O Senhor dos Anéis
+### 92. Melkor (Morgoth) — `melkor-morgoth-.png`
 
-> Lobélia Sacola-Bolseiro, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Melkor (Morgoth), Senhor do Escuro, figura colossal de armadura negra, coroa de ferro com Silmarils, olhos ardentes, martelo Grond, mãos queimadas. Fundo desfocado: fortaleza de Angband com fogo.
 
-### Lotho Sacola-Bolseiro — `lotho-sacola-bolseiro.png`
-Hobbit · A confirmar na obra · O Senhor dos Anéis
+### 93. Ungoliant — `ungoliant.png`
 
-> Lotho Sacola-Bolseiro, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Ungoliant, aranha gigantesca e primordial, corpo negro como o vazio, olhos múltiplos brilhantes, teias de escuridão (enquadramento da cabeça). Fundo desfocado: trevas absolutas.
 
-### Lúthien Tinúviel — `l-thien-tin-viel.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 94. Gothmog, Senhor dos Balrogs — `gothmog-balrog-.png`
 
-> Lúthien Tinúviel, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Gothmog, Senhor dos Balrogs, demônio de fogo e sombra, chifres, olhos ardentes, chicote flamejante e machado negro (enquadramento da cabeça e dos ombros). Fundo desfocado: chamas.
 
-### Maedhros — `maedhros.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 95. Glaurung, Pai dos Dragões — `glaurung.png`
 
-> Maedhros, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Glaurung, Pai dos Dragões, dragão sem asas, escamas douradas e verdes, olhos hipnóticos, cabeça imensa de serpente (enquadramento da cabeça). Fundo desfocado: fumaça e ruínas.
 
-### Maeglin — `maeglin.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 96. Ancalagon, o Negro — `ancalagon-o-negro.png`
 
-> Maeglin, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Ancalagon, o Negro, o maior dos dragões alados, escamas negras, asas enormes, olhos de fogo (enquadramento da cabeça e asas). Fundo desfocado: céu de tempestade com relâmpagos.
 
-### Maglor — `maglor.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 97. Durin, o Flagelo (Balrog de Moria) — `durin-o-flagelo.png`
 
-> Maglor, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Durin, o Flagelo (Balrog de Moria), balrog de sombra e fogo, chifres, olhos flamejantes, asas de sombra (enquadramento da cabeça e dos ombros). Fundo desfocado: abismo de Moria com fogo.
 
-### Mandos — `mandos.png`
-Vala · A confirmar na obra · O Silmarillion
+### 98. Rei Bruxo de Angmar — `rei-bruxo-de-angmar.png`
 
-> Mandos, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Rei Bruxo de Angmar, espectro sem rosto, manto negro, coroa de ferro sobre o vazio, olhos brilhantes, armadura negra. Fundo desfocado: muralhas destruídas de Minas Tirith.
 
-### Manwë — `manw.png`
-Vala · A confirmar na obra · O Silmarillion
+### 99. Khamûl, o Lestense — `kham-l.png`
 
-> Manwë, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Khamûl, o Lestense, Nazgûl em manto negro com capuz, brilho pálido no rosto vazio, armadura escura. Fundo desfocado: estrada escura com névoa.
 
-### Melian — `melian.png`
-Maia · A confirmar na obra · O Silmarillion
+### 100. Gorbag — `gorbag.png`
 
-> Melian, maia do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Gorbag, orc capitão de Minas Morgul, pele cinza-esverdeada, armadura de ferro, dentes afiados, olhar desconfiado. Fundo desfocado: torre de Cirith Ungol.
 
-### Melkor (Morgoth) — `melkor-morgoth.png`
-Vala · A confirmar na obra · O Silmarillion
+### 101. Shagrat — `shagrat.png`
 
-> Melkor (Morgoth), vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Shagrat, orc grande capitão de Cirith Ungol, pele escura, braços longos, armadura pesada e escudo, cicatriz no rosto. Fundo desfocado: torre escura de Cirith Ungol.
 
-### Morwen Eledhwen — `morwen-eledhwen.png`
-Homem · A confirmar na obra · Os Filhos de Húrin
+### 102. Uglúk — `ugl-k.png`
 
-> Morwen Eledhwen, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Os Filhos de Húrin. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Uglúk, uruk-hai de Isengard, pele escura, armadura de ferro com a Mão Branca, olhar feroz, cimitarra. Fundo desfocado: campos de Rohan.
 
-### Míriel (série) — `m-riel-s-rie.png`
-Homem · A confirmar na obra · The Rings of Power
+### 103. Azog — `azog.png`
 
-> Míriel (série), homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Azog, orc grande e pálido, cicatrizes, armadura de ferro, olhar cruel. Fundo desfocado: portões de Moria.
 
-### Nienna — `nienna.png`
-Vala · A confirmar na obra · O Silmarillion
 
-> Nienna, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Personagens dos filmes e da série
 
-### Nienor Níniel — `nienor-n-niel.png`
-Homem · A confirmar na obra · Os Filhos de Húrin
+### 104. Tauriel — `tauriel.png`
 
-> Nienor Níniel, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Os Filhos de Húrin. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Tauriel, elfa silvestre guerreira, cabelo ruivo longo, roupas verdes e marrons, arco e adagas. Fundo desfocado: Floresta das Trevas.
 
-### Nimloth — `nimloth.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 105. Alfrid Lickspittle — `alfrid-lickspittle.png`
 
-> Nimloth, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Alfrid Lickspittle, homem magro e bajulador, cabelo oleoso, roupas de funcionário da Cidade do Lago. Fundo desfocado: Cidade do Lago.
 
-### Nori — `nori.png`
-Anão · A confirmar na obra · O Hobbit
+### 106. Adar — `adar.png`
 
-> Nori, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Adar, elfo antigo corrompido em orc, rosto marcado, cabelo escuro longo, manto escuro, olhar melancólico. Fundo desfocado: Terras do Sul.
 
-### Nori Brandifoot — `nori-brandifoot.png`
-Hobbit · A confirmar na obra · The Rings of Power
+### 107. Arondir — `arondir.png`
 
-> Nori Brandifoot, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Arondir, elfo silvestre guerreiro, cabelo escuro curto, armadura élfica, arco. Fundo desfocado: Terras do Sul.
 
-### Ori — `ori.png`
-Anão · A confirmar na obra · O Hobbit
+### 108. Bronwyn — `bronwyn.png`
 
-> Ori, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Bronwyn, curandeira humana das Terras do Sul, cabelo escuro, rosto firme e gentil, roupas simples. Fundo desfocado: aldeia de Tirharad.
 
-### Orodreth — `orodreth.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 109. Theo — `theo.png`
 
-> Orodreth, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Theo, jovem das Terras do Sul, cabelo escuro, rosto curioso, roupas simples. Fundo desfocado: aldeia.
 
-### Oromë — `orom.png`
-Vala · A confirmar na obra · O Silmarillion
+### 110. Nori Brandifoot — `nori-brandifoot.png`
 
-> Oromë, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Nori Brandifoot, jovem pé-peludo curiosa, cabelo castanho bagunçado com folhas, rosto sardento. Fundo desfocado: prados.
 
-### Pallando — `pallando.png`
-Maia / Istar · A confirmar na obra · Contos Inacabados
+### 111. Poppy Proudfellow — `poppy-proudfellow.png`
 
-> Pallando, maia / istar do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Contos Inacabados. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Poppy Proudfellow, jovem pé-peludo de cabelo ruivo trançado, rosto simpático, roupas de viagem. Fundo desfocado: acampamento dos pés-peludos.
 
-### Poppy Proudfellow — `poppy-proudfellow.png`
-Hobbit · A confirmar na obra · The Rings of Power
+### 112. Disa — `disa.png`
 
-> Poppy Proudfellow, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Disa, anã de Khazad-dûm, barba longa trançada com joias, vestido rico. Fundo desfocado: salão de Khazad-dûm.
 
-### Primula Brandebuque — `primula-brandebuque.png`
-Hobbit · A confirmar na obra · O Senhor dos Anéis
+### 113. Durin IV (série) — `durin-iv-s-rie-.png`
 
-> Primula Brandebuque, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Durin IV (série), príncipe anão de barba escura, armadura de couro, olhar determinado. Fundo desfocado: salão de Khazad-dûm.
 
-### Rei Bruxo de Angmar — `rei-bruxo-de-angmar.png`
-Nazgûl · A confirmar na obra · O Senhor dos Anéis
+### 114. Eärien — `e-rien.png`
 
-> Rei Bruxo de Angmar, nazgûl do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Eärien, jovem de Númenor, cabelo escuro, roupas brancas e azuis. Fundo desfocado: cidade branca de Armenelos.
 
-### Rosinha Villa — `rosinha-villa.png`
-Hobbit · A confirmar na obra · O Senhor dos Anéis
+### 115. Kemen — `kemen.png`
 
-> Rosinha Villa, hobbit do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Kemen, jovem nobre de Númenor, cabelo escuro, roupas finas, olhar ambicioso. Fundo desfocado: porto de Númenor.
 
-### Shagrat — `shagrat.png`
-Orc · A confirmar na obra · O Senhor dos Anéis
+### 116. Elanor Brandyfoot — `elanor-brandyfoot.png`
 
-> Shagrat, orc do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Elanor Brandyfoot, pé-peludo jovem de cabelo castanho, roupas de lã. Fundo desfocado: prados.
 
-### Tar-Míriel — `tar-m-riel.png`
-Homem · A confirmar na obra · O Silmarillion
+### 117. Estrid — `estrid.png`
 
-> Tar-Míriel, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Estrid, mulher das Terras Altas do Norte, cabelo louro, roupas de pele. Fundo desfocado: paisagem do Norte.
 
-### Tauriel — `tauriel.png`
-Elfo · A confirmar na obra · Filmes de O Hobbit
+### 118. Míriel (série) — `m-riel-s-rie-.png`
 
-> Tauriel, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Filmes de O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Míriel (série), rainha regente de Númenor, coroa, manto azul, olhar decidido. Fundo desfocado: palácio de Armenelos.
 
-### Theo — `theo.png`
-Homem · A confirmar na obra · The Rings of Power
 
-> Theo, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em The Rings of Power. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+## Personagens dos jogos
 
-### Thingol — `thingol.png`
-Elfo · A confirmar na obra · O Silmarillion
+### 119. Hirgon — `hirgon.png`
 
-> Thingol, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Hirgon, capitão de Gondor, armadura com a Árvore Branca. Fundo desfocado: Ithilien.
 
-### Thranduil — `thranduil.png`
-Elfo · A confirmar na obra · O Hobbit
+### 120. Lithariel — `lithariel.png`
 
-> Thranduil, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Lithariel, mulher guerreira de Núrnen, filha de Marwen, cabelo escuro, roupas de couro, adagas. Fundo desfocado: Núrnen.
 
-### Thráin II — `thr-in-ii.png`
-Anão · A confirmar na obra · O Hobbit
+### 121. Marwen — `marwen-shadow-of-mordor-.png`
 
-> Thráin II, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Marwen, rainha de Núrnen, mulher idosa, olhar enigmático, roupas ricas. Fundo desfocado: Núrnen.
 
-### Thrór — `thr-r.png`
-Anão · A confirmar na obra · O Hobbit
+### 122. Torvin — `torvin.png`
 
-> Thrór, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Torvin, anão caçador de barba ruiva trançada, roupas de pele, arco. Fundo desfocado: Mordor.
 
-### Tom Bombadil — `tom-bombadil.png`
-Ser misterioso · A confirmar na obra · O Senhor dos Anéis
+### 123. Dirhael — `dirhael-shadow-of-mordor-.png`
 
-> Tom Bombadil, ser misterioso do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Dirhael, guardião idoso de Gondor, barba grisalha, armadura gasta. Fundo desfocado: Portão Negro.
 
-### Tulkas — `tulkas.png`
-Vala · A confirmar na obra · O Silmarillion
+### 124. Ioreth — `ioreth-shadow-of-war-.png`
 
-> Tulkas, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Tuor — `tuor.png`
-Homem · A confirmar na obra · O Silmarillion
-
-> Tuor, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Turgon — `turgon.png`
-Elfo · A confirmar na obra · O Silmarillion
-
-> Turgon, elfo do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Túrin Turambar — `t-rin-turambar.png`
-Homem · A confirmar na obra · Os Filhos de Húrin
-
-> Túrin Turambar, homem do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em Os Filhos de Húrin. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Uglúk — `ugl-k.png`
-Uruk-hai · A confirmar na obra · O Senhor dos Anéis
-
-> Uglúk, uruk-hai do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Senhor dos Anéis. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Ulmo — `ulmo.png`
-Vala · A confirmar na obra · O Silmarillion
-
-> Ulmo, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Ungoliant — `ungoliant.png`
-Ser primordial · A confirmar na obra · O Silmarillion
-
-> Ungoliant, ser primordial do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Varda — `varda.png`
-Vala · A confirmar na obra · O Silmarillion
-
-> Varda, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Yavanna — `yavanna.png`
-Vala · A confirmar na obra · O Silmarillion
-
-> Yavanna, vala do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Silmarillion. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
-
-### Óin — `in.png`
-Anão · A confirmar na obra · O Hobbit
-
-> Óin, anão do universo de Tolkien, de A confirmar na obra. Personagem ou entidade presente em O Hobbit. Ficha em expansão: detalhes biográficos ainda requerem revisão por fonte. Retrato pintado no estilo de ilustração clássica de fantasia (óleo e aquarela, tons terrosos), busto de frente ou três-quartos, formato vertical 3:4, fundo escuro esverdeado liso, iluminação suave e quente vinda da esquerda, sem texto, sem moldura, sem logotipo. Personagem original: não imitar atores de filmes nem o design de videogames.
+> Retrato vertical (proporção 3:4), pintura digital realista e cinematográfica, estilo épico de fantasia. Enquadramento do peito para cima, rosto centralizado, luz suave e quente vinda da lateral. Rosto original, sem imitar atores. SEM nenhum texto, letra, nome, legenda, assinatura ou marca d'água na imagem. Personagem: Ioreth, curandeira de Gondor, cabelo grisalho, roupas simples. Fundo desfocado: Minas Ithil.

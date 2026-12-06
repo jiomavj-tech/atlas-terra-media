@@ -79,9 +79,9 @@ A chamada vem de `window.atlasMainGraphStart` → `refresh()` → `draw()`.
 
 ---
 
-## Tarefa 7 — Retratos que faltam (143) (ALTA)
+## Tarefa 7 — Retratos que faltam (124) (ALTA)
 
-**Problema:** 15 personagens aparecem só com uma silhueta vazia e 128 com um rosto vetorial genérico.
+**Problema:** 124 personagens ainda têm desenho provisório (levantamento de 06/12/2026; Frodo e Sam já trocados na v12.20). Prompts novos, no estilo realista dos retratos de Frodo e Sam, em `RETRATOS_PENDENTES.md`.
 
 **Como fazer:** seguir `RETRATOS_PENDENTES.md` (prioridade 1 primeiro). As imagens chegam do dono em lotes, com o nome da coluna `arquivo`; recortar em 3:4, converter para WebP (~25 KB), embutir no registro do personagem em `window.atlasP1People` e atualizar `portrait_group`.
 
