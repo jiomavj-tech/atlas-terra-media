@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.18 — Genealogias e navegação móvel
+- Barra superior em duas linhas no celular, sem cortar Línguas.
+- Ramificações de filiação por casal, zoom, centralização, visão geral e retratos literários quando disponíveis. Dados genealógicos e imagens originais preservados.
+
+
 ## 12.17 — Quenya em Tengwar
 - Transcritor didático offline: vogais, ditongos selecionados e consoantes; marcas esquemáticas e casos não suportados sinalizados.
 - Preservadas as imagens, mapas e navegação da versão 12.16.
