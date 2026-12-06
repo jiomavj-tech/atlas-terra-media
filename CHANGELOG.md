@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.28 — 06/12/2026 — Gollum (versão LEGO)
+- Foto do boneco do Gollum, enviada pelo usuário, no cartão "Gollum (versão LEGO)".
+
 ## 12.27 — 06/12/2026 — Gollum (versão LEGO)
 - Gollum (versão LEGO) passa a usar o mesmo retrato do Gollum, no lugar do desenho provisório.
 
