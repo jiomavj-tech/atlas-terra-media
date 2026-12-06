@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.24 — 06/12/2026 — mais 7 retratos
+- Retratos novos, enviados pelo usuário: Fëanor, Halbarad, Imrahil, Gríma Língua de Cobra, Prímula Brandebuque, Fredegar Bolger e Hamfast Gamgi.
+
 ## 12.23 — 06/12/2026 — retrato de Rosinha Villa
 - Retrato novo de Rosinha Villa, enviado pelo usuário, no lugar do desenho provisório.
 
