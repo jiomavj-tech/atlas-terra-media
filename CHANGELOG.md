@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.23 — 06/12/2026 — retrato de Rosinha Villa
+- Retrato novo de Rosinha Villa, enviado pelo usuário, no lugar do desenho provisório.
+
 ## 12.22 — 06/12/2026 — retratos escolhidos pela fidelidade ao personagem
 - Comparação, um a um, dos 89 personagens que tinham duas imagens (a atual e a do pacote v8.6). Ficou a mais fiel à descrição do livro ou do jogo.
 - **31 trocados para a imagem do pacote.** Uns tinham o nome em inglês escrito na imagem ou moldura de cartão: Aragorn, Legolas, Merry, Éomer, Éowyn, Andriel, Berethor, Hadhod, a Boca de Sauron. Outros ficaram mais fiéis: Radagast de chapéu e com o passarinho, Alatar de azul, Ancalagon negro, Boromir e Denethor de cabelo escuro, Celeborn prateado, Ratbag pequeno e de penas, Baranor como no jogo e Idril (Shadow of War) humana.
