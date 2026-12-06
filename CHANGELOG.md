@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.18 — Cirth gráfico parcial
+- 24 formas esquemáticas vetoriais de Cirth, com numeração preservada para os demais sinais e indicação explícita de limitações.
+- Preservadas as imagens, mapas e navegação da versão 12.17.
+
+
 ## 12.17 — Quenya em Tengwar
 - Transcritor didático offline: vogais, ditongos selecionados e consoantes; marcas esquemáticas e casos não suportados sinalizados.
 - Preservadas as imagens, mapas e navegação da versão 12.16.
