@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.18 — 06/12/2026 — revisão geral
+- Revisão de todas as 20 abas no tamanho de celular: nenhum erro de script, nenhuma página "vazando" para o lado.
+- **Barra do topo**: o botão "📚 Línguas" saiu da barra, onde apertava as abas da seção. Agora fica como atalho no Início (junto de Genealogias) e no menu **Mais**.
+- **Mapa**: os botões de modo cabem numa linha só ("⛰️ Inclinada", "🗺️ De cima", "🌍 Arda", "👑 Reinos", "📅 Dia a dia"), deixando mais espaço para o mapa.
+
 ## 12.17 — Quenya em Tengwar
 - Transcritor didático offline: vogais, ditongos selecionados e consoantes; marcas esquemáticas e casos não suportados sinalizados.
 - Preservadas as imagens, mapas e navegação da versão 12.16.
