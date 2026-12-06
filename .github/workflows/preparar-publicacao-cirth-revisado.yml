@@ -1,0 +1,147 @@
+name: Preparar publicação Atlas 12.18
+on:
+  push:
+    branches: [publicacao-cirth-revisado-12-18]
+    paths:
+      - tools/linguas_arda.py
+      - tools/importar_cirth.py
+      - .github/workflows/preparar-publicacao-cirth-revisado.yml
+permissions:
+  contents: write
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar navegador
+        run: |
+          pip install playwright cairosvg pillow defusedxml
+          python -m playwright install --with-deps chromium
+      - name: Importar formas de referência Cirth
+        run: python tools/importar_cirth.py
+      - name: Integrar sem modificar imagens
+        run: |
+          python tools/linguas_arda.py
+          python tools/linguas_arda.py
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          old = subprocess.check_output(['git', 'show', 'HEAD:index.html'])
+          new = Path('index.html').read_bytes()
+          marker = b'<style id="atlas-linguas-css">'
+          def strip(data):
+              assert data.count(marker)==1
+              start=data.index(marker)
+              end=data.index(b'</script>',data.index(b'id="atlas-linguas-script"',start))+len(b'</script>')
+              return data[:start]+data[end:]
+          assert strip(new)==strip(old), 'Alterações fora do bloco de línguas'
+          assert b'function quenya(' in new
+          assert b'const CIRTH_IMAGES={};' not in new
+          PY
+      - name: Atualizar versão e histórico
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html')
+          b=p.read_bytes()
+          old=b"window.ATLAS_VERSAO='12.17'"
+          new=b"window.ATLAS_VERSAO='12.18'"
+          assert b.count(old)==1
+          p.write_bytes(b.replace(old,new,1))
+          v=Path('versao.json')
+          import json
+          assert json.loads(v.read_text())['versao']=='12.17'
+          v.write_text('{"versao":"12.18"}\n',encoding='utf-8')
+          c=Path('CHANGELOG.md')
+          text=c.read_text(encoding='utf-8')
+          h="# Histórico de mudanças"
+          assert text.startswith(h)
+          note="\n\n## 12.18 — Cirth e introdução a Sarati\n- Inventário de 60 sinais Cirth com imagens de referência e licenças verificadas; conversor de Moria e introdução interativa ao Sarati de Quenya (R17).\n- Preservadas as imagens, mapas e navegação da versão 12.17.\n"
+          c.write_text(h+note+text[len(h):],encoding='utf-8')
+          PY
+      - name: Testar módulo em tela móvel
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={'width':360,'height':800}, offline=True)
+              errors=[]
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              page.goto(Path('index.html').resolve().as_uri())
+              page.locator('#atlasLinguasInicio').click(timeout=15000)
+              assert page.locator('#atlasLinguas').is_visible()
+              assert page.locator('#alResultado article').count()==35
+              page.locator('#alBusca').fill('Sindarin')
+              assert page.locator('#alResultado article').count()>0
+              page.get_by_role('button',name='Dicionário',exact=True).click()
+              page.locator('#alBusca').fill('mellon')
+              assert page.locator('#alResultado article').count()==1
+              page.get_by_role('button',name='Reinos',exact=True).click()
+              assert page.locator('#alResultado article').count()==20
+              page.locator('#alBusca').fill('Rohan')
+              assert page.locator('#alResultado article').count()==1
+              page.get_by_role('button',name='Escritas',exact=True).click()
+              assert page.locator('#alCirthOutput').inner_text()=='2 48 31 39 22'
+              assert page.locator('#alCirthVisual svg image').count()==5
+              assert page.locator('#alCirthInventory svg image').count()==60
+              assert page.locator('#alCirthVisual svg[aria-label="Certh 2"]').count()==1
+              assert page.locator('#alCirthVisual svg image').first.get_attribute('href').startswith('data:image/png;base64,')
+              page.get_by_text('Treino de regras de Sarati (Quenya, R17)',exact=True).click()
+              assert page.get_by_text('Qual vogal pode ficar implícita depois de uma consoante?',exact=True).is_visible()
+              page.get_by_role('button',name='Fundinul',exact=True).click()
+              assert page.locator('#alCirthOutput').inner_text()=='3 42 33 39 22 42 31'
+              page.get_by_role('button',name='Uzbadk+hazaddûmu',exact=True).click()
+              assert '18 59 48' in page.locator('#alCirthOutput').inner_text()
+              assert page.locator('#alTengwarPrimary svg').count()==24
+              assert page.locator('#alTengwarExtra svg').count()==14
+              assert page.locator('#alBelVisual svg').count()==6
+              page.locator('#alBelInput').fill('ai î ng')
+              assert 'ai, î, ng' in page.locator('#alBelStatus').inner_text()
+              page.locator('#alCirthInput').fill('nd x î')
+              assert '33 | [x] | [î]' in page.locator('#alCirthOutput').inner_text()
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==5
+              page.locator('#alQuenyaInput').fill('aran')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==3
+              page.locator('#alQuenyaInput').fill('ai')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==1
+              page.locator('#alQuenyaInput').fill('iu x')
+              assert 'iu, x' in page.locator('#alQuenyaStatus').inner_text()
+              page.locator('#alQuenyaInput').fill('quenta')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==2
+              page.get_by_role('button',name='Treino',exact=True).click()
+              seen=set()
+              for i in range(10):
+                  word=page.locator('#alResultado article h3').nth(1).inner_text().split(' — ',1)[1]
+                  assert word not in seen
+                  seen.add(word)
+                  page.locator('#alResultado article div button').first.click()
+                  page.get_by_role('button',name='Próxima',exact=True).click()
+              assert page.get_by_text('Rodada concluída',exact=True).is_visible()
+              page.get_by_role('button',name='Pronúncia',exact=True).click()
+              assert page.get_by_text('Ouvir leitura aproximada',exact=True).is_visible()
+              page.locator('#atlasLinguasFechar').click()
+              assert not page.locator('#atlasLinguas').is_visible()
+              assert not errors, errors
+              browser.close()
+          PY
+      - name: Teste de fumaça oficial
+        run: python tools/teste_fumaca.py
+      - name: Conferir versão e registrar integração validada
+        run: |
+          git diff --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html versao.json CHANGELOG.md tools/linguas_arda.py tools/cirth_creditos.json
+          git commit -m "Atlas 12.18: integrar línguas após testes Chromium"
+          git push origin HEAD:publicacao-cirth-revisado-12-18
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: atlas-integrado-linguas
+          path: index.html
