@@ -59,7 +59,10 @@ jobs:
               assert page.locator('#alResultado article').count()==1
               page.get_by_role('button',name='Escritas',exact=True).click()
               assert page.locator('#alCirthOutput').inner_text()=='2 48 31 39 22'
-              assert page.locator('#alCirthVisual svg').count()==0
+              assert page.locator('#alCirthVisual svg').count()==3
+              assert page.locator('#alCirthVisual .al-glyph').count()==5
+              assert page.locator('#alCirthVisual svg[aria-label="Certh 2"]').count()==1
+              assert page.locator('#alCirthVisual').get_by_text('forma não incorporada',exact=True).count()==2
               page.get_by_role('button',name='Fundinul',exact=True).click()
               assert page.locator('#alCirthOutput').inner_text()=='3 42 33 39 22 42 31'
               page.get_by_role('button',name='Uzbadk+hazaddûmu',exact=True).click()
@@ -71,6 +74,7 @@ jobs:
               assert 'ai, î, ng' in page.locator('#alBelStatus').inner_text()
               page.locator('#alCirthInput').fill('nd x î')
               assert '33 | [x] | [î]' in page.locator('#alCirthOutput').inner_text()
+              assert page.locator('#alCirthVisual svg').count()==0
               assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==5
               page.locator('#alQuenyaInput').fill('aran')
               assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==3
