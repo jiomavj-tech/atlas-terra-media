@@ -1,0 +1,420 @@
+1|(todas) as Terras-médias
+2|Poder (angélico), "Deus", Autoridade
+3|(Terra do) Vale do Ouro que Canta
+4|(Anel) do Ar
+5|(Anel) do Fogo
+6|(Anel) da Água
+7|(Canção) do Sol e da Lua
+8|Acendedora (de Estrelas)
+9|onda (com crista ou espuma), arrebentação
+10|mão (em concha), mão que segura; punhado
+11|crepúsculo (da aurora)
+12|branco (ofuscante)
+13|crepúsculo (da tarde)
+14|por (muito) tempo
+15|túmulo (funerário), sepultura; monte de terra
+16|portão (grande), porta
+17|(em) solidão, separação, isolamento
+18|espírito, alma (que habita o corpo)
+19|porto (cercado de terra)
+20|rio (grande)
+21|outono (tardio), (lit.) queda das folhas
+22|chama (saltitante)
+23|torre (alta)
+24|língua (do corpo); idioma
+25|ano (das estações), (lit.) tempo de crescimento, florescer
+26|navio (de proa afiada); deslizar veloz
+27|fio de cabelo, filamento
+28|pássaro (pequeno)
+29|pedra (pequena), seixo, gema; lugar pedregoso
+30|crepúsculo estrelado, (em geral) hora perto da aurora
+31|árvore (alta e reta)
+32|teto (abobadado); câmara ou caverna abobadada; os céus (como teto do mundo)
+33|praia (batida pelas ondas), litoral, linha de arrebentação
+34|nuvem (branca), coisa branca e brilhante
+35|nuvem (branca); véu, cortina; forma ou visão de um ser espiritual; espírito (encarnado)
+36|cintilante (branco), cristalino
+37|dia (inteiro)
+38|vale (largo)
+39|letra (escrita); sinal, indício
+40|marca (escrita), sinal, símbolo, †letra
+41|*(lit.) dia do Sol, domingo
+42|*Lago Negro
+43|*Senhor Negro
+44|*Lobisomem Azul
+45|*Lago Azul
+46|*Estrela Azul
+47|*Livro à Mão
+48|*Cantor da Fronteira
+49|*A Mais Brilhante
+50|*Lar de Brithon
+51|*Picos da Montanha Fendida
+52|*Espinho Escuro
+53|*Filha do Crepúsculo
+54|*Dia dos Valar, sexta-feira
+55|*Terras do Sonho
+56|*Aquele do sonho/visão
+57|*Águia do Oeste
+58|*Terra do Eco
+59|*Rumo aos Elfos
+60|*Senhor de Fogo
+61|*Floresta da Noite Negra
+62|*Floresta da Caça
+63|*Forja-Ouro
+64|*Água Perfumada
+65|*sexta-feira, dia dos Valar
+66|*Amigo de Manwë
+67|*Amigo de Oromë
+68|*Cintilar de Ivrin
+69|*Elfo Dourado
+70|*Guirlanda Dourada
+71|*Terras Douradas
+72|*Palavra Dourada
+73|*Vau de Cascalho
+74|*dia dos Céus, quarta-feira
+75|*Alta Fenda do Círculo Externo
+76|*Azevim
+77|*Canção Sagrada dos Elfos de Valfenda
+78|*Horda Horrível
+79|*Casa dos Solitários
+80|*Campeão de Ferro
+81|*Ferro-da-estrela-ardente
+82|*Ferro-da-estrela-flamejante
+83|*Filha-joia
+84|*Terra de Calacirya
+85|*Terra dos Seguidores
+86|*O Sábio
+87|*Calças-Curtas
+88|*Amante dos Céus
+89|*Amante do Mar
+90|*Amante do Sol
+91|*Glória dos Homens
+92|*Joia dos Homens
+93|*Mestre da Lei
+94|*segunda-feira, dia da Lua
+95|*dia da Lua, segunda-feira
+96|*Luar
+97|*Estrelas em Rede
+98|*Homem Nobre
+99|*Lugar da Luz das Estrelas
+100|*Estrela Vermelha
+101|*Rio de Ferro
+102|*Lar Triste
+103|*Donzela do Mar
+104|*Servo da Terra
+105|*Servo dos Céus
+106|*Servo da Lua
+107|*Servo do Mar
+108|*Mestre de Navio
+109|*Cantora
+110|*Finwë Habilidoso
+111|*O Habilidoso
+112|*Filho da Luz
+113|*Filho das Árvores
+114|*Filho do Sol
+115|*Vigia do Sul
+116|*Brilho Cintilante
+117|*Fortaleza das Estrelas
+118|*Homem das Estrelas
+119|*dia das Estrelas, sábado
+120|*Elmo Alto
+121|*Senhor Alto
+122|*Homem Alto
+123|*terça-feira, dia das Duas Árvores
+124|*terça-feira, dia da Árvore (númenóreano)
+125|*Bosque do Crepúsculo
+126|*Fortaleza Subterrânea do Narog
+127|*Vale do Crepúsculo Estrelado
+128|*Joia de Varda
+129|*Estrela Errante
+130|*quarta-feira, dia dos Céus
+131|*Joia do Mundo
+132|*Campeão de Cabelo [Dourado]
+133|*dia do outono
+134|*fenda, ravina
+135|*papai
+136|*que desvanece
+137|*ardente
+138|*fogo [contra] a horda de lobos
+139|*dourado
+140|*a joia do céu brilha, tendo vigiado [por nós]
+141|*aqui flor e árvore escutam [em] silêncio
+142|*folha-alta-branca
+143|*caça
+144|*hino, (lit.) canção sagrada
+145|*ilha
+146|*sebe denteada de estacas
+147|*pequena senhora
+148|*mamãe
+149|*meu filho
+150|*ó Senhora do Oeste, Acendedora de Estrelas
+151|*externo
+152|*real
+153|*pai real
+154|*dia da primavera
+155|*desvanecer, minguar
+156|*brilhar
+157|*cheirar bem
+158|*parar, deter
+159|*a ti eu canto, eu, Tinúviel
+160|*virado
+161|*quando a Lua, para nós, os Filhos de Deus
+162|?
+163|? Água
+164|?Rainha Irada
+165|?Filha Abençoada
+166|?Fogo Ávido
+167|?Ferreiro Forjador
+168|?Amigo do Saber
+169|?Amigo de Varda
+170|?Senhor Dourado
+171|?Colina do Fim
+172|?Azul-gelo ou Azul-céu
+173|?Noiva Solitária
+174|?Névoa do Medo
+175|?Aquele de Vontade Afiada
+176|?Árvore de Prata
+177|?Matador da Escuridão
+178|?Joia Firme
+179|?O Rebanho
+180|?corda, correia
+181|?pastorear (ovelhas)
+182|?quando, enquanto
+183|Abominável
+184|Relato dos Valar
+185|Nascidos Depois
+186|Ah! enfim, Dúnadan!
+187|Monte de Amroth
+188|Angerthas de Daeron
+189|Angerthas de Moria
+190|Calaciryano (forma anglicizada)
+191|abril, *Frescor
+192|Arwen bela e amada, adeus
+193|Montanhas de Cinza
+194|agosto, *o Quente
+195|Aulë
+196|Colina Calva
+197|Balin filho de Fundin, Senhor de Moria
+198|Colinas dos Túmulos
+199|Batalha da Chama Súbita
+200|Planície da Batalha
+201|Batalha-sob-as-Estrelas
+202|Floresta de Faias
+203|Vejam, povo dos Eldar e Pais dos Homens, o dia chegou!
+204|Entre os Rios
+205|Tempestade Cortante
+206|Abismo Negro, Fosso Negro
+207|Cerca Negra
+208|Inimigo Negro, Inimigo Sombrio, Tirano Sombrio
+209|Floresta Negra
+210|Portão Negro
+211|Vidro Negro
+212|Terra Negra
+213|Espada Negra
+214|Raiz Negra
+215|Ser Abençoado
+216|Reino Abençoado
+217|Manchado de Sangue
+218|Montanhas Azuis
+219|Magos Azuis
+220|Boffin
+221|Rio da Fronteira
+222|Água da Fronteira
+223|Riacho da Fronteira
+224|Brandebuque
+225|Brandevin, (lit.) Rio Marrom
+226|Brandevin, (lit.) Cerveja Forte
+227|Figura (Angélica) Brilhante sobre Uilos
+228|Bordadeira, Costureira
+229|Açougueiro
+230|Acampamento dos Fiéis
+231|Castelo da Custódia
+232|Castelo do Mar
+233|Cavernas do Esplendor
+234|Celebrimbor de Azevim desenhou estes sinais
+235|Câmaras de Fogo
+236|Filho de Eru (Deus)
+237|Filhos de Eru (Deus)
+238|Filhos de Deus
+239|Rio Frio
+240|Cidadela das Estrelas
+241|Cidade dos Reis; *(lit.) Cidade do Nobre Céu
+242|Cidade das Árvores
+243|Porta Fechada
+244|Cabeça-de-Nuvem
+245|Cabeça-de-Nuvem
+246|Devorador
+247|Planície Fresca
+248|Villa (Cotton)
+249|País de Balar
+250|Encruzilhada, Travessia
+251|Coroado de Estrelas
+252|Runas de Daeron
+253|Donzela Sombria
+254|Montanhas Escuras
+255|Opressão Sombria
+256|Fosso Escuro
+257|Torre Escura
+258|Filha do Crepúsculo
+259|Filha de Uinen
+260|Dia da Árvore, *terça-feira
+261|Dia das Duas Árvores, *terça-feira
+262|O dia voltará!
+263|Beladona, (lit.) Horror da Sombra Noturna
+264|Dádiva Querida
+265|Morte à horda barulhenta
+266|dezembro, *Frio
+267|dezembro, *o que Arrepia
+268|Profundamente Oculto
+269|Vale-profundo-florestado
+270|Salto do Cervo
+271|Demônio de Poder
+272|O que Deseja
+273|Devoto à Casa
+274|Vale do Riacho Escuro, (lit.) Riachos das Sombras
+275|Vale do Riacho Escuro, (lit.) Vale dos Rios Escuros
+276|Esplendor Divino
+277|Riacho Duplo
+278|Decaída
+279|Decaída
+280|Elmo do Terror
+281|Flor-do-sonho, (lit.) Lórien da Flor
+282|Colinas Tristes
+283|Floresta Drúadan
+284|Fano-da-Colina
+285|Anão
+286|Estrada dos Anões
+287|Escavação dos Anões, Moria
+288|Escavação dos Anões
+289|Abóbada dos Anões
+290|Anões
+291|dos anões
+292|Morada dos Valar
+293|Chifre da Águia
+294|Fenda das Águias
+295|Vale do Leste
+296|Vencedor do Leste
+297|(Terra) Oriental
+298|Terras do Leste
+299|Rumo ao leste
+300|Montanhas do Eco
+301|Elfo
+302|Elfo, (lit.) Aquele que Fala
+303|Elfo, (lit.) um do Povo das Estrelas
+304|Amigo-dos-elfos, Amante das Estrelas
+305|Amigos-dos-elfos
+306|Porto dos Elfos
+307|Donzela élfica
+308|Homem élfico
+309|Brilho-élfico, Beleza-élfica
+310|Pedra Élfica
+311|Gema Élfica, Gema Estelar
+312|Ponta Élfica
+313|Lar dos Elfos
+314|Elfos da Escuridão
+315|Elfos das Falas, Povo das Ondas
+316|Elfos da Luz
+317|Portão élfico, abra-se agora para nós
+318|Ano longo élfico (144 anos solares)
+319|Semana élfica de seis dias
+320|Élfico, Alto-élfico, latim dos elfos, †fala
+321|De Mãos Vazias
+322|Acampamento
+323|Cerca Circular de Brandir
+324|Montanhas Circundantes, (lit.) Cerca Circular
+325|Fim da Floresta
+326|Ent
+327|ruído êntico de nojo
+328|Entágua
+329|Estrela Vespertina
+330|Sempre Branco (de neve)
+331|Sempre Frio
+332|Sempre-Neve
+333|Sempre-Jovem, *(lit.) Beleza
+334|Lembra-sempre, uma flor
+335|Exaltado, Elevado, Sublime
+336|Queda dos Noldor
+337|Forte da Presa
+338|Andarilho Distante
+339|Que Vê Longe
+340|Pai de Todos
+341|Pai dos Homens
+342|Festa do Reencontro
+343|fevereiro, *Aguado
+344|fevereiro, *Umidade
+345|Fogo Feroz, Chama Afiada
+346|Fogo Feroz; Chama Afiada
+347|Vala (feminina)
+348|Terra Cercada
+349|Campo de Celebrant
+350|quinto
+351|Topo de Colina de Fogo
+352|Primeiro Governante
+353|Cinco Rios
+354|Chama, luz! Fuja, noite!
+355|Chama do Oeste
+356|Flor do Oeste
+357|que corre
+358|Flor de Espuma
+359|Martelo-do-inimigo
+360|Vau do Isen
+361|Vau das Pedras
+362|Vau(s) do Aros
+363|Vaus do Isen
+364|Povo da Floresta
+365|Floresta entre os Rios
+366|Floresta do Grande Medo
+367|Floresta sob a Noite
+368|Floresta-de-muitas-sombras
+369|Elfo Abandonado
+370|Fortaleza dos Eldar
+371|Árvores Perfumadas
+372|Frodo
+373|Frodo e Sam, príncipes do oeste
+374|Galadriel
+375|lamento de Galadriel em Lórien
+376|Gamgi
+377|Pátio dos Navios Reais
+378|Pó Sufocante
+379|Portão dos Noldor
+380|Riacho do Portão
+381|Doadora de Frutos
+382|Campos de Lis, (lit.) Lagoas das Flores-d'água Douradas
+383|Rio de Lis
+384|Caverna Cintilante
+385|Guirlanda Cintilante
+386|Terra Sombria
+387|Glorioso
+388|Batalha Gloriosa
+389|Verme Dourado
+390|Dourado
+391|Círculo Dourado
+392|Leito Dourado
+393|Cabelo Dourado
+394|Cabeça Dourada
+395|madeira dura de Gondor, *(lit.) árvore-dedo
+396|Cunha, Triângulo
+397|Túmulo dos Filhos de Húrin
+398|Túmulo dos Gêmeos
+399|Grande Eco
+400|Grande Fortaleza
+401|Grande Salão das Festas
+402|Grande Porto
+403|Grande Joia
+404|Grande Porto do Meio
+405|Grande Rio
+406|Grande Rio, (lit.) Rio Longo
+407|Grande Mar
+408|Grande Muralha do Círculo Externo
+409|Grande Torre de Vigia
+410|Ilha Verde
+411|Monte Verde
+412|Monte Verde, *(lit.) Monte do Verão
+413|Província Verde
+414|Região Verde
+415|Colinas Verdes
+416|Relva Verde
+417|Elfos Verdes
+418|Folha Verde
+419|Floresta Verde
+420|Grande Floresta Verde, (lit.) Floresta das Folhas Verdes

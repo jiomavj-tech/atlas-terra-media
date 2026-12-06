@@ -1,0 +1,410 @@
+841|Vassalo, Servo
+842|Nascente Vigorosa
+843|Fim da Muralha
+844|Galho-Esguio, (lit.) Faia-Esguia
+845|Água do Despertar
+846|Cachoeira das Vozes que Ecoam
+847|Topo do Vento, (lit.) Colina do Vento
+848|Tecelã, a que Sempre Tece
+849|Fonte do Sirion
+850|Marca Oeste
+851|-
+852|Asas-do-Oeste
+853|Costa Oeste
+854|Ociente (Númenor)
+855|Ociente, (lit.) Terra do Oeste
+856|Terras do Oeste
+857|Cabeça Molhada
+858|Terra Úmida
+859|Flor Branca
+860|Flor Branca, Flor Pálida
+861|Torre do Chifre Branco
+862|Senhora Branca
+863|Montanhas Brancas, (lit.) Montanhas dos Chifres Brancos
+864|Árvore Branca
+865|Vale largo, vale plano de encostas íngremes
+866|Largo e Vazio
+867|Vale dos Salgueiros
+868|Senhor dos Ventos
+869|Janela do Poente
+870|Sabedoria
+871|Mago
+872|Mago, (lit.) Aquele que Sabe
+873|Homens-lobo
+874|Mulher da Sombra Secreta
+875|Baleia de Madeira
+876|Homem Selvagem (Woses)
+877|Homem Selvagem
+878|Homem Selvagem
+879|Povo dos Homens Selvagens
+880|Rio Amarelo
+881|-
+882|Anão [Maior]
+883|[Ilk.] ágil, ativo, que corre livre
+884|[Ilk.] molhado
+885|[Ó] mestre do destino, pelo destino dominado
+886|ano [sideral], (lit.) volta do sol
+887|[árvore] de flores amarelas
+888|nome comum de aldeia
+889|vale
+890|uma família do povo Drû
+891|uma flor perfumada
+892|uma depressão, buraco
+893|forte com fosso
+894|vinho ou licor especial
+895|uma estrela brilha sobre a hora do nosso encontro
+896|morada ou toca de dois cômodos
+897|aversão
+898|abominável, horrível
+899|acima
+900|através, por cima
+901|ao longe, por toda parte
+902|nome posterior
+903|-
+904|-
+905|ah, ai
+906|ar, céu
+907|cerveja
+908|outro nome do último dia da semana élfica de seis dias
+909|e
+910|-
+911|-
+912|-
+913|-
+914|-
+915|-
+916|e daquele que está acima de todos os tronos para sempre
+917|e da fé de Elendil, o Fiel
+918|-
+919|e; †junto, perto, ao lado
+920|animal, ser vivo que se move
+921|como, semelhante, à maneira [de]
+922|cinza
+923|cinzento, de cinza, cor de cinza, empoeirado
+924|outono
+925|outono, colheita
+926|despertar
+927|reverência, temor
+928|machado
+929|machados dos anões
+930|de volta, contra, sobre, outra vez
+931|calvo
+932|casca
+933|túmulo
+934|base, raiz, palavra-raiz
+935|batalha
+936|-
+937|praia, costa, margem, arrebentação
+938|portador
+939|bela e amada, de beleza élfica
+940|o belo, a bela
+941|faia
+942|sob, embaixo (sem tocar)
+943|entre
+944|entre, no meio de
+945|além (de fronteira ou limite)
+946|-
+947|ave da família do corvo, *corvo
+948|negro
+949|artes negras, feitiçaria, saber (maligno)
+950|artes negras, feitiçaria, necromancia
+951|negro, escuro; de cabelo negro
+952|negro, escuro; noite
+953|Mão-Negra
+954|abençoe-os (ou louve-os) até as alturas
+955|abençoe-os, abençoe-os
+956|sangue
+957|azul
+958|livro, escrito, composição, documento extenso
+959|fronteira, terra de fronteira
+960|arco
+961|arco (no traçado das tengwar), curva
+962|sopro; movimento do espírito, emissão de poder (da vontade)
+963|brisa
+964|ponte
+965|brilhante, luminoso
+966|fronte, testa
+967|marrom, castanho-dourado
+968|cervo macho; (Velhobuque)
+969|que escava, que se enfia, Sméagol
+970|acampamento
+971|sombra projetada; anteparo, esconderijo, véu
+972|centro, meio
+973|século (100 anos)
+974|fossa; câmara de tortura
+975|câmara
+976|campeão, homem eminente, nobre, senhor, rei
+977|abismo, fosso; vazio
+978|criança
+979|monte circular, colina artificial
+980|o que fende, cutelo
+981|fenda, passagem
+982|fenda, ravina, desfiladeiro
+983|capa, manto
+984|nuvem(ns)
+985|nublado
+986|frio, gelado
+987|comandante, chefe, governante; †arauto
+988|forçar, dominar
+989|fresco
+990|morador de cabana
+991|curso, canal de água; veio
+992|substância cristalina criada por Fëanor
+993|taça, copo
+994|custódia, guarda; prisão
+995|escuro (com sentido maligno), sombrio, infernal
+996|sombra escura, sombra pesada; mergulhado na sombra
+997|escuro, turvo
+998|escuridão
+999|escuridão, negrume
+1000|dia (oposto à noite), luz do dia, luz do sol, manhã
+1001|dia (de um pôr do sol a outro)
+1002|morto
+1003|morte
+1004|vale profundo
+1005|vale profundo e estreito de encostas íngremes, garganta
+1006|vale-profundo-negro
+1007|cervo
+1008|escavação
+1009|demônio, criatura poderosa, hostil e terrível
+1010|profundeza, vale profundo
+1011|cúpula, abóbada
+1012|portal do povo anão, escute a palavra da minha língua
+1013|duplo
+1014|para baixo, sob
+1015|pavor da morte, sombra da morte
+1016|terrível, horrível, insuportável
+1017|sonho, visão
+1018|sonhador
+1019|bebida, gole; taça
+1020|imundície; fedorento
+1021|anoitecer
+1022|anão; atrofiado, mirrado
+1023|águia
+1024|início da primavera, (lit.) despertar
+1025|leste
+1026|leste, nascente, nascer do sol
+1027|oriental
+1028|eco
+1029|que ecoa
+1030|élfico
+1031|vazio
+1032|acampamento
+1033|fim
+1034|final, último
+1035|fim, término
+1036|inimigo
+1037|vagar sem rumo
+1038|sempre
+1039|sempre, eternamente; período sem fim
+1040|sempre-verão (uma espécie de árvore)
+1041|cada, todo, todos (de um grupo)
+1042|desvanecer; outono [tardio]
+1043|fiel
+1044|fiel, firme (na lealdade, no juramento)
+1045|queda
+1046|queda; que cai
+1047|presa (dente)
+1048|presa; rocha [pontuda]
+1049|longe, distante
+1050|o que vê longe, (lit.) aquele que olha para longe
+1051|-
+1052|-
+1053|adeus, (lit.) fique bem
+1054|destino, sina
+1055|destino, sina, maldição
+1056|pai
+1057|festa
+1058|pena (de ave)
+1059|cerca
+1060|cerca, paliçada de estacas pontudas
+1061|campo, gramado, relva, jardim
+1062|fogo
+1063|fogo (como elemento)
+1064|fogo [seja] para nos salvar
+1065|serpente de fogo, dragão de fogo
+1066|primeiro dia do ano
+1067|primeiro; eminente, destacado
+1068|punho, mão fechada
+1069|terras planas, planície, vale
+1070|sílex
+1071|coração de pedra
+1072|inundação, pântano
+1073|flor
+1074|flor; inflorescência, cacho de flores pequenas
+1075|que corre
+1076|espuma
+1077|espuma, borrifo
+1078|tolo; imundície
+1079|pé; extremidade [inferior]
+1080|-
+1081|-
+1082|pois, mas, então, ou; além disso
+1083|vau, *travessia
+1084|vau, travessia
+1085|floresta, (grande) bosque
+1086|floresta, bosque
+1087|floresta, mata
+1088|florestado
+1089|para sempre
+1090|para sempre, eternamente
+1091|bifurcado
+1092|forte, fortaleza, cidadela; cidade fortificada; recinto
+1093|fortaleza, lugar forte
+1094|perfumado
+1095|árvore perfumada sempre-verde
+1096|amigo
+1097|-
+1098|-
+1099|-
+1100|-
+1101|de, desde
+1102|fruto
+1103|caça
+1104|abrir a boca, escancarar
+1105|donzela com guirlanda, donzela coroada com uma guirlanda festiva
+1106|portão, porta [grande]; †entradas
+1107|dádiva, (orig.) coisa entregue a alguém
+1108|vidro
+1109|brilho do sol; *cintilante
+1110|lampejo, reflexo
+1111|treva, escuridão total, sombra profunda
+1112|glorifique-os
+1113|glorioso, brilhante
+1114|glória aos pequenos
+1115|glória, brilho, esplendor, radiância
+1116|glória, esplendor, radiância, brilho
+1117|ouro
+1118|ouro (luz ou cor)
+1119|ouro (metal)
+1120|ouro [luz ou cor]
+1121|árvore de ouro, árvore amarela
+1122|dourado
+1123|dourado (de cor)
+1124|flor dourada
+1125|flor-d'água dourada
+1126|ido, perdido, desaparecido, passado, morto
+1127|grau, ordem, degrau
+1128|sepultura
+1129|cascalho
+1130|porta grande, portal
+1131|elefante grande (olifante)
+1132|grande
+1133|grande, poderoso
+1134|grande; monte de esterco
+1135|verde; fresco, vigoroso; †brilhante
+1136|cinzento
+1137|cinza-claro, cinza-pálido
+1138|guardado
+1139|salve Eärendil, a mais brilhante das estrelas
+1140|salve; eis
+1141|salve; ah, aí está você
+1142|pequeno (hobbit)
+1143|mão
+1144|cabeça
+1145|cabeça, colina
+1146|promontório
+1147|forte (bebida), espumante
+1148|erva de cura, athelas
+1149|coração (mente interior); aviso, pressentimento
+1150|de coração
+1151|calor
+1152|pesado
+1153|sebe
+1154|altura
+1155|herdeiro
+1156|herdeiro, seguidor
+1157|elmo
+1158|-
+1159|-
+1160|aqui, (lit.) neste lugar
+1161|aqui, neste lugar (de quem fala)
+1162|oculto
+1163|esconderijo
+1164|alto
+1165|colina, monte íngreme; massa
+1166|deste lado (de quem fala)
+1167|hobbit
+1168|construtor de tocas
+1169|morador de tocas
+1170|azevinho, espinho
+1171|ser sagrado, espírito
+1172|sagrado, venerado
+1173|santo; santidade
+1174|lar, morada, habitação
+1175|gancho
+1176|esperança, confiança
+1177|chifre, trompa
+1178|horrível
+1179|medo horrível
+1180|horror
+1181|horror, pavor
+1182|horror, pavor, medo
+1183|cavalo
+1184|cavaleiro
+1185|hoste, grande número
+1186|hoste, grande número, povo
+1187|hoste, horda
+1188|casa, morada, lar
+1189|pingente de gelo, (lit.) ponta de neve; uma planta
+1190|gelado
+1191|imortal, (lit.) que não morre; uma espécie de flor
+1192|partícula imperativa
+1193|em
+1194|-
+1195|sob a guarda daqueles que se sentam nos tronos do Oeste
+1196|-
+1197|-
+1198|em, dentro
+1199|interjeição de desprezo
+1200|ferro
+1201|ilha (escarpada)
+1202|ilha (escarpada)
+1203|mandíbulas
+1204|joia, gema, coisa preciosa, tesouro; precioso
+1205|joia, coisa preciosa, tesouro
+1206|série k
+1207|rei
+1208|rei, senhor, chefe, (lit.) pessoa alta ou nobre
+1209|folha-do-rei, erva de cura
+1210|folha-do-rei, asëa dos Reis
+1211|série kw
+1212|laburno, *(lit.) árvore-laranja
+1213|senhora
+1214|lago, lagoa
+1215|lamento
+1216|lâmpada
+1217|terra
+1218|terra, país; †povo, raça, tribo
+1219|língua, idioma, dialeto
+1220|grande escavação, morada subterrânea
+1221|último
+1222|último dia do ano, *(lit.) dia do fim
+1223|fim do outono e início do inverno, (lit.) desvanecer
+1224|riso
+1225|folha
+1226|légua; †parada, pausa
+1227|salto
+1228|perna; caule
+1229|letra
+1230|pão-da-vida, lembas
+1231|luz
+1232|luz, fogo, brilho
+1233|como prata (na cor ou no valor)
+1234|escute, *ouça
+1235|eis!, que ..., além disso
+1236|salão alto, morada elevada
+1237|elevado, alto
+1238|solitário
+1239|longo
+1240|por muito tempo os louvaremos
+1241|-
+1242|longamente
+1243|-
+1244|senhor, mestre
+1245|saber, conhecimento, longo estudo
+1246|alto (som)
+1247|liga mágica que brilha ao luar, (lit.) lua-estrela
+1248|donzela
+1249|mallorn, (lit.) árvore dourada
+1250|homem de Gondor

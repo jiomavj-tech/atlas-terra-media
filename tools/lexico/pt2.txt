@@ -1,0 +1,420 @@
+421|País Cinzento, Terra do Cinza
+422|Portos Cinzentos
+423|Montanhas Cinzentas
+424|Peregrino Cinzento, Andarilho Cinzento
+425|Capa-Cinzenta, Manto-Cinzento
+426|Elfo-cinzento
+427|dos Elfos-cinzentos
+428|hw dos Elfos-cinzentos
+429|Capa-Cinzenta, Manto-Cinzento
+430|Griságua
+431|Gelo Triturante
+432|Planície Guardada
+433|Grito do Cabelo
+434|Meio-elfo
+435|Pequeno, Hobbit
+436|Ham
+437|Martelo do Mundo Inferior
+438|Passo Assombrado
+439|Porto dos Eldar
+440|Porto dos Cisnes
+441|Achador-de-Portos
+442|Mão Pesada
+443|Rocha Oculta, (originalmente) Pedra que Canta
+444|Alto Homem, Númenóreano
+445|Os Elevados, os Exaltados, os Supremos
+446|Alto Pico Branco
+447|Alto Ferreiro
+448|Colina da Reverência
+449|Colina da Neve Eterna
+450|Colina da Audição, *(lit.) Colina das Orelhas
+451|Colina da Visão, (lit.) Colina do Olho
+452|Colina dos Mortos, (lit.) Monte dos Mortos
+453|Colina da Feitiçaria
+454|Colina dos Espiões
+455|Colinas de Arnen
+456|História das Silmarils
+457|Margem de Cá
+458|Fonte Grisalha, (lit.) Fonte Cinzenta
+459|Azevim, (lit.) Região do Azevinho
+460|Morada Oca
+461|Morada Oca; (lit.) Escavação Oca, (depois) Escavação dos Anões
+462|Montanha Sagrada
+463|Pula-pé (Hopafoot)
+464|Esperança
+465|Chifre de Nuvem
+466|Trompa de Oromë, *(lit.) Trompa do Vala
+467|Toque de Trompa
+468|O Chifrudo
+469|Cavalo da Senhora
+470|Senhores dos Cavalos
+471|Casa do Resgate
+472|Casa dos Anões-Miúdos
+473|Dei Esperança aos Dúnedain
+474|Não guardei esperança para mim
+475|eu, eu mesmo; reflexivo, si próprio
+476|Eu, Narvi, as fiz
+477|Má Sorte
+478|Más Notícias
+479|Neste lugar ficarei, eu e meus herdeiros, até o fim do mundo
+480|Terras do Interior
+481|Montanhas de Ferro
+482|Prisão de Ferro
+483|Prisão de Ferro, Cárcere de Ferro
+484|Ferro da Morte
+485|Fende-Ferro
+486|Escavações de Ferro
+487|Isen, (lit.) Ferro
+488|Isengard, (lit.) Fortaleza de Ferro
+489|Boca do Isen, (lit.) Mandíbulas de Ferro
+490|Ilha dos Lobisomens
+491|Fonte de Ivrin
+492|janeiro, *(lit.) Fogo Novo
+493|janeiro, *Fogo Novo
+494|Mandíbulas da Sede
+495|Joia de Yavanna
+496|Juiz, Ordenador
+497|julho
+498|junho, *Ardente
+499|junho, *Fogo
+500|Rei das Águias
+501|Terra do Rei
+502|Ira do Rei
+503|Escrivão do Rei
+504|Senhora da Piedade e do Luto
+505|Senhora da Caverna Branca
+506|Túmulo da Senhora
+507|Lago Vesperturvo, (lit.) Água do Crepúsculo
+508|Lago dos Pássaros
+509|Lamento pelas Duas Árvores
+510|Rua dos Lampadeiros
+511|Terra além do Gelion
+512|Terra do Arco e do Elmo
+513|Terra de Caranthir
+514|Terra da Dádiva
+515|Terra do Grande Pavor; Terra da Sombra do Horror
+516|Terra da Névoa
+517|Terra da Névoa, (lit.) Névoa-e-Crepúsculo
+518|Terra da Música
+519|Terra dos Pinheiros
+520|Terra dos Juncos
+521|Terra dos Sete Rios
+522|Terra dos Salgueiros, (lit.) Vale dos Salgueiros
+523|Terra dos Mortos que Vivem
+524|Terra da Cerca
+525|Terra da Lua
+526|Terra do Príncipe
+527|Terra dos Valar
+528|Terra sob a Cinza Sufocante
+529|Terra sob as Ondas
+530|Terra(s) junto ao Verna
+531|Praia Longa
+532|Último Pico
+533|O Último a Chegar
+534|Último Rei
+535|Riso
+536|Folha-Cinzenta
+537|Cacho-de-Folhas
+538|Salto do Destino Terrível
+539|Torre de Luz
+540|Riolímpido
+541|Alta Torre da Eldalië
+542|(Ilha) Solitária
+543|Colina Solitária
+544|Ilha Solitária
+545|Terra Solitária
+546|Montanha Solitária
+547|Cabo Longo
+548|Longa Subida [ou Rua Longa]
+549|Muralha Longa
+550|Senhor das Cavernas; Escavador de Cavernas; Morador da Toca
+551|Senhor das Florestas, (lit.) Florestal
+552|Senhor das Florestas, (lit.) Das Árvores
+553|Senhor das Dádivas
+554|Senhor do Sopro de Arda
+555|Senhor das Costas
+556|Senhor do Oeste
+557|Águas-Ruidosas
+558|Amante de Aman
+559|Amante dos Pássaros
+560|Amante do Mar
+561|Amante dos Valar
+562|Amantes de Uinen
+563|Donzela do Sol
+564|Homem (como espécie)
+565|Homem de Habilidade
+566|Homem do Oeste
+567|Homem, (lit.) o Segundo (Povo)
+568|Donzela-homem
+569|Coração-de-homem
+570|Mansão dos Altos Ares
+571|março, *o Ventoso
+572|Marinheiro, *(lit.) Servo do Mar
+573|Mestre do Destino
+574|Mestre do Destino, Senhor da Sina
+575|Mestres dos Espíritos
+576|Mestres da Pedra
+577|maio, *(lit.) Florada
+578|maio, *o Florido
+579|Homens, (lit.) Os Doentios
+580|Homens, os que Vieram Depois, (lit.) Seguidores
+581|Lagoas do Crepúsculo
+582|Meriadoc
+583|Merry
+584|Grande Fortaleza
+585|Terra-média
+586|Terra-média, (lit.) Terra do Meio
+587|Região do Meio, Povo do Meio
+588|Mestre da Mente
+589|Lago-espelho
+590|Lago-espelho, (lit.) Lago Espelho
+591|Água Fria de Névoa
+592|Montanhas Sombrias, (lit.) Linha de Picos Nevoentos
+593|Lua
+594|Lua, (lit.) Brilho
+595|Lua, (lit.) a Errante
+596|Mordor
+597|Vale de Morgul
+598|prata-de-Moria, prata-verdadeira
+599|Mortal, (lit.) Aquele que Pode Morrer
+600|Monte Sempre-Verão
+601|Monte das Lágrimas
+602|Monte da Donzela Élfica
+603|Monte da Perdição, (lit.) Colina do Destino
+604|Monte Presa, Altura Bifurcada
+605|Monte do(s) Pinheiro(s)
+606|Sorveira; Morada da Montanha
+607|Muralha de Montanhas, Alturas Cercadoras
+608|Montanha de Fogo
+609|Montanhas de Lindon
+610|Montanhas da Floresta das Trevas, (lit.) Montanhas sob a Noite
+611|Montanhas da Sombra
+612|Montanhas da Sombra; (lit.) Cerca da Sombra
+613|Montanhas do Terror
+614|Montanhas da Tirania
+615|Luto
+616|Música dos Ainur
+617|Colina Nua
+618|Colar dos Anões
+619|Joias em Rede
+620|Morada Nova
+621|Porto Novo
+622|Rouxinol, (lit.) Filha do Crepúsculo
+623|Elfo Nobre
+624|Donzela Nobre
+625|Mulher Nobre
+626|Noldor
+627|Ninguém
+628|Fortaleza Norte dos Reis
+629|Fortaleza do Norte
+630|Norte
+631|Porto do Norte
+632|Espião do Norte
+633|Fortaleza do Norte
+634|Terras do Norte
+635|novembro, *Nevoento
+636|novembro, *o Nevoento
+637|Ó belos, pais de filhos belos
+638|Ó!
+639|Ó, Oh
+640|outubro, Sol que se apaga
+641|outubro, Sol minguante
+642|Ponte Velha
+643|Velha Terra dos Púkel
+644|Velha
+645|Velho-jovem
+646|Velhobuque
+647|O Mais Velho e Sem Pai
+648|O de Uma Mão
+649|Orc
+650|Fende-Orc
+651|Povo orc
+652|Orcs, (lit.) Horda Barulhenta, Hoste do Tumulto
+653|Ordem dos Magos
+654|Órion, (lit.) Espadachim do Céu
+655|Órion, (lit.) Guerreiro do Céu
+656|Oromë
+657|Ossë
+658|Do Grande Mar à Terra-média eu vim
+659|Ilha Externa
+660|Mar Exterior
+661|Fora de Aman, *Junto a Aman
+662|?Neve Pálida
+663|Passo da Luz
+664|Margem de Seixos
+665|Pedregoso
+666|Povo dos Elfos
+667|Povo dos Ferreiros de Joias
+668|Anão-Miúdo
+669|Pilar do Céu
+670|Pilares dos Reis, (lit.) Pedras Reais
+671|Planície das Cinzas
+672|Louvor a Eru
+673|Prece a Eru
+674|Príncipe dos Pequenos
+675|Rainha das Estrelas
+676|Rainha da Terra
+677|Rainha das Estrelas
+678|Tronquesperto; (lit.) Árvore Viva
+679|Fenda do Arco-íris
+680|Escada Chuvosa
+681|Bocarra Vermelha, ?(lit.) Grande Presa Vermelha
+682|Montanhas Vermelhas
+683|Chama Vermelha e Branca
+684|Cara Vermelha
+685|Enfeitada de joias vermelhas
+686|Estrela Vermelha
+687|Chifre Vermelho
+688|Águavermelha
+689|O que Recusou, Elfo que não foi a Aman
+690|Renovador
+691|Retorno
+692|Marca dos Cavaleiros, (lit.) País dos Cavalos
+693|Cavaleiro da Última Esperança
+694|Anel do Destino, *(lit.) Anel do Julgamento
+695|Portadores do Anel
+696|Espectro do Anel
+697|Espectros do Anel
+698|Dia do Anel
+699|Valfenda
+700|Valfenda, (lit.) Vale Profundo da Fenda
+701|Rio Corrente
+702|Rio da Sombra
+703|Rio sob o Véu, Rio sob a Sombra
+704|Borrifo Rugidor
+705|Rocha da Música da Água, (lit.) Pedra que Canta
+706|Rohan, País dos Cavalos
+707|Raízes do Pilar
+708|Terra Real
+709|Senhor Governante, Príncipe da Vitória
+710|Água Triste, Água Morta
+711|Sam
+712|Samwise, (lit.) Meio-sábio
+713|Saruman, o Branco
+714|sábado, *dia das Estrelas
+715|Descendente de Reis
+716|dia do Mar, *quinta-feira
+717|Morada do Mar
+718|Elfos do Mar, (lit.) Povo das Ondas
+719|Andarilho do Mar
+720|Asa do Mar
+721|Segredo
+722|setembro, *mês de Yavanna
+723|Servo de Aulë
+724|Sete-rios
+725|Olhar Afiado
+726|Toca de Laracna, (lit.) Túnel da Aranha
+727|Navio de Espuma Longa
+728|Construtor de Navios
+729|Construtor de Navios
+730|Condado
+731|Litoral de Bel
+732|Água que Arrepia
+733|Foice dos Valar
+734|Colina Silenciosa
+735|Terra Silenciosa
+736|Rua Silenciosa
+737|Espuma de Prata, Chuva de Prata
+738|Bétulas-de-prata
+739|Punho de Prata
+740|Mão de Prata
+741|Prata-alta; Árvore de Prata
+742|Árvore de Prata; Prata Alta
+743|Pé de Prata
+744|Chifre de Prata
+745|Veio de Prata, Curso de Prata
+746|Dente de Prata
+747|Dente de Prata, Ponta de Prata
+748|Cantor
+749|Terra do Sonho que Canta
+750|Casca-de-Pele
+751|Ponta de Neve
+752|Homens da Neve
+753|Filho do Crepúsculo
+754|Canção do Ouro, Ouro que Canta
+755|Canção do Grande Arco
+756|Porto do Sul
+757|Vencedor do Sul
+758|Terras do Sudeste
+759|Gondor do Sul
+760|Terras do Sudoeste
+761|Espírito de Fogo
+762|Homem do Cajado
+763|Estrela da (Alta) Esperança
+764|Estrela de Elendil
+765|Fronte de Estrela
+766|Cúpula de Estrelas
+767|Espuma de Estrela
+768|Acendedora de Estrelas
+769|Borrifo de Estrela
+770|Observador de Estrelas
+771|Luz das estrelas
+772|Luz das estrelas, (lit.) Estrela de Esplendor
+773|Rumo às estrelas
+774|Firmeza, Fiel
+775|Firme, Forte
+776|Sem Estribos
+777|Terra de Pedra
+778|Estacas de Pedra
+779|Cabeças-de-Palha
+780|Passolargo
+781|Arco-Forte
+782|Sol
+783|domingo, (lit.) dia do Sol
+784|Terras do Sol
+785|Espuma Ensolarada
+786|Pôr do sol
+787|Frota dos Cisnes, Terras Alagadas dos Cisnes
+788|Veloz
+789|Espadachim do Céu
+790|Conto dos Filhos de Húrin
+791|Donzela das Lágrimas
+792|Lágrimas Inumeráveis
+793|Ação de Graças a Eru
+794|A Terra da Estrela
+795|O Criador, o Ferreiro
+796|A Esposa do Marinheiro
+797|O Único, Deus
+798|O Oeste
+799|O Mundo, (lit.) Reino
+800|O Mundo, a Terra, (lit.) Habitação
+801|O Injustiçado, (lit.) o privado
+802|O dia chegou!
+803|A noite está passando!
+804|O sol brilhará sobre o seu caminho
+805|Herdeiro de Thingol, (lit.) Herdeiro de Elu
+806|Este juramento ficará na memória da glória da Terra da Estrela
+807|Os que não são de Aman
+808|Mil Cavernas
+809|Fende-Multidão
+810|Tol Brandir, (lit.) Ilha dos Grandes Pináculos
+811|Tûk
+812|Colinas das Torres
+813|Torre da Guarda, Torre da Vigia
+814|Torre da Feitiçaria
+815|Torre da Lua (Nascente)
+816|Torre do Sol (Poente)
+817|Torre do Poço
+818|Torre do Oeste
+819|Cabeça-Azul Altaneira
+820|Árvore de Ouro
+821|Árvore de Prata
+822|Árvore da Senhora
+823|Povo das Árvores
+824|Crepúsculo das Árvores
+825|Barbárvore
+826|Troll
+827|Povo troll
+828|Túrin Turambar, Ruína de Glaurung
+829|(xingamento órquico contra Uglúk e Saruman)
+830|Alpinista, Escalador
+831|Vala
+832|Vale do(s) Salgueiro(s)
+833|Vale da Terra dos Cantores
+834|Valente
+835|Vale da Morte Terrível
+836|Vale de Ouro
+837|Vale da Luz Dourada
+838|Vale de Saruman
+839|Vale do Terror
+840|Vale dos Túmulos

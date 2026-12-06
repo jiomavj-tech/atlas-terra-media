@@ -1,0 +1,401 @@
+1251|homem, pessoa do sexo masculino (de qualquer povo: elfo, humano ou anão)
+1252|ponta-de-lança de homens
+1253|de muitas sombras, muito escuro
+1254|marinheiro
+1255|mestre
+1256|mathom (objeto guardado sem uso)
+1257|longa vida aos Pequenos
+1258|-
+1259|talvez; que seja; pode ser
+1260|me, mim
+1261|eu, me
+1262|hidromel, néctar, vinho especial, bebida dos elfos, (lit.) suco precioso
+1263|encontro (de caminhos), (lit.) junção dos rumos de duas pessoas
+1264|memória, (lit.) lembrança
+1265|alegre, divertido
+1266|malha, rede
+1267|malha; rede de caçador ou pescador
+1268|metal
+1269|meio do ano (calendário númenóreano)
+1270|dias do meio
+1271|ministro, regente, (lit.) servo do rei
+1272|névoa
+1273|fio de névoa, corda élfica cinzenta
+1274|névoa, nebulosidade
+1275|nevoento
+1276|forma de verso élfico
+1277|mês; divisão, parte
+1278|monte
+1279|montanha
+1280|boca
+1281|foz de rio, (lit.) saída
+1282|música
+1283|meu, minha
+1284|meu filho
+1285|nu
+1286|nome
+1287|sombra noturna, sombra escura
+1288|noite, penumbra, crepúsculo, anoitecer, escuridão
+1289|noite, penumbra; turvo, escuro
+1290|noite, treva, escuridão
+1291|rouxinol
+1292|rouxinol, (lit.) cantor do crepúsculo
+1293|norte
+1294|agora
+1295|-
+1296|-
+1297|-
+1298|incontável, inumerável
+1299|-
+1300|-
+1301|juramento, promessa solene
+1302|oceano, (lit.) grande mar
+1303|dos pássaros
+1304|de ferro
+1305|-
+1306|do, da
+1307|dos Eldar; élfico (língua)
+1308|-
+1309|do(s) salgueiro(s)
+1310|de; com, acompanhado de, provido de, marcado com
+1311|velho
+1312|velho (homem)
+1313|-
+1314|um
+1315|um do povo sábio, Gnomo
+1316|um do povo sábio, Noldo
+1317|-
+1318|-
+1319|-
+1320|um, sozinho
+1321|opressão, pressão
+1322|orcs, povo orc
+1323|ordem
+1324|para fora (de)
+1325|círculo externo; que cerca
+1326|cerca externa, anel em volta
+1327|série p
+1328|série palatal
+1329|pálido, branco
+1330|palidez
+1331|genitor, pai ou mãe
+1332|caminho, curso, leito de rio
+1333|caminho, estrada, via, linha
+1334|povo; região
+1335|miúdo, pequeno
+1336|pilar
+1337|morrião, florzinha dourada em forma de estrela, (lit.) estrela-sol
+1338|pinheiro
+1339|erva-de-fumo, *tabaco
+1340|planície, vale
+1341|planta, ser que cresce com raízes na terra
+1342|plataforma, talan (flet)
+1343|ponta, espeto, chifre (afiado), fim
+1344|lagoa, lago
+1345|lagoa
+1346|louvor
+1347|prece
+1348|príncipe
+1349|príncipe, chefe, cabeça
+1350|princesa
+1351|prisão, custódia
+1352|produção, fabricação; estrutura; arte
+1353|rainha
+1354|rainha, esposa; supremo, sublime
+1355|rápido, súbito
+1356|rápido, veloz
+1357|radiância, reflexo cintilante
+1358|radiância, reflexo cintilante; luz, fogo, brilho; bem-aventurança
+1359|fúria
+1360|veste, véu; forma (brilhante); corpo de um espírito angélico
+1361|chuva; borrifo, espuma
+1362|arco-íris
+1363|chuvoso
+1364|resgate
+1365|registros, documentos
+1366|vermelho
+1367|chama vermelha
+1368|chama vermelha; vermelho-fogo
+1369|vermelho, avermelhado
+1370|vermelho, escarlate
+1371|junco
+1372|região
+1373|região, reino, terra
+1374|libertação da servidão
+1375|lonjura, distância
+1376|réptil, cobra, serpente, verme
+1377|resgate, salvação
+1378|retorno
+1379|reencontro
+1380|invertido, *(lit.) virado para baixo
+1381|cavaleiro
+1382|anel
+1383|rio, riacho
+1384|estrada, caminho
+1385|plataforma de rocha
+1386|raiz
+1387|corre, corre, Asfaloth
+1388|runa
+1389|fileiras de runas, alfabeto rúnico
+1390|alfabeto rúnico, (lit.) longas fileiras de runas
+1391|série rúnica
+1392|s invertido
+1393|espécie de ave de plumas escarlates
+1394|mar
+1395|mar, grande mar
+1396|segredo, Déagol
+1397|secreto, oculto
+1398|série
+1399|sete
+1400|sombra
+1401|sombra projetada pela luz, (lit.) forma escura
+1402|sombra, penumbra
+1403|sombrio
+1404|afiado, penetrante
+1405|afiado; *ponta
+1406|pastora
+1407|escudo
+1408|barreira de escudos
+1409|cerca de escudos, muralha de escudos
+1410|navio
+1411|construtor de navios
+1412|espada curta de estocada
+1413|que arrepia
+1414|foice
+1415|doentio
+1416|silêncio; silencioso, quieto
+1417|silencioso
+1418|prata
+1419|prata (cor)
+1420|bétula-de-prata
+1421|canto, canção, som musical
+1422|único, sozinho, solitário
+1423|habilidade
+1424|habilidade (manual), ofício, magia
+1425|pele
+1426|escravo
+1427|matador, ruína
+1428|smial, toca
+1429|ferreiro, construtor, artífice
+1430|cobra
+1431|neve
+1432|neve; branco como neve, nevado
+1433|nevado
+1434|canção
+1435|nascente, fonte, poço
+1436|sul
+1437|sul, (lit.) direção da mão esquerda
+1438|meridional, sul
+1439|centelha, estrela [aparente]
+1440|cintilante como joias
+1441|fale, amigo, e entre; (ou) diga "amigo" e entre
+1442|ponta de lança, cunha, promontório estreito; ângulo
+1443|espécie de árvore de Númenor, (lit.) amada de Nessa
+1444|teia de aranha
+1445|espeto, ponta
+1446|primavera
+1447|nascente, fonte de água
+1448|espião
+1449|manchado
+1450|escada
+1451|estaca, ponta
+1452|estrela
+1453|estrela; centelha, brilho prateado
+1454|luz das estrelas
+1455|fica-em-casa, Hamfast
+1456|firmeza, lealdade, fé
+1457|despertar, início da primavera
+1458|estribo
+1459|pedra (como material), rocha
+1460|pedra (pequena)
+1461|pedra, rocha
+1462|erva-pinheira, planta de flores vermelhas, (lit.) sangue da pedra
+1463|história, narrativa, relato
+1464|riacho que desce das alturas
+1465|riachos
+1466|rua
+1467|forte, destemido
+1468|chama súbita
+1469|verão
+1470|branco-neve-de-verão, árvore de Númenor
+1471|luz do sol, calor (do sol); dia
+1472|nascer do sol, leste
+1473|pôr do sol, (orig.) descida; oeste; tarde
+1474|pôr do sol, oeste; (lit.) descida
+1475|cisne
+1476|moreno, de cabelo escuro
+1477|doce
+1478|veloz
+1479|espadachim
+1480|série t
+1481|conto
+1482|alto
+1483|lágrima
+1484|lágrimas
+1485|ação de graças
+1486|que, aquele
+1487|o, a, os, as
+1488|as Portas de Durin, Senhor de Moria
+1489|os anões estão sobre vocês!
+1490|o Ocultamento de Valinor
+1491|os pátios
+1492|a terra; terra
+1493|os céus, firmamento, região das estrelas
+1494|os céus, firmamento, céu
+1495|o todo, a totalidade
+1496|o ermo do povo Drû
+1497|-
+1498|te, ti, você (formal)
+1499|eles, elas
+1500|este, isto
+1501|três
+1502|trono
+1503|multidão, aperto, pressão
+1504|através
+1505|tempo; período; hora
+1506|para
+1507|ficar, estar fixo, morar
+1508|ser
+1509|estar vivo
+1510|ser, existir
+1511|trazer à força, arrastar
+1512|vir
+1513|voltar
+1514|descer (inclinado), cair
+1515|juntar-se, encontrar; reunir
+1516|cobrir, (lit.) cobrir por cima
+1517|gritar, clamar
+1518|sonhar
+1519|afogar, engolir, submergir, (lit.) lamber para baixo
+1520|entrar
+1521|desvanecer
+1522|desvanecer, *morrer
+1523|cair
+1524|encontrar
+1525|encontrar, descobrir
+1526|arder em chamas
+1527|fugir
+1528|formar, fazer, moldar, recortar
+1529|dar, †acrescentar
+1530|glorificar
+1531|ir embora, partir; passar, desaparecer, perder-se
+1532|rodear, cercar
+1533|esconder
+1534|saltitar
+1535|guardar, manter
+1536|acender, fazer faiscar
+1537|para terras remotas olhei ao longe
+1538|saltar
+1539|lamber
+1540|deitar(-se)
+1541|escutar, dar ouvidos
+1542|viver
+1543|olhar (para), vigiar, guardar
+1544|dominar, derrotar, vencer
+1545|abrir
+1546|louvar, abençoar
+1547|erguer, levantar
+1548|lembrar
+1549|tornar a encher
+1550|libertar
+1551|reunir de novo
+1552|correr (com as pernas)
+1553|dizer, falar
+1554|dizer, falar, contar
+1555|procurar, descobrir
+1556|brilhar
+1557|brilhar (em branco)
+1558|estremecer
+1559|cantar, entoar
+1560|sentar, ficar
+1561|matar
+1562|cintilar
+1563|resistir, durar, (lit.) permanecer até o fim
+1564|caminhar a passos largos
+1565|convocar
+1566|amarrar, prender
+1567|cintilar, tremeluzir, †tremer
+1568|unir
+1569|vigiar, guardar, prestar atenção; olhar, contemplar, observar
+1570|vigiar, contemplar; proteger, guardar
+1571|escrever, desenhar, gravar, fazer marcas
+1572|para, por
+1573|para, rumo a; em
+1574|túmulo
+1575|tormento
+1576|torre, forte, cidade (com cidadela e torre de vigia central)
+1577|torre, grande construção alta
+1578|tesouro
+1579|árvore
+1580|entrelaçado de árvores
+1581|seguidor fiel, companheiro leal
+1582|crepúsculo, penumbra da tarde
+1583|crepúsculo, hora perto da noite
+1584|gêmeo
+1585|metal escuro criado por Eöl, *(lit.) negro brilhante
+1586|tipo de métrica poética
+1587|sob
+1588|sob, embaixo
+1589|inumerável, sem conta
+1590|até, ainda
+1591|para cima
+1592|sobre
+1593|-
+1594|nós, nos
+1595|nós (exclusivo)
+1596|vale
+1597|vale
+1598|aldeia, grupo de moradias numa encosta
+1599|voz, vogal
+1600|muralha
+1601|minguante
+1602|guerreiro
+1603|torre de vigia
+1604|vigia
+1605|vigia, guarda
+1606|água
+1607|água; lago, lagoa; rio (menor)
+1608|caminho
+1609|pão de viagem
+1610|formação de batalha em cunha
+1611|bem encontrado
+1612|bem; excelente, admirável
+1613|lobisomem
+1614|oeste
+1615|oeste, direção do pôr do sol, ocidente
+1616|oeste, para o oeste
+1617|molhado, *aguado
+1618|baleia
+1619|-
+1620|que, o qual (pronome relativo)
+1621|branco
+1622|flor branca (parecida com a campainha-branca); *(lit.) ponta pálida
+1623|flor branca como uma estrela
+1624|branco; frio, gelado; pálido
+1625|quem
+1626|-
+1627|quem, que
+1628|quem, que, o qual (pronome relativo)
+1629|largo, amplo
+1630|esposa
+1631|salgueiro
+1632|salgueiro (árvore)
+1633|vento
+1634|vento, brisa
+1635|janela
+1636|asa
+1637|inverno
+1638|com
+1639|lobo
+1640|bosque
+1641|bosque, floresta
+1642|palavra
+1643|ira, raiva
+1644|jarda, passo inteiro
+1645|-
+1646|árvore de flores amarelas
+1647|vocês (objeto)
+1648|você (enfático, formal)
+1649|jovem, *novo
+1650|jovem, novo
+1651|árë invertido

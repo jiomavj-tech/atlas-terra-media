@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## 12.31 — 06/12/2026 — Léxico com 5.865 palavras (Eldamo)
+- **Línguas → nova aba Léxico**: 5.865 verbetes de 18 línguas e falas, tirados do Eldamo de Paul Strack (CC BY 4.0). Os maiores grupos são Quenya (~3.300), Sindarin (~2.050), Adûnaic, Telerin, Westron, Khuzdul, Língua Negra, Rohírico e Valarin.
+- Os 1.708 verbetes que aparecem nas obras publicadas (O Senhor dos Anéis, O Hobbit, O Silmarillion, Contos Inacabados…) tiveram o significado traduzido para o português e aparecem primeiro. Os demais mostram o significado original em inglês, marcado "(inglês)".
+- Filtro por língua, opção "só palavras das obras publicadas" e busca pela forma élfica ou pelo significado.
+- Ficaram de fora as formas "neo" criadas por fãs, os rascunhos antigos de Tolkien (Gnomish, Noldorin, Quenya antigo) e as linhas de poemas.
+- Crédito e licença no quadro de fontes e na aba Fontes do módulo. Na revisão, o pacote de auditoria de outro assistente confirmou as mesmas licenças.
+
 ## 12.30 — 06/12/2026 — Línguas e Dialetos: revisão e ampliação
 - **Dicionário**: de 58 para 166 palavras. Quenya, Sindarin, Khuzdul (nomes das montanhas e cidades dos anões), os nomes verdadeiros dos hobbits em Westron (Maura Labingi = Frodo…), Língua Negra, falas órquicas e Adûnaic. Cada palavra tem a leitura aproximada.
 - **Nova aba Frases**: 12 frases ditas ou escritas nas obras, com tradução e contexto. Exemplos: "Elen síla lúmenn' omentielvo", a inscrição das Portas de Moria, o grito de Fingon e "Baruk Khazâd!".
