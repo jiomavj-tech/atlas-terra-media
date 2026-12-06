@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.25 — 06/12/2026 — mais 14 retratos
+- Retratos novos, enviados pelo usuário: Ar-Pharazôn, Anárion, Elendil, Beren, Bard, Beregond, Drogo Bolseiro, Bandobras Tûk, Déagol, Thingol, Oromë, Nienna, Pallando e Fruta d'Ouro.
+
 ## 12.24 — 06/12/2026 — mais 7 retratos
 - Retratos novos, enviados pelo usuário: Fëanor, Halbarad, Imrahil, Gríma Língua de Cobra, Prímula Brandebuque, Fredegar Bolger e Hamfast Gamgi.
 
