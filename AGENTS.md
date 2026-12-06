@@ -78,6 +78,10 @@ Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo
 ## Barra do topo (v12.13)
 - `atlas-barra-script` (fim do body) move `#atlasUxTop` para o início do body e põe `#atlasNavTabs` dentro dela. `atlas-barra-css` esconde o seletor de seção, a busca de seção e o ↑. Os elementos continuam existindo, porque outros scripts usam `#atlasUxSelect` para trocar de seção.
 
+## Versão e atualização (v12.15)
+- **A cada versão nova, atualize `window.ATLAS_VERSAO` no index.html E o arquivo `versao.json`.** O app compara os dois para avisar que há atualização.
+- `window.atlasForcarAtualizacao()` remove o service worker e os caches e recarrega com `?v=`.
+
 ## Instalação (PWA)
 
 - `manifest.webmanifest`, `sw.js` e os ícones `icon-*.png` permitem instalar o Atlas no Android. O `sw.js` usa "rede primeiro": com internet sempre baixa a versão nova; sem internet abre a última cópia. Ao mudar a lista de arquivos guardados, troque o nome do `CACHE`.

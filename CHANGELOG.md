@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.15 — 05/12/2026 — botão para forçar a atualização
+- **Início**: cartão "🔄 Forçar atualização" com a versão atual. Ele apaga as cópias guardadas no celular (service worker e cache) e recarrega o app direto do GitHub.
+- **Aviso automático**: ao abrir o app com internet, ele confere o arquivo pequeno `versao.json`. Se houver versão mais nova, aparece um aviso com o botão "Atualizar".
+- `sw.js`: agora pede sempre a versão nova ao servidor, sem usar a cópia guardada do navegador (cache `atlas-v2`).
+
 ## 12.14 — 05/12/2026 — Início mais curto
 - O bloco "Personagens em destaque" saiu do Início. Os retratos continuam em Pessoas → Galeria.
 
