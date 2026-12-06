@@ -1,5 +1,14 @@
 # Histórico de mudanças
 
+## 12.30 — 06/12/2026 — Línguas e Dialetos: revisão e ampliação
+- **Dicionário**: de 58 para 166 palavras. Quenya, Sindarin, Khuzdul (nomes das montanhas e cidades dos anões), os nomes verdadeiros dos hobbits em Westron (Maura Labingi = Frodo…), Língua Negra, falas órquicas e Adûnaic. Cada palavra tem a leitura aproximada.
+- **Nova aba Frases**: 12 frases ditas ou escritas nas obras, com tradução e contexto. Exemplos: "Elen síla lúmenn' omentielvo", a inscrição das Portas de Moria, o grito de Fingon e "Baruk Khazâd!".
+- **Nova aba Nomes**: 52 nomes de lugares, pessoas e objetos com o significado e as partes que os formam. Exemplos: Minas Tirith, Mordor, Imladris, Galadriel, Andúril, Silmaril, Balrog.
+- **Línguas**: mais 5 (Sindarin de Gondor, falas dos Edain, Westron arcaico dos Grados, fala das aves de Erebor, fala dos wargs).
+- **Personagens**: mais 16. **Reinos**: mais 8 (Eregion, Gondolin, Nargothrond, Montanhas Azuis, Colinas de Ferro, Dol Amroth, Umbar, Isengard).
+- **Origens**: novos quadros "Dialetos e variações regionais" e "Elementos que se repetem nos nomes".
+- Significados conferidos com o apêndice de nomes de O Silmarillion e com os Apêndices E e F.
+
 ## 12.29 — 06/12/2026 — galeria sem filtros de revisão
 - Com todos os retratos prontos, saíram da Galeria os botões "Todas as imagens / Arte existente (em revisão) / Provisórios" e os selos "Arte de painel — em revisão" e "Estudo provisório" dos cartões. O texto de abertura foi atualizado.
 
