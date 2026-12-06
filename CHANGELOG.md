@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.20 — 06/12/2026 — retratos novos de Frodo e Sam
+- Os retratos de Frodo Bolseiro e Samwise Gamgi foram trocados pelas imagens novas enviadas pelo usuário. As antigas tinham o nome em inglês escrito na imagem. As novas não têm texto e estão em resolução maior (480×640).
+
 ## 12.19 — 06/12/2026 — nomes no mapa, abas e nomes em português
 - **Mapa**: quando dois nomes se encostam, o segundo sobe numa haste mais alta, com até 3 degraus, em vez de sumir. No mapa inteiro aparecem bem mais nomes.
 - **Barra do topo**: seções com uma aba só (Jogos, Fontes) também mostram o nome da aba.
