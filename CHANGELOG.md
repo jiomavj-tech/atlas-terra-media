@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.29 — 06/12/2026 — galeria sem filtros de revisão
+- Com todos os retratos prontos, saíram da Galeria os botões "Todas as imagens / Arte existente (em revisão) / Provisórios" e os selos "Arte de painel — em revisão" e "Estudo provisório" dos cartões. O texto de abertura foi atualizado.
+
 ## 12.28 — 06/12/2026 — Gollum (versão LEGO)
 - Foto do boneco do Gollum, enviada pelo usuário, no cartão "Gollum (versão LEGO)".
 
