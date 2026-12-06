@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14271f"><title>Atlas da Terra-média — v12.6</title><script>window.ATLAS_VERSAO='12.16';document.addEventListener('DOMContentLoaded',function(){try{var v=window.ATLAS_VERSAO;document.title='Atlas da Terra-média — v'+v;var e=document.getElementById('atlasVersaoTxt');if(e)e.textContent='Versão '+v}catch(x){}})</script><style>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14271f"><title>Atlas da Terra-média — v12.6</title><script>window.ATLAS_VERSAO='12.17';document.addEventListener('DOMContentLoaded',function(){try{var v=window.ATLAS_VERSAO;document.title='Atlas da Terra-média — v'+v;var e=document.getElementById('atlasVersaoTxt');if(e)e.textContent='Versão '+v}catch(x){}})</script><style>
 :root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f4ecd5;background:#0e1b17}*{box-sizing:border-box}body{margin:0}header{padding:19px 22px;background:#152a22;border-bottom:1px solid #5c704a}h1{font-family:Georgia,serif;margin:0;color:#e9c77d;font-size:28px}header p{margin:5px 0;color:#bac9b6}.layout{display:grid;grid-template-columns:300px minmax(0,1fr) 340px;height:calc(100dvh - 91px)}aside{padding:18px;overflow:auto;background:#14251f}aside:first-child{border-right:1px solid #34483d}aside:last-child{border-left:1px solid #34483d}input,select,button{font:inherit}input,select{width:100%;padding:11px;margin:7px 0;background:#21382e;color:#fff;border:1px solid #526e59;border-radius:8px}button{cursor:pointer;background:#2c4838;color:#f8edce;border:1px solid #728263;border-radius:8px;padding:9px 11px}button:hover,.active{background:#5a6640!important}.filters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.filters button{font-size:12px;padding:7px}.list{display:grid;gap:5px}.list button{text-align:left}.list small{display:block;color:#c3cbbd}main{position:relative;overflow:hidden;background:radial-gradient(circle,#243c30 0%,#0d1916 75%)}svg{width:100%;height:100%;touch-action:none}line{stroke:#8f9d7c;stroke-opacity:.4;stroke-width:1.5}.edge-active{stroke:#f5cc75;stroke-opacity:.9;stroke-width:2.6}.node{cursor:pointer}.node circle{stroke:#e7d19a;stroke-width:1.4}.node text{fill:#fff7e5;font-size:12px;paint-order:stroke;stroke:#10211b;stroke-width:4px;stroke-linejoin:round;pointer-events:none}.node.selected circle{stroke:#fff;stroke-width:3}.node.dim{opacity:.17}.legend{position:absolute;bottom:12px;left:12px;background:#13261edc;border:1px solid #526e59;padding:9px;border-radius:8px;font-size:12px}.tools{position:absolute;top:12px;right:12px;display:flex;gap:5px}h2{font-family:Georgia,serif;color:#e8c77f;margin-top:0}p{line-height:1.5}.tag{display:inline-block;font-size:12px;background:#344b37;border-radius:5px;padding:5px 8px;margin:3px}.connections{display:grid;gap:7px}.connections button{text-align:left}.connections small{display:block;color:#d4d9c8;margin-top:4px}.muted{color:#bac6b7;font-size:13px}.mobile-tabs{display:none}@media(max-width:900px){header{padding:13px}h1{font-size:22px}.layout{display:flex;flex-direction:column;height:auto}main{height:55dvh;min-height:360px;order:1}aside{order:2;max-height:none;border:0!important}.legend{font-size:10px}.mobile-tabs{display:block}aside:last-child{order:3}} </style><style id="atlas-ux-v4">
 html{scroll-behavior:smooth}body.atlas-ux{padding-bottom:78px}body.atlas-ux>header{padding:12px 16px!important}body.atlas-ux>header h1{font-size:clamp(19px,5vw,29px);margin:0 0 3px}body.atlas-ux>header p{margin:2px 0;font-size:12px}
 body.atlas-ux>.layout{display:none!important}body.atlas-ux>section{display:none!important}body.atlas-ux[data-view="grafo"]>.layout{display:grid!important}body.atlas-ux>section.atlas-current{display:block!important;min-height:60vh;max-width:100vw;box-sizing:border-box;margin-top:8px!important}body.atlas-ux section{scroll-margin-top:72px}body.atlas-ux .layout{min-height:65vh}body.atlas-ux .layout aside{max-height:calc(100vh - 190px);overflow:auto}
@@ -3558,6 +3558,54 @@ function drawTengwar(parent){const g=glyphGrid(parent);g.id='alTengwarPrimary';T
 const BEL={p:1,t:0,c:2,k:2,b:5,d:4,g:6,f:9,th:8,ch:10,v:13,dh:12,mm:17,nn:16,m:21,n:20,o:22,r:32,rh:33,l:34,lh:35,s:36,h:40,e:42,u:43,i:46,a:50};
 const belKeys=Object.keys(BEL).sort((a,b)=>b.length-a.length);
 function beleriand(value){const s=value.normalize('NFC').toLowerCase();const tokens=[];for(let i=0;i<s.length;){const unsupported=['ai','ei','ui','au','aw','ng','mb','nd','nc','gw','tw','dw','chw'];const u=unsupported.find(k=>s.startsWith(k,i));if(u){tokens.push({text:u,code:null});i+=u.length;continue}const k=belKeys.find(k=>s.startsWith(k,i));if(k){tokens.push({text:k,code:BEL[k]});i+=k.length}else{const c=s[i++];tokens.push({text:c,code:null,separator:/[\s.,;:!?-]/.test(c)})}}return tokens}
+function quenya(value){
+ const s=value.normalize('NFC').toLowerCase().replaceAll('ë','e').replaceAll('ö','o').replaceAll('ä','a');
+ const consonants={ngw:7,nqu:15,nd:4,mb:5,ng:6,nt:12,mp:13,nc:14,qu:3,hw:11,rd:33,ld:35,ss:38,th:8,t:0,p:1,c:2,f:9,n:16,m:17,ñ:18,v:21,w:23,l:34,s:36};
+ const pal={ndy:4,nty:12,ty:0,ny:16,ry:32,ly:34,hy:40,y:22};
+ const long={á:'a',é:'e',í:'i',ó:'o',ú:'u'};
+ const out=[];let i=0;
+ const vowel=c=>!!c&&'aeiou'.includes(c);
+ const nextShort=j=>vowel(s[j])&&!['ai','oi','ui','au','eu','iu'].includes(s.slice(j,j+2));
+ while(i<s.length){
+  const c=s[i],pair=s.slice(i,i+2);
+  if(/[\s.,;:!?-]/.test(c)){out.push({text:c,separator:true});i++;continue;}
+  if(Object.hasOwn(long,c)){out.push({text:c,carrier:'long',vowel:long[c]});i++;continue;}
+  if(['ai','oi','ui','au','eu'].includes(pair)){out.push({text:pair,code:pair[1]==='i'?42:43,vowel:c});i+=2;continue;}
+  if(['iu','hr','hl','ps','ts'].includes(pair)){out.push({text:pair,unknown:true});i+=2;continue;}
+  if(vowel(c)){out.push({text:c,carrier:'short',vowel:c});i++;continue;}
+  let key=Object.keys(pal).find(k=>s.startsWith(k,i));let token;
+  if(key){token={text:key,code:pal[key],pal:true};i+=key.length;}
+  else if(pair.length===2&&pair[0]===pair[1]&&'tcplmnr'.includes(c)){token={text:pair,code:c==='r'?(nextShort(i+2)||Object.hasOwn(long,s[i+2])?32:20):consonants[c],double:true};i+=2;}
+  else if(c==='r'||c==='h'){token={text:c,code:c==='r'?(vowel(s[i+1])||Object.hasOwn(long,s[i+1])?32:20):(!s[i-1]||/[\s.,;:!?-]/.test(s[i-1])?40:10)};i++;}
+  else{key=Object.keys(consonants).find(k=>s.startsWith(k,i));if(!key){out.push({text:c,unknown:true});i++;continue;}token={text:key,code:consonants[key]};i+=key.length;}
+  if(nextShort(i)){token.vowel=s[i];token.text+=s[i];if(token.code===36)token.code=37;if(token.code===38)token.code=39;i++;}
+  out.push(token);
+ }
+ return out;
+}
+function drawQuenya(parent,token){
+ if(token.separator){node('span',token.text===' '?' / ':token.text,parent);return}
+ if(token.unknown){numberGlyph(parent,'?',token.text);return}
+ const card=node('span',undefined,parent);card.className='al-glyph';
+ const make=(tag,attrs,p)=>{const el=document.createElementNS(SVGNS,tag);Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,String(v)));p.appendChild(el);return el};
+ const svg=make('svg',{viewBox:'0 0 64 100',role:'img','aria-label':token.text},card);
+ const dot=(x,y)=>make('circle',{cx:x,cy:y,r:2.7,fill:'currentColor'},svg);
+ const stroke=d=>make('path',{d,fill:'none',stroke:'currentColor','stroke-width':2.5,'stroke-linecap':'round','stroke-linejoin':'round'},svg);
+ if(token.carrier){stroke(token.carrier==='long'?'M32 35 L32 72 Q32 81 25 81':'M32 35 L32 59')}
+ else if(TENG_SVG[token.code]){
+  const src=TENG_SVG[token.code];const inner=make('svg',{x:3,y:22,width:58,height:65,viewBox:src[0]},svg);
+  make('path',{d:src[1],fill:'currentColor',transform:'scale(1,-1)'},inner);
+ }
+ if(token.vowel==='a'){dot(26,15);dot(38,15);dot(32,8)}
+ if(token.vowel==='i')dot(32,12);
+ if(token.vowel==='e')stroke('M28 16 L36 8');
+ if(token.vowel==='o')stroke('M26 15 Q39 15 39 8 Q39 4 34 5');
+ if(token.vowel==='u')stroke('M38 15 Q25 15 25 8 Q25 4 30 5');
+ if(token.pal){dot(27,91);dot(37,91)}
+ if(token.double)stroke('M24 91 L40 91');
+ node('small',token.text,card);node('small',token.carrier?(token.carrier==='long'?'suporte longo':'suporte curto'):tengName(token.code),card);
+}
+
 function numberGlyph(parent,n,sub){const c=node('span',undefined,parent);c.className='al-glyph';node('strong','nº '+n,c);if(sub)node('small',sub,c);return c}
 function cirthDraw(container,tokens){container.replaceChildren();for(const token of tokens.split(' ').filter(Boolean)){if(/^\d+$/.test(token))numberGlyph(container,+token,'');else if(token.startsWith('['))numberGlyph(container,'?',token);else node('span',token==='|'?' / ':token,container)}}
 function glyphQuiz(){const a=entry('Reconheça o Tengwar',['Identifique os sinais primários por seus nomes. Dez perguntas sem repetição.']);const score=node('p','',a),question=glyphGrid(a),options=node('div',undefined,a),feedback=node('p','',a);const next=node('button','Próximo sinal',a),restart=node('button','Nova rodada de sinais',a);let items=[],i=0,correct=0,answered=false;function show(){question.replaceChildren();options.replaceChildren();feedback.textContent='';score.textContent='Sinais: '+Math.min(i+1,items.length)+'/'+items.length+' · Acertos: '+correct;if(i>=items.length){node('strong','Treino de sinais concluído',question);next.hidden=true;return}next.hidden=false;next.disabled=true;answered=false;const n=items[i];tengGlyph(question,n,'','');const choices=shuffle([n,...shuffle(TENGNAMES.map((_,j)=>j).filter(j=>j!==n)).slice(0,3)]);choices.forEach(k=>{const b=node('button',tengName(k),options);b.type='button';b.onclick=()=>{if(answered)return;answered=true;correct+=k===n?1:0;feedback.textContent=k===n?'Correto!':'Resposta: '+tengName(n);score.textContent='Sinais: '+(i+1)+'/'+items.length+' · Acertos: '+correct;[...options.children].forEach(x=>x.disabled=true);next.disabled=false}})}function start(){items=shuffle(TENGNAMES.map((_,j)=>j)).slice(0,10);i=0;correct=0;show()}next.onclick=()=>{if(answered){i++;show()}};restart.onclick=start;start()}
@@ -3589,7 +3637,14 @@ const trans=entry('Sindarin — modo de Beleriand (básico)',['Transcrição gr�
 const sin=node('input',undefined,trans);sin.id='alBelInput';sin.value='mellon';sin.maxLength=100;sin.setAttribute('aria-label','Sindarin em letras latinas');
 const samples=node('div',undefined,trans);['mellon','pedo','aran','minno','galadh'].forEach(v=>{const b=node('button',v,samples);b.type='button';b.onclick=()=>{sin.value=v;drawBel()}});
 const belOut=glyphGrid(trans);belOut.id='alBelVisual';const belStatus=node('p','',trans);belStatus.id='alBelStatus';function drawBel(){belOut.replaceChildren();let missing=[];for(const token of beleriand(sin.value)){if(token.separator){node('span',token.text===' '?' / ':token.text,belOut);continue}if(token.code===null){numberGlyph(belOut,'?',token.text);missing.push(token.text)}else tengGlyph(belOut,token.code,token.text,tengName(token.code))}belStatus.textContent=missing.length?'Transcrição incompleta. Não mapeado: '+[...new Set(missing)].join(', '):'Todos os sinais básicos deste texto foram mapeados.'}sin.addEventListener('input',drawBel);drawBel();
-const q=entry('Quenya — modo clássico',['Vogais são tehtar, geralmente sobre a consoante anterior ou um suporte. O posicionamento de diacríticos ainda não está implementado.']);const link=node('a','Abrir Glǽmscribe para transcrição completa (online)',q);link.href='https://glaemscrafu.jrrvf.com/english/glaemscribe.html';link.target='_blank';link.rel='noopener noreferrer';
+const q=entry('Quenya — modo clássico (didático)',['Transcrição parcial de Quenya romanizado, não tradução. Vogais curtas sobre a consoante anterior ou suporte; longas em suporte longo. Ditongos ai, oi, ui, au, eu; consoantes duplas e palatalizadas. Marcas desenhadas esquematicamente sobre os contornos Tengwar; não é composição caligráfica validada.']);
+const qi=node('input',undefined,q);qi.id='alQuenyaInput';qi.value='namárië';qi.maxLength=100;qi.setAttribute('aria-label','Quenya em letras latinas');
+const qs=node('div',undefined,q);['namárië','aran','elen','quenta','ai','calma'].forEach(v=>{const b=node('button',v,qs);b.type='button';b.onclick=()=>{qi.value=v;drawQ()}});
+const qv=glyphGrid(q);qv.id='alQuenyaVisual';const qstatus=node('p','',q);qstatus.id='alQuenyaStatus';qstatus.setAttribute('aria-live','polite');
+function drawQ(){qv.replaceChildren();const tokens=quenya(qi.value);tokens.forEach(t=>drawQuenya(qv,t));const missing=tokens.filter(t=>t.unknown).map(t=>t.text);qstatus.textContent=missing.length?'Não mapeado: '+[...new Set(missing)].join(', '):'Sinais básicos mapeados; composição esquemática.'}
+qi.addEventListener('input',drawQ);drawQ();
+const qref=node('a','Referência: Amanyë Tenceli — modo clássico',q);qref.href='https://at.boktypografen.se/teng_quenya.htm';qref.target='_blank';qref.rel='noopener noreferrer';
+const link=node('a','Abrir Glǽmscribe para transcrição completa (online)',q);link.href='https://glaemscrafu.jrrvf.com/english/glaemscribe.html';link.target='_blank';link.rel='noopener noreferrer';
 const sr=entry('Sarati',['Escrita de Rúmil. Quadro e transcrição interna pendentes.']);const ref=node('a','Consultar Amanyë Tenceli — Sarati',sr);ref.href='https://at.boktypografen.se/sarati.htm';ref.target='_blank';ref.rel='noopener noreferrer';
 }
 if(current==='Pronúncia'){entry('Guia de leitura',['Quenya: c tem som de k; vogais longas assinaladas com acento; ë indica vogal pronunciada.','Sindarin: dh e th são fricativas dentais; ch é fricativa velar.','As aproximações em português não reproduzem todos os fonemas.']);const a=entry('Ouvir aproximação',['A voz do aparelho não é uma voz élfica. Funciona somente se houver sintetizador de português instalado.']);const s=node('select',undefined,a);WORD.filter(w=>w[3]).forEach(w=>{const o=node('option',w[0]+' — '+w[1],s);o.value=w[3]});const b=node('button','Ouvir leitura aproximada',a);const status=node('p','',a);b.addEventListener('click',()=>{if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){status.textContent='Leitura indisponível neste navegador.';return}const u=new SpeechSynthesisUtterance(s.value.replace(/-/g,' '));u.lang='pt-BR';u.rate=.75;const voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith('pt')&&v.localService);if(!voice){status.textContent='Nenhuma voz local em português foi encontrada.';return}u.voice=voice;u.onerror=()=>status.textContent='Não foi possível reproduzir.';speechSynthesis.cancel();speechSynthesis.speak(u);status.textContent='Leitura aproximada pelo dispositivo.'})}
