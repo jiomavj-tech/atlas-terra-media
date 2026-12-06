@@ -53,6 +53,23 @@ jobs:
               page.get_by_role('button',name='Dicionário',exact=True).click()
               page.locator('#alBusca').fill('mellon')
               assert page.locator('#alResultado article').count()==1
+              page.get_by_role('button',name='Reinos',exact=True).click()
+              assert page.locator('#alResultado article').count()==20
+              page.locator('#alBusca').fill('Rohan')
+              assert page.locator('#alResultado article').count()==1
+              page.get_by_role('button',name='Escritas',exact=True).click()
+              assert page.locator('#alCirthOutput').inner_text()=='2 48 31 39 22'
+              page.locator('#alCirthInput').fill('nd x î')
+              assert '33 | [x] | [î]' in page.locator('#alCirthOutput').inner_text()
+              page.get_by_role('button',name='Treino',exact=True).click()
+              seen=set()
+              for i in range(10):
+                  word=page.locator('#alResultado article h3').nth(1).inner_text().split(' — ',1)[1]
+                  assert word not in seen
+                  seen.add(word)
+                  page.locator('#alResultado article div button').first.click()
+                  page.get_by_role('button',name='Próxima',exact=True).click()
+              assert page.get_by_text('Rodada concluída',exact=True).is_visible()
               page.get_by_role('button',name='Pronúncia',exact=True).click()
               assert page.get_by_text('Ouvir leitura aproximada',exact=True).is_visible()
               page.locator('#atlasLinguasFechar').click()
