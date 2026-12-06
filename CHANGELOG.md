@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.22 — 06/12/2026 — retratos escolhidos pela fidelidade ao personagem
+- Comparação, um a um, dos 89 personagens que tinham duas imagens (a atual e a do pacote v8.6). Ficou a mais fiel à descrição do livro ou do jogo.
+- **31 trocados para a imagem do pacote.** Uns tinham o nome em inglês escrito na imagem ou moldura de cartão: Aragorn, Legolas, Merry, Éomer, Éowyn, Andriel, Berethor, Hadhod, a Boca de Sauron. Outros ficaram mais fiéis: Radagast de chapéu e com o passarinho, Alatar de azul, Ancalagon negro, Boromir e Denethor de cabelo escuro, Celeborn prateado, Ratbag pequeno e de penas, Baranor como no jogo e Idril (Shadow of War) humana.
+- **Mantidos os atuais** quando eram mais fiéis: Balin de barba branca, Bombur gordo, Dís anã (no pacote ela vinha como elfa), Celegorm louro, Aredhel de branco, Círdan com barba, Marwen idosa, Dirhael humano (no pacote vinha como elfo).
+- **Thingol voltou ao desenho provisório**: o retrato do pacote tinha barba e cabelo escuro, e Thingol tem cabelo prateado. Foi para a lista de pendentes.
+
 ## 12.21 — 06/12/2026 — 63 retratos novos
 - 63 personagens que só tinham o desenho vetorial provisório ganharam retrato realista. As imagens vêm do pacote "Atlas v8.6 — retratos revisados", enviado pelo usuário, e todas tinham a decisão "Aproveitado" na revisão dele. Exemplos: Túrin, Tuor, Húrin, Lúthien, Thingol, Fingolfin, Maedhros, Thranduil, Glorfindel, os anões de O Hobbit, os Valar, Glaurung, Gothmog, o Rei Bruxo e os personagens da série.
 - Cada imagem foi recortada da figura de corpo inteiro para 3:4, na altura do rosto.
