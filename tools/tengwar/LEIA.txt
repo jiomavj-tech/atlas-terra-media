@@ -1,0 +1,4 @@
+Motor: tengwarjs (github.com/kriskowal/tengwarjs, MIT). Fonte: Alcarin Tengwar (OFL 1.1).
+Para regenerar: copiar os .js do tengwarjs para uma pasta com alcarin.js e entry.js e rodar
+  npx esbuild entry.js --bundle --minify --format=iife --outfile=tengwar.bundle.js
+e colar o resultado no <script id="atlas-tengwar-motor">.

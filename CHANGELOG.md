@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.32 — 06/12/2026 — transcritor de Tengwar completo
+- **Línguas → Escritas**: novo transcritor no alto da aba. Ele escreve em Tengwar de verdade, com a fonte Alcarin, em cinco modos: Quenya clássico, Sindarin geral, Sindarin de Beleriand (o das Portas de Moria), inglês e Língua Negra.
+- Tem exemplos prontos: "Elen síla lúmenn omentielvo", "Aiya Eärendil", a inscrição das Portas de Moria e a do Anel.
+- Usa o motor tengwarjs (Kris Kowal, MIT) e a fonte Alcarin Tengwar (Toshi Omagari, OFL 1.1), que ficam embutidos no app e funcionam sem internet. A ligação entre os dois foi escrita para o Atlas.
+
 ## 12.31 — 06/12/2026 — Léxico com 5.865 palavras (Eldamo)
 - **Línguas → nova aba Léxico**: 5.865 verbetes de 18 línguas e falas, tirados do Eldamo de Paul Strack (CC BY 4.0). Os maiores grupos são Quenya (~3.300), Sindarin (~2.050), Adûnaic, Telerin, Westron, Khuzdul, Língua Negra, Rohírico e Valarin.
 - Os 1.708 verbetes que aparecem nas obras publicadas (O Senhor dos Anéis, O Hobbit, O Silmarillion, Contos Inacabados…) tiveram o significado traduzido para o português e aparecem primeiro. Os demais mostram o significado original em inglês, marcado "(inglês)".
