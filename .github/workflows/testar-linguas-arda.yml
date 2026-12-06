@@ -71,6 +71,15 @@ jobs:
               assert 'ai, î, ng' in page.locator('#alBelStatus').inner_text()
               page.locator('#alCirthInput').fill('nd x î')
               assert '33 | [x] | [î]' in page.locator('#alCirthOutput').inner_text()
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==5
+              page.locator('#alQuenyaInput').fill('aran')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==3
+              page.locator('#alQuenyaInput').fill('ai')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==1
+              page.locator('#alQuenyaInput').fill('iu x')
+              assert 'iu, x' in page.locator('#alQuenyaStatus').inner_text()
+              page.locator('#alQuenyaInput').fill('quenta')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==2
               page.get_by_role('button',name='Treino',exact=True).click()
               seen=set()
               for i in range(10):
