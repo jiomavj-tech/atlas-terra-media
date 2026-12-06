@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.27 — 06/12/2026 — Gollum (versão LEGO)
+- Gollum (versão LEGO) passa a usar o mesmo retrato do Gollum, no lugar do desenho provisório.
+
 ## 12.26 — 06/12/2026 — Lotho: nenhum personagem sem imagem
 - Retrato de Lotho Sacola-Bolseiro, enviado pelo usuário. Agora todos os personagens têm imagem real; só o Gollum (versão LEGO) continua com o desenho, por ser uma versão de brinquedo.
 
