@@ -1,7 +1,7 @@
-name: Preparar publicação Atlas 12.16
+name: Preparar publicação Atlas 12.17
 on:
   push:
-    branches: [publicacao-linguas-arda]
+    branches: [publicacao-quenya-12-17]
     paths:
       - tools/linguas_arda.py
       - .github/workflows/preparar-publicacao-linguas.yml
@@ -30,9 +30,13 @@ jobs:
           old = subprocess.check_output(['git', 'show', 'HEAD:index.html'])
           new = Path('index.html').read_bytes()
           marker = b'<style id="atlas-linguas-css">'
-          start = new.index(marker) - 1
-          end = new.index(b'</script>', new.index(b'id="atlas-linguas-script"')) + len(b'</script>') + 1
-          assert new[:start] + new[end:] == old, 'Alterações fora do bloco de línguas'
+          def strip(data):
+              assert data.count(marker)==1
+              start=data.index(marker)
+              end=data.index(b'</script>',data.index(b'id="atlas-linguas-script"',start))+len(b'</script>')
+              return data[:start]+data[end:]
+          assert strip(new)==strip(old), 'Alterações fora do bloco de línguas'
+          assert b'function quenya(' in new
           PY
       - name: Atualizar versão e histórico
         run: |
@@ -40,19 +44,19 @@ jobs:
           from pathlib import Path
           p=Path('index.html')
           b=p.read_bytes()
-          old=b"window.ATLAS_VERSAO='12.15'"
-          new=b"window.ATLAS_VERSAO='12.16'"
+          old=b"window.ATLAS_VERSAO='12.16'"
+          new=b"window.ATLAS_VERSAO='12.17'"
           assert b.count(old)==1
           p.write_bytes(b.replace(old,new,1))
           v=Path('versao.json')
           import json
-          assert json.loads(v.read_text())['versao']=='12.15'
-          v.write_text('{"versao":"12.16"}\n',encoding='utf-8')
+          assert json.loads(v.read_text())['versao']=='12.16'
+          v.write_text('{"versao":"12.17"}\n',encoding='utf-8')
           c=Path('CHANGELOG.md')
           text=c.read_text(encoding='utf-8')
           h="# Histórico de mudanças"
           assert text.startswith(h)
-          note="\n\n## 12.16 — 06/12/2026 — Línguas e Dialetos de Arda\n- Novo módulo offline: catálogo, dicionário, reinos, personagens, origens, escritas, pronúncia e treino.\n- Tengwar com 38 contornos Alcarin, Sindarin básico e Cirth numérico. Quenya, Cirth gráfico e Sarati ainda não completos.\n- Integração pontual preserva mapas e retratos da versão 12.15.\n"
+          note="\n\n## 12.17 — Quenya em Tengwar\n- Transcritor didático offline: vogais, ditongos selecionados e consoantes; marcas esquemáticas e casos não suportados sinalizados.\n- Preservadas as imagens, mapas e navegação da versão 12.16.\n"
           c.write_text(h+note+text[len(h):],encoding='utf-8')
           PY
       - name: Testar módulo em tela móvel
@@ -92,6 +96,15 @@ jobs:
               assert 'ai, î, ng' in page.locator('#alBelStatus').inner_text()
               page.locator('#alCirthInput').fill('nd x î')
               assert '33 | [x] | [î]' in page.locator('#alCirthOutput').inner_text()
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==5
+              page.locator('#alQuenyaInput').fill('aran')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==3
+              page.locator('#alQuenyaInput').fill('ai')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==1
+              page.locator('#alQuenyaInput').fill('iu x')
+              assert 'iu, x' in page.locator('#alQuenyaStatus').inner_text()
+              page.locator('#alQuenyaInput').fill('quenta')
+              assert page.locator('#alQuenyaVisual > .al-glyph > svg').count()==2
               page.get_by_role('button',name='Treino',exact=True).click()
               seen=set()
               for i in range(10):
@@ -116,8 +129,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html versao.json CHANGELOG.md
-          git commit -m "Atlas 12.16: integrar línguas após testes Chromium"
-          git push origin HEAD:publicacao-linguas-arda
+          git commit -m "Atlas 12.17: integrar línguas após testes Chromium"
+          git push origin HEAD:publicacao-quenya-12-17
       - uses: actions/upload-artifact@v4
         if: success()
         with:

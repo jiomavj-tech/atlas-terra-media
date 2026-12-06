@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.17 — Quenya em Tengwar
+- Transcritor didático offline: vogais, ditongos selecionados e consoantes; marcas esquemáticas e casos não suportados sinalizados.
+- Preservadas as imagens, mapas e navegação da versão 12.16.
+
+
 ## 12.16 — 06/12/2026 — Línguas e Dialetos de Arda
 - Novo módulo offline: catálogo, dicionário, reinos, personagens, origens, escritas, pronúncia e treino.
 - Tengwar com 38 contornos Alcarin, Sindarin básico e Cirth numérico. Quenya, Cirth gráfico e Sarati ainda não completos.
