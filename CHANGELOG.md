@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.21 — 06/12/2026 — 63 retratos novos
+- 63 personagens que só tinham o desenho vetorial provisório ganharam retrato realista. As imagens vêm do pacote "Atlas v8.6 — retratos revisados", enviado pelo usuário, e todas tinham a decisão "Aproveitado" na revisão dele. Exemplos: Túrin, Tuor, Húrin, Lúthien, Thingol, Fingolfin, Maedhros, Thranduil, Glorfindel, os anões de O Hobbit, os Valar, Glaurung, Gothmog, o Rei Bruxo e os personagens da série.
+- Cada imagem foi recortada da figura de corpo inteiro para 3:4, na altura do rosto.
+- Os personagens que já tinham pintura provisória ficaram como estavam.
+- Ainda sem imagem real: 13 personagens, com prompts em `RETRATOS_PENDENTES.md`.
+
 ## 12.20 — 06/12/2026 — retratos novos de Frodo e Sam
 - Os retratos de Frodo Bolseiro e Samwise Gamgi foram trocados pelas imagens novas enviadas pelo usuário. As antigas tinham o nome em inglês escrito na imagem. As novas não têm texto e estão em resolução maior (480×640).
 
