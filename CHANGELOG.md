@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.19 — 06/12/2026 — nomes no mapa, abas e nomes em português
+- **Mapa**: quando dois nomes se encostam, o segundo sobe numa haste mais alta, com até 3 degraus, em vez de sumir. No mapa inteiro aparecem bem mais nomes.
+- **Barra do topo**: seções com uma aba só (Jogos, Fontes) também mostram o nome da aba.
+- **Nomes em português**: Samwise Gamgi, Hamfast Gamgi e família Gamgi; A Mão Negra de Sauron, A Torre de Sauron, O Martelo de Sauron. A busca na Wikipédia continua usando o nome em inglês.
+
 ## 12.18 — 06/12/2026 — revisão geral
 - Revisão de todas as 20 abas no tamanho de celular: nenhum erro de script, nenhuma página "vazando" para o lado.
 - **Barra do topo**: o botão "📚 Línguas" saiu da barra, onde apertava as abas da seção. Agora fica como atalho no Início (junto de Genealogias) e no menu **Mais**.
