@@ -1,6 +1,7 @@
 # Histórico de mudanças
 
 ## Em desenvolvimento — Línguas e Dialetos de Arda
+- Substituídos os desenhos Tengwar provisórios por 38 contornos de Alcarin Tengwar (Toshi Omagari, SIL OFL 1.1), com transcrição básica de Sindarin no modo de Beleriand e treino visual de dez sinais. Retirados os desenhos Cirth não validados; preservadas a numeração e a referência documentada. Testes em DOM simulado aprovados; Chromium completo pendente.
 - Adicionados desenhos vetoriais esquemáticos de 51 sinais Cirth e 24 sinais primários Tengwar, exemplos da inscrição de Balin, referências bibliográficas e indicação explícita dos sinais não cobertos. Sem fonte externa ou CDN. Tengwar completo e Sarati permanecem pendentes.
 - Testado o fluxo lógico de desenho com DOM simulado; autenticidade caligráfica e teste de navegador ainda não validados.
 - Corrigida a rotina de inserção pontual; adicionados 20 reinos e regiões, treino de dez perguntas sem repetição, transcrição numérica experimental Angerthas Moria e referência externa para Tengwar.
