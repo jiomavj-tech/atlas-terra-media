@@ -59,12 +59,16 @@ jobs:
               assert page.locator('#alResultado article').count()==1
               page.get_by_role('button',name='Escritas',exact=True).click()
               assert page.locator('#alCirthOutput').inner_text()=='2 48 31 39 22'
-              assert page.locator('#alCirthVisual svg').count()==5
+              assert page.locator('#alCirthVisual svg').count()==0
               page.get_by_role('button',name='Fundinul',exact=True).click()
               assert page.locator('#alCirthOutput').inner_text()=='3 42 33 39 22 42 31'
               page.get_by_role('button',name='Uzbadk+hazaddûmu',exact=True).click()
               assert '18 59 48' in page.locator('#alCirthOutput').inner_text()
-              assert page.locator('#alResultado article').filter(has=page.get_by_role('heading',name='Tengwar — 24 sinais primários')).locator('svg').count()==24
+              assert page.locator('#alTengwarPrimary svg').count()==24
+              assert page.locator('#alTengwarExtra svg').count()==14
+              assert page.locator('#alBelVisual svg').count()==6
+              page.locator('#alBelInput').fill('ai î ng')
+              assert 'ai, î, ng' in page.locator('#alBelStatus').inner_text()
               page.locator('#alCirthInput').fill('nd x î')
               assert '33 | [x] | [î]' in page.locator('#alCirthOutput').inner_text()
               page.get_by_role('button',name='Treino',exact=True).click()
