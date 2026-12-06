@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.26 — 06/12/2026 — Lotho: nenhum personagem sem imagem
+- Retrato de Lotho Sacola-Bolseiro, enviado pelo usuário. Agora todos os personagens têm imagem real; só o Gollum (versão LEGO) continua com o desenho, por ser uma versão de brinquedo.
+
 ## 12.25 — 06/12/2026 — mais 14 retratos
 - Retratos novos, enviados pelo usuário: Ar-Pharazôn, Anárion, Elendil, Beren, Bard, Beregond, Drogo Bolseiro, Bandobras Tûk, Déagol, Thingol, Oromë, Nienna, Pallando e Fruta d'Ouro.
 

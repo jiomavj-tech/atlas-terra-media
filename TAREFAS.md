@@ -79,7 +79,7 @@ A chamada vem de `window.atlasMainGraphStart` → `refresh()` → `draw()`.
 
 ---
 
-## Tarefa 7 — Retratos que faltam (13 sem imagem + 48 opcionais) (ALTA)
+## Tarefa 7 — Retratos: FEITA em 06/12/2026 (v12.26); trocas opcionais em RETRATOS_PENDENTES.md
 
 **Problema:** 124 personagens ainda têm desenho provisório (levantamento de 06/12/2026; Frodo e Sam já trocados na v12.20). Prompts novos, no estilo realista dos retratos de Frodo e Sam, em `RETRATOS_PENDENTES.md`.
 
