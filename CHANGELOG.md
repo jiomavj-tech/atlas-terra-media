@@ -1,6 +1,8 @@
 # Histórico de mudanças
 
 ## Em desenvolvimento — Línguas e Dialetos de Arda
+- Corrigida a rotina de inserção pontual; adicionados 20 reinos e regiões, treino de dez perguntas sem repetição, transcrição numérica experimental Angerthas Moria e referência externa para Tengwar.
+- Verificados sintaxe JavaScript e fluxo lógico com DOM simulado; teste Chromium do Atlas completo ainda não confirmado.
 - Preparado módulo de consulta offline com 35 registros linguísticos, dicionário, personagens, origens, sistemas de escrita e leitura aproximada por voz local.
 - Script de integração pontual preserva o arquivo original fora do bloco inserido. Validação automatizada restrita à branch de desenvolvimento; publicação não realizada.
 
