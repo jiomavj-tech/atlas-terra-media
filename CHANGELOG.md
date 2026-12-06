@@ -1,6 +1,8 @@
 # Histórico de mudanças
 
 ## Em desenvolvimento — Línguas e Dialetos de Arda
+- Adicionados desenhos vetoriais esquemáticos de 51 sinais Cirth e 24 sinais primários Tengwar, exemplos da inscrição de Balin, referências bibliográficas e indicação explícita dos sinais não cobertos. Sem fonte externa ou CDN. Tengwar completo e Sarati permanecem pendentes.
+- Testado o fluxo lógico de desenho com DOM simulado; autenticidade caligráfica e teste de navegador ainda não validados.
 - Corrigida a rotina de inserção pontual; adicionados 20 reinos e regiões, treino de dez perguntas sem repetição, transcrição numérica experimental Angerthas Moria e referência externa para Tengwar.
 - Verificados sintaxe JavaScript e fluxo lógico com DOM simulado; teste Chromium do Atlas completo ainda não confirmado.
 - Preparado módulo de consulta offline com 35 registros linguísticos, dicionário, personagens, origens, sistemas de escrita e leitura aproximada por voz local.
