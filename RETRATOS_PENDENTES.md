@@ -1,5 +1,7 @@
 # Retratos — trocas opcionais
 
+**Decisão do dono (06/12/2026): ficam como estão.** As 37 pinturas abaixo são fiéis; a lista fica só como referência, caso um dia queira uniformizar o estilo.
+
 Atualizado em 06/12/2026 (v12.26): todos os personagens têm imagem real. 37 têm pintura antiga e podem ser trocados (opcional).
 
 ### 1. Tar-Aldarion — `aldarion.png`
