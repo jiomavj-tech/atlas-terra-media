@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.16 — 06/12/2026 — Línguas e Dialetos de Arda
+- Novo módulo offline: catálogo, dicionário, reinos, personagens, origens, escritas, pronúncia e treino.
+- Tengwar com 38 contornos Alcarin, Sindarin básico e Cirth numérico. Quenya, Cirth gráfico e Sarati ainda não completos.
+- Integração pontual preserva mapas e retratos da versão 12.15.
+
+
 ## 12.15 — 05/12/2026 — botão para forçar a atualização
 - **Início**: cartão "🔄 Forçar atualização" com a versão atual. Ele apaga as cópias guardadas no celular (service worker e cache) e recarrega o app direto do GitHub.
 - **Aviso automático**: ao abrir o app com internet, ele confere o arquivo pequeno `versao.json`. Se houver versão mais nova, aparece um aviso com o botão "Atualizar".
