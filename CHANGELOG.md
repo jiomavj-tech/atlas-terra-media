@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.40
+- Volta a grafia Tûk (circunflexo): as árvores genealógicas impressas da Martins Fontes usam Tûk; o "Túk" do texto do PDF era erro de digitalização.
+- Árvore de família com os nomes do Apêndice C da Martins Fontes: Fossador, Roliço, Covas, Justa-Correia, Pé-Soberbo, Boncorpo, Corneteiro, Texugo, Jardineiro, Lindofilho, Cordoeiro, Mão-Verde; prenomes como Beladona, Violeta, Papoula, Margarida, Peônia, Lili, Rubi, Primavera, Calêndula, Sineta, Goivita Cachopardo, Diamantina de Fincha Longa, Cachinhos Dourados.
+- Títulos em inglês do índice de família traduzidos (Príncipe de Dol Amroth, Senhor de Andúnië, filho de…); Thorin III Elmo de Pedra; Grande Águia.
+
 ## 12.39
 - Mais nomes alinhados à Martins Fontes (conferidos em A Sociedade do Anel, As Duas Torres, O Retorno do Rei e O Hobbit): Dáin II Pé-de-Ferro, Prímula Brandebuque, Homens-púkel, Porta Negra, Escada Tortuosa, Fortes do Passadiço, Cachoeira de Rauros, Bard, o Arqueiro, Janela do Pôr-do-Sol, Ruína de Durin, Estrado, Valão, Riacho de Neve, Lago-espelho.
 

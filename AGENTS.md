@@ -91,4 +91,4 @@ Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo
 Os textos visíveis ficam em **português do Brasil**. Os nomes seguem a tradução brasileira de Tolkien (Bolseiro, Valfenda, Montanha da Perdição).
 
 ## Tradução de referência
-- Nomes em português seguem a edição Martins Fontes (Lenita Esteves), que é a do dono: Montanha da Perdição, Templo da Colina, Rei dos Bruxos, Torre Escura, Túk, Tuqueburgo, Terra dos Buques.
+- Nomes em português seguem a edição Martins Fontes (Lenita Esteves), que é a do dono: Montanha da Perdição, Templo da Colina, Rei dos Bruxos, Torre Escura, Tûk (com circunflexo, como nas árvores genealógicas impressas; o "Túk" do texto do PDF é erro de digitalização), Tuqueburgo, Terra dos Buques. Nomes de hobbits seguem as árvores do Apêndice C (Fossador, Roliço, Covas, Justa-Correia, Pé-Soberbo, Boncorpo, Corneteiro, Texugo, Jardineiro, Lindofilho).
