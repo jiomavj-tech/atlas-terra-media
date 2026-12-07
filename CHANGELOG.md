@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.44 — Fé, Filosofia e Teologia
+- Biblioteca ampliada a 20 referências, cinco questões integrais da Suma Teológica em inglês offline, 12 estudos aprofundados e navegação individual preservada.
+
+
 ## 12.43 — Fé, Filosofia e Teologia
 - 114 estudos e 76 conceitos; índice paginado, leitura individual, biblioteca de 15 referências com direitos indicados, seis estudos aprofundados e glossário pesquisável.
 
