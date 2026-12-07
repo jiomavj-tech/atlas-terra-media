@@ -1,6 +1,10 @@
 # Histórico de mudanças
 
 ## Em revisão — Fé e Filosofia
+- Expansão para 70 estudos e glossário de 44 conceitos; simbolismo, espiritualidade, biografia e classificação da natureza da leitura.
+
+
+## Em revisão — Fé e Filosofia
 - Expansão para 50 estudos e glossário de 32 conceitos; sete virtudes, sete vícios capitais, lei natural e cartas 131 e 142.
 
 
