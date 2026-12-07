@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.39
+- Mais nomes alinhados à Martins Fontes (conferidos em A Sociedade do Anel, As Duas Torres, O Retorno do Rei e O Hobbit): Dáin II Pé-de-Ferro, Prímula Brandebuque, Homens-púkel, Porta Negra, Escada Tortuosa, Fortes do Passadiço, Cachoeira de Rauros, Bard, o Arqueiro, Janela do Pôr-do-Sol, Ruína de Durin, Estrado, Valão, Riacho de Neve, Lago-espelho.
+
 ## 12.38
 - Calendário do Condado com os nomes da tradução Martins Fontes (Apêndice D): meses Lamamês, Louvoso, Tremunge, Ervamês, Libamês; dias da semana Trodia, Sodia, Ludia, Bordia, Cèdia, Madia, Aldia; Iule, Lite, Dia do Meio do Ano, Sobrelite.
 - Os outros sete meses ficam com o nome original, como na tabela do livro.
