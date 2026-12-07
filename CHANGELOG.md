@@ -1,6 +1,10 @@
 # Histórico de mudanças
 
 ## Em revisão — Fé e Filosofia
+- Expansão para 30 estudos e glossário de 16 conceitos; novas áreas de Angelologia, Escatologia, Virtudes e Poética.
+
+
+## Em revisão — Fé e Filosofia
 - Novo módulo offline com 12 estudos literários e comparativos, filtros e fontes externas; preservados mapas e retratos.
 
 
