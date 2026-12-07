@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.38
+- Calendário do Condado com os nomes da tradução Martins Fontes (Apêndice D): meses Lamamês, Louvoso, Tremunge, Ervamês, Libamês; dias da semana Trodia, Sodia, Ludia, Bordia, Cèdia, Madia, Aldia; Iule, Lite, Dia do Meio do Ano, Sobrelite.
+- Os outros sete meses ficam com o nome original, como na tabela do livro.
+
 ## 12.37
 - Nomes alinhados à tradução Martins Fontes (Lenita Esteves), a edição do dono: Montanha da Perdição, Templo da Colina, Rei dos Bruxos, Torre Escura, Sendas dos Mortos, Tuqueburgo, Terra dos Buques, Túk.
 - Mantido "Tûk" só no Léxico (forma original em westron).
