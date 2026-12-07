@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.41
+- Mais nomes da Martins Fontes (Silmarillion de Waldéa Barcellos e O Senhor dos Anéis): Rei dos Bruxos (restos de "Rei-Bruxo"), Nienor, Nirnaeth Arnoediad, Gelo Atritante, Orientais (eram "Lestenses"), Pés-peludos, Terrapardenses, Folde Ocidental, Estrada Leste, Vigia na Água.
+- Nomes de línguas em português: Rohírico, Entês, Terrapardense (eram Rohirric, Entish, Dunlendish). O Léxico mantém as glosas originais em inglês.
+
 ## 12.40
 - Volta a grafia Tûk (circunflexo): as árvores genealógicas impressas da Martins Fontes usam Tûk; o "Túk" do texto do PDF era erro de digitalização.
 - Árvore de família com os nomes do Apêndice C da Martins Fontes: Fossador, Roliço, Covas, Justa-Correia, Pé-Soberbo, Boncorpo, Corneteiro, Texugo, Jardineiro, Lindofilho, Cordoeiro, Mão-Verde; prenomes como Beladona, Violeta, Papoula, Margarida, Peônia, Lili, Rubi, Primavera, Calêndula, Sineta, Goivita Cachopardo, Diamantina de Fincha Longa, Cachinhos Dourados.
