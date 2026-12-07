@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.42
+- Léxico 100% em português: as 4.157 glosas que estavam em inglês (palavras de notas e rascunhos de Tolkien, fora das obras publicadas) foram traduzidas. Marcadas com ⁂; o filtro "só palavras das obras publicadas" continua funcionando.
+- Busca do Léxico agora encontra essas palavras também por termos em português.
+- Traduções guardadas em tools/lexico/pt_rascunhos.json.
+
 ## 12.42 — Fé, Filosofia e Teologia
 - Novo módulo offline com 102 estudos originais e 68 conceitos de glossário, referências literárias e doutrinais, busca e filtros; preservadas as melhorias da 12.41.
 
