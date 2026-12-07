@@ -56,7 +56,7 @@ jobs:
               baseline = list(errors)
               page.locator('#atlasFeInicio').click(timeout=15000)
               assert page.locator('#atlasFeDialog').is_visible()
-              assert page.locator('#atlasFeResults article').count() == 70
+              assert page.locator('#atlasFeResults article').count() == 90
               page.locator('#atlasFeSearch').fill('Númenor e o medo da morte')
               assert page.locator('#atlasFeResults article').count() == 1
               page.locator('#atlasFeSearch').fill('numenor e o medo da morte')
@@ -71,7 +71,12 @@ jobs:
               page.locator('#atlasFeFilter').select_option('Lei natural')
               assert page.locator('#atlasFeResults article').count() == 4
               page.locator('#atlasFeFilter').select_option('Correspondência')
-              assert page.locator('#atlasFeResults article').count() == 4
+              assert page.locator('#atlasFeResults article').count() == 6
+              page.locator('#atlasFeFilter').select_option('Escatologia')
+              assert page.locator('#atlasFeResults article').count() == 13
+              assert page.locator('#atlas-fe-dagor').get_by_text('Tradições textuais variantes', exact=False).is_visible()
+              page.locator('#atlasFeFilter').select_option('Antropologia')
+              assert page.locator('#atlasFeResults article').count() == 7
               page.locator('#atlasFeFilter').select_option('Simbolismo')
               assert page.locator('#atlasFeResults article').count() == 12
               assert page.locator('#atlas-fe-galadriel-maria').get_by_text('Influência autoral documentada — Carta 320', exact=False).is_visible()
@@ -80,7 +85,7 @@ jobs:
               page.locator('#atlasFeFilter').select_option('Angelologia')
               assert page.locator('#atlasFeResults article').count() == 4
               page.locator('#atlasFeGlossario summary').click()
-              assert page.locator('#atlasFeTerms article').count() == 44
+              assert page.locator('#atlasFeTerms article').count() == 60
               page.locator('#atlasFeGlossario summary').click()
               page.locator('#atlasFeSearch').fill('xyz123')
               assert page.locator('#atlasFeResults article').count() == 0
@@ -101,7 +106,7 @@ jobs:
           t=p.read_text(encoding='utf-8')
           head='# Histórico de mudanças'
           assert t.startswith(head)
-          note='\n\n## Em revisão — Fé e Filosofia\n- Expansão para 70 estudos e glossário de 44 conceitos; simbolismo, espiritualidade, biografia e classificação da natureza da leitura.\n'
+          note='\n\n## Em revisão — Fé e Filosofia\n- Expansão para 90 estudos e glossário de 60 conceitos; escatologia, antropologia e variantes textuais, com cartas 186 e 212.\n'
           p.write_text(head+note+t[len(head):],encoding='utf-8')
           PY
           git config user.name "github-actions[bot]"
