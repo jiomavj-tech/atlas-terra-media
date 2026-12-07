@@ -28,7 +28,15 @@ jobs:
           start = new.index(b'<style id="atlas-fe-css">')
           end = new.index(b'</script>', new.index(b'<script id="atlas-fe-script">',start)) + len(b'</script>')
           assert new.count(b'<script id="atlas-fe-script">') == 1
-          assert new[:start-1] + new[end+1:] == old, "HTML original alterado fora do módulo"
+          def strip(data):
+              marker = b'<style id="atlas-fe-css">'
+              if marker not in data:
+                  return data
+              s = data.index(marker)
+              e = data.index(b'</script>', data.index(b'<script id="atlas-fe-script">', s)) + len(b'</script>')
+              assert data[s-1:s] == b'\n' and data[e:e+1] == b'\n'
+              return data[:s-1] + data[e+1:]
+          assert strip(new) == strip(old), "HTML original alterado fora do módulo"
           PY
       - name: Preparar Chromium
         run: |
@@ -48,14 +56,19 @@ jobs:
               baseline = list(errors)
               page.locator('#atlasFeInicio').click(timeout=15000)
               assert page.locator('#atlasFeDialog').is_visible()
-              assert page.locator('#atlasFeResults article').count() == 12
-              page.locator('#atlasFeSearch').fill('Númenor')
+              assert page.locator('#atlasFeResults article').count() == 30
+              page.locator('#atlasFeSearch').fill('Númenor e o medo da morte')
               assert page.locator('#atlasFeResults article').count() == 1
-              page.locator('#atlasFeSearch').fill('numenor')
+              page.locator('#atlasFeSearch').fill('numenor e o medo da morte')
               assert page.locator('#atlasFeResults article').count() == 1
               page.locator('#atlasFeSearch').fill('')
               page.locator('#atlasFeFilter').select_option('Moral')
               assert page.locator('#atlasFeResults article').count() == 4
+              page.locator('#atlasFeFilter').select_option('Angelologia')
+              assert page.locator('#atlasFeResults article').count() == 4
+              page.locator('#atlasFeGlossario summary').click()
+              assert page.locator('#atlasFeTerms article').count() == 16
+              page.locator('#atlasFeGlossario summary').click()
               page.locator('#atlasFeSearch').fill('xyz123')
               assert page.locator('#atlasFeResults article').count() == 0
               page.locator('#atlasFeClose').click()
@@ -75,7 +88,7 @@ jobs:
           t=p.read_text(encoding='utf-8')
           head='# Histórico de mudanças'
           assert t.startswith(head)
-          note='\n\n## Em revisão — Fé e Filosofia\n- Novo módulo offline com 12 estudos literários e comparativos, filtros e fontes externas; preservados mapas e retratos.\n'
+          note='\n\n## Em revisão — Fé e Filosofia\n- Expansão para 30 estudos e glossário de 16 conceitos; novas áreas de Angelologia, Escatologia, Virtudes e Poética.\n'
           p.write_text(head+note+t[len(head):],encoding='utf-8')
           PY
           git config user.name "github-actions[bot]"
