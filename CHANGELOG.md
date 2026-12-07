@@ -1,6 +1,10 @@
 # Histórico de mudanças
 
 ## Em revisão — Fé e Filosofia
+- Expansão para 50 estudos e glossário de 32 conceitos; sete virtudes, sete vícios capitais, lei natural e cartas 131 e 142.
+
+
+## Em revisão — Fé e Filosofia
 - Expansão para 30 estudos e glossário de 16 conceitos; novas áreas de Angelologia, Escatologia, Virtudes e Poética.
 
 
