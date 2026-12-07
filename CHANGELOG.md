@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## Em preparação — Fé, filosofia e teologia
+- Adiciona `tools/integrar_fe.py`, com 15 estudos comparativos, referências literárias e doutrinais, busca e filtros offline; integração ao index e teste de fumaça ainda pendentes. A versão publicada permanece intacta.
+
 ## 12.32 — 06/12/2026 — transcritor de Tengwar completo
 - **Línguas → Escritas**: novo transcritor no alto da aba. Ele escreve em Tengwar de verdade, com a fonte Alcarin, em cinco modos: Quenya clássico, Sindarin geral, Sindarin de Beleriand (o das Portas de Moria), inglês e Língua Negra.
 - Tem exemplos prontos: "Elen síla lúmenn omentielvo", "Aiya Eärendil", a inscrição das Portas de Moria e a do Anel.
