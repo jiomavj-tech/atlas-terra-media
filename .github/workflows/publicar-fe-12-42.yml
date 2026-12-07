@@ -1,0 +1,133 @@
+name: Publicação Atlas 12.42 — Fé e Filosofia
+on:
+  push:
+    branches: [publicacao-fe-12-42]
+    paths:
+      - tools/fe_tolkien.py
+      - .github/workflows/publicar-fe-12-42.yml
+permissions:
+  contents: write
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Integrar módulo
+        run: |
+          python tools/fe_tolkien.py
+          python tools/fe_tolkien.py
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          old = subprocess.check_output(['git','show','HEAD:index.html'])
+          new = Path('index.html').read_bytes()
+          start = new.index(b'<style id="atlas-fe-css">')
+          end = new.index(b'</script>', new.index(b'<script id="atlas-fe-script">',start)) + len(b'</script>')
+          assert new.count(b'<script id="atlas-fe-script">') == 1
+          def strip(data):
+              marker = b'<style id="atlas-fe-css">'
+              if marker not in data:
+                  return data
+              s = data.index(marker)
+              e = data.index(b'</script>', data.index(b'<script id="atlas-fe-script">', s)) + len(b'</script>')
+              assert data[s-1:s] == b'\n' and data[e:e+1] == b'\n'
+              return data[:s-1] + data[e+1:]
+          assert strip(new) == strip(old), "HTML original alterado fora do módulo"
+          PY
+      - name: Atualizar versão e conferir preservação
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          p=Path('index.html')
+          b=p.read_bytes()
+          old=b"window.ATLAS_VERSAO='12.41'"
+          assert b.count(old)==1
+          p.write_bytes(b.replace(old,b"window.ATLAS_VERSAO='12.42'",1))
+          v=Path('versao.json')
+          assert json.loads(v.read_text())['versao']=='12.41'
+          v.write_text('{"versao":"12.42"}\n',encoding='utf-8')
+          PY
+      - name: Preparar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Testar estudos offline em tela móvel
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={'width':360,'height':800}, offline=True)
+              errors = []
+              page.on('pageerror', lambda e: errors.append(str(e)))
+              page.goto(Path('index.html').resolve().as_uri())
+              baseline = list(errors)
+              page.locator('#atlasFeInicio').click(timeout=15000)
+              assert page.locator('#atlasFeDialog').is_visible()
+              assert page.locator('#atlasFeResults article').count() == 102
+              page.locator('#atlasFeSearch').fill('Númenor e o medo da morte')
+              assert page.locator('#atlasFeResults article').count() == 1
+              page.locator('#atlasFeSearch').fill('numenor e o medo da morte')
+              assert page.locator('#atlasFeResults article').count() == 1
+              page.locator('#atlasFeSearch').fill('')
+              page.locator('#atlasFeFilter').select_option('Moral')
+              assert page.locator('#atlasFeResults article').count() == 4
+              page.locator('#atlasFeFilter').select_option('Vícios')
+              assert page.locator('#atlasFeResults article').count() == 7
+              page.locator('#atlasFeFilter').select_option('Virtudes')
+              assert page.locator('#atlasFeResults article').count() == 11
+              page.locator('#atlasFeFilter').select_option('Lei natural')
+              assert page.locator('#atlasFeResults article').count() == 4
+              page.locator('#atlasFeFilter').select_option('Correspondência')
+              assert page.locator('#atlasFeResults article').count() == 11
+              page.locator('#atlasFeFilter').select_option('Escatologia')
+              assert page.locator('#atlasFeResults article').count() == 13
+              assert page.locator('#atlas-fe-dagor').get_by_text('Tradições textuais variantes', exact=False).is_visible()
+              page.locator('#atlasFeFilter').select_option('Antropologia')
+              assert page.locator('#atlasFeResults article').count() == 7
+              page.locator('#atlasFeFilter').select_option('Simbolismo')
+              assert page.locator('#atlasFeResults article').count() == 12
+              assert page.locator('#atlas-fe-galadriel-maria').get_by_text('Influência autoral documentada — Carta 320', exact=False).is_visible()
+              page.locator('#atlasFeFilter').select_option('Biografia')
+              assert page.locator('#atlasFeResults article').count() == 8
+              page.locator('#atlasFeSearch').fill('Mabel Tolkien e a formação católica')
+              assert page.locator('#atlasFeResults article').count() == 1
+              page.locator('#atlasFeSearch').fill('')
+              page.locator('#atlasFeFilter').select_option('Angelologia')
+              assert page.locator('#atlasFeResults article').count() == 4
+              page.locator('#atlasFeGlossario summary').click()
+              assert page.locator('#atlasFeTerms article').count() == 68
+              page.locator('#atlasFeGlossario summary').click()
+              page.locator('#atlasFeSearch').fill('xyz123')
+              assert page.locator('#atlasFeResults article').count() == 0
+              page.locator('#atlasFeClose').click()
+              assert not page.locator('#atlasFeDialog').is_visible()
+              page.evaluate("window.AtlasFe.open('Melkor')")
+              assert page.locator('#atlasFeResults article').count() >= 2
+              assert errors == baseline, errors
+              browser.close()
+          PY
+      - name: Teste de fumaça oficial
+        run: python tools/teste_fumaca.py
+      - name: Registrar integração validada na branch
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('CHANGELOG.md')
+          t=p.read_text(encoding='utf-8')
+          head='# Histórico de mudanças'
+          assert t.startswith(head)
+          note='\n\n## 12.42 — Fé, Filosofia e Teologia\n- Novo módulo offline com 102 estudos originais e 68 conceitos de glossário, referências literárias e doutrinais, busca e filtros; preservadas as melhorias da 12.41.\n'
+          p.write_text(head+note+t[len(head):],encoding='utf-8')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html CHANGELOG.md versao.json
+          git commit -m "Atlas 12.42: integrar Fé e Filosofia após testes"
+          git push origin HEAD:publicacao-fe-12-42

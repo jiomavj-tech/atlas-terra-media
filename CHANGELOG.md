@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.42 — Fé, Filosofia e Teologia
+- Novo módulo offline com 102 estudos originais e 68 conceitos de glossário, referências literárias e doutrinais, busca e filtros; preservadas as melhorias da 12.41.
+
+
 ## 12.41
 - Mais nomes da Martins Fontes (Silmarillion de Waldéa Barcellos e O Senhor dos Anéis): Rei dos Bruxos (restos de "Rei-Bruxo"), Nienor, Nirnaeth Arnoediad, Gelo Atritante, Orientais (eram "Lestenses"), Pés-peludos, Terrapardenses, Folde Ocidental, Estrada Leste, Vigia na Água.
 - Nomes de línguas em português: Rohírico, Entês, Terrapardense (eram Rohirric, Entish, Dunlendish). O Léxico mantém as glosas originais em inglês.
