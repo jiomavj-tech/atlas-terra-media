@@ -1,6 +1,10 @@
 # Histórico de mudanças
 
 ## Em revisão — Fé e Filosofia
+- Expansão para 90 estudos e glossário de 60 conceitos; escatologia, antropologia e variantes textuais, com cartas 186 e 212.
+
+
+## Em revisão — Fé e Filosofia
 - Expansão para 70 estudos e glossário de 44 conceitos; simbolismo, espiritualidade, biografia e classificação da natureza da leitura.
 
 
