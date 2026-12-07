@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.37
+- Nomes alinhados à tradução Martins Fontes (Lenita Esteves), a edição do dono: Montanha da Perdição, Templo da Colina, Rei dos Bruxos, Torre Escura, Sendas dos Mortos, Tuqueburgo, Terra dos Buques, Túk.
+- Mantido "Tûk" só no Léxico (forma original em westron).
+
 ## 12.36 — 06/12/2026 — nomes conferidos com O Hobbit (edição brasileira)
 - Conferidos com a tradução brasileira de O Hobbit (Lenita Esteves): os trolls agora são Tom, Bert e William; "letras-lua" virou "letras-da-lua"; "Colina do Corvo" virou "Morro do Corvo". Os outros nomes usados no Atlas (Valle, Cidade do Lago, Esgaroth, Carrocha, Floresta das Trevas, Rio Corrente, Pedra Arken, Ferroada, Orcrist, Glamdring, Última Casa Amiga, Batalha dos Cinco Exércitos) já batiam com o livro.
 
