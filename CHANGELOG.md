@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.43 — Fé, Filosofia e Teologia
+- Expansão para 114 estudos e 76 conceitos, com novo núcleo de filologia e filosofia da linguagem; preservadas as melhorias da 12.42.
+
+
 ## 12.42
 - Léxico 100% em português: as 4.157 glosas que estavam em inglês (palavras de notas e rascunhos de Tolkien, fora das obras publicadas) foram traduzidas. Marcadas com ⁂; o filtro "só palavras das obras publicadas" continua funcionando.
 - Busca do Léxico agora encontra essas palavras também por termos em português.
