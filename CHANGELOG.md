@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.34 — 06/12/2026 — fichas completas
+- **150 fichas de personagens** que estavam com o texto provisório "Ficha em expansão" ganharam um resumo próprio, de 2 a 3 frases, e a origem correta. Os personagens dos livros foram conferidos com as obras (O Silmarillion incluído). Os de filmes, série e jogos têm o resumo marcado com a obra de origem.
+- Não sobrou nenhuma ficha com "A confirmar na obra".
+- **Retratos**: os 93 retratos tirados do pacote v8.6 tinham filetes coloridos da moldura original nas laterais. Foram recortados de novo, sem os filetes.
+
 ## 12.33 — 06/12/2026 — aba Escritas mais limpa
 - Saíram os transcritores parciais antigos (Sindarin de Beleriand básico e Quenya didático), substituídos pelo transcritor completo. Continuam na aba o Cirth de Moria, a tabela dos sinais de Fëanor e o Sarati.
 
