@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.36 — 06/12/2026 — nomes conferidos com O Hobbit (edição brasileira)
+- Conferidos com a tradução brasileira de O Hobbit (Lenita Esteves): os trolls agora são Tom, Bert e William; "letras-lua" virou "letras-da-lua"; "Colina do Corvo" virou "Morro do Corvo". Os outros nomes usados no Atlas (Valle, Cidade do Lago, Esgaroth, Carrocha, Floresta das Trevas, Rio Corrente, Pedra Arken, Ferroada, Orcrist, Glamdring, Última Casa Amiga, Batalha dos Cinco Exércitos) já batiam com o livro.
+
 ## 12.35 — 06/12/2026 — runas Cirth desenhadas
 - **Línguas → Escritas → Cirth**: o transcritor e a tabela de Moria agora mostram as runas desenhadas, e não só o número de cada uma. "Balin" sai com as mesmas runas do túmulo dele em Moria.
 - As 62 runas (Angerthas Moria) são desenho próprio do Atlas, feito em traços simples. Não usamos nenhuma fonte de terceiros, porque não há fonte de Cirth com licença livre.
