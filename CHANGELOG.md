@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.35 — 06/12/2026 — runas Cirth desenhadas
+- **Línguas → Escritas → Cirth**: o transcritor e a tabela de Moria agora mostram as runas desenhadas, e não só o número de cada uma. "Balin" sai com as mesmas runas do túmulo dele em Moria.
+- As 62 runas (Angerthas Moria) são desenho próprio do Atlas, feito em traços simples. Não usamos nenhuma fonte de terceiros, porque não há fonte de Cirth com licença livre.
+
 ## 12.34 — 06/12/2026 — fichas completas
 - **150 fichas de personagens** que estavam com o texto provisório "Ficha em expansão" ganharam um resumo próprio, de 2 a 3 frases, e a origem correta. Os personagens dos livros foram conferidos com as obras (O Silmarillion incluído). Os de filmes, série e jogos têm o resumo marcado com a obra de origem.
 - Não sobrou nenhuma ficha com "A confirmar na obra".
