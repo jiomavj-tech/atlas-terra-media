@@ -67,7 +67,7 @@ Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo
 
 ## Calendário do Condado (v12.9)
 - Seção `#calendario-condado` (aba "📆 Calendário" do grupo História), com o script `atlas-calendario-script` logo depois do `atlas-dias-script`, porque lê `window.ATLAS_DIAS` para marcar os dias com acontecimento.
-- Regras (Apêndice D): o ano começa no 2º Yule, num Sterday; Meio-do-Ano e Overlithe não têm dia da semana; o Overlithe entra a cada 4 anos, exceto no último ano do século. Correspondência aproximada: 9 de Afteryule ≈ 1º de janeiro.
+- Regras (Apêndice D): o ano começa no 2º Iule, numa Trodia; o Dia do Meio do Ano e o Sobrelite não têm dia da semana; o Sobrelite entra a cada 4 anos, exceto no último ano do século. Correspondência aproximada: 9 de Afteryule ≈ 1º de janeiro.
 - "Ver este dia no mapa" usa `window.AtlasDias.openAt(modo, índiceDoDia)`.
 
 ## Toque duplo no mapa (v12.11)
@@ -92,3 +92,4 @@ Os textos visíveis ficam em **português do Brasil**. Os nomes seguem a traduç
 
 ## Tradução de referência
 - Nomes em português seguem a edição Martins Fontes (Lenita Esteves), que é a do dono: Montanha da Perdição, Templo da Colina, Rei dos Bruxos, Torre Escura, Tûk (com circunflexo, como nas árvores genealógicas impressas; o "Túk" do texto do PDF é erro de digitalização), Tuqueburgo, Terra dos Buques. Nomes de hobbits seguem as árvores do Apêndice C (Fossador, Roliço, Covas, Justa-Correia, Pé-Soberbo, Boncorpo, Corneteiro, Texugo, Jardineiro, Lindofilho).
+- **Antes de revisar nomes, leia `tools/livros/REFERENCIA_MARTINS_FONTES.md`**: tabela de nomes, sobrenomes de hobbits, calendário e cuidados com os PDFs. Nunca coloque texto dos livros no repositório (ele é público); os PDFs ficam com o dono.
