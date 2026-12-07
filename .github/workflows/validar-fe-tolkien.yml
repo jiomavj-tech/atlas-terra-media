@@ -1,0 +1,85 @@
+name: Validar integração Fé e Filosofia
+on:
+  push:
+    branches: [estudos-fe-tolkien]
+    paths:
+      - tools/fe_tolkien.py
+      - .github/workflows/validar-fe-tolkien.yml
+permissions:
+  contents: write
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Integrar módulo
+        run: |
+          python tools/fe_tolkien.py
+          python tools/fe_tolkien.py
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          old = subprocess.check_output(['git','show','HEAD:index.html'])
+          new = Path('index.html').read_bytes()
+          start = new.index(b'<style id="atlas-fe-css">')
+          end = new.index(b'</script>', new.index(b'<script id="atlas-fe-script">',start)) + len(b'</script>')
+          assert new.count(b'<script id="atlas-fe-script">') == 1
+          assert new[:start-1] + new[end+1:] == old, "HTML original alterado fora do módulo"
+          PY
+      - name: Preparar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Testar estudos offline em tela móvel
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={'width':360,'height':800}, offline=True)
+              errors = []
+              page.on('pageerror', lambda e: errors.append(str(e)))
+              page.goto(Path('index.html').resolve().as_uri())
+              baseline = list(errors)
+              page.locator('#atlasFeInicio').click(timeout=15000)
+              assert page.locator('#atlasFeDialog').is_visible()
+              assert page.locator('#atlasFeResults article').count() == 12
+              page.locator('#atlasFeSearch').fill('Númenor')
+              assert page.locator('#atlasFeResults article').count() == 1
+              page.locator('#atlasFeSearch').fill('numenor')
+              assert page.locator('#atlasFeResults article').count() == 1
+              page.locator('#atlasFeSearch').fill('')
+              page.locator('#atlasFeFilter').select_option('Moral')
+              assert page.locator('#atlasFeResults article').count() == 4
+              page.locator('#atlasFeSearch').fill('xyz123')
+              assert page.locator('#atlasFeResults article').count() == 0
+              page.locator('#atlasFeClose').click()
+              assert not page.locator('#atlasFeDialog').is_visible()
+              page.evaluate("window.AtlasFe.open('Melkor')")
+              assert page.locator('#atlasFeResults article').count() >= 2
+              assert errors == baseline, errors
+              browser.close()
+          PY
+      - name: Teste de fumaça oficial
+        run: python tools/teste_fumaca.py
+      - name: Registrar integração validada na branch
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('CHANGELOG.md')
+          t=p.read_text(encoding='utf-8')
+          head='# Histórico de mudanças'
+          assert t.startswith(head)
+          note='\n\n## Em revisão — Fé e Filosofia\n- Novo módulo offline com 12 estudos literários e comparativos, filtros e fontes externas; preservados mapas e retratos.\n'
+          p.write_text(head+note+t[len(head):],encoding='utf-8')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html CHANGELOG.md
+          git commit -m "Integrar módulo Fé e Filosofia após testes"
+          git push origin HEAD:estudos-fe-tolkien
