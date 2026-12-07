@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Em revisão — Fé e Filosofia
+- Novo módulo offline com 12 estudos literários e comparativos, filtros e fontes externas; preservados mapas e retratos.
+
+
 ## 12.35 — 06/12/2026 — runas Cirth desenhadas
 - **Línguas → Escritas → Cirth**: o transcritor e a tabela de Moria agora mostram as runas desenhadas, e não só o número de cada uma. "Balin" sai com as mesmas runas do túmulo dele em Moria.
 - As 62 runas (Angerthas Moria) são desenho próprio do Atlas, feito em traços simples. Não usamos nenhuma fonte de terceiros, porque não há fonte de Cirth com licença livre.
