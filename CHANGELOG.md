@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.33 — 06/12/2026 — aba Escritas mais limpa
+- Saíram os transcritores parciais antigos (Sindarin de Beleriand básico e Quenya didático), substituídos pelo transcritor completo. Continuam na aba o Cirth de Moria, a tabela dos sinais de Fëanor e o Sarati.
+
 ## 12.32 — 06/12/2026 — transcritor de Tengwar completo
 - **Línguas → Escritas**: novo transcritor no alto da aba. Ele escreve em Tengwar de verdade, com a fonte Alcarin, em cinco modos: Quenya clássico, Sindarin geral, Sindarin de Beleriand (o das Portas de Moria), inglês e Língua Negra.
 - Tem exemplos prontos: "Elen síla lúmenn omentielvo", "Aiya Eärendil", a inscrição das Portas de Moria e a do Anel.
