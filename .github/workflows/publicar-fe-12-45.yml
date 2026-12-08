@@ -1,0 +1,161 @@
+name: Publicação Atlas 12.45 — Fé e Filosofia
+on:
+  push:
+    branches: [publicacao-fe-12-45]
+    paths:
+      - tools/fe_tolkien.py
+      - tools/importar_fe_academico.py
+      - tools/importar_fe_biblioteca.py
+      - .github/workflows/publicar-fe-12-45.yml
+permissions:
+  contents: write
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Importar fonte teológica de domínio público
+        run: python tools/importar_fe_biblioteca.py
+      - name: Importar artigo acadêmico CC BY
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y poppler-utils
+          python tools/importar_fe_academico.py
+      - name: Integrar módulo
+        run: |
+          python tools/fe_tolkien.py
+          python tools/fe_tolkien.py
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          old = subprocess.check_output(['git','show','HEAD:index.html'])
+          new = Path('index.html').read_bytes()
+          start = new.index(b'<style id="atlas-fe-css">')
+          end = new.index(b'</script>', new.index(b'<script id="atlas-fe-script">',start)) + len(b'</script>')
+          assert new.count(b'<script id="atlas-fe-script">') == 1
+          def strip(data):
+              marker = b'<style id="atlas-fe-css">'
+              if marker not in data:
+                  return data
+              s = data.index(marker)
+              e = data.index(b'</script>', data.index(b'<script id="atlas-fe-script">', s)) + len(b'</script>')
+              assert data[s-1:s] == b'\n' and data[e:e+1] == b'\n'
+              return data[:s-1] + data[e+1:]
+          assert strip(new) == strip(old), "HTML original alterado fora do módulo"
+          PY
+      - name: Atualizar versão e conferir preservação
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          p=Path('index.html')
+          b=p.read_bytes()
+          old=b"window.ATLAS_VERSAO='12.44'"
+          assert b.count(old)==1
+          p.write_bytes(b.replace(old,b"window.ATLAS_VERSAO='12.45'",1))
+          v=Path('versao.json')
+          assert json.loads(v.read_text())['versao']=='12.44'
+          v.write_text('{"versao":"12.45"}\n',encoding='utf-8')
+          PY
+      - name: Preparar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Testar estudos offline em tela móvel
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={'width':360,'height':800}, offline=True)
+              errors = []
+              page.on('pageerror', lambda e: errors.append(str(e)))
+              page.goto(Path('index.html').resolve().as_uri())
+              baseline = list(errors)
+              page.locator('#atlasFeInicio').click(timeout=15000)
+              assert page.locator('#atlasFeDialog').is_visible()
+              assert page.evaluate("AtlasFe.studyCount")==114
+              assert page.evaluate("AtlasFe.expandedCount")==15
+              assert page.locator('#atlasFeResults button').count()==10
+              assert page.locator('#afPageLabel').inner_text()=='1 / 12'
+              page.locator('#afNextPage').click()
+              assert page.locator('#afPageLabel').inner_text()=='2 / 12'
+              page.locator('#afPrevPage').click()
+              page.locator('[data-study="criacao"]').click()
+              assert page.locator('#afReader').is_visible()
+              assert not page.locator('#afIndexPanel').is_visible()
+              assert page.get_by_text('A diferença entre criar e fazer',exact=True).is_visible()
+              page.locator('#afNextStudy').click()
+              assert page.locator('#afReaderText').get_attribute('data-study')=='melkor'
+              page.locator('#afBack').click()
+              assert page.locator('#afIndexPanel').is_visible()
+              page.locator('#atlasFeSearch').fill('numenor e o medo da morte')
+              assert page.locator('#atlasFeResults button').count()==1
+              page.locator('#atlasFeSearch').fill('')
+              page.locator('#atlasFeFilter').select_option('Filologia')
+              assert page.locator('#atlasFeCount').inner_text()=='12 estudos de 114'
+              page.locator('#afNextPage').click()
+              assert page.locator('#atlasFeResults button').count()==2
+              page.locator('#afTabLibrary').click()
+              assert page.locator('#afLibResults .af-libitem').count()==20
+              assert page.evaluate("AtlasFe.fullQuestionCount")==5
+              page.locator('#afFullOpen').click()
+              assert page.locator('#afFullReader').is_visible()
+              assert 'QUESTION 22' in page.locator('#afFullText').inner_text()
+              assert 'Providência divina' in page.locator('#afGuideTitle').inner_text()
+              assert len(page.locator('#afFullText').inner_text())>2000
+              page.locator('#afFullSelect').select_option('2')
+              assert 'QUESTION 45' in page.locator('#afFullText').inner_text()
+              page.locator('#afFullBack').click()
+              assert page.locator('#afLibrary').is_visible()
+              page.locator('#afLibSearch').fill('Mosley')
+              assert page.locator('#afLibResults .af-libitem').count()==1
+              assert page.locator('#afLibResults a').first.get_attribute('href')=='https://www.mdpi.com/2077-1444/11/5/238'
+              assert page.evaluate("AtlasFe.academicCount")==1
+              page.locator('#afAcademicOpen').click()
+              assert page.locator('#afAcademicReader').is_visible()
+              assert 'Mosley' in page.locator('#afAcademicText').inner_text()
+              page.locator('#afAcademicNext').click()
+              assert page.locator('#afAcademicPage').inner_text().startswith('2 /')
+              with page.expect_download() as dl:
+                  page.locator('#afAcademicDownload').click()
+              import hashlib,json
+              cached=json.loads(Path('tools/fe_academico.json').read_text(encoding='utf-8'))
+              assert hashlib.sha256(dl.value.path().read_bytes()).hexdigest()==cached['sha256']
+              page.locator('#afAcademicBack').click()
+              assert page.locator('#afLibrary').is_visible()
+              page.locator('#afTabGlossary').click()
+              assert page.locator('#atlasFeTerms details').count()==10
+              page.locator('#afTermSearch').fill('Hilemorfismo')
+              assert page.locator('#atlasFeTerms details').count()==1
+              page.locator('#afTabStudies').click()
+              page.locator('#atlasFeClose').click()
+              assert not page.locator('#atlasFeDialog').is_visible()
+              page.evaluate("AtlasFe.open('Melkor')")
+              assert page.locator('#atlasFeResults button').count()>=2
+              assert errors==baseline, errors
+              browser.close()
+          PY
+      - name: Teste de fumaça oficial
+        run: python tools/teste_fumaca.py
+      - name: Registrar integração validada na branch
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('CHANGELOG.md')
+          t=p.read_text(encoding='utf-8')
+          head='# Histórico de mudanças'
+          assert t.startswith(head)
+          note='\n\n## 12.45 — Fé, Filosofia e Teologia\n- Artigo integral de Mosley (CC BY 4.0) em PDF original offline com leitura por página, guias em português para as cinco questões tomistas, 15 estudos aprofundados.\n'
+          p.write_text(head+note+t[len(head):],encoding='utf-8')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html CHANGELOG.md versao.json tools/fe_biblioteca.json tools/fe_academico.json
+          git commit -m "Atlas 12.45: integrar Fé e Filosofia após testes"
+          git push origin HEAD:publicacao-fe-12-45

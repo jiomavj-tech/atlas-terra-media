@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.45 — Fé, Filosofia e Teologia
+- Artigo integral de Mosley (CC BY 4.0) em PDF original offline com leitura por página, guias em português para as cinco questões tomistas, 15 estudos aprofundados.
+
+
 ## 12.44 — Fé, Filosofia e Teologia
 - Biblioteca ampliada a 20 referências, cinco questões integrais da Suma Teológica em inglês offline, 12 estudos aprofundados e navegação individual preservada.
 
