@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.46 — Fé, Filosofia e Teologia
+- Nove questões tomistas integrais com guias em português; 19 estudos aprofundados; revisão de licenças e autoria da biblioteca.
+
+
 ## 12.45 — Fé, Filosofia e Teologia
 - Artigo integral de Mosley (CC BY 4.0) em PDF original offline com leitura por página, guias em português para as cinco questões tomistas, 15 estudos aprofundados.
 
