@@ -99,3 +99,11 @@ Prenomes: Belladonna → Beladona; Berylla → Berila; Camellia → Camélia; Pa
 - Meses de Bri: Gélido, Lamamês, Louvoso, Brotai, Tremunge, Lite, Diasdestio, Prado, Ervamês, Ceifamês, Hibernal, Libai, Iulemês.
 - Dias da semana: **Trodia, Sodia, Ludia, Bordia, Cèdia, Madia, Aldia** (Cèdia conferida na imagem da página).
 - Festas: Iule, Lite, Dia do Meio do Ano, Sobrelite.
+
+## Títulos de capítulos (conferidos)
+
+- A Sociedade do Anel: A sombra do passado; Conspiração desmascarada; O Conselho de Elrond; A ponte de Khazad-dûm; Adeus a Lórien; O rompimento da Sociedade.
+- As Duas Torres: A partida de Boromir; A janela sobre o Oeste.
+- O Retorno do Rei: A Torre de Cirith Ungol; A Terra da Sombra; A Montanha da Perdição; O Campo de Cormallen; O Regente e o Rei; Muitas despedidas; A caminho de casa; O Expurgo do Condado; Os Portos Cinzentos.
+- O Hobbit: Uma festa inesperada; Carneiro assado; Um breve descanso; Montanha acima, montanha adentro; Adivinhas no escuro; Uma acolhida calorosa; Informação de dentro; Fora de casa; Um ladrão na noite; Explode a tempestade; A viagem de volta.
+- O Silmarillion: Ainulindalë (A Música dos Ainur); Valaquenta (Relato dos Valar); cap. I Do início dos tempos; Das Silmarils e da inquietação dos noldor.
