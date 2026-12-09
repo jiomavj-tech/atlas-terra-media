@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.47
+- Fé, Filosofia e Teologia: capítulos citados com os títulos da Martins Fontes (A Montanha da Perdição, O rompimento da Sociedade, Conspiração desmascarada, A janela sobre o Oeste, Explode a tempestade, Do início dos tempos, Das Silmarils e da inquietação dos noldor) e "Rei dos Bruxos".
+
 ## 12.46 — Fé, Filosofia e Teologia
 - Nove questões tomistas integrais com guias em português; 19 estudos aprofundados; revisão de licenças e autoria da biblioteca.
 
