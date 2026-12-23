@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.48 — Fé, Filosofia e Teologia
+- Três temas novos de Tolkien: tradutor do Livro de Jonas, o Pai-Nosso e a Ave-Maria em quenya e a conversa de Addison's Walk.
+- Nova área "Cultura nerd" com 24 fichas: Nárnia, Chesterton, Doutor Destino, a mão de Santa Teresa e a manopla de Thanos, Superman, Demolidor, Noturno, Justiceiro, santos em quadrinhos da Marvel, Caçadora, Hellboy, Azrael, Constantine, O Reino do Amanhã, Harry Potter, Evangelion, Trigun, Saint Young Men, Kingdom Come: Deliverance, Blasphemous, as cruzes apagadas pela Nintendo, Um Cântico para Leibowitz e Gene Wolfe. Cada ficha diz o grau de confiança e corrige os mitos.
+- Script tools/fe_cultura_nerd.py.
+
 ## 12.47
 - Fé, Filosofia e Teologia: capítulos citados com os títulos da Martins Fontes (A Montanha da Perdição, O rompimento da Sociedade, Conspiração desmascarada, A janela sobre o Oeste, Explode a tempestade, Do início dos tempos, Das Silmarils e da inquietação dos noldor) e "Rei dos Bruxos".
 
