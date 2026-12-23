@@ -6,6 +6,9 @@ Faz só substituições pontuais no index.html e confere que cada trecho de
 referência aparece uma única vez. Rodar de novo não duplica nada.
 
 Uso: python tools/fe_cultura_nerd.py [index.html]
+
+Atenção: tools/fe_tolkien.py regrava o módulo inteiro. Se rodar aquele script,
+rode este logo depois para recolocar os temas novos.
 """
 import json
 import pathlib
