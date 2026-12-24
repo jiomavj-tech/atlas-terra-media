@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.51 — Compartilhar Atlas
+- Ícone de três pontos conectados no cabeçalho do Início e das demais seções; compartilha o link público pelo menu nativo ou copia o link quando indisponível.
+
 ## 12.50 — Fé por trás das capas e Cinema
 - Acrescentadas 21 fichas na área Cultura nerd, com fontes individuais e referências adicionais.
 - Incluídos os 45 filmes da lista de 1995, em três filtros (Religião, Valores e Arte), com análise e perguntas para estudo; inclusão não significa aprovação integral.
