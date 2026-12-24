@@ -41,7 +41,7 @@ jobs:
       - name: Preparar navegador
         run: |
           pip install playwright
-          python -m playwright install --with-deps chromium
+          python -m playwright install chromium
       - name: Testar compartilhar no celular e computador
         run: python tools/teste_compartilhar_atlas.py
       - name: Teste de fumaça do Atlas
