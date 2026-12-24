@@ -1,0 +1,72 @@
+name: Validar expansão linguística de Arda
+on:
+  push:
+    branches: [linguas-expansao-20261224]
+    paths:
+      - tools/linguas_expansao.py
+      - tools/linguas_expansao.js
+      - tools/linguas_expansao.json
+      - tools/linguas_escritas.py
+      - tools/linguas_sarati.py
+      - tools/cirth/modos.js
+      - tools/tengwar/opcoes.js
+      - tools/sarati/painel.js
+      - tools/teste_linguas_expansao.py
+      - .github/workflows/validar-linguas-expansao.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  testar:
+    if: github.ref_name == 'linguas-expansao-20261224'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Obter distribuição original Sarati com documentação
+        run: curl --fail --location --retry 2 --max-time 60 https://at.boktypografen.se/Downloads/SaratiEldamar_2.zip -o /tmp/SaratiEldamar_2.zip
+      - name: Integrar a expansão
+        run: |
+          python tools/linguas_expansao.py
+          python tools/linguas_escritas.py
+          python tools/linguas_sarati.py /tmp/SaratiEldamar_2.zip
+          python tools/linguas_expansao.py
+          python tools/linguas_escritas.py
+          python tools/linguas_sarati.py /tmp/SaratiEldamar_2.zip
+      - name: Confirmar preservação e atualizar versão
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re, subprocess
+          p=Path('index.html')
+          new=p.read_bytes()
+          old=subprocess.check_output(['git','show','HEAD:index.html'])
+          def strip(s):
+              for id in ['atlas-linguas-script','atlas-tengwar-script']:
+                  start=s.index(('<script id="'+id+'">').encode())
+                  end=s.index(b'</script>',start)+len(b'</script>')
+                  s=s[:start]+s[end:]
+              return s
+          assert strip(new)==strip(old)
+          assert new.count(b"window.ATLAS_VERSAO='12.51'")==1
+          p.write_bytes(new.replace(b"window.ATLAS_VERSAO='12.51'",b"window.ATLAS_VERSAO='12.52'",1))
+          Path('versao.json').write_text('{"versao":"12.52"}\n')
+          PY
+      - name: Preparar navegador de teste
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar as línguas offline
+        run: python tools/teste_linguas_expansao.py
+      - name: Teste de fumaça do Atlas
+        run: python tools/teste_fumaca.py
+      - name: Gravar versão validada na branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html versao.json
+          git diff --cached --quiet || git commit -m "Gerar e validar Atlas 12.52"
+          git push origin HEAD:linguas-expansao-20261224

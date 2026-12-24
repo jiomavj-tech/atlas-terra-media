@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.52 — Academia Linguística de Arda
+- Catálogo de 62 línguas e variedades, incluindo concepções históricas de Tolkien e seis reconstruções modernas explicitamente não canônicas; nove notas de evolução.
+- Gramática e conjugação: fichas de estudo com fontes; consulta assistida bidirecional, tradução integral somente quando já registrada.
+- Línguas dos 190 personagens: fichas documentadas, inferências identificadas e adaptações separadas; paginação.
+- Cirth com modos Moria, Daeron e Erebor; Tengwar com variantes gráficas do modo geral; Sarati histórico R17, transcrição didática horizontal e tabela, fonte original com documentação.
+
 ## 12.51 — Compartilhar Atlas
 - Ícone de três pontos conectados no cabeçalho do Início e das demais seções; compartilha o link público pelo menu nativo ou copia o link quando indisponível.
 
