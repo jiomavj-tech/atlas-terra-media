@@ -51,6 +51,9 @@ async function compartilhar(){
 ['atlasShareHome','atlasShareTop'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',compartilhar)});
 })();
 </script>'''.replace('BUTTON',repr(button('atlasShareTop')))
-replace_once('</body></html>',style+'\n'+script+'\n</body></html>')
+# O estilo vai no cabeçalho: no fim do arquivo ele só chegava depois de ~16 MB,
+# e o ícone aparecia gigante (três bolas pretas) enquanto o Atlas carregava.
+replace_once('</head>',style+'\n</head>')
+replace_once('</body></html>',script+'\n</body></html>')
 path.write_bytes(html)
 print('Compartilhamento integrado.')

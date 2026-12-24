@@ -316,6 +316,17 @@ body:not(.atlas-g3-on) #g3Canvas,body:not(.atlas-g3-on) #g3Tools,body:not(.atlas
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>if('serviceWorker' in navigator&&location.protocol==='https:')window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+<!-- Estilo do botão de compartilhar fica no cabeçalho: assim o ícone já nasce com 24 px enquanto o resto do Atlas carrega. -->
+<style id="atlas-share-css">
+#atlasShareHeader{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #5c5236;padding:4px 0 8px}
+#atlasShareHeader h2{margin:0!important;font-size:clamp(19px,5vw,27px)!important;line-height:1.2}
+#atlasShareHeader .atlas-share,#atlasUxTop .atlas-share{display:inline-flex;align-items:center;justify-content:center;flex:0 0 48px;width:48px;height:48px;min-width:48px;min-height:48px;padding:0!important;border:1px solid #a98b54;background:#18372e;color:#f1e2bb;border-radius:12px;touch-action:manipulation}
+.atlas-share svg{display:block;width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;pointer-events:none}
+.atlas-share svg path{fill:none;stroke:currentColor;stroke-width:1.8}
+.atlas-share svg circle{fill:#18372e;stroke:currentColor;stroke-width:1.8}
+#atlasShareFeedback{position:fixed;bottom:85px;left:50%;transform:translateX(-50%);padding:10px 14px;background:#213d31;border:1px solid #b99b61;border-radius:10px;color:#fff4d6;z-index:10015;max-width:85vw;text-align:center}
+#atlasShareFeedback[hidden]{display:none!important}
+</style>
 </head><body class="atlas-ux" data-view="atlas-home"><section id="atlas-home" class="atlas-current">
 <div id="atlasShareHeader"><h2>Atlas da Terra-média</h2><button type="button" id="atlasShareHome" class="atlas-share" aria-label="Compartilhar Atlas" title="Compartilhar Atlas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.7 10.4l8.6-5.1M7.7 13.6l8.6 5.1"/><circle cx="5" cy="12" r="3"/><circle cx="19" cy="4" r="3"/><circle cx="19" cy="20" r="3"/></svg></button></div>
 <div id="atlasHomeGraph" aria-label="Teia completa da Terra-média em esfera">
@@ -3845,16 +3856,6 @@ function mount(){const parent=document.getElementById('atlas-home')||document.qu
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();window.addEventListener('load',mount);render();
 })();
 </script>
-<style id="atlas-share-css">
-#atlasShareHeader{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #5c5236;padding:4px 0 8px}
-#atlasShareHeader h2{margin:0!important;font-size:clamp(19px,5vw,27px)!important;line-height:1.2}
-#atlasShareHeader .atlas-share,#atlasUxTop .atlas-share{display:inline-flex;align-items:center;justify-content:center;flex:0 0 48px;width:48px;height:48px;min-width:48px;min-height:48px;padding:0!important;border:1px solid #a98b54;background:#18372e;color:#f1e2bb;border-radius:12px;touch-action:manipulation}
-.atlas-share svg{display:block;width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;pointer-events:none}
-.atlas-share svg path{fill:none;stroke:currentColor;stroke-width:1.8}
-.atlas-share svg circle{fill:#18372e;stroke:currentColor;stroke-width:1.8}
-#atlasShareFeedback{position:fixed;bottom:85px;left:50%;transform:translateX(-50%);padding:10px 14px;background:#213d31;border:1px solid #b99b61;border-radius:10px;color:#fff4d6;z-index:10015;max-width:85vw;text-align:center}
-#atlasShareFeedback[hidden]{display:none!important}
-</style>
 <script id="atlas-share-script">
 (()=>{'use strict';
 const URL_PUBLICA='https://jiomavj-tech.github.io/atlas-terra-media/';

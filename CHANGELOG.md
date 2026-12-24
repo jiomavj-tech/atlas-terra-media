@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Próxima versão (a publicar) — Correção do carregamento
+- Botão de compartilhar: o estilo dele foi para o cabeçalho do arquivo. Antes ficava no fim (depois de ~16 MB) e, enquanto o Atlas carregava no celular, o ícone aparecia como um quadro verde gigante com três bolas pretas.
+- Teste novo `tools/teste_estilo_no_cabecalho.py`: avisa se algum estilo do Início ficar depois do conteúdo que ele enfeita.
+
 ## 12.51 — Compartilhar Atlas
 - Ícone de três pontos conectados no cabeçalho do Início e das demais seções; compartilha o link público pelo menu nativo ou copia o link quando indisponível.
 
