@@ -1,0 +1,58 @@
+name: Validar expansão Fé e Filosofia
+on:
+  push:
+    branches: [fe-cultura-pop-20261224]
+    paths:
+      - tools/fe_cultura_pop.json
+      - tools/fe_cultura_pop.py
+      - tools/teste_fe_cultura_pop.py
+      - .github/workflows/validar-fe-cultura-pop.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  testar:
+    if: github.ref_name == 'fe-cultura-pop-20261224'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Integrar conteúdo no HTML
+        run: |
+          python tools/fe_cultura_pop.py
+          python tools/fe_cultura_pop.py
+      - name: Confirmar preservação da estrutura e atualizar versão
+        run: |
+          python - <<'PY'
+          import subprocess, json, re
+          from pathlib import Path
+          p=Path('index.html')
+          old=subprocess.check_output(['git','show','HEAD:index.html'])
+          new=p.read_bytes()
+          def strip(s):
+              a=s.index(b'<style id="atlas-fe-css">')
+              b=s.index(b'</script>',s.index(b'<script id="atlas-fe-script">',a))+len(b'</script>')
+              return s[:a]+s[b:]
+          assert strip(new)==strip(old)
+          assert new.count(b"window.ATLAS_VERSAO='12.49'")==1
+          p.write_bytes(new.replace(b"window.ATLAS_VERSAO='12.49'",b"window.ATLAS_VERSAO='12.50'",1))
+          Path('versao.json').write_text('{"versao":"12.50"}\n')
+          PY
+      - name: Preparar navegador de teste
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Testar expansão e links
+        run: python tools/teste_fe_cultura_pop.py
+      - name: Teste de fumaça do Atlas
+        run: python tools/teste_fumaca.py
+      - name: Gravar versão validada na branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html versao.json
+          git diff --cached --quiet || git commit -m "Gerar e validar Atlas 12.50"
+          git push origin HEAD:fe-cultura-pop-20261224

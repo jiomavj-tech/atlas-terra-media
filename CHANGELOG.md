@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.50 — Fé por trás das capas e Cinema
+- Acrescentadas 21 fichas na área Cultura nerd, com fontes individuais e referências adicionais.
+- Incluídos os 45 filmes da lista de 1995, em três filtros (Religião, Valores e Arte), com análise e perguntas para estudo; inclusão não significa aprovação integral.
+- Mantidas as 141 fichas anteriores e a leitura paginada; script de integração e teste móvel novos.
+
 ## 12.49 — Fé, Filosofia e Teologia
 - As 27 fichas novas da 12.48 ganham a linha "Onde encontrar a história", com link da editora, da loja ou do streaming oficial (Marvel, DC, Dark Horse, Kodansha, Netflix, Disney, Steam, Penguin Random House, Macmillan, Project Gutenberg e outros). Duas ficam sem link e dizem por quê: heróis católicos das HQs e Harry Potter.
 - Script tools/fe_onde_encontrar.py.

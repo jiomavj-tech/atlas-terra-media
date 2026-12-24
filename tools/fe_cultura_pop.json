@@ -1,0 +1,1441 @@
+{
+  "credits": "Pesquisas originais e referências externas. Os 45 filmes seguem a comissão de 1995; não é indicação indiscriminada de conteúdo ou faixa etária.",
+  "entries": [
+    {
+      "id": "pop-rosario-yang",
+      "area": "Cultura nerd",
+      "title": "O roteirista do Superman que desenhou o rosário",
+      "people": "Gene Luen Yang",
+      "work": "The Rosary Comic Book (2003); Superman e Avatar: The Last Airbender",
+      "context": "Yang escreveu histórias do Superman e de Avatar e criou uma HQ que apresenta os vinte mistérios do rosário em imagens.",
+      "interpretation": "A linguagem dos quadrinhos pode servir à catequese e à meditação sobre a vida de Jesus e Maria.",
+      "basis": "CIC 971; 2678",
+      "question": "Como uma história em imagens pode ajudar a contemplar os mistérios de Cristo?",
+      "classification": "Fato documentado — editora e biografia do autor",
+      "sources": [
+        [
+          "Pauline Books & Media — The Rosary Comic Book",
+          "https://paulinestore.ca/the-rosary-comic-book-3230-115995.html"
+        ],
+        [
+          "Site do autor — trabalhos em Superman e Avatar",
+          "https://www.geneluenyang.com/about"
+        ]
+      ]
+    },
+    {
+      "id": "pop-martires-yang",
+      "area": "Cultura nerd",
+      "title": "Boxers & Saints: os mártires chineses em quadrinhos",
+      "people": "Gene Luen Yang; Vibiana; Joana d’Arc",
+      "work": "Boxers & Saints (2013)",
+      "context": "O autor, católico praticante, relatou a inspiração na canonização de mártires chineses em 2000. Os volumes revisitam a Revolta dos Boxers por perspectivas diferentes; a jovem Vibiana tem visões ficcionais de Joana d’Arc.",
+      "interpretation": "A obra permite distinguir testemunho de fé, violência e identidade cultural. A personagem é ficcional; não representa por si só a história de todos os mártires.",
+      "basis": "CIC 2473–2474",
+      "question": "O que significa testemunhar a fé sem negar a dignidade de quem pensa diferente?",
+      "classification": "Fato documentado — entrevista do autor; ficção histórica",
+      "sources": [
+        [
+          "Entrevista de Gene Luen Yang",
+          "https://www.bookreporter.com/authors/gene-luen-yang/news/interview-083013"
+        ],
+        [
+          "Macmillan — Saints",
+          "https://us.macmillan.com/books/9781596436893/saints/"
+        ]
+      ]
+    },
+    {
+      "id": "pop-tintim",
+      "area": "Cultura nerd",
+      "title": "Tintim nasceu em uma publicação católica",
+      "people": "Hergé; Tintim; padre Norbert Wallez",
+      "work": "Le Petit Vingtième (1929)",
+      "context": "Tintim estreou em 1929 no suplemento juvenil ligado ao jornal católico belga Le Vingtième Siècle, dirigido pelo padre Norbert Wallez.",
+      "interpretation": "A origem editorial é documentada; não significa que toda a obra de Hergé expresse doutrina católica nem elimina a necessidade de leitura crítica de seus primeiros álbuns.",
+      "basis": "CIC 2493–2499",
+      "question": "Como distinguir a origem de uma obra de suas escolhas artísticas posteriores?",
+      "classification": "Fato histórico documentado; sem atribuir catequese a toda a obra",
+      "sources": [
+        [
+          "Tintim — site oficial, história editorial",
+          "https://www.tintin.com/en/news/6427/one-date-one-adventure"
+        ],
+        [
+          "Tintim — biografia de Hergé",
+          "https://www.tintin.com/en/herge"
+        ]
+      ]
+    },
+    {
+      "id": "pop-padre-brown",
+      "area": "Cultura nerd",
+      "title": "Padre Brown: o sacerdote que inspirou um detetive",
+      "people": "G. K. Chesterton; Padre John O’Connor",
+      "work": "Father Brown (contos a partir de 1910)",
+      "context": "Chesterton explicou que as qualidades intelectuais de seu personagem se basearam no sacerdote católico John O’Connor, seu amigo. O detetive ficcional investiga os crimes com conhecimento da natureza humana.",
+      "interpretation": "O estudo do mal não exige idealizá-lo. A razão e a consciência podem reconhecer as fraquezas humanas sem reduzir a pessoa a elas.",
+      "basis": "CIC 1776–1782",
+      "question": "Por que compreender os motivos das pessoas pode ser mais importante do que julgar pela aparência?",
+      "classification": "Intenção autoral documentada — relato de Chesterton",
+      "sources": [
+        [
+          "Relato de Chesterton — Christian History",
+          "https://christianhistoryinstitute.org/magazine/article/chesterton-real-father-brown"
+        ],
+        [
+          "Penguin — Father Brown",
+          "https://www.penguin.co.uk/series/FATBRO/father-brown"
+        ]
+      ]
+    },
+    {
+      "id": "pop-fantasia",
+      "area": "Cultura nerd",
+      "title": "Fantasia: a Ave-Maria no encerramento da Disney",
+      "people": "Franz Schubert; Walt Disney",
+      "work": "Fantasia (1940)",
+      "context": "O filme encerra com a peça conhecida como Ave-Maria de Schubert, contraposta à sequência sombria anterior. A composição começou como uma canção a partir de um poema de Walter Scott.",
+      "interpretation": "O contraste convida a refletir sobre a passagem da escuridão à esperança. É presença explícita de uma referência mariana, não uma afirmação de que todo o filme seja católico.",
+      "basis": "CIC 971; Jo 1,5",
+      "question": "Como a arte pode expressar esperança sem uma explicação verbal?",
+      "classification": "Fato documentado — arquivo Disney; leitura comparativa",
+      "sources": [
+        [
+          "D23 — Ave Maria",
+          "https://d23.com/a-to-z/ave-maria/"
+        ],
+        [
+          "D23 — Fantasia e Schubert",
+          "https://d23.com/fantasia-at-80-exploring-schubert/"
+        ]
+      ]
+    },
+    {
+      "id": "pop-charlie-brown",
+      "area": "Cultura nerd",
+      "title": "O Natal de Charlie Brown e o Evangelho de Lucas",
+      "people": "Charles M. Schulz; Linus; Charlie Brown",
+      "work": "A Charlie Brown Christmas (1965)",
+      "context": "O Museu Charles M. Schulz registra que o criador insistiu em uma recitação da narrativa do nascimento de Jesus em São Lucas, apesar da preocupação de outros envolvidos na produção.",
+      "interpretation": "O especial cristão recorda que o centro do Natal não é o consumo, mas a Encarnação. Não há aqui uma alegação de que Schulz fosse católico.",
+      "basis": "Lc 2,8–14; CIC 525",
+      "question": "O que muda ao recordar o sentido cristão do Natal?",
+      "classification": "Fato documentado — museu do criador; cristianismo em geral",
+      "sources": [
+        [
+          "Museu Schulz — estreia de 1965",
+          "https://schulzmuseum.org/timeline/december-9-1965/"
+        ],
+        [
+          "Peanuts — especiais clássicos",
+          "https://www.peanuts.com/classic-holiday-specials"
+        ]
+      ]
+    },
+    {
+      "id": "pop-joana-games",
+      "area": "Cultura nerd",
+      "title": "Santa Joana d’Arc no anime e nos games",
+      "people": "Santa Joana d’Arc; Ruler",
+      "work": "Age of Empires II; Jeanne d’Arc (PSP, 2007); Fate/Apocrypha",
+      "context": "Joana protagoniza uma campanha de Age of Empires II, inspira o RPG Jeanne d’Arc e aparece como Ruler em Fate/Apocrypha. As versões são dramatizações ou fantasias. A Joana histórica foi canonizada em 1920.",
+      "interpretation": "A santidade da pessoa histórica não depende dos poderes fantásticos atribuídos à personagem; Bento XVI destaca sua oração, caridade e confiança em Deus.",
+      "basis": "CIC 828; catequese de Bento XVI (26/01/2011)",
+      "question": "Como separar uma santa histórica da adaptação de fantasia?",
+      "classification": "Fato documentado — jogos/anime oficiais e catequese; adaptações ficcionais",
+      "sources": [
+        [
+          "Vaticano — Santa Joana d’Arc",
+          "https://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20110126.html"
+        ],
+        [
+          "Sony — Jeanne d’Arc",
+          "https://sony.mediaroom.com/2007-03-21-Jeanne-dArc-Brings-a-Visually-Stunning-Tactics-Based-Strategy-Role-Playing-Game-RPG-Exclusively-to-the-PSP-PlayStation-Portable-System"
+        ],
+        [
+          "Age of Empires — campanha de Joana",
+          "https://www.ageofempires.com/news/join-us-this-weekend-for-the-age-ii-de-campaign-weekend/"
+        ],
+        [
+          "Fate/Apocrypha — elenco oficial",
+          "https://fate-apocryphausa.com/sp/staffcast/"
+        ]
+      ]
+    },
+    {
+      "id": "pop-milagres-anime",
+      "area": "Cultura nerd",
+      "title": "Vatican Miracle Examiner: os investigadores de milagres",
+      "people": "Hiraga Josef Kō; Roberto Nicholas",
+      "work": "Vatican Miracle Examiner (2017)",
+      "context": "A série japonesa de mistério acompanha dois padres ficcionais, um cientista e um estudioso de documentos, investigando fenômenos supostamente milagrosos. A Igreja real tem normas de discernimento, atualizadas em 2024.",
+      "interpretation": "O discernimento eclesial prudente considera evidências, fé e frutos espirituais. A organização do anime é inventada e não equivale ao processo eclesiástico real.",
+      "basis": "Normas do Dicastério para a Doutrina da Fé (17/05/2024)",
+      "question": "Qual é a diferença entre reconhecer frutos espirituais e afirmar a origem sobrenatural de um fenômeno?",
+      "classification": "Ficção documentada; comparação com norma católica real",
+      "sources": [
+        [
+          "Crunchyroll — premissa do anime",
+          "https://www.crunchyroll.com/news/latest/2017/2/20/jc-staff-probes-the-divine-with-vatican-miracle-examiner-tv-anime"
+        ],
+        [
+          "Vaticano — normas de discernimento",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_po.html"
+        ]
+      ]
+    },
+    {
+      "id": "pop-indiana-vaticano",
+      "area": "Cultura nerd",
+      "title": "Indiana Jones e o padre do Vaticano",
+      "people": "Indiana Jones; Padre Antonio",
+      "work": "Indiana Jones e o Grande Círculo (2024)",
+      "context": "O jogo inclui o Vaticano entre os cenários e o arqueólogo recebe ajuda do Padre Antonio para buscar um artefato. O enredo é ficcional.",
+      "interpretation": "A ambientação permite conhecer a presença do patrimônio cultural cristão em narrativas de aventura, sem tomar artefatos fantásticos ou conspirações como história real.",
+      "basis": "CIC 2502–2503",
+      "question": "Por que a preservação do patrimônio religioso importa também para não cristãos?",
+      "classification": "Fato documentado — página oficial do jogo; ficção",
+      "sources": [
+        [
+          "Bethesda — rostos e locais do jogo",
+          "https://indianajones.bethesda.net/pt-BR/faces-and-places"
+        ]
+      ]
+    },
+    {
+      "id": "pop-compadecida",
+      "area": "Cultura nerd",
+      "title": "Nossa Senhora no Auto da Compadecida",
+      "people": "Ariano Suassuna; João Grilo; Nossa Senhora",
+      "work": "Auto da Compadecida (peça, 1955; filme, 2000)",
+      "context": "A comédia dramatiza o julgamento de João Grilo e a intercessão de Nossa Senhora diante de Cristo. A peça reúne a tradição do cordel e o barroco católico brasileiro.",
+      "interpretation": "A cena abre um diálogo sobre misericórdia e intercessão mariana, respeitando a distinção entre licença poética e doutrina: a mediação de Maria depende da mediação de Cristo.",
+      "basis": "CIC 969–971",
+      "question": "Como a Compadecida simboliza a esperança do pecador na misericórdia de Deus?",
+      "classification": "Fato documentado — obra e produtora; interpretação comparativa",
+      "sources": [
+        [
+          "Nova Fronteira — edição do livro",
+          "https://www.novafronteira.com.br/auto-da-compadecida"
+        ],
+        [
+          "Globo Filmes — sinopse",
+          "https://gshow.globo.com/cultura-pop/filmes/globo-filmes/generos/comedia/oautodacompadecida.ghtml"
+        ]
+      ]
+    },
+    {
+      "id": "pop-roumie",
+      "area": "Cultura nerd",
+      "title": "O ator católico que interpreta Jesus em The Chosen",
+      "people": "Jonathan Roumie; Jesus",
+      "work": "The Chosen",
+      "context": "Roumie falou da prática católica, da devoção eucarística e do lugar da oração em sua preparação. A série é um trabalho ecumênico, com participantes de diferentes tradições cristãs.",
+      "interpretation": "A experiência de um ator pode apontar para o estudo dos Evangelhos, mas a série não substitui a Escritura ou o Catecismo.",
+      "basis": "CIC 131–133; 1374",
+      "question": "O que distingue uma adaptação artística do testemunho bíblico?",
+      "classification": "Testemunho direto do ator — entrevista",
+      "sources": [
+        [
+          "Our Sunday Visitor — entrevista de Roumie",
+          "https://www.oursundayvisitor.com/not-playing-god/"
+        ],
+        [
+          "Vatican News — visita da equipe e entrevista",
+          "https://www.vaticannews.va/en/world/news/2025-06/jonathan-roumie-from-the-chosen-talks-about-the-newest-season-re.html"
+        ]
+      ]
+    },
+    {
+      "id": "pop-missao",
+      "area": "Cultura nerd",
+      "title": "A Missão: jesuítas, guaranis e redenção",
+      "people": "Padre Gabriel; Rodrigo Mendoza",
+      "work": "A Missão (1986), Roland Joffé",
+      "context": "O filme ambienta sua trama nas missões jesuíticas na América do Sul e nos conflitos decorrentes da colonização. Recebeu a Palma de Ouro de Cannes de 1986.",
+      "interpretation": "O caminho de Mendoza convida a pensar sobre penitência e dignidade humana. A dramatização não deve ser confundida com um relato histórico completo das missões.",
+      "basis": "CIC 1430–1433; 1700",
+      "question": "Que diferença há entre arrependimento, penitência e reparação?",
+      "classification": "Fato documentado — festival e sinopse; ficção histórica",
+      "sources": [
+        [
+          "Festival de Cannes — A Missão",
+          "https://www.festival-cannes.com/en/f/the-mission/"
+        ],
+        [
+          "AFI — contexto do filme",
+          "https://catalog.afi.com/Film/70956-THE-MISSION"
+        ]
+      ]
+    },
+    {
+      "id": "pop-tomas-more",
+      "area": "Cultura nerd",
+      "title": "São Tomás More: o santo que inspirou seis Oscars",
+      "people": "São Tomás More; Henrique VIII",
+      "work": "O Homem que Não Vendeu sua Alma (1966)",
+      "context": "O filme dramatiza a resistência de Tomás More às exigências de Henrique VIII e venceu seis Oscars. More é patrono dos governantes e políticos.",
+      "interpretation": "A fidelidade de consciência a valores objetivos pode exigir sacrifício. A obra é uma dramatização de uma figura histórica, não uma biografia exaustiva.",
+      "basis": "CIC 1776–1794; protagonismo público de São Tomás More",
+      "question": "Quando uma autoridade humana entra em conflito com a consciência bem formada, como agir?",
+      "classification": "Fato documentado — estúdio e Vaticano",
+      "sources": [
+        [
+          "Sony Pictures Museum — o filme e os prêmios",
+          "https://www.sonypicturesmuseum.com/collection/film/685/man-for-all-seasons-a.html"
+        ],
+        [
+          "Vaticano — proclamação de São Tomás More",
+          "https://www.vatican.va/jubilee_2000/jubilevents/jub_jubilparlgov_20001026_thomas-more_en.html"
+        ]
+      ]
+    },
+    {
+      "id": "pop-oflaherty",
+      "area": "Cultura nerd",
+      "title": "O padre que batizou seu antigo perseguidor",
+      "people": "Monsenhor Hugh O’Flaherty; Herbert Kappler",
+      "work": "The Scarlet and the Black (1983)",
+      "context": "O monsenhor irlandês ajudou judeus e outros perseguidos durante a Segunda Guerra. Conforme o Dictionary of Irish Biography, depois visitou Herbert Kappler na prisão e o batizou em 1959. Gregory Peck interpretou o sacerdote no filme.",
+      "interpretation": "O perdão não apaga a responsabilidade pelo mal, mas torna possível reconhecer a humanidade de quem fez o mal e desejar sua conversão.",
+      "basis": "CIC 2842–2845; Mt 5,44",
+      "question": "Como distinguir perdão cristão de impunidade?",
+      "classification": "Fato histórico documentado — biografia institucional; adaptação cinematográfica",
+      "sources": [
+        [
+          "Dictionary of Irish Biography — O’Flaherty",
+          "https://www.dib.ie/index.php/biography/oflaherty-hugh-joseph-a6749"
+        ],
+        [
+          "Memorial Hugh O’Flaherty — The Scarlet and the Black",
+          "https://www.hughoflaherty.com/index.cfm/page/scarletandtheblack"
+        ]
+      ]
+    },
+    {
+      "id": "pop-novica",
+      "area": "Cultura nerd",
+      "title": "A verdadeira Maria von Trapp, de A Noviça Rebelde",
+      "people": "Maria von Trapp; Família Trapp",
+      "work": "The Sound of Music (1965)",
+      "context": "Maria realmente passou pela abadia de Nonnberg antes de atuar como educadora na família von Trapp e se casar com Georg. O filme alterou fatos do relato autobiográfico.",
+      "interpretation": "A história convida a refletir sobre discernimento vocacional e vida familiar: a escolha do caminho de vida não se reduz a um ideal romântico.",
+      "basis": "CIC 1533–1535; 1655–1657",
+      "question": "Como discernir uma vocação sem confundir emoção momentânea e compromisso?",
+      "classification": "Fato histórico documentado — arquivos nacionais; adaptação",
+      "sources": [
+        [
+          "National Archives — filme e realidade",
+          "https://www.archives.gov/publications/prologue/2005/winter/von-trapps-html"
+        ],
+        [
+          "Concord Theatricals — adaptação musical",
+          "https://www.concordtheatricals.com/p/57263/the-sound-of-music"
+        ]
+      ]
+    },
+    {
+      "id": "pop-exorcista",
+      "area": "Cultura nerd",
+      "title": "O Exorcista e uma universidade jesuíta",
+      "people": "William Peter Blatty; sacerdotes fictícios",
+      "work": "O Exorcista (1973)",
+      "context": "Blatty estudava em Georgetown quando leu uma reportagem sobre um caso de exorcismo; a experiência inspirou a criação do romance e posteriormente do filme centrado em dois padres católicos.",
+      "interpretation": "Obra de terror não é manual de exorcismo nem substitui a prudência clínica e pastoral. A comparação pode servir ao debate sobre o mal e a esperança.",
+      "basis": "CIC 1673",
+      "question": "Por que distinguir dramatização de uma prática eclesiástica é importante?",
+      "classification": "Origem documentada — Georgetown; terror ficcional",
+      "sources": [
+        [
+          "Georgetown — origem e história do filme",
+          "https://www.georgetown.edu/news/the-exorcist-at-georgetown-50-years-years-later/"
+        ]
+      ]
+    },
+    {
+      "id": "pop-silencio",
+      "area": "Cultura nerd",
+      "title": "Silêncio: um romancista católico japonês",
+      "people": "Shūsaku Endō; jesuítas ficcionais",
+      "work": "Silêncio (1966); adaptação de Martin Scorsese (2016)",
+      "context": "Endō, católico desde os onze anos, escreveu sobre missionários jesuítas no Japão do século XVII. O romance aborda a perseguição e a prova da fé.",
+      "interpretation": "A narrativa levanta questões difíceis sobre sofrimento, fragilidade e fidelidade. Seu enredo não constitui nem redefine a doutrina católica sobre martírio.",
+      "basis": "CIC 2471–2474",
+      "question": "O que distingue a compaixão pela fragilidade humana da aprovação de toda escolha moral?",
+      "classification": "Fato documentado — editora; ficção histórica",
+      "sources": [
+        [
+          "Macmillan — Silence, biografia e sinopse",
+          "https://academic.macmillan.com/academictrade/9781250082244/silence/"
+        ]
+      ]
+    },
+    {
+      "id": "pop-miseraveis",
+      "area": "Cultura nerd",
+      "title": "Os Miseráveis: o bispo e os castiçais",
+      "people": "Victor Hugo; Bispo Myriel; Jean Valjean",
+      "work": "Les Misérables (1862), Livro Segundo",
+      "context": "O bispo acolhe Jean Valjean e, após o roubo das pratas, entrega-lhe também os castiçais e oferece uma oportunidade de mudança.",
+      "interpretation": "A ação literária representa misericórdia e restauração: a pessoa não se reduz ao pior que já fez. Isso não equivale a apagar a responsabilidade pela injustiça.",
+      "basis": "CIC 1829; Lc 15",
+      "question": "Como a misericórdia pode abrir um caminho de conversão?",
+      "classification": "Cena documentada — romance original; leitura comparativa",
+      "sources": [
+        [
+          "Project Gutenberg — romance completo em inglês",
+          "https://www.gutenberg.org/cache/epub/135/pg135-images.html"
+        ]
+      ]
+    },
+    {
+      "id": "pop-dante",
+      "area": "Cultura nerd",
+      "title": "Dante e a carta apostólica sobre a Divina Comédia",
+      "people": "Dante Alighieri; Papa Francisco",
+      "work": "Candor lucis aeternae (2021); Divina Comédia",
+      "context": "No sétimo centenário da morte de Dante, Francisco publicou uma carta apostólica refletindo sobre a dimensão espiritual da Divina Comédia.",
+      "interpretation": "A peregrinação de Dante oferece uma imagem poética da conversão e da esperança. Nem cada representação literária dos reinos do além é um enunciado doutrinal.",
+      "basis": "Carta apostólica Candor lucis aeternae",
+      "question": "Como a poesia pode tornar mais compreensível uma ideia espiritual?",
+      "classification": "Fato documentado — documento do Vaticano",
+      "sources": [
+        [
+          "Vaticano — carta apostólica em português",
+          "https://www.vatican.va/content/francesco/pt/apost_letters/documents/papa-francesco-lettera-ap_20210325_centenario-dante.html"
+        ]
+      ]
+    },
+    {
+      "id": "pop-flannery",
+      "area": "Cultura nerd",
+      "title": "Flannery O’Connor e a ação da graça na ficção",
+      "people": "Flannery O’Connor",
+      "work": "Contos e romances; acervo Emory University",
+      "context": "A correspondência e objetos pessoais preservados por Emory ajudam a documentar a intensa fé católica da escritora americana, que criou ficções frequentemente irônicas e sombrias.",
+      "interpretation": "A graça pode ser narrada em situações desconfortáveis, sem tornar virtuosas as ações dos personagens nem idealizar o sofrimento.",
+      "basis": "CIC 1996–2001",
+      "question": "Por que a literatura cristã não precisa apresentar apenas situações idealizadas?",
+      "classification": "Fato documentado — acervo universitário; leitura comparativa",
+      "sources": [
+        [
+          "Emory — correspondência e acervo",
+          "https://magazine.emory.edu/issues/2015/winter/features/oconnor/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "pop-waugh",
+      "area": "Cultura nerd",
+      "title": "Brideshead Revisited: a graça nas contradições humanas",
+      "people": "Evelyn Waugh; Charles Ryder; Família Flyte",
+      "work": "Brideshead Revisited (1945)",
+      "context": "Waugh converteu-se ao catolicismo em 1930. O romance sobre uma família católica aristocrática inglesa foi adaptado para televisão e cinema.",
+      "interpretation": "A jornada dos personagens convida à compreensão da graça e da conversão mesmo em vidas cheias de contradições. Não é uma exaltação da posição social.",
+      "basis": "CIC 1996–2005",
+      "question": "O que significa pensar a conversão como processo e não como simples mudança externa?",
+      "classification": "Fato documentado — editora; leitura comparativa",
+      "sources": [
+        [
+          "Word on Fire — edição e contextualização",
+          "https://bookstore.wordonfire.org/products/brideshead-revisited"
+        ],
+        [
+          "Hachette — edição literária",
+          "https://www.hachettebookgroup.com/titles/evelyn-waugh/brideshead-revisited/9780316216449/?lens=little-brown"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-01",
+      "area": "Cinema — Religião",
+      "title": "A Vida e a Paixão de Jesus Cristo (1903–1905)",
+      "people": "Ferdinand Zecca e Lucien Nonguet",
+      "work": "A Vida e a Paixão de Jesus Cristo (1903–1905) — Ferdinand Zecca e Lucien Nonguet",
+      "context": "Narrativa dos Evangelhos, num dos primeiros épicos cristãos. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 513–521",
+      "question": "Que diferença há entre assistir uma representação artística e ler os Evangelhos?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/vie-et-passion-du-christ-1903/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-02",
+      "area": "Cinema — Religião",
+      "title": "A Paixão de Joana d’Arc (1928)",
+      "people": "Carl T. Dreyer",
+      "work": "A Paixão de Joana d’Arc (1928) — Carl T. Dreyer",
+      "context": "O julgamento e a fidelidade da santa. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 2473–2474",
+      "question": "Como a coragem de uma testemunha da fé se distingue do orgulho?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/passion-joan-arc-1928/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-03",
+      "area": "Cinema — Religião",
+      "title": "Monsieur Vincent (1947)",
+      "people": "Maurice Cloche",
+      "work": "Monsieur Vincent (1947) — Maurice Cloche",
+      "context": "São Vicente de Paulo e a caridade. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 2443–2449",
+      "question": "Que forma concreta pode tomar a caridade diante da pobreza?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/drama-holiness-monsieur-vincent-1948-w-steven-greydanus/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-04",
+      "area": "Cinema — Religião",
+      "title": "Francisco, Arauto de Deus (1950)",
+      "people": "Roberto Rossellini",
+      "work": "Francisco, Arauto de Deus (1950) — Roberto Rossellini",
+      "context": "A simplicidade e a alegria franciscanas. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 2544–2547",
+      "question": "O que significa desapegar-se dos bens sem desprezar a criação?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/flowers-st-francis-1950/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-05",
+      "area": "Cinema — Religião",
+      "title": "A Palavra — Ordet (1955)",
+      "people": "Carl T. Dreyer",
+      "work": "A Palavra — Ordet (1955) — Carl T. Dreyer",
+      "context": "Fé, dúvida e milagres. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 153–165",
+      "question": "Como fé e dúvida podem coexistir numa experiência humana?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/ordet-word-1955/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-06",
+      "area": "Cinema — Religião",
+      "title": "Ben-Hur (1959)",
+      "people": "William Wyler",
+      "work": "Ben-Hur (1959) — William Wyler",
+      "context": "O encontro com Cristo e a superação da vingança. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "Mt 5,44; CIC 2844",
+      "question": "O que significa abandonar a vingança?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/ben-hur-1959-w-elizabeth-lev/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-07",
+      "area": "Cinema — Religião",
+      "title": "Nazarín (1959)",
+      "people": "Luis Buñuel",
+      "work": "Nazarín (1959) — Luis Buñuel",
+      "context": "Caridade, pobreza e hipocrisia religiosa. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 2443–2449; Mt 23",
+      "question": "Como distinguir autêntica caridade de aparência religiosa?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/anti-clerical-cinema-nazarin-1959/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-08",
+      "area": "Cinema — Religião",
+      "title": "O Evangelho Segundo São Mateus (1964)",
+      "people": "Pier Paolo Pasolini",
+      "work": "O Evangelho Segundo São Mateus (1964) — Pier Paolo Pasolini",
+      "context": "Adaptação do Evangelho por Pier Paolo Pasolini. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 125–127",
+      "question": "Como a leitura do Evangelho pode orientar o olhar sobre a adaptação?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/pasolinis-gospel-according-to-matthew-1964-w-heather-king/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-09",
+      "area": "Cinema — Religião",
+      "title": "Andrei Rublev (1966)",
+      "people": "Andrei Tarkovsky",
+      "work": "Andrei Rublev (1966) — Andrei Tarkovsky",
+      "context": "Um monge ortodoxo e a vocação da arte sacra. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 2500–2503",
+      "question": "Como o trabalho artístico pode se tornar busca do transcendente?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/sanctification-icon-painter-andrei-rublev-1966/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-10",
+      "area": "Cinema — Religião",
+      "title": "O Homem que Não Vendeu sua Alma (1966)",
+      "people": "Fred Zinnemann",
+      "work": "O Homem que Não Vendeu sua Alma (1966) — Fred Zinnemann",
+      "context": "São Tomás More e a fidelidade à consciência. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 1776–1794",
+      "question": "Como agir quando o poder exige algo contrário à consciência bem formada?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/man-for-all-seasons-1966/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-11",
+      "area": "Cinema — Religião",
+      "title": "A Missão (1986)",
+      "people": "Roland Joffé",
+      "work": "A Missão (1986) — Roland Joffé",
+      "context": "Jesuítas, indígenas e redenção. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 1430–1433; 1700",
+      "question": "Como arrependimento se traduz em reparação e respeito ao próximo?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/mission-1986/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-12",
+      "area": "Cinema — Religião",
+      "title": "O Sacrifício (1986)",
+      "people": "Andrei Tarkovsky",
+      "work": "O Sacrifício (1986) — Andrei Tarkovsky",
+      "context": "Fé diante da possibilidade da destruição. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 1817–1821",
+      "question": "Como sustentar a esperança em uma situação de medo?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/sacrifice-1986/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-13",
+      "area": "Cinema — Religião",
+      "title": "Thérèse (1986)",
+      "people": "Alain Cavalier",
+      "work": "Thérèse (1986) — Alain Cavalier",
+      "context": "Santa Teresinha do Menino Jesus. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 826",
+      "question": "Como atos pequenos e cotidianos podem expressar a caridade?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/therese-1986-and-what-makes-good-saint-film/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-14",
+      "area": "Cinema — Religião",
+      "title": "A Festa de Babette (1987)",
+      "people": "Gabriel Axel",
+      "work": "A Festa de Babette (1987) — Gabriel Axel",
+      "context": "Generosidade, comunhão e beleza. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 1829; 2219",
+      "question": "Como generosidade e hospitalidade promovem reconciliação?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/babettes-feast-1987/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-15",
+      "area": "Cinema — Religião",
+      "title": "Francesco (1989)",
+      "people": "Liliana Cavani",
+      "work": "Francesco (1989) — Liliana Cavani",
+      "context": "A vida de São Francisco de Assis. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria religião.",
+      "interpretation": "A seleção considera a dimensão religiosa da obra. A reflexão deve distinguir a narrativa artística das afirmações doutrinais.",
+      "basis": "CIC 2544–2547",
+      "question": "Por que a simplicidade pode ser uma resposta a um mundo voltado ao poder?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/stripping-st-francis-francesco-1989/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-16",
+      "area": "Cinema — Valores",
+      "title": "Intolerância (1916)",
+      "people": "D. W. Griffith",
+      "work": "Intolerância (1916) — D. W. Griffith",
+      "context": "Injustiça e intolerância ao longo da história. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 1934–1935",
+      "question": "Como combater a injustiça sem perder o respeito pela dignidade de todas as pessoas?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/intolerance-1916/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-17",
+      "area": "Cinema — Valores",
+      "title": "Roma, Cidade Aberta (1945)",
+      "people": "Roberto Rossellini",
+      "work": "Roma, Cidade Aberta (1945) — Roberto Rossellini",
+      "context": "Solidariedade e coragem sob ocupação. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 1939–1942",
+      "question": "O que torna a solidariedade possível em tempos de conflito?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/rome-open-city-1945-w-elizabeth-lev/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-18",
+      "area": "Cinema — Valores",
+      "title": "A Felicidade Não se Compra (1946)",
+      "people": "Frank Capra",
+      "work": "A Felicidade Não se Compra (1946) — Frank Capra",
+      "context": "O valor da vida e o amor ao próximo. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 2258; 2280–2283",
+      "question": "Como reconhecer o valor de uma vida mesmo quando a pessoa não consegue percebê-lo?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/its-wonderful-life-1946-w-patrick-coffin/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-19",
+      "area": "Cinema — Valores",
+      "title": "Ladrões de Bicicletas (1948)",
+      "people": "Vittorio De Sica",
+      "work": "Ladrões de Bicicletas (1948) — Vittorio De Sica",
+      "context": "Pobreza, dignidade e família. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 2401–2409",
+      "question": "Como pobreza e necessidade desafiam a consciência diante da propriedade?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/poverty-and-trust-bicycle-thieves-1948/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-20",
+      "area": "Cinema — Valores",
+      "title": "Sindicato de Ladrões / On the Waterfront (1954)",
+      "people": "Elia Kazan",
+      "work": "Sindicato de Ladrões / On the Waterfront (1954) — Elia Kazan",
+      "context": "Coragem moral e justiça no trabalho. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 2426–2434",
+      "question": "O que exige a coragem moral perante uma injustiça no trabalho?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/on-waterfront-1954/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-21",
+      "area": "Cinema — Valores",
+      "title": "A Harpa da Birmânia (1956)",
+      "people": "Kon Ichikawa",
+      "work": "A Harpa da Birmânia (1956) — Kon Ichikawa",
+      "context": "Compaixão e humanidade depois da guerra. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 2302–2306",
+      "question": "Como a compaixão pode ultrapassar diferenças nacionais e religiosas?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/natural-piety-burmese-harp-1956/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-22",
+      "area": "Cinema — Valores",
+      "title": "Morangos Silvestres (1957)",
+      "people": "Ingmar Bergman",
+      "work": "Morangos Silvestres (1957) — Ingmar Bergman",
+      "context": "Memória, arrependimento e reconciliação. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 1431",
+      "question": "O que uma avaliação honesta do passado pode mudar no presente?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/wild-strawberries-1957/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-23",
+      "area": "Cinema — Valores",
+      "title": "O Sétimo Selo (1957)",
+      "people": "Ingmar Bergman",
+      "work": "O Sétimo Selo (1957) — Ingmar Bergman",
+      "context": "Fé, morte e sentido da existência. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 1006–1014; 1817–1821",
+      "question": "Como a mortalidade provoca perguntas sobre esperança, fé e sentido?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/seventh-seal-1957/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-24",
+      "area": "Cinema — Valores",
+      "title": "Dersu Uzala (1975)",
+      "people": "Akira Kurosawa",
+      "work": "Dersu Uzala (1975) — Akira Kurosawa",
+      "context": "Amizade, respeito à natureza e humanidade. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 2415–2418; 1939",
+      "question": "Como uma amizade pode ensinar respeito pela criação?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/wild-courtesy-dersu-uzala-1975/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-25",
+      "area": "Cinema — Valores",
+      "title": "A Árvore dos Tamancos (1978)",
+      "people": "Ermanno Olmi",
+      "work": "A Árvore dos Tamancos (1978) — Ermanno Olmi",
+      "context": "Vida rural, família e solidariedade. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 2207–2213",
+      "question": "Como os vínculos entre gerações sustentam uma comunidade?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/whisper-generations-tree-wooden-clogs-1978/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-26",
+      "area": "Cinema — Valores",
+      "title": "Carruagens de Fogo (1981)",
+      "people": "Hugh Hudson",
+      "work": "Carruagens de Fogo (1981) — Hugh Hudson",
+      "context": "Convicção religiosa e integridade no esporte. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 1808; 2174–2188",
+      "question": "Como conciliar convicções religiosas, participação social e esporte?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/amateur-spirit-chariots-fire-1981/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-27",
+      "area": "Cinema — Valores",
+      "title": "Gandhi (1982)",
+      "people": "Richard Attenborough",
+      "work": "Gandhi (1982) — Richard Attenborough",
+      "context": "Não violência e busca de justiça. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 2306; 1931",
+      "question": "O que um exemplo de não violência pode ensinar, sem confundir tradições religiosas?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/patron-saint-boomers-gandhi-1982/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-28",
+      "area": "Cinema — Valores",
+      "title": "Adeus, Meninos (1987)",
+      "people": "Louis Malle",
+      "work": "Adeus, Meninos (1987) — Louis Malle",
+      "context": "Um sacerdote que protege crianças judias. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 1829; 1931",
+      "question": "Como a amizade e a coragem de proteger alguém exprimem dignidade humana?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/au-revoir-les-enfants-1987/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-29",
+      "area": "Cinema — Valores",
+      "title": "O Decálogo (1988–1989)",
+      "people": "Krzysztof Kieślowski",
+      "work": "O Decálogo (1988–1989) — Krzysztof Kieślowski",
+      "context": "Dez histórias inspiradas nos Dez Mandamentos. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 2052–2082",
+      "question": "Como os Dez Mandamentos iluminam decisões morais contemporâneas?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.youtube.com/playlist?list=PL-tePYzIXOsS-8OlNPxFDrtYUItOd-ZXb"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-30",
+      "area": "Cinema — Valores",
+      "title": "A Lista de Schindler (1993)",
+      "people": "Steven Spielberg",
+      "work": "A Lista de Schindler (1993) — Steven Spielberg",
+      "context": "Dignidade humana e responsabilidade moral. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria valores.",
+      "interpretation": "A seleção considera valores humanos e sociais; não pressupõe que a obra seja confessionalmente católica ou livre de conteúdos difíceis.",
+      "basis": "CIC 1934–1935; 2270",
+      "question": "O que significa assumir responsabilidade pelos vulneráveis diante do mal?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/can-holocaust-film-offer-hope-schindlers-list-1993/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-31",
+      "area": "Cinema — Arte",
+      "title": "Nosferatu (1922)",
+      "people": "F. W. Murnau",
+      "work": "Nosferatu (1922) — F. W. Murnau",
+      "context": "Clássico do cinema de terror. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 2110–2117",
+      "question": "Como distinguir o medo representado artisticamente de crenças ou práticas supersticiosas?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/reverence-and-occult-nosferatu-19221979/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-32",
+      "area": "Cinema — Arte",
+      "title": "Metrópolis (1927)",
+      "people": "Fritz Lang",
+      "work": "Metrópolis (1927) — Fritz Lang",
+      "context": "Ficção científica, desigualdade e poder. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 2426–2435",
+      "question": "Como uma imagem de sociedade mecanizada pode levantar questões de justiça?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/machine-whore-babylon-metropolis-1927/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-33",
+      "area": "Cinema — Arte",
+      "title": "Napoleão (1927)",
+      "people": "Abel Gance",
+      "work": "Napoleão (1927) — Abel Gance",
+      "context": "Inovação técnica no cinema histórico. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 1897–1904",
+      "question": "Como a narrativa histórica permite pensar o poder e seus limites?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/napoleon-1927/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-34",
+      "area": "Cinema — Arte",
+      "title": "As Quatro Irmãs (1933)",
+      "people": "George Cukor",
+      "work": "As Quatro Irmãs (1933) — George Cukor",
+      "context": "A versão clássica de Little Women. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 2201–2206",
+      "question": "Que valores familiares atravessam diferentes épocas e adaptações?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/men-explain-little-women-1933-to-you/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-35",
+      "area": "Cinema — Arte",
+      "title": "Tempos Modernos (1936)",
+      "people": "Charlie Chaplin",
+      "work": "Tempos Modernos (1936) — Charlie Chaplin",
+      "context": "Chaplin e a desumanização do trabalho. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 2427–2428",
+      "question": "Em que sentido o trabalho deve servir à pessoa e não reduzi-la a instrumento?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/charlie-chaplins-modern-times-1936/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-36",
+      "area": "Cinema — Arte",
+      "title": "A Grande Ilusão (1937)",
+      "people": "Jean Renoir",
+      "work": "A Grande Ilusão (1937) — Jean Renoir",
+      "context": "Humanidade e diferenças sociais na guerra. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 2302–2317",
+      "question": "Como relações humanas podem atravessar divisões sociais e nacionais?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/la-grande-illusion-1937/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-37",
+      "area": "Cinema — Arte",
+      "title": "No Tempo das Diligências / Stagecoach (1939)",
+      "people": "John Ford",
+      "work": "No Tempo das Diligências / Stagecoach (1939) — John Ford",
+      "context": "Comunidade e preconceito no faroeste. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 1934–1935",
+      "question": "Como uma obra de gênero pode questionar preconceitos?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/stagecoach-1939/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-38",
+      "area": "Cinema — Arte",
+      "title": "O Mágico de Oz (1939)",
+      "people": "Victor Fleming",
+      "work": "O Mágico de Oz (1939) — Victor Fleming",
+      "context": "Coragem, amizade e o valor do lar. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 1830–1832; 2204",
+      "question": "Como amizade e coragem ajudam a descobrir o valor do lar?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/wizard-oz-1939-return-to-oz-1985/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-39",
+      "area": "Cinema — Arte",
+      "title": "Fantasia (1940)",
+      "people": "Walt Disney (produção coletiva)",
+      "work": "Fantasia (1940) — Walt Disney (produção coletiva)",
+      "context": "A união da animação com a música clássica. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 2500–2502",
+      "question": "De que modo a combinação de imagem e som pode sugerir o transcendente?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/fantasia-1940-w-animator-tim-reckart/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-40",
+      "area": "Cinema — Arte",
+      "title": "Cidadão Kane (1941)",
+      "people": "Orson Welles",
+      "work": "Cidadão Kane (1941) — Orson Welles",
+      "context": "Poder, riqueza e solidão. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 1723; 2547",
+      "question": "Por que riqueza e influência não garantem felicidade?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/citizen-kane-1941/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-41",
+      "area": "Cinema — Arte",
+      "title": "O Mistério da Torre / The Lavender Hill Mob (1951)",
+      "people": "Charles Crichton",
+      "work": "O Mistério da Torre / The Lavender Hill Mob (1951) — Charles Crichton",
+      "context": "Comédia sobre a cobiça e suas consequências. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 2406–2409",
+      "question": "É possível apreciar uma comédia sobre crime sem justificar o que os personagens fazem?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/lavender-hill-mob-1951/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-42",
+      "area": "Cinema — Arte",
+      "title": "A Estrada da Vida / La Strada (1954)",
+      "people": "Federico Fellini",
+      "work": "A Estrada da Vida / La Strada (1954) — Federico Fellini",
+      "context": "Fragilidade e busca de sentido. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 1700; 1829",
+      "question": "O que a fragilidade de uma personagem pode revelar sobre sua dignidade?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/holy-fool-la-strada-1954-w-james-matthew-wilson/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-43",
+      "area": "Cinema — Arte",
+      "title": "8½ (1963)",
+      "people": "Federico Fellini",
+      "work": "8½ (1963) — Federico Fellini",
+      "context": "Arte, crise criativa e relações humanas. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 2501; 2337",
+      "question": "Como uma crise criativa pode suscitar questões sobre verdade e responsabilidade?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/lust-kills-art-8-12-1963-w-katy-carl/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-44",
+      "area": "Cinema — Arte",
+      "title": "O Leopardo (1963)",
+      "people": "Luchino Visconti",
+      "work": "O Leopardo (1963) — Luchino Visconti",
+      "context": "Tradição e transformação social. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 1881–1885",
+      "question": "Como distinguir apego legítimo à tradição de fechamento diante das mudanças sociais?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/leopard-1963/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    },
+    {
+      "id": "vatican-film-45",
+      "area": "Cinema — Arte",
+      "title": "2001: Uma Odisseia no Espaço (1968)",
+      "people": "Stanley Kubrick",
+      "work": "2001: Uma Odisseia no Espaço (1968) — Stanley Kubrick",
+      "context": "Tecnologia e mistério da existência. Integra a lista de 45 filmes importantes preparada em 1995 por uma comissão do Pontifício Conselho para as Comunicações Sociais, na categoria arte.",
+      "interpretation": "A seleção reconhece a importância artística; a inclusão não implica aprovação de todas as ideias ou comportamentos representados.",
+      "basis": "CIC 159; 2292–2294",
+      "question": "Quais perguntas sobre tecnologia e sentido humano uma ficção científica suscita?",
+      "classification": "Inclusão documentada na lista de 1995; tema de reflexão não equivale a aprovação integral da obra.",
+      "sources": [
+        [
+          "Criteria — análise católica da obra (em inglês; não é o filme)",
+          "https://www.catholicculture.org/commentary/2001-space-odyssey-1968/"
+        ],
+        [
+          "Lista comentada de 1995 — VISION Vocation Network",
+          "https://vocationnetwork.org/articles/show/477"
+        ]
+      ]
+    }
+  ]
+}
