@@ -1,0 +1,55 @@
+name: Validar botão compartilhar Atlas
+on:
+  push:
+    branches: [compartilhar-atlas-20261224]
+    paths:
+      - tools/compartilhar_atlas.py
+      - tools/teste_compartilhar_atlas.py
+      - .github/workflows/validar-compartilhar-atlas.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  testar:
+    if: github.ref_name == 'compartilhar-atlas-20261224'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Integrar botão no HTML
+        run: |
+          python tools/compartilhar_atlas.py
+          python tools/compartilhar_atlas.py
+      - name: Verificar preservação e atualizar versão da publicação
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re, subprocess
+          p=Path('index.html')
+          s=p.read_bytes()
+          old=subprocess.check_output(['git','show','HEAD:index.html'])
+          new=re.sub(rb'<div id="atlasShareHeader">.*?</div>\n',b'',s,count=1)
+          new=re.sub(rb'<style id="atlas-share-css">.*?</script>\n',b'',new,count=1,flags=re.S)
+          assert new==old
+          assert s.count(b"window.ATLAS_VERSAO='12.50'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.50'",b"window.ATLAS_VERSAO='12.51'",1))
+          Path('versao.json').write_text('{"versao":"12.51"}\n')
+          PY
+      - name: Preparar navegador
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Testar compartilhar no celular e computador
+        run: python tools/teste_compartilhar_atlas.py
+      - name: Teste de fumaça do Atlas
+        run: python tools/teste_fumaca.py
+      - name: Gravar versão validada na branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html versao.json
+          git diff --cached --quiet || git commit -m "Gerar e validar Atlas 12.51"
+          git push origin HEAD:compartilhar-atlas-20261224
