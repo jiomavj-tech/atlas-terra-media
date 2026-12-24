@@ -11,12 +11,12 @@ with sync_playwright() as p:
         pg = browser.new_page(viewport={"width": width, "height": 800})
         errors = []
         pg.on("pageerror", lambda e: errors.append(str(e)))
-        pg.add_init_script("""()=>{
+        pg.add_init_script("""(()=>{
             window.shareCalls=[];window.copied=[];window.prompts=[];
             window.prompt=(title, value)=>{window.prompts.push(value);return null};
             Object.defineProperty(navigator,'share',{configurable:true,value:async data=>window.shareCalls.push(data)});
             Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async url=>window.copied.push(url)}});
-        }""")
+        })()""")
         pg.goto(FILE)
         pg.wait_for_timeout(1500)
         home = pg.locator("#atlasShareHome")
