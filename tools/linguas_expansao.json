@@ -1,0 +1,1310 @@
+{
+  "catalogo": [
+    [
+      "Quenya antigo",
+      "Élfica",
+      "Forma ancestral do Quenya falada por Vanyar e Noldor ao chegarem a Aman; anterior ao Tengwar.",
+      "Anos das Árvores",
+      "Estágio interno; documentação parcial",
+      "https://eldamo.org/content/language-pages/lang-aq.html"
+    ],
+    [
+      "Sindarin antigo",
+      "Élfica",
+      "Estágio entre o Telerin antigo e o Sindarin de Beleriand, antes de grandes mudanças fonéticas.",
+      "Antes da chegada dos Noldor a Beleriand",
+      "Estágio interno; fragmentário",
+      "https://eldamo.org/content/language-pages/lang-os.html"
+    ],
+    [
+      "Adûnaic primitivo",
+      "Humana",
+      "Fala antiga dos fundadores de Númenor, provavelmente próxima da língua dos Hadorianos; poucos dados.",
+      "Início da Segunda Era",
+      "Estágio interno; fragmentário",
+      "https://eldamo.org/content/words/word-1236402329.html"
+    ],
+    [
+      "Fala dos Beornings",
+      "Humana",
+      "Homens do norte; aparentada às línguas de Rohan e Valle, também usavam a Língua Comum.",
+      "Terceira Era",
+      "Menção narrativa; vocabulário desconhecido",
+      "https://tolkiengateway.net/wiki/Beornings"
+    ],
+    [
+      "Língua dos Haladin",
+      "Humana",
+      "Povo de Haleth; sua fala era distinta das de Bëor e Hador ou se separara delas muito anteriormente.",
+      "Primeira Era",
+      "Fragmentária; The Peoples of Middle-earth, Of Dwarves and Men",
+      "https://tolkiengateway.net/wiki/Halethian"
+    ],
+    [
+      "Taliska",
+      "Concepção histórica",
+      "Concepção de Tolkien para a língua dos Homens de Beleriand; não equivale automaticamente às falas dos Edain da fase tardia.",
+      "1930–1950 (vida do autor)",
+      "Rascunhos do autor; documentação escassa",
+      "https://eldamo.org/content/language-pages/lang-tal.html"
+    ],
+    [
+      "Lindarin (concepção anterior)",
+      "Concepção histórica",
+      "Variante do Qenya dos Lindar na concepção intermediária. Na fase tardia Lindarin também nomeia Telerin; não confundir.",
+      "1930–1950 (vida do autor)",
+      "Rascunhos do autor",
+      "https://eldamo.org/content/language-pages/lang-lin.html"
+    ],
+    [
+      "Gnomish (Goldogrin)",
+      "Concepção histórica",
+      "Primeira concepção da língua dos Noldoli; antecedente externo de Noldorin e Sindarin, não um dialeto sindarin no mundo tardio.",
+      "1910–1930 (vida do autor)",
+      "Rascunhos do autor; Gnomish e Goldogrin sinônimos",
+      "https://eldamo.org/content/language-pages/lang-g.html"
+    ],
+    [
+      "Noldorin antigo",
+      "Concepção histórica",
+      "Estágio ancestral do Noldorin dos Etymologies; antecessor conceitual do Sindarin antigo.",
+      "1930–1950 (vida do autor)",
+      "Rascunhos do autor",
+      "https://eldamo.org/content/language-pages/lang-on.html"
+    ],
+    [
+      "Noldorin (concepção anterior)",
+      "Concepção histórica",
+      "Língua dos Noldor no projeto intermediário; Tolkien a reformulou como Sindarin dos elfos de Beleriand. Não confundir com Ñoldorin (variante de Quenya).",
+      "1930–1950 (vida do autor)",
+      "Rascunhos do autor",
+      "https://eldamo.org/content/language-pages/lang-n.html"
+    ],
+    [
+      "Ilkorin",
+      "Concepção histórica",
+      "Família/idioma dos elfos que não chegaram a Aman na concepção anterior; nas décadas de 1930–1940 associava-se aos elfos de Beleriand.",
+      "1910–1950 (vida do autor)",
+      "Rascunhos do autor; reorganizado na concepção tardia",
+      "https://eldamo.org/content/language-pages/lang-ilk.html"
+    ],
+    [
+      "Doriathrin (Ilkorin histórico)",
+      "Concepção histórica",
+      "Variante de Ilkorin de Doriath nos Etymologies; distinta da ficha tardia Doriathrin, definida como variante de Sindarin.",
+      "1930–1950 (vida do autor)",
+      "Rascunhos do autor",
+      "https://eldamo.org/content/language-pages/lang-ilk.html"
+    ],
+    [
+      "Danian / Ossiriandic",
+      "Concepção histórica",
+      "Língua dos Elfos Verdes na concepção intermediária; Ossiriandic (ocidental) e Danian Oriental/Leikvian eram variantes. Antecessor externo de Nandorin.",
+      "1930–1950 (vida do autor)",
+      "Rascunhos do autor",
+      "https://eldamo.org/content/language-pages/lang-dan.html"
+    ],
+    [
+      "Lemberin (Lembarin)",
+      "Concepção histórica",
+      "Nome de falas dos Lembi, na antiga concepção dos Elfos Escuros; antecedente externo das falas Avari.",
+      "1930–1950 (vida do autor)",
+      "Rascunhos do autor",
+      "https://eldamo.org/content/language-pages/lang-lem.html"
+    ],
+    [
+      "Solosimpi / Telerin inicial",
+      "Concepção histórica",
+      "Denominação da fala da terceira tribo na primeira concepção do autor; depois chamada Telerin.",
+      "1910–1930 (vida do autor)",
+      "Rascunhos do autor",
+      "https://eldamo.org/content/language-pages/lang-et.html"
+    ],
+    [
+      "Qenya (inicial e intermediário)",
+      "Concepção histórica",
+      "Grafia e concepções anteriores a Quenya tardio; vocabulário e gramática mudaram ao longo das revisões.",
+      "1910–1950 (vida do autor)",
+      "Rascunhos do autor; não misturar automaticamente com Quenya tardio",
+      "https://eldamo.org/content/language-pages/lang-eq.html"
+    ],
+    [
+      "Neo-Quenya",
+      "Reconstrução moderna (não canônica)",
+      "Propostas pós-Tolkien para compor novos textos; misturam estágios e neologismos.",
+      "Depois de Tolkien",
+      "Não canônico; fonte externa",
+      "https://eldamo.org/content/language-pages/lang-nq.html"
+    ],
+    [
+      "Neo-Sindarin",
+      "Reconstrução moderna (não canônica)",
+      "Propostas modernas para completar lacunas do Sindarin; autores divergem nas regras e formas.",
+      "Depois de Tolkien",
+      "Não canônico; fonte externa",
+      "https://eldamo.org/content/language-pages/lang-ns.html"
+    ],
+    [
+      "Neo-Khuzdul",
+      "Reconstrução moderna (não canônica)",
+      "Expansões modernas da língua dos anões, como o projeto Dwarrow Scholar.",
+      "Depois de Tolkien",
+      "Não canônico; fonte externa",
+      "https://dwarrowscholar.com/about/"
+    ],
+    [
+      "Neo-Língua Negra (Neo-Black Speech)",
+      "Reconstrução moderna (não canônica)",
+      "Expansões criadas por fãs e por adaptações; não existe padrão único nem corpus completo de Tolkien.",
+      "Depois de Tolkien",
+      "Não canônico; fonte externa",
+      "https://tolkiengateway.net/wiki/Neo-Black_Speech"
+    ],
+    [
+      "Neo-Adûnaic",
+      "Reconstrução moderna (não canônica)",
+      "Tentativas de ampliar o vocabulário e resolver lacunas da gramática númenoriana.",
+      "Depois de Tolkien",
+      "Não canônico; fonte externa",
+      "https://realelvish.net/wordlists/adunaic/neo/"
+    ],
+    [
+      "Neo-Élfico Primitivo (Neo-Primitive Elvish)",
+      "Reconstrução moderna (não canônica)",
+      "Raízes combinadas e reconstruções de estudiosos/fãs; o material moderno deve ser marcado individualmente.",
+      "Depois de Tolkien",
+      "Não canônico; fonte externa",
+      "https://eldamo.org/content/language-pages/lang-np.html"
+    ]
+  ],
+  "ajustes": {
+    "Telerin comum": {
+      "context": "Telerin comum (Telerin antigo, Ancient Telerin), ancestral das línguas dos Teleri.",
+      "source": "https://eldamo.org/content/language-pages/lang-at.html"
+    },
+    "Westron": {
+      "context": "Adûni; Língua Comum do oeste da Terra-média.",
+      "source": "https://eldamo.org/content/languages/index.html"
+    },
+    "Westron do Condado": {
+      "context": "Hobbits; Hobbitish é o nome da variedade regional da fala dos hobbits."
+    },
+    "Língua de Valle": {
+      "context": "Dalish; Homens de Valle, relacionada às falas do norte."
+    },
+    "Línguas de Rhûn": {
+      "context": "Povos orientais (Easterlings); categoria coletiva, não uma língua única descrita."
+    },
+    "Línguas de Harad": {
+      "context": "Haradrim; categoria coletiva, não uma língua única comprovada."
+    },
+    "Falas dos Edain": {
+      "context": "Povos de Bëor, Haleth e Hador; as falas de Hador estão especificamente ligadas ao Adûnaic; as de Bëor são aparentadas e as dos Haladin mais distantes."
+    },
+    "Telerin de Aman": {
+      "context": "Língua dos Falmari de Alqualondë; Lindarin é também denominação tardia. Não confundir com Lindarin do Qenya intermediário.",
+      "source": "https://eldamo.org/content/words/word-1172606357.html"
+    },
+    "Língua dos Drúedain": {
+      "context": "Drúedain; também Wose nas fontes em inglês."
+    },
+    "Falas silvestres": {
+      "context": "Élfico silvestre (Silvan Elvish); herança nandorin e influência sindarin."
+    },
+    "Ossiriandrin": {
+      "context": "Fala tardia dos elfos verdes de Ossiriand; distinguir de Danian/Ossiriandic na concepção intermediária."
+    }
+  },
+  "origens": [
+    [
+      "Três cronologias diferentes",
+      "História interna: evolução das línguas entre os povos de Arda. História externa: revisões dos idiomas no percurso literário de Tolkien. História de publicação: quando manuscritos e estudos vieram a público. Idiomas anteriores não são necessariamente ancestrais dentro da ficção da fase tardia.",
+      "https://eldamo.org/general/conceptual-history.html"
+    ],
+    [
+      "Despertar e Grande Jornada",
+      "Quendiano primitivo (Cuiviénen) → Avarin e Eldarin comum (Eldar em marcha). O Eldarin comum se diversificou em Quenya antigo e Telerin antigo; deste último procedem Telerin de Aman, Sindarin antigo e Nandorin, de maneira esquemática. Não confundir este parentesco interno com Goldogrin ou Noldorin histórico.",
+      "https://eldamo.org/content/languages/index.html"
+    ],
+    [
+      "Aman e a Primeira Era",
+      "Quenya antigo → variedades Vanyarin e Ñoldorin. Com o exílio dos Noldor em Beleriand e a adoção da língua local, o Sindarin tornou-se a principal fala comum dos elfos daquela região. O Quenya continuou na erudição, poesia e funções formais.",
+      "https://eldamo.org/content/words/word-3315588465.html"
+    ],
+    [
+      "Segunda Era: Númenor",
+      "Adûnaic desenvolveu-se sobretudo da fala dos Hadorianos; houve influência de outras línguas e empréstimos, sem que todos os Edain falassem uma única língua. O Westron surgiu das falas derivadas de Adûnaic em contato com idiomas da Terra-média.",
+      "https://eldamo.org/content/words/word-1236402329.html"
+    ],
+    [
+      "Terceira Era: línguas de uso comum",
+      "Westron consolidou-se como língua franca no oeste; Rohan, Valle e Beornings conservaram falas aparentadas dos Homens do Norte. Quenya foi preservado em funções eruditas, ao passo que o Sindarin continuou como língua de comunicação entre os elfos.",
+      "https://eldamo.org/intro-quenya/eldamo-intro-quenya-01.html"
+    ],
+    [
+      "1910–1930: concepções iniciais",
+      "Tolkien desenvolve Qenya e Gnomish/Goldogrin; Teleri, Noldoli e Solosimpi tinham papéis diferentes de seus nomes e correspondentes na fase tardia. Fontes: The Book of Lost Tales, Parma Eldalamberon.",
+      "https://eldamo.org/general/conceptual-history.html"
+    ],
+    [
+      "1930–1950: concepções intermediárias",
+      "Nos Etymologies e primeiros manuscritos, Qenya, Noldorin, Ilkorin/Doriathrin, Danian/Ossiriandic e Lemberin fazem parte de outro esquema. Noldorin era a fala dos Noldor, e não a variedade moderna do Quenya.",
+      "https://eldamo.org/general/conceptual-history.html"
+    ],
+    [
+      "1950–1973: concepção tardia",
+      "Tolkien reorganizou a genealogia antes da publicação de O Senhor dos Anéis: Sindarin passou a ser a fala dos elfos de Beleriand, e os Noldor falavam um dialeto de Quenya. Ainda houve revisões depois da publicação; não existe gramática definitiva para toda língua.",
+      "https://eldamo.org/general/conceptual-history.html"
+    ],
+    [
+      "Depois de Tolkien",
+      "Neo-idiomas modernos reúnem formas autorais de fases diferentes, extrapolações e neologismos. São úteis para criação, não comprovam que Tolkien empregou tais formas. O marcador Neo é de procedência, não de era de Arda.",
+      "https://eldamo.org/general/getting-started.html"
+    ]
+  ],
+  "personagens": [
+    [
+      "Fëanor",
+      "Quenya; conhecimento de Valarin",
+      "Grande filólogo noldorin; estudou a fala dos Valar, mas não transmitiu seus conhecimentos aos demais estudiosos. Não se estabelece fluência em outras línguas.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado"
+    ],
+    [
+      "Finarfin",
+      "Quenya; Telerin de Aman",
+      "Permaneceu em Aman e aprendeu a língua dos Teleri; seu nome Sindarin não prova que falasse Sindarin.",
+      "https://tolkiengateway.net/wiki/Finarfin",
+      "Documentado"
+    ],
+    [
+      "Finrod Felagund",
+      "Quenya; Sindarin; fala dos Edain de Bëor",
+      "Aprendeu a fala dos homens que encontrou e lhes ensinou Sindarin; Quenya é a língua de sua formação noldorin.",
+      "https://tolkiengateway.net/wiki/Finrod",
+      "Documentado + origem"
+    ],
+    [
+      "Curufin",
+      "Quenya; Sindarin; conhecimento de Khuzdul",
+      "Estudou os dialetos sindarin e se interessou pelo Khuzdul; estudiosos élficos obtiveram dele informações sobre a língua dos anões. Isso não equivale a fluência.",
+      "https://tolkiengateway.net/wiki/Curufin",
+      "Documentado"
+    ],
+    [
+      "Maglor",
+      "Quenya; Sindarin",
+      "Cantor noldorin; as duas línguas constam da referência biográfica.",
+      "https://tolkiengateway.net/wiki/Maglor",
+      "Referência especializada"
+    ],
+    [
+      "Thingol",
+      "Sindarin de Doriath",
+      "Governava o povo sinda e proibiu o uso de Quenya em seu reino; a proibição não prova que falasse Quenya.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Documentado"
+    ],
+    [
+      "Lúthien Tinúviel",
+      "Sindarin",
+      "Língua de Doriath, registrada na ficha e em seu contexto cultural.",
+      "https://tolkiengateway.net/wiki/L%C3%BAthien",
+      "Referência especializada"
+    ],
+    [
+      "Beren",
+      "Sindarin; fala dos Edain (povo de Bëor)",
+      "Comunicava-se com os elfos de Doriath; sua origem é humana. A referência também associa Taliska, nome proveniente das formulações linguísticas de Tolkien.",
+      "https://tolkiengateway.net/wiki/Beren",
+      "Documentado + origem"
+    ],
+    [
+      "Túrin Turambar",
+      "Sindarin",
+      "Língua de criação em Doriath e convivência em Nargothrond; não estabelece todas as falas que conhecia.",
+      "https://tolkiengateway.net/wiki/T%C3%BArin",
+      "Documentado"
+    ],
+    [
+      "Húrin",
+      "Sindarin; fala dos Edain",
+      "Conhecia a língua dos homens de sua casa e a dos elfos; conversou com Turgon em Gondolin.",
+      "https://tolkiengateway.net/wiki/H%C3%BArin",
+      "Documentado"
+    ],
+    [
+      "Círdan",
+      "Sindarin dos Falathrim; Westron em contato",
+      "Chefe dos elfos das Falas; associação dialetal pela comunidade e comunicação nos Portos Cinzentos.",
+      "https://tolkiengateway.net/wiki/C%C3%ADrdan",
+      "Inferência por contexto"
+    ],
+    [
+      "Thranduil",
+      "Sindarin; Westron",
+      "Sindarin era a língua de sua casa; conversa com Bilbo na narrativa. Não se pode afirmar domínio individual de uma língua silvestre distinta.",
+      "https://tolkiengateway.net/wiki/Elves_of_Mirkwood",
+      "Documentado"
+    ],
+    [
+      "Elendil",
+      "Quenya; Sindarin; Adûnaic",
+      "Título e fala ritual em Quenya, tradição élfica dos Fiéis de Númenor e língua humana de sua terra.",
+      "https://tolkiengateway.net/wiki/Elendil",
+      "Documentado + origem"
+    ],
+    [
+      "Isildur",
+      "Sindarin; Quenya; Adûnaic",
+      "As três línguas constam da referência biográfica; não há medição de domínio individual.",
+      "https://tolkiengateway.net/wiki/Isildur",
+      "Referência especializada"
+    ],
+    [
+      "Aldarion",
+      "Adûnaic; Quenya; Sindarin",
+      "Rei marinheiro de Númenor, amigo de Gil-galad; as três línguas constam da referência biográfica.",
+      "https://tolkiengateway.net/wiki/Tar-Aldarion",
+      "Referência especializada"
+    ],
+    [
+      "Erendis",
+      "Adûnaic; Sindarin",
+      "As duas línguas constam da referência biográfica; não se deduz Quenya só pelo nome.",
+      "https://tolkiengateway.net/wiki/Erendis",
+      "Referência especializada"
+    ],
+    [
+      "Tar-Míriel",
+      "Adûnaic; Quenya (contexto)",
+      "Seu nome régio em Quenya e o nome imposto Ar-Zimraphel em Adûnaic ilustram política linguística de Númenor, não comprovam fluência.",
+      "https://tolkiengateway.net/wiki/Tar-M%C3%ADriel",
+      "Inferência por contexto"
+    ],
+    [
+      "Bregalad",
+      "Entês; Westron",
+      "Ent que hospedou Merry e Pippin; as duas línguas constam da ficha biográfica.",
+      "https://tolkiengateway.net/wiki/Quickbeam",
+      "Documentado"
+    ],
+    [
+      "Smaug",
+      "Fala inteligível a Bilbo (Westron por contexto)",
+      "Conversa com Bilbo em O Hobbit. A narrativa comprova a comunicação, não um idioma próprio dos dragões.",
+      "https://tolkiengateway.net/wiki/Smaug",
+      "Indício textual"
+    ],
+    [
+      "Glaurung",
+      "Fala inteligível a Túrin e Nienor; língua não nomeada",
+      "A narrativa registra conversas com os filhos de Húrin, mas não denomina a língua usada nessas cenas.",
+      "https://tolkiengateway.net/wiki/Glaurung",
+      "Indício textual"
+    ],
+    [
+      "Uglúk",
+      "Westron (Língua Comum)",
+      "Língua usada nas disputas entre grupos de orcs durante a captura dos hobbits; dialeto particular não identificado.",
+      "https://tolkiengateway.net/wiki/Ugl%C3%BAk",
+      "Documentado"
+    ],
+    [
+      "Gandalf",
+      "Westron; línguas élficas; conhecimento da inscrição em Língua Negra",
+      "Recita e explica a inscrição no Conselho de Elrond; isso não prova fluência nessa língua.",
+      "https://tolkiengateway.net/wiki/Ring-inscription",
+      "Documentado"
+    ],
+    [
+      "Boromir",
+      "Westron de Gondor",
+      "O nível de conhecimento de línguas élficas não está estabelecido aqui.",
+      "https://tolkiengateway.net/wiki/Boromir",
+      "Referência cultural"
+    ],
+    [
+      "Haldir",
+      "Westron; fala élfica de Lórien",
+      "Comunica-se com a Sociedade. Seus irmãos pouco conheciam a Língua Comum; não confundir o domínio deles com o dele.",
+      "https://tolkiengateway.net/wiki/Haldir_(Lothl%C3%B3rien)",
+      "Documentado"
+    ],
+    [
+      "Legolas",
+      "Sindarin; Westron",
+      "Sindarin era a língua da casa de Thranduil; tradição silvestre presente, sem comprovação de domínio separado.",
+      "https://tolkiengateway.net/wiki/Elves_of_Mirkwood",
+      "Documentado + origem"
+    ],
+    [
+      "Meriadoc Brandebuque",
+      "Westron, variedade hobbit da Terra dos Buques",
+      "Origem regional e dialeto; interesse por Rohan não demonstra fluência em Rohírico.",
+      "https://tolkiengateway.net/wiki/Bucklandish",
+      "Inferência por contexto"
+    ],
+    [
+      "Saruman",
+      "Westron; línguas élficas (tradição dos Istari)",
+      "Ordens aos orcs podem ser em Língua Comum; não se afirma fluência em fala órquica.",
+      "https://tolkiengateway.net/wiki/Wizards",
+      "Inferência por contexto"
+    ],
+    [
+      "Barbárvore",
+      "Entês; Quenya adaptado à fala dos ents; Westron",
+      "Conhecimento de fala élfica e da língua comum; não implica domínio integral de todas as línguas élficas.",
+      "https://tolkiengateway.net/wiki/Entish",
+      "Documentado"
+    ],
+    [
+      "Aragorn II",
+      "Westron; Sindarin; conhecimento de Quenya",
+      "Repete juramento de Elendil na coroação; não permite medir fluência em Quenya.",
+      "https://tolkiengateway.net/wiki/Elendil",
+      "Documentado"
+    ],
+    [
+      "Frodo Bolseiro",
+      "Westron do Condado; expressões de Quenya e Sindarin",
+      "Saudação a Gildor em Quenya; conhecimento parcial, não fluência.",
+      "https://tolkiengateway.net/wiki/Quenya",
+      "Documentado"
+    ],
+    [
+      "Gollum (Sméagol)",
+      "Westron arcaico dos Grados",
+      "Fala peculiar e comunicação em Westron; os chiados não constituem outra língua.",
+      "https://tolkiengateway.net/wiki/Stoors",
+      "Documentado + origem"
+    ],
+    [
+      "Tom Bombadil",
+      "Fala inteligível aos hobbits (Westron por contexto)",
+      "Nome élfico não comprova domínio de língua élfica. Comunica-se em versos e fala.",
+      "https://tolkiengateway.net/wiki/Tom_Bombadil",
+      "Indício textual"
+    ],
+    [
+      "Radagast",
+      "Westron; comunicação com aves e animais",
+      "Relação com as criaturas; nenhum inventário de línguas animais é demonstrado individualmente.",
+      "https://tolkiengateway.net/wiki/Radagast",
+      "Indício textual"
+    ],
+    [
+      "Shagrat",
+      "Westron",
+      "Conversa com Gorbag em língua comum, compreendida por Sam; fala órquica individual não especificada.",
+      "https://tolkiengateway.net/wiki/Orcs",
+      "Documentado"
+    ],
+    [
+      "Gorbag",
+      "Westron",
+      "Conversa com Shagrat em língua comum, compreendida por Sam; fala órquica individual não especificada.",
+      "https://tolkiengateway.net/wiki/Orcs",
+      "Documentado"
+    ],
+    [
+      "Rosinha Villa",
+      "Westron do Condado",
+      "Variedade hobbit da Língua Comum, conhecida para o Condado. Não é atestada a totalidade das línguas deste personagem.",
+      "https://tolkiengateway.net/wiki/Hobbits",
+      "Inferência por contexto"
+    ],
+    [
+      "Hamfast Gamgi",
+      "Westron do Condado",
+      "Variedade hobbit da Língua Comum, conhecida para o Condado. Não é atestada a totalidade das línguas deste personagem.",
+      "https://tolkiengateway.net/wiki/Hobbits",
+      "Inferência por contexto"
+    ],
+    [
+      "Lobélia Sacola-Bolseiro",
+      "Westron do Condado",
+      "Variedade hobbit da Língua Comum, conhecida para o Condado. Não é atestada a totalidade das línguas deste personagem.",
+      "https://tolkiengateway.net/wiki/Hobbits",
+      "Inferência por contexto"
+    ],
+    [
+      "Lotho Sacola-Bolseiro",
+      "Westron do Condado",
+      "Variedade hobbit da Língua Comum, conhecida para o Condado. Não é atestada a totalidade das línguas deste personagem.",
+      "https://tolkiengateway.net/wiki/Hobbits",
+      "Inferência por contexto"
+    ],
+    [
+      "Fredegar Bolger",
+      "Westron do Condado",
+      "Variedade hobbit da Língua Comum, conhecida para o Condado. Não é atestada a totalidade das línguas deste personagem.",
+      "https://tolkiengateway.net/wiki/Hobbits",
+      "Inferência por contexto"
+    ],
+    [
+      "Bandobras Tûk",
+      "Westron do Condado",
+      "Variedade hobbit da Língua Comum, conhecida para o Condado. Não é atestada a totalidade das línguas deste personagem.",
+      "https://tolkiengateway.net/wiki/Hobbits",
+      "Inferência por contexto"
+    ],
+    [
+      "Drogo Bolseiro",
+      "Westron do Condado",
+      "Variedade hobbit da Língua Comum, conhecida para o Condado. Não é atestada a totalidade das línguas deste personagem.",
+      "https://tolkiengateway.net/wiki/Hobbits",
+      "Inferência por contexto"
+    ],
+    [
+      "Prímula Brandebuque",
+      "Westron (variedade hobbit; família da Terra dos Buques)",
+      "Os Brandebuque conservavam características regionais da fala. Grau de uso individual não documentado.",
+      "https://tolkiengateway.net/wiki/Bucklandish",
+      "Inferência por contexto"
+    ],
+    [
+      "Déagol",
+      "Westron arcaico dos Grados (contexto)",
+      "Hobbit do grupo dos Grados, parente de Sméagol; repertório individual desconhecido.",
+      "https://tolkiengateway.net/wiki/Stoors",
+      "Inferência por contexto"
+    ],
+    [
+      "Beregond",
+      "Westron de Gondor",
+      "Língua comum na Gondor da Terceira Era; conhecimento adicional de línguas élficas não verificado individualmente.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Inferência por contexto"
+    ],
+    [
+      "Imrahil",
+      "Westron de Gondor",
+      "Língua comum na Gondor da Terceira Era; conhecimento adicional de línguas élficas não verificado individualmente.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Inferência por contexto"
+    ],
+    [
+      "Halbarad",
+      "Westron; possível Sindarin pela tradição dúnadan",
+      "Tradição dos Fiéis e Guardiões preservava Sindarin, mas não há comprovação individual de fluência.",
+      "https://tolkiengateway.net/wiki/Mannish",
+      "Inferência por contexto"
+    ],
+    [
+      "Fingolfin",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Maedhros",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Celegorm",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Caranthir",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Amrod",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Amras",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Turgon",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Idril Celebrindal",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Gwindor",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Orodreth",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Aredhel",
+      "Quenya; Sindarin",
+      "Noldor de Aman/exilados: Quenya tradicional; Sindarin idioma cotidiano de Beleriand. Associação por povo e período, não teste individual de fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Celebrían",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Elladan",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Elrohir",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Gil-galad",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Maeglin",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Dior Eluchíl",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Nimloth",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Beleg Cúthalion",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Eöl",
+      "Sindarin",
+      "Língua predominante da comunidade élfica em que viveu; outras línguas e grau de domínio não estabelecidos.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Tuor",
+      "Falas dos Edain; Sindarin por contexto",
+      "Relação com as casas humanas de Beleriand e contato com regiões élficas; domínio e dialeto individual não determinados.",
+      "https://tolkiengateway.net/wiki/Mannish",
+      "Inferência por contexto"
+    ],
+    [
+      "Huor",
+      "Falas dos Edain; Sindarin por contexto",
+      "Relação com as casas humanas de Beleriand e contato com regiões élficas; domínio e dialeto individual não determinados.",
+      "https://tolkiengateway.net/wiki/Mannish",
+      "Inferência por contexto"
+    ],
+    [
+      "Morwen Eledhwen",
+      "Falas dos Edain; Sindarin por contexto",
+      "Relação com as casas humanas de Beleriand e contato com regiões élficas; domínio e dialeto individual não determinados.",
+      "https://tolkiengateway.net/wiki/Mannish",
+      "Inferência por contexto"
+    ],
+    [
+      "Nienor Níniel",
+      "Falas dos Edain; Sindarin por contexto",
+      "Relação com as casas humanas de Beleriand e contato com regiões élficas; domínio e dialeto individual não determinados.",
+      "https://tolkiengateway.net/wiki/Mannish",
+      "Inferência por contexto"
+    ],
+    [
+      "Eärendil",
+      "Sindarin; Quenya por contexto",
+      "Nascido em Gondolin, de família de elfos e homens; línguas associadas ao ambiente noldorin. A saudação que outros lhe dirigem não prova fluência.",
+      "https://tolkiengateway.net/wiki/Sindarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Elros Tar-Minyatur",
+      "Adûnaic; tradição de línguas élficas em Númenor",
+      "Contexto da ilha e seus títulos régios; nomes Quenya não demonstram fluência. Separar política linguística de repertório individual.",
+      "https://tolkiengateway.net/wiki/N%C3%BAmen%C3%B3reans",
+      "Inferência por contexto"
+    ],
+    [
+      "Anárion",
+      "Adûnaic; tradição de línguas élficas em Númenor",
+      "Contexto da ilha e seus títulos régios; nomes Quenya não demonstram fluência. Separar política linguística de repertório individual.",
+      "https://tolkiengateway.net/wiki/N%C3%BAmen%C3%B3reans",
+      "Inferência por contexto"
+    ],
+    [
+      "Ar-Pharazôn",
+      "Adûnaic; tradição de línguas élficas em Númenor",
+      "Contexto da ilha e seus títulos régios; nomes Quenya não demonstram fluência. Separar política linguística de repertório individual.",
+      "https://tolkiengateway.net/wiki/N%C3%BAmen%C3%B3reans",
+      "Inferência por contexto"
+    ],
+    [
+      "Dáin II Pé-de-Ferro",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Balin",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Dwalin",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Fíli",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Kíli",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Óin",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Glóin",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Bifur",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Bofur",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Bombur",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Nori",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Dori",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Ori",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Thrór",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Thráin II",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Dís",
+      "Khuzdul; Westron por contexto",
+      "Khuzdul era ensinado e guardado pelos anões; para moradores e viajantes da Terceira Era, Westron era idioma de contato. Repertório individual não enumerado.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Inferência por contexto"
+    ],
+    [
+      "Durin, o Imortal",
+      "Khuzdul",
+      "Língua dada aos primeiros anões por Aulë; não atribuir Westron à vida original de Durin, anterior ao idioma comum.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Manwë",
+      "Valarin; Quenya em contato com elfos",
+      "Os Valar aprenderam Quenya para comunicação com os Eldar; Valarin é associado aos Ainur, que também podem comunicar-se sem fala. Associação coletiva.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Varda",
+      "Valarin; Quenya em contato com elfos",
+      "Os Valar aprenderam Quenya para comunicação com os Eldar; Valarin é associado aos Ainur, que também podem comunicar-se sem fala. Associação coletiva.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Ulmo",
+      "Valarin; Quenya em contato com elfos",
+      "Os Valar aprenderam Quenya para comunicação com os Eldar; Valarin é associado aos Ainur, que também podem comunicar-se sem fala. Associação coletiva.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Yavanna",
+      "Valarin; Quenya em contato com elfos",
+      "Os Valar aprenderam Quenya para comunicação com os Eldar; Valarin é associado aos Ainur, que também podem comunicar-se sem fala. Associação coletiva.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Mandos",
+      "Valarin; Quenya em contato com elfos",
+      "Os Valar aprenderam Quenya para comunicação com os Eldar; Valarin é associado aos Ainur, que também podem comunicar-se sem fala. Associação coletiva.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Nienna",
+      "Valarin; Quenya em contato com elfos",
+      "Os Valar aprenderam Quenya para comunicação com os Eldar; Valarin é associado aos Ainur, que também podem comunicar-se sem fala. Associação coletiva.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Oromë",
+      "Valarin; Quenya em contato com elfos",
+      "Os Valar aprenderam Quenya para comunicação com os Eldar; Valarin é associado aos Ainur, que também podem comunicar-se sem fala. Associação coletiva.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Tulkas",
+      "Valarin; Quenya em contato com elfos",
+      "Os Valar aprenderam Quenya para comunicação com os Eldar; Valarin é associado aos Ainur, que também podem comunicar-se sem fala. Associação coletiva.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Aulë",
+      "Valarin; Quenya; origem do Khuzdul",
+      "Como Vala, integra a tradição de Valarin e Quenya; ensinou Khuzdul aos anões, que não descendia do élfico.",
+      "https://tolkiengateway.net/wiki/Khuzdul",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Melian",
+      "Valarin (contexto dos Ainur)",
+      "Maiar; fala individual não enumerada. Não inferir que os magos azuis dominavam línguas específicas do Oriente.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Alatar",
+      "Valarin (contexto dos Ainur)",
+      "Maiar; fala individual não enumerada. Não inferir que os magos azuis dominavam línguas específicas do Oriente.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Pallando",
+      "Valarin (contexto dos Ainur)",
+      "Maiar; fala individual não enumerada. Não inferir que os magos azuis dominavam línguas específicas do Oriente.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Melkor (Morgoth)",
+      "Valarin (contexto dos Ainur); outras falas não determinadas",
+      "Vala; não confundir a língua criada posteriormente por Sauron com uma suposta língua nativa de Morgoth.",
+      "https://tolkiengateway.net/wiki/Valarin",
+      "Inferência por contexto"
+    ],
+    [
+      "Grishnákh",
+      "Falas órquicas; Westron por contexto",
+      "Orcs de grupos diversos usavam dialetos próprios e Língua Comum na comunicação entre povos; dialeto específico desconhecido.",
+      "https://tolkiengateway.net/wiki/Orcs",
+      "Inferência por contexto"
+    ],
+    [
+      "Azog",
+      "Falas órquicas; Westron por contexto",
+      "Orcs de grupos diversos usavam dialetos próprios e Língua Comum na comunicação entre povos; dialeto específico desconhecido.",
+      "https://tolkiengateway.net/wiki/Orcs",
+      "Inferência por contexto"
+    ],
+    [
+      "Bolg",
+      "Falas órquicas; Westron por contexto",
+      "Orcs de grupos diversos usavam dialetos próprios e Língua Comum na comunicação entre povos; dialeto específico desconhecido.",
+      "https://tolkiengateway.net/wiki/Orcs",
+      "Inferência por contexto"
+    ],
+    [
+      "Fruta d'Ouro",
+      "Fala inteligível aos hobbits (Westron por contexto)",
+      "Comunica-se com viajantes na narrativa. Outras línguas não identificadas.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Indício textual"
+    ],
+    [
+      "Rei dos Bruxos de Angmar",
+      "Westron por contexto; outras falas não estabelecidas",
+      "Relatos e/ou diálogo com falantes da Língua Comum; serviço a Sauron não prova domínio de Língua Negra.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Inferência por contexto"
+    ],
+    [
+      "Khamûl",
+      "Westron por contexto; outras falas não estabelecidas",
+      "Relatos e/ou diálogo com falantes da Língua Comum; serviço a Sauron não prova domínio de Língua Negra.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Inferência por contexto"
+    ],
+    [
+      "Boca de Sauron",
+      "Westron por contexto; outras falas não estabelecidas",
+      "Relatos e/ou diálogo com falantes da Língua Comum; serviço a Sauron não prova domínio de Língua Negra.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Inferência por contexto"
+    ],
+    [
+      "Laracna",
+      "Não determinado",
+      "As fontes consultadas não permitem identificar de modo defensável um idioma individual.",
+      "https://tolkiengateway.net/wiki/Languages",
+      "Não determinado"
+    ],
+    [
+      "Ungoliant",
+      "Não determinado",
+      "As fontes consultadas não permitem identificar de modo defensável um idioma individual.",
+      "https://tolkiengateway.net/wiki/Languages",
+      "Não determinado"
+    ],
+    [
+      "Gothmog (Balrog)",
+      "Não determinado",
+      "As fontes consultadas não permitem identificar de modo defensável um idioma individual.",
+      "https://tolkiengateway.net/wiki/Languages",
+      "Não determinado"
+    ],
+    [
+      "Ancalagon, o Negro",
+      "Não determinado",
+      "As fontes consultadas não permitem identificar de modo defensável um idioma individual.",
+      "https://tolkiengateway.net/wiki/Languages",
+      "Não determinado"
+    ],
+    [
+      "Ruína de Durin",
+      "Não determinado",
+      "As fontes consultadas não permitem identificar de modo defensável um idioma individual.",
+      "https://tolkiengateway.net/wiki/Languages",
+      "Não determinado"
+    ],
+    [
+      "Théoden",
+      "Rohírico; Westron",
+      "A corte de Rohan utilizava sua língua local e a Língua Comum; são relações narrativas, não medição de fluência.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Éomer",
+      "Rohírico; Westron",
+      "A corte de Rohan utilizava sua língua local e a Língua Comum; são relações narrativas, não medição de fluência.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Documentado por tradição do povo"
+    ],
+    [
+      "Éowyn",
+      "Rohírico; Westron",
+      "A corte de Rohan utilizava sua língua local e a Língua Comum; são relações narrativas, não medição de fluência.",
+      "https://tolkiengateway.net/wiki/Westron",
+      "Documentado por tradição do povo"
+    ]
+  ],
+  "gramatica": [
+    [
+      "Quenya tardio: escopo e fontes",
+      "Quenya",
+      [
+        "As regras representam principalmente a concepção dos anos 1950–60. Tolkien revisou o idioma em diversas ocasiões; regras de fases diferentes não são automaticamente intercambiáveis.",
+        "Distinguir exemplos atestados em escritos de Tolkien e modelos didáticos modernos."
+      ],
+      "https://eldamo.org/content/words/word-2572221327.html"
+    ],
+    [
+      "Artigo e número",
+      "Quenya",
+      [
+        "i é o artigo definido (o/a/os/as). Não há artigo indefinido próprio. Plural geralmente -r após vogal, -i após consoante ou troca de -ë por -i; há exceções.",
+        "Exemplos registrados: elda → eldar (elfo → elfos), elen → eleni (estrela → estrelas)."
+      ],
+      "https://eldamo.org/intro-quenya/eldamo-intro-quenya-01.html"
+    ],
+    [
+      "Casos nominais",
+      "Quenya",
+      [
+        "O papel de um nome é indicado por sufixos. Dativo = destinatário (-n); genitivo = origem/relação (-o); possessivo = posse (-va/-wa); alativo = movimento para (-nna); ablativo = movimento de (-llo); locativo = lugar (-ssë); instrumental = meio (-nen).",
+        "No Quenya tardio falado, o nominativo e o acusativo normalmente não se distinguem por sufixo; no clássico há diferenças. Essas terminações são modelos gerais do singular, não um declinador universal."
+      ],
+      "https://eldamo.org/content/words/word-2610491611.html"
+    ],
+    [
+      "Genitivo e possessivo",
+      "Quenya",
+      [
+        "A distinção depende do contexto: o genitivo pode marcar origem, o possessivo pode indicar propriedade atual.",
+        "Exemplo registrado: elenion = das estrelas (genitivo plural, PE17/56)."
+      ],
+      "https://eldamo.org/content/words/word-2537177661.html"
+    ],
+    [
+      "Concordância dos adjetivos",
+      "Quenya",
+      [
+        "Em muitos adjetivos terminados em -a, o plural termina em -ë. A concordância e posição podem variar em poesia.",
+        "Exemplo didático: turca → turcë (forte → fortes)."
+      ],
+      "https://eldamo.org/intro-quenya/eldamo-intro-quenya-01.html"
+    ],
+    [
+      "Cinco tempos básicos",
+      "Quenya",
+      [
+        "O aoristo exprime ações gerais ou habituais; o presente pode marcar ação em curso. Há também passado, futuro e perfeito.",
+        "As classes verbais têm padrões diferentes; o passado nem sempre é regular. Veja as fichas de conjugação para formas atestadas."
+      ],
+      "https://eldamo.org/intro-quenya/eldamo-intro-quenya-02.html"
+    ],
+    [
+      "Sujeito e desinências",
+      "Quenya",
+      [
+        "Há sufixos de pessoa e marcas de concordância. -n(yë) pode marcar eu; -r pode marcar o verbo de um sujeito nominal plural. As variantes de outras fases históricas exigem cuidado.",
+        "Exemplo didático: lelya- (viajar), lelyan (viajo), lelyar (viajam)."
+      ],
+      "https://eldamo.org/intro-quenya/eldamo-intro-quenya-02.html"
+    ],
+    [
+      "Plural e vogais",
+      "Sindarin",
+      [
+        "O plural frequentemente muda as vogais do radical em razão de uma antiga terminação -ī que desapareceu. Não há regra única que cubra todos os nomes.",
+        "Exemplos registrados: adan → edain (humanos), orch → yrch (orcs), edhel → edhil (elfos), narn → nern (contos)."
+      ],
+      "https://eldamo.org/content/words/word-2894407865.html"
+    ],
+    [
+      "Artigo definido",
+      "Sindarin",
+      [
+        "i é o artigo definido singular; in é a forma plural, cujo n pode desaparecer antes de consoantes, deixando mutação nasal. Não confundir mudança de consoante inicial com erro de grafia.",
+        "Não há artigo indefinido equivalente ao português um/uma."
+      ],
+      "https://eldamo.org/content/words/word-3256437065.html"
+    ],
+    [
+      "Mutações consonantais",
+      "Sindarin",
+      [
+        "A consonante inicial pode mudar por relação gramatical ou história fonológica. Tolkien deixou regras complexas inspiradas no galês, mas diferentes dele.",
+        "Alternâncias frequentes da mutação suave: p→b, t→d, c→g. É necessário conferir em que contexto se aplicam."
+      ],
+      "https://eldamo.org/content/words/word-2876751225.html"
+    ],
+    [
+      "Imperativo",
+      "Sindarin",
+      [
+        "-o aparece com frequência em formas imperativas, que podem expressar ordem ou desejo.",
+        "Exemplos atestados no Senhor dos Anéis: pedo (fale), minno (entre), edro (abra), noro (corra), lasto (escute)."
+      ],
+      "https://eldamo.org/content/words/word-3326716807.html"
+    ],
+    [
+      "Presente e pessoa",
+      "Sindarin",
+      [
+        "O presente singular sem desinência pode alongar a vogal de um radical curto; com sufixos, a vogal pode mudar. As classes variam.",
+        "Exemplo registrado, PE17/132: car- (fazer), cerin (faço), câr (faz), cerir (fazem)."
+      ],
+      "https://eldamo.org/content/words/word-3277881707.html"
+    ],
+    [
+      "Limites das línguas menos documentadas",
+      "Outras línguas",
+      [
+        "Khuzdul, Adûnaic, Língua Negra, Westron, Valarin e falas menores possuem documentação desigual. Não se deve criar tabelas inteiras a partir de poucos exemplos.",
+        "Pesquisar palavras e frases conhecidas no Léxico e assinalar a lacuna se não houver evidência."
+      ],
+      "https://eldamo.org/"
+    ]
+  ],
+  "conjugacao": [
+    [
+      "car- · fazer",
+      "Quenya",
+      [
+        "carë — aoristo; ação habitual (PE17/144).",
+        "cára — presente; ação em curso (PE17/144).",
+        "carnë — passado (PE17/144).",
+        "caruva — futuro (PE17/144).",
+        "akárienye — perfeito, 1ª pessoa singular, na grafia registrada por Tolkien (PE22/152).",
+        "Formas atestadas, reunidas para estudo; as fontes não constituem um paradigma único publicado por Tolkien."
+      ],
+      "https://eldamo.org/content/words/word-452504165.html"
+    ],
+    [
+      "mat- · comer",
+      "Quenya",
+      [
+        "mante — passado; amátie — perfeito; amátien — perfeito, 1ª pessoa singular. As três formas constam nas notas PE17/13.",
+        "O perfeito descreve ação anterior vista na relação com o momento atual. A comparação com português não é uma equivalência automática."
+      ],
+      "https://eldamo.org/content/words/word-1665649345.html"
+    ],
+    [
+      "tul- · vir",
+      "Quenya",
+      [
+        "tuluva — futuro (VT43, versões da oração do Senhor).",
+        "utúlie — perfeito (expressão da chegada do dia em O Silmarillion).",
+        "Formas registradas, não tabela completa."
+      ],
+      "https://eldamo.org/content/words/word-2588932767.html"
+    ],
+    [
+      "sil- · brilhar (luz branca)",
+      "Quenya",
+      [
+        "síla — presente de sil-, atestado na saudação de Frodo a Gildor, O Senhor dos Anéis (LotR/81).",
+        "Não inferir automaticamente outras formas."
+      ],
+      "https://eldamo.org/content/words/word-2448984617.html"
+    ],
+    [
+      "car- · fazer",
+      "Sindarin",
+      [
+        "cerin — presente 1ª singular; câr — presente 3ª singular; cerir — presente 3ª plural (PE17/132).",
+        "Formas registradas no mesmo conjunto de notas; há outras variantes, não incluídas aqui."
+      ],
+      "https://eldamo.org/content/words/word-3736354243.html"
+    ],
+    [
+      "tol- · vir",
+      "Sindarin",
+      [
+        "tôl — presente 3ª singular (WJ/254; PE17/166).",
+        "tolo — imperativo (VT44/21–25).",
+        "Evitar introduzir telin, reconstrução moderna não atestada."
+      ],
+      "https://eldamo.org/content/words/word-2756894593.html"
+    ],
+    [
+      "Imperativos documentados",
+      "Sindarin",
+      [
+        "ped- → pedo (falar), minna- → minno (entrar), edra- → edro (abrir), nor- → noro (correr), lasta- → lasto (escutar).",
+        "Formas registradas em O Senhor dos Anéis (LotR/213, 305, 307), não inventadas por algoritmo."
+      ],
+      "https://eldamo.org/content/words/word-3326716807.html"
+    ]
+  ],
+  "aliases": {
+    "Frodo": "Frodo Bolseiro",
+    "Sam": "Samwise Gamgi",
+    "Aragorn": "Aragorn II",
+    "Arwen": "Arwen Undómiel",
+    "Bilbo": "Bilbo Bolseiro",
+    "Gollum": "Gollum (Sméagol)",
+    "Merry": "Meriadoc Brandebuque",
+    "Pippin": "Peregrin Tûk",
+    "Gríma": "Gríma Língua de Cobra",
+    "Bard": "Bard, o Arqueiro",
+    "Thorin": "Thorin Escudo de Carvalho"
+  }
+}
