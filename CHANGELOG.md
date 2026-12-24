@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.49 — Fé, Filosofia e Teologia
+- As 27 fichas novas da 12.48 ganham a linha "Onde encontrar a história", com link da editora, da loja ou do streaming oficial (Marvel, DC, Dark Horse, Kodansha, Netflix, Disney, Steam, Penguin Random House, Macmillan, Project Gutenberg e outros). Duas ficam sem link e dizem por quê: heróis católicos das HQs e Harry Potter.
+- Script tools/fe_onde_encontrar.py.
+
 ## 12.48 — Fé, Filosofia e Teologia
 - Três temas novos de Tolkien: tradutor do Livro de Jonas, o Pai-Nosso e a Ave-Maria em quenya e a conversa de Addison's Walk.
 - Nova área "Cultura nerd" com 24 fichas: Nárnia, Chesterton, Doutor Destino, a mão de Santa Teresa e a manopla de Thanos, Superman, Demolidor, Noturno, Justiceiro, santos em quadrinhos da Marvel, Caçadora, Hellboy, Azrael, Constantine, O Reino do Amanhã, Harry Potter, Evangelion, Trigun, Saint Young Men, Kingdom Come: Deliverance, Blasphemous, as cruzes apagadas pela Nintendo, Um Cântico para Leibowitz e Gene Wolfe. Cada ficha diz o grau de confiança e corrige os mitos.
