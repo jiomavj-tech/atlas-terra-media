@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.53 — Correção do carregamento
+- Botão de compartilhar: o estilo dele foi para o cabeçalho do arquivo. Antes ficava no fim (depois de ~16 MB) e, enquanto o Atlas carregava no celular, o ícone aparecia como um quadro verde gigante com três bolas pretas.
+- Teste novo `tools/teste_estilo_no_cabecalho.py`: avisa se algum estilo do Início ficar depois do conteúdo que ele enfeita.
+
 ## 12.52 — Academia Linguística de Arda
 - Catálogo de 62 línguas e variedades, incluindo concepções históricas de Tolkien e seis reconstruções modernas explicitamente não canônicas; nove notas de evolução.
 - Gramática e conjugação: fichas de estudo com fontes; consulta assistida bidirecional, tradução integral somente quando já registrada.
