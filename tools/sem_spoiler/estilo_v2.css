@@ -1,0 +1,13 @@
+#atlasLeituraBox{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 10px;padding:10px 12px;border:1px solid #6d6346;border-radius:12px;background:#13261f;color:#d8cba6;font-size:14px;max-width:100%;box-sizing:border-box}
+#atlasLeituraBox select{flex:1 1 220px;min-width:0;max-width:100%;min-height:44px;padding:8px;border-radius:10px;border:1px solid #8c784b;background:#18372e;color:#f1e2bb;font-size:15px}
+#atlasLeituraAviso{flex:1 1 100%;margin:0;font-size:13px;color:#c8d3c8}
+#atlasLeituraRetomar{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+#atlasLeituraRetomar:empty{display:none}
+#atlasLeituraRetomar button,.atlas-leitura-alerta button{min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid #d4b16a;color:#f6e7bd;background:#18372e}
+.atlas-spoiler-veu{margin:10px 0;padding:12px;border:1px dashed #d4b16a;border-radius:10px;background:#1d3a30;color:#f6e7bd;font-size:14px;overflow-wrap:anywhere}
+.atlas-spoiler-veu button{margin-top:8px;min-height:44px;padding:6px 12px;border-radius:10px;border:1px solid #d4b16a;background:#18372e;color:#f6e7bd}
+.atlas-spoiler-veu a{color:#f3d68d}
+.atlas-v50-card.atlas-leitura-card{min-height:72px;padding:12px;text-align:left;justify-content:center;overflow-wrap:anywhere}
+.atlas-leitura-alerta{box-sizing:border-box;width:100%;margin:5px 0;padding:8px;color:#e7d4a5;background:#18372e;border:1px solid #795f31;border-radius:8px;font-size:12px;overflow-wrap:anywhere}
+.atlas-leitura-alerta[hidden]{display:none!important}
+html[data-atlas-leitura="ativa"] #atlasHomeGraph{display:none!important}
