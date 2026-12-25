@@ -21,6 +21,8 @@ SAIDA = '/tmp/claude-0/refazer/'
 PASTA_HI = os.path.join(REPO, 'imagens', 'relevo')
 
 # os 4 lugares mais antigos têm gerador próprio (escrevem na pasta atual)
+# lugares criados depois da 12.58: nome do arquivo de saída -> (identificador no index.html, nome mostrado)
+NOVOS = {'pantanos': ('pantanos-mortos', 'Pântanos Mortos'), 'trolls': ('colinas-trolls', 'Colinas dos Trolls')}
 ESPECIAIS = {'desenhar_condado.py': 'shire', 'desenhar_minas_tirith.py': 'mt',
              'desenhar_valfenda.py': 'vf', 'desenhar_montanha_perdicao.py': 'md'}
 
@@ -86,7 +88,7 @@ def main():
     scripts = sorted(f for f in glob.glob(os.path.join(AQUI, 'regioes', '*.py'))
                      if not os.path.basename(f).startswith(('reg.py', 'integrar')))
     scripts += [os.path.join(AQUI, f) for f in ESPECIAIS]
-    assert len(scripts) == 28, len(scripts)
+    assert len(scripts) >= 28, len(scripts)
     if os.path.exists(SAIDA): shutil.rmtree(SAIDA)
     with ThreadPoolExecutor(max_workers=max(1, min(4, os.cpu_count() or 1))) as ex:
         lo = list(ex.map(lambda f: rodar(f, 1), scripts))
@@ -105,7 +107,10 @@ def main():
         casas = lambda L: [m for m in L if m[0] in ('smial', 'house', 'bigsmial')]
         if n == 'shire' and casas(Jh['models']) != casas(J['models']):
             raise RuntimeError('Condado: casas diferentes na resolução dobrada')
-        sid, d = E[tuple(J['rect'])]
+        if tuple(J['rect']) in E:
+            sid, d = E[tuple(J['rect'])]
+        else:
+            sid, nome = NOVOS[n]; d = {'name': nome}
         b64 = lambda f, t: 'data:image/' + t + ';base64,' + base64.b64encode(open(f, 'rb').read()).decode()
         hib = open(os.path.join(dh, nh + '_tex.webp'), 'rb').read()
         nomehi = 'imagens/relevo/%s-%s.webp' % (sid, hashlib.sha256(hib).hexdigest()[:10])
@@ -122,7 +127,10 @@ def main():
         tag = ('<script id="atlas-detail-%s">window.ATLAS_DETAILS=window.ATLAS_DETAILS||[];window.ATLAS_DETAILS.push(' % sid
                + json.dumps(novo, separators=(',', ':'), ensure_ascii=False) + ');</script>')
         k = '<script id="atlas-detail-%s">' % sid
-        i = s.index(k); j = s.index('</script>', i) + 9; s = s[:i] + tag + s[j:]
+        if k in s:
+            i = s.index(k); j = s.index('</script>', i) + 9; s = s[:i] + tag + s[j:]
+        else:
+            s = s.replace('<script id="atlas-v86-relevo">', tag + '\n<script id="atlas-v86-relevo">', 1)
     print('texturas dobradas: %.1f MB' % (total_hi / 1e6))
     # os nomes de perto seguem o desenho: se uma marca mudou um pouco de lugar (água redesenhada), o nome vai junto
     i = s.index('const P={Condado:'); j = s.index('};', i); bloco = s[i:j]; mud = 0

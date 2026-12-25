@@ -260,5 +260,40 @@ def _c(o):
     if isinstance(o,(np.floating,float)): return round(float(o),3)
     if isinstance(o,np.integer): return int(o)
     return o
+# ===== v12.59: Osgiliath mais rica (A Sociedade do Anel, livro II, cap. 2; O Retorno do Rei, livro V, cap. 4) =====
+# a antiga capital em ruínas nas duas margens: muros de cais, torres partidas, arcadas e entulho; a ponte já
+# estava quebrada no meio (acima)
+ro=np.random.default_rng(2759);STO='#c4beb0';STO2='#b2ac9e'
+for side,xe in [(-1,wx0),(1,wx1)]:
+    # muro do cais, ao longo da margem
+    qx=xe-0.12*side
+    MOD.append(['wall',[[round(qx,2),round(OSG[1]-1.9,2)],[round(qx-0.05*side,2),round(OSG[1]-0.6,2)],[round(qx,2),round(OSG[1]+0.6,2)],[round(qx+0.04*side,2),round(OSG[1]+1.9,2)]],0.18,STO2,0.12])
+    # torres partidas, de topo irregular
+    for q in range(5):
+        x,y=xe+side*ro.uniform(0.6,2.4),OSG[1]+ro.uniform(-1.7,1.7)
+        if mask_at(water,x,y)>0.1: continue
+        z=gz(x,y);h=ro.uniform(0.6,1.4);r=ro.uniform(0.11,0.16)
+        MOD.append(['cylA',x,y,z-0.1,z+h,r,r*0.92,8,STO])
+        for t in range(4):
+            a=t*1.57+ro.uniform(0,0.6);MOD.append(['boxA',x+math.cos(a)*r*0.8,y+math.sin(a)*r*0.8,0.04,0.035,z+h-0.02,z+h+ro.uniform(0.03,0.16),a,STO,None])
+    # arcadas: fileiras de pilares com pedaços de arco por cima, umas caídas
+    for q in range(4):
+        x0_,y0_=xe+side*ro.uniform(0.7,2.2),OSG[1]+ro.uniform(-1.5,1.5);ang=ro.uniform(0,3.1)
+        for t in range(6):
+            x,y=x0_+math.cos(ang)*t*0.12,y0_+math.sin(ang)*t*0.12
+            if mask_at(water,x,y)>0.1: continue
+            z=gz(x,y);hh=ro.uniform(0.18,0.34) if ro.random()>0.25 else ro.uniform(0.04,0.1)
+            MOD.append(['boxA',x,y,0.022,0.022,z-0.05,z+hh,ang,STO,None])
+            if hh>0.17 and t<5 and ro.random()<0.6: MOD.append(['boxA',x+math.cos(ang)*0.06,y+math.sin(ang)*0.06,0.065,0.025,z+hh,z+hh+0.035,ang,STO2,None])
+    # muros quebrados das casas e entulho
+    for q in range(18):
+        x,y=xe+side*ro.uniform(0.4,2.7),OSG[1]+ro.uniform(-1.9,1.9)
+        if mask_at(water,x,y)>0.1: continue
+        z=gz(x,y)
+        if q%3==0: MOD.append(['blobA',x,y,z-0.02,[[0.08,0],[0.06,0.04],[0,0.06]],6,STO2])
+        else: MOD.append(['boxA',x,y,ro.uniform(0.08,0.2),0.02,z-0.05,z+ro.uniform(0.08,0.26),ro.uniform(0,3.1),STO,None])
+# pedaços da ponte caídos no rio, entre os dois lados quebrados
+for t in range(3):
+    x=wx0+(wx1-wx0)*(0.46+t*0.06);MOD.append(['blobA',x,OSG[1]+ro.uniform(-0.15,0.15),gz(x,OSG[1])-0.15,[[0.12,0],[0.1,0.1],[0,0.14]],6,STO2])
 json.dump({'rect':[X0,Y0,X1,Y1],'models':_c(MOD),'trees':_c(TREES),'tops':_c(TOPS),'places':{k:[round(float(x),2),round(float(y),2)] for k,(x,y) in PL.items()}},open('mt.json','w'),separators=(',',':'))
 import os;print('casas',nh,'modelos',len(MOD),'árvores',len(TREES),'zc',round(zc,2),{f:os.path.getsize(f) for f in ['mt_tex.webp','mt_h.png','mt.json']})
