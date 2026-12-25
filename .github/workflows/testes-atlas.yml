@@ -34,7 +34,7 @@ jobs:
       - name: Teste de fumaça (todas as seções)
         run: python tools/teste_fumaca.py
       - name: Medir o trabalho do celular na abertura (só informa)
-        run: python tools/medir_abertura.py
+        run: python tools/medir_variante.py
       - name: Fotos da abertura
         if: always()
         uses: actions/upload-artifact@v4
