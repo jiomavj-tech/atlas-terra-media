@@ -1,37 +1,39 @@
 # Histórico de mudanças
 
-## Próxima versão (a publicar) — Etapa 8: sem spoiler
-- Em Pessoas, "📖 Até onde já li" (O Hobbit, cap. 1 a 19). Esconde os personagens que ainda não apareceram e cobre o resumo das fichas que contam coisas de capítulos mais adiante, com "Mostrar mesmo assim". A busca do Início também respeita.
-- Dados em tools/sem_spoiler/integrar.py (só números de capítulo). Teste: tools/teste_sem_spoiler.py.
-
-## Próxima versão (a publicar) — Etapa 3: Voltar e links
+## Próxima versão (a publicar) — Etapas 3, 6, 7, 8, 10 e 12 do plano
+### Etapa 3: Voltar e links
 - Cada tela e cada ficha de personagem tem endereço próprio (#cronologia, #pessoa/frodo-bolseiro). O Voltar do celular volta uma tela em vez de fechar o Atlas.
 - Um link de ficha abre direto nela; o Voltar leva ao Início do Atlas.
 - O botão de compartilhar manda a tela ou a ficha aberta.
 - Testes: tools/teste_rotas.py; tools/medir_abertura.py mede o trabalho do celular para abrir.
 
-## Próxima versão (a publicar) — Etapa 6: busca única
+### Etapa 6: busca única
 - A busca do Início procura em personagens, lugares do mapa, obras e eras da Teia, palavras élficas e estudos de Fé, e mostra o resultado ali mesmo, em grupos. Não pula mais para a galeria na primeira letra.
 - Teste: tools/teste_busca.py.
+
+### Etapa 7: favoritos
+- Botão ☆ Favoritar nas fichas de personagem. O Início mostra "↩ Continuar" com a última ficha aberta e a lista de favoritos, guardados só no celular.
+- Teste: tools/teste_favoritos.py.
+
+### Etapa 8: sem spoiler
+- Em Pessoas, "📖 Até onde já li" (O Hobbit, cap. 1 a 19). Esconde os personagens que ainda não apareceram e cobre o resumo das fichas que contam coisas de capítulos mais adiante, com "Mostrar mesmo assim". A busca do Início também respeita.
+- Dados em tools/sem_spoiler/integrar.py (só números de capítulo). Teste: tools/teste_sem_spoiler.py.
+
+### Etapa 10: Teia completa
+- A Teia do Início passa a ter todos os 190 personagens das fichas, ligados pelas conexões auditadas, e filtros por obra: O Hobbit, O Senhor dos Anéis, O Silmarillion, Jogos e séries. O que fica fora do filtro aparece apagado.
+- O cartão de um personagem na Teia ganha "Abrir a ficha".
+- Teste: tools/teste_teia.py.
+
+### Etapa 12: Fé ligada
+- Cada ficha de personagem mostra os estudos de Fé que o citam; cada estudo mostra botões para as fichas dos personagens citados. As ligações vêm só da linha "Personagens" de cada estudo.
+- Teste: tools/teste_fe_ligada.py.
+
 ## 12.55 — Academia Linguística: aprofundamento e fontes
 - 26 verbetes de manuscritos históricos (separados do corpus tardio), 18 estudos de gramática e 10 de conjugação; 5.891 verbetes e 22 filtros linguísticos.
 - 54 fichas de adaptações revisadas com evidência delimitada, inferência cultural ou informação não determinada; preservadas as 136 literárias.
 - Cirth: quarta variante e comparação histórica de sinais. Tengwar: variantes do modo clássico, numerais em Beleriand e panorama de seis famílias. Sarati: dez direções/estilos do transcritor R17, seis valorações documentais, fontes originais preservadas.
 - 62 fichas do catálogo com 75 links individuais e referências bibliográficas; reconstruções modernas continuaram separadas do material de Tolkien.
 - Testes offline das quatro frentes em 360 e 400 px; preservação das outras áreas do Atlas.
-
-## Próxima versão (a publicar) — Etapa 7: favoritos
-- Botão ☆ Favoritar nas fichas de personagem. O Início mostra "↩ Continuar" com a última ficha aberta e a lista de favoritos, guardados só no celular.
-- Teste: tools/teste_favoritos.py.
-
-## Próxima versão (a publicar) — Etapa 12: Fé ligada
-- Cada ficha de personagem mostra os estudos de Fé que o citam; cada estudo mostra botões para as fichas dos personagens citados. As ligações vêm só da linha "Personagens" de cada estudo.
-- Teste: tools/teste_fe_ligada.py.
-
-## Próxima versão (a publicar) — Etapa 10: Teia completa
-- A Teia do Início passa a ter todos os 190 personagens das fichas, ligados pelas conexões auditadas, e filtros por obra: O Hobbit, O Senhor dos Anéis, O Silmarillion, Jogos e séries. O que fica fora do filtro aparece apagado.
-- O cartão de um personagem na Teia ganha "Abrir a ficha".
-- Teste: tools/teste_teia.py.
 
 ## 12.54 — Abrir na hora, Início sem pulos e testes automáticos
 - Abre na hora com a cópia guardada no celular; a versão nova é baixada por trás, conferida e trocada com um toque em "Abrir agora" (sw.js, cache atlas-v3).
@@ -72,18 +74,14 @@
 ## 12.46 — Fé, Filosofia e Teologia
 - Nove questões tomistas integrais com guias em português; 19 estudos aprofundados; revisão de licenças e autoria da biblioteca.
 
-
 ## 12.45 — Fé, Filosofia e Teologia
 - Artigo integral de Mosley (CC BY 4.0) em PDF original offline com leitura por página, guias em português para as cinco questões tomistas, 15 estudos aprofundados.
-
 
 ## 12.44 — Fé, Filosofia e Teologia
 - Biblioteca ampliada a 20 referências, cinco questões integrais da Suma Teológica em inglês offline, 12 estudos aprofundados e navegação individual preservada.
 
-
 ## 12.43 — Fé, Filosofia e Teologia
 - 114 estudos e 76 conceitos; índice paginado, leitura individual, biblioteca de 15 referências com direitos indicados, seis estudos aprofundados e glossário pesquisável.
-
 
 ## 12.42
 - Léxico 100% em português: as 4.157 glosas que estavam em inglês (palavras de notas e rascunhos de Tolkien, fora das obras publicadas) foram traduzidas. Marcadas com ⁂; o filtro "só palavras das obras publicadas" continua funcionando.
@@ -92,7 +90,6 @@
 
 ## 12.42 — Fé, Filosofia e Teologia
 - Novo módulo offline com 102 estudos originais e 68 conceitos de glossário, referências literárias e doutrinais, busca e filtros; preservadas as melhorias da 12.41.
-
 
 ## 12.41
 - Mais nomes da Martins Fontes (Silmarillion de Waldéa Barcellos e O Senhor dos Anéis): Rei dos Bruxos (restos de "Rei-Bruxo"), Nienor, Nirnaeth Arnoediad, Gelo Atritante, Orientais (eram "Lestenses"), Pés-peludos, Terrapardenses, Folde Ocidental, Estrada Leste, Vigia na Água.
@@ -200,12 +197,10 @@
 - Transcritor didático offline: vogais, ditongos selecionados e consoantes; marcas esquemáticas e casos não suportados sinalizados.
 - Preservadas as imagens, mapas e navegação da versão 12.16.
 
-
 ## 12.16 — 06/12/2026 — Línguas e Dialetos de Arda
 - Novo módulo offline: catálogo, dicionário, reinos, personagens, origens, escritas, pronúncia e treino.
 - Tengwar com 38 contornos Alcarin, Sindarin básico e Cirth numérico. Quenya, Cirth gráfico e Sarati ainda não completos.
 - Integração pontual preserva mapas e retratos da versão 12.15.
-
 
 ## 12.15 — 05/12/2026 — botão para forçar a atualização
 - **Início**: cartão "🔄 Forçar atualização" com a versão atual. Ele apaga as cópias guardadas no celular (service worker e cache) e recarrega o app direto do GitHub.
