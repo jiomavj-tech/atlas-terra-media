@@ -65,6 +65,33 @@ for q in range(120):
     x,y=R.rng.uniform(R.X0,R.X1),R.rng.uniform(R.Y0,R.Y1)
     if abs((x-G[0])*nx_+(y-G[1])*ny_)>4 or (x-G[0])*ux_+(y-G[1])*uy_>-1.5 or R.at(roadm,x,y)>0.05: continue
     M.append(['blobA',x,y,gz(x,y)-0.03,[[0.12,0],[0.1,0.05],[0,0.08]],6,'#3e3a36'])
+# ===== v12.58: mais detalhe =====
+rr=np.random.default_rng(10101)
+ang=math.atan2(ny_,nx_)
+# "sobre as ameias, sentinelas andavam sem parar" (As Duas Torres, livro IV, cap. 3): vigias e tochas na muralha
+for s_ in (-1,1):
+    for k in range(7):
+        t=0.45+k*0.22;x,y=G[0]+nx_*t*s_,G[1]+ny_*t*s_
+        M.append(['cylA',x,y,zg+1.0,zg+1.11,0.022,0.018,5,'#0a0a0a'])
+        if k%2==0: M.append(['discA',x-ux_*0.13,y-uy_*0.13,zg+1.08,-ux_,-uy_,0.025,[1.0,0.45,0.12,1.0]])
+# "a rocha dos morros dos dois lados furada em cem cavernas e buracos de verme" (mesmo capítulo)
+for k in range(22):
+    s_=1 if k%2 else -1;t=rr.uniform(2.1,3.4);a_=rr.uniform(-1.4,1.6)
+    x,y=G[0]+nx_*t*s_+ux_*a_,G[1]+ny_*t*s_+uy_*a_;z=gz(x,y)+0.05
+    M.append(['discA',x-nx_*s_*0.05,y-ny_*s_*0.05,z,-nx_*s_,-ny_*s_,rr.uniform(0.05,0.09),'#060606'])
+# a última batalha (O Retorno do Rei, livro V, cap. 10): o exército do Oeste nos dois morros de escória,
+# com os estandartes de Aragorn (a Árvore Branca e as sete estrelas em negro), de Dol Amroth e de Rohan
+BAN=[('#101014','#f2f0e8'),('#2d4f8a','#f2f0e8'),('#2f6a2f','#f2f0e8')]
+for i,(sx,sy) in enumerate(SL):
+    z0=gz(sx,sy)+0.3
+    for k in range(16):
+        a=k/16*6.28+i;r=0.22+0.12*(k%3);x,y=sx+math.cos(a)*r,sy+math.sin(a)*r;z=gz(sx,sy)-0.05+float(np.interp(r,[0,0.3,0.5,0.6],[0.36,0.3,0.18,0]))
+        M.append(['cylA',x,y,z-0.02,z+0.1,0.022,0.016,5,'#9aa0a8'])
+    for j,(cf,cs) in enumerate(BAN if i==0 else BAN[1:]):
+        x,y=sx+(j-0.5)*0.16,sy-0.05
+        M.append(['cylA',x,y,z0-0.05,z0+0.5,0.007,0.007,4,'#5a4a3a'])
+        M.append(['boxA',x+0.06,y,0.06,0.004,z0+0.36,z0+0.48,0,cf,None])
+        M.append(['discA',x+0.06,y+0.006,z0+0.42,0,1,0.022,cs])
 R.TOPS=[[G[0],G[1],1.4,0.4],[TW[0][0],TW[0][1],3.2,0.4],[TW[1][0],TW[1][1],3.2,0.4]]
 R.PL={'Morannon':G,'Narchost':TW[1],'Carchost':TW[0],'MorrosEscoria':SL[0],'Dagorlad':(G[0]-ux_*10,G[1]-uy_*10),'Udun':(G[0]+ux_*7,G[1]+uy_*7)}
 R.save_json()

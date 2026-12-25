@@ -5,6 +5,7 @@
    "Versão nova pronta" e um toque troca. Sem cópia guardada (primeiro acesso),
    baixa da internet como antes.
    Os retratos ficam em imagens/retratos/ (fora do index.html, desde a etapa 5).
+   As texturas em resolução dobrada dos lugares do mapa 3D ficam em imagens/relevo/ (desde a 12.58).
    Eles são guardados junto com a página: a lista sai do próprio index.html,
    então o Atlas continua abrindo inteiro sem internet. */
 const CACHE = 'atlas-v3';
@@ -13,7 +14,7 @@ const FILES = [PAGINA, './manifest.webmanifest', './icon-192.png', './icon-512.p
 
 /* endereços das imagens que a página usa (os nomes levam a impressão digital da imagem) */
 function imagensDa(texto) {
-  return [...new Set(texto.match(/imagens\/retratos\/[A-Za-z0-9._-]+\.(?:webp|png)/g) || [])].map(u => './' + u);
+  return [...new Set(texto.match(/imagens\/(?:retratos|relevo)\/[A-Za-z0-9._-]+\.(?:webp|png)/g) || [])].map(u => './' + u);
 }
 
 /* guarda as imagens que faltam; com apagar=true, tira as que a página não usa mais */

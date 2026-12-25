@@ -54,6 +54,35 @@ for _ in range(34000):
     if R.at(water,x,y)>0.05 or R.at(roadm,x,y)>0.1: continue
     if math.hypot(x-GATE[0],y-GATE[1])<0.5 or math.hypot(x-FEAST[0],y-FEAST[1])<0.45: continue
     if R.rng.random()<0.12: R.tree(x,y,R.rng.uniform(0.75,1.2),1 if R.rng.random()<0.6 else 0,(C(34,56,34) if y>GATE[1]+5 else C(46,76,40))*R.rng.uniform(0.8,1.2))
+# ===== v12.58: mais detalhe (O Hobbit, cap. 8 "Moscas e aranhas" e cap. 9 "Barris soltos") =====
+rr=np.random.default_rng(23101)
+# guardas élficos nos portões e lanternas ao longo da trilha até a ponte
+for s_ in (-1,1):
+    x,y=GATE[0]+s_*0.32,GATE[1]+0.14;z=gz(x,y)
+    M.append(['cylA',x,y,z-0.02,z+0.11,0.018,0.014,6,'#4a6a3a']);M.append(['cylA',x+0.025*s_,y,z,z+0.17,0.003,0.003,3,'#c8c8c0'])
+for (x,y) in PATH[2:5]:
+    for dd in (0.25,0.6):
+        px,py=x+dd,y-0.12;z=gz(px,py);M.append(['cylA',px,py,z,z+0.18,0.006,0.006,4,'#5a4a34']);M.append(['capA',px,py,z+0.19,0,0.022,6,[1.0,0.85,0.5,0.9]])
+# a festa na clareira: "tochas presas nas árvores em volta" e os elfos sentados ao redor do fogo
+for k in range(9):
+    a=k/9*6.28+0.2;x,y=FEAST[0]+math.cos(a)*0.62,FEAST[1]+math.sin(a)*0.55;z=gz(x,y)
+    M.append(['cylA',x,y,z,z+0.24,0.008,0.008,4,'#4a3a28']);M.append(['capA',x,y,z+0.25,0,0.03,6,[1.0,0.6,0.2,1.0]])
+for k in range(12):
+    a=k/12*6.28+0.1;x,y=FEAST[0]+math.cos(a)*0.4,FEAST[1]+math.sin(a)*0.36;z=gz(x,y)
+    M.append(['cylA',x,y,z,z+0.07,0.016,0.012,5,['#6a8a4a','#8a9a6a','#5a7a5a'][k%3]])
+# mais barris descendo o rio depois da fuga, e barris vazios junto do alçapão
+for k in range(8):
+    q=pts[np.argmin(np.hypot(pts[:,0]-(TRAP[0]+3.6+k*0.55),pts[:,1]-(TRAP[1]+2.0+k*0.3)))]
+    M.append(['cylA',float(q[0]),float(q[1]),gz(q[0],q[1])-0.01,gz(q[0],q[1])+0.045,0.03,0.03,7,'#9a7448'])
+for k in range(4):
+    x,y=TRAP[0]-0.25+k*0.07,TRAP[1]-0.18;z=gz(x,y);M.append(['cylA',x,y,z,z+0.07,0.028,0.028,7,'#8a6438'])
+# grandes árvores velhas em volta da colina dos salões
+BIG=[]
+for k in range(8):
+    a=k/8*6.28+0.4;x,y=HALL[0]+math.cos(a)*1.35,HALL[1]+math.sin(a)*1.1
+    if math.hypot(x-GATE[0],y-GATE[1])<0.6: continue
+    M.append(['tree_big',round(x,2),round(y,2),round(float(rr.uniform(0.9,1.25)),2)]);BIG.append((x,y))
+R.TREES=[t for t in R.TREES if all(math.hypot(t[0]-x,t[1]-y)>0.45 for x,y in BIG) and math.hypot(t[0]-FEAST[0],t[1]-FEAST[1])>0.75]
 R.TOPS=[[GATE[0],GATE[1],1.2,0.4]]
 R.PL={'PortoesThranduil':GATE,'SalaoThranduil':HALL,'AlcapaoBarris':TRAP,'ClareiraElfos':FEAST,'TeiasAranhas':WEB,'RioFlorestaAlto':(float(down[0])+3.0,float(down[1])+1.6)}
 R.save_json()

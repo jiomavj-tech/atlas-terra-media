@@ -3,6 +3,12 @@ import numpy as np, cv2, json, math, os, base64
 from PIL import Image
 ME='/tmp/claude-0/me/'
 HSW=46*1.35
+# ATLAS_PX_MULT=2 refaz só a textura em resolução dobrada (malha, modelos e árvores ficam da rodada normal);
+# ATLAS_OUT troca a pasta de saída sem mexer nos scripts das regiões.
+PXM=float(os.environ.get('ATLAS_PX_MULT','1'))
+# lugares cujo desenho é medido na própria água (onde o lago estreita, onde fica a margem): ali a água fica
+# como era, senão as quedas, as ruínas e os nomes mudariam de lugar
+AGUA_ORIGINAL={'rauros'}
 def sstep(a,b,x): t=np.clip((x-a)/(b-a),0,1);return t*t*(3-2*t)
 def gauss(cx,cy,s,X,Y): return np.exp(-((X-cx)**2+(Y-cy)**2)/(2*s*s))
 C=lambda r,g,b: np.array([r,g,b],np.float32)/255
@@ -17,6 +23,7 @@ def base_maps():
     return _h492,_tex,_lm
 class Region:
     def __init__(s,name,X0,Y0,X1,Y1,PX=40,GR=5,seed=1,out='.'):
+        PX=PX*PXM;PX=int(PX) if float(PX).is_integer() else PX;out=os.environ.get('ATLAS_OUT',out);os.makedirs(out,exist_ok=True)
         s.name=name;s.X0,s.Y0,s.X1,s.Y1=X0,Y0,X1,Y1;s.PX=PX;s.GR=GR;s.out=out
         s.TW,s.TH=int((X1-X0)*PX),int((Y1-Y0)*PX);s.GW,s.GH=int((X1-X0)*GR)+1,int((Y1-Y0)*GR)+1
         assert s.GW*s.GH<65000,('malha grande demais',s.GW*s.GH)
@@ -26,7 +33,9 @@ class Region:
         h492,tex,lm=base_maps()
         fx=s.GX/984*491;fy=s.GY/877*437;i0=np.floor(fx).astype(int);j0=np.floor(fy).astype(int);u=fx-i0;v=fy-j0
         s.hb=((h492[j0,i0]*(1-u)+h492[j0,i0+1]*u)*(1-v)+(h492[j0+1,i0]*(1-u)+h492[j0+1,i0+1]*u)*v).astype(np.float32)
-        s.fade=np.clip(np.minimum.reduce([s.GX-X0,X1-s.GX,s.GY-Y0,Y1-s.GY])/4.0,0,1)
+        # transição da região para o mapa de fora: curva suave em até 6 unidades (era reta em 4, e a borda
+        # parecia um degrau ou uma parede de maquete quando o miolo ficava mais alto ou mais baixo que o mapa)
+        s.fade=sstep(0,min(6.0,0.25*min(X1-X0,Y1-Y0)),np.minimum.reduce([s.GX-X0,X1-s.GX,s.GY-Y0,Y1-s.GY]))
         s.MOD=[];s.TREES=[];s.TOPS=[];s.PL={}
     # ruído em textura (grid=False) ou na malha (grid=True)
     def noise(s,base,octv,seed,grid=False):
@@ -50,7 +59,7 @@ class Region:
     def at(s,m,x,y): px,py=s.tp(x,y);return m[min(s.TH-1,max(0,py)),min(s.TW-1,max(0,px))]
     def base_tex(s,blur=0):
         _,tex,_=base_maps();b=cv2.resize(tex[int(s.Y0*2):int(s.Y1*2),int(s.X0*2):int(s.X1*2)],(s.TW,s.TH),interpolation=cv2.INTER_CUBIC)
-        return cv2.GaussianBlur(b,(0,0),blur) if blur else b
+        return cv2.GaussianBlur(b,(0,0),blur*PXM) if blur else b
     def line_mask(s,pts,w,blur=0.9,closed=False):
         m=np.zeros((s.TH,s.TW),np.float32);cv2.polylines(m,[np.array([s.tp(x,y) for x,y in pts],np.int32)],closed,1.0,max(1,int(w*s.PX)),cv2.LINE_AA)
         return cv2.GaussianBlur(m,(0,0),blur) if blur else m
@@ -65,7 +74,7 @@ class Region:
         Lv=np.array([-0.62,-0.55,0.56]);Lv/=np.linalg.norm(Lv)
         nn=np.dstack([-gx_,-gy_,np.ones_like(hf)]);nn/=np.linalg.norm(nn,axis=2,keepdims=True)
         lam=np.clip(nn@Lv,0,1);flatL=float(Lv[2])
-        Lt=(amb+dif*(lam-flatL)+0.42*flatL)*np.clip(1-(cv2.GaussianBlur(hf,(0,0),30)-hf)*0.04,0.65,1)
+        Lt=(amb+dif*(lam-flatL)+0.42*flatL)*np.clip(1-(cv2.GaussianBlur(hf,(0,0),30*PXM)-hf)*0.04,0.65,1)
         cool=np.array([0.55,0.62,0.82]);warm=np.array([1.10,1.02,0.88]);mixw=np.clip(Lt,0,1.2)[...,None]/1.2
         fin=img*(cool*(1-mixw)+warm*mixw)*Lt[...,None]
         if tint is not None: fin=fin*np.asarray(tint)
@@ -80,12 +89,21 @@ class Region:
         out=np.clip(fin*bw+base*(1-bw),0,1)
         cv2.imwrite(os.path.join(s.out,s.name+'_tex.webp'),cv2.cvtColor((out*255).astype(np.uint8),cv2.COLOR_RGB2BGR),[cv2.IMWRITE_WEBP_QUALITY,88])
         Image.fromarray((out*255).astype(np.uint8)).resize((s.TW//2,s.TH//2)).save(os.path.join(s.out,'prev.png'))
+    def _water_crop(s):
+        if s.name in AGUA_ORIGINAL:
+            return np.load(ME+'water.npy')[int(s.Y0*2):int(s.Y1*2),int(s.X0*2):int(s.X1*2)]
+        # o mapa de água tem só 2 pontos por unidade e é quase preto e branco: sem desfocar antes de ampliar,
+        # a margem de rio e de mar sai em escadinha quando se chega perto
+        w=np.load(ME+'water.npy');m=4
+        y0,y1,x0,x1=int(s.Y0*2),int(s.Y1*2),int(s.X0*2),int(s.X1*2)
+        big=cv2.GaussianBlur(w[max(0,y0-m):y1+m,max(0,x0-m):x1+m],(0,0),0.6)
+        return big[y0-max(0,y0-m):y0-max(0,y0-m)+(y1-y0),x0-max(0,x0-m):x0-max(0,x0-m)+(x1-x0)]
     def base_water(s,thr=0.45,soft=0.08):
-        w=np.load(ME+'water.npy');crop=w[int(s.Y0*2):int(s.Y1*2),int(s.X0*2):int(s.X1*2)]
+        crop=s._water_crop()
         up=cv2.resize(crop,(s.TW,s.TH),interpolation=cv2.INTER_CUBIC)
         return cv2.GaussianBlur(np.clip((up-thr)/soft,0,1),(0,0),0.9)
     def base_water_grid(s):
-        w=np.load(ME+'water.npy');crop=w[int(s.Y0*2):int(s.Y1*2),int(s.X0*2):int(s.X1*2)]
+        crop=s._water_crop()
         return cv2.resize(crop,(s.GW,s.GH),interpolation=cv2.INTER_AREA)
     def tree(s,x,y,sz,t,c): s.TREES.append([round(x,2),round(y,2),round(sz,2),t,round(float(c[0]),2),round(float(c[1]),2),round(float(c[2]),2)])
     def save_json(s):
