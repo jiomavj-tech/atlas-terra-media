@@ -1,6 +1,6 @@
 import sys;sys.path.insert(0,'/tmp/claude-0/lib')
 from reg import *
-# O Passo Alto (O Hobbit, cap. 4 "Por cima da colina e por baixo da colina" e cap. 6 "Da frigideira para o fogo"):
+# O Passo Alto (O Hobbit, cap. 4 a 6):
 # a trilha sobe de Valfenda até a sela entre os picos; numa tempestade, com os gigantes de pedra atirando rochas uns
 # nos outros, Thorin e companhia se abrigam numa caverna e os gobelins os levam pela fenda do fundo para os túneis.
 # Bilbo sai pela porta dos fundos, mais abaixo do lado leste; a companhia desce uma encosta de pedras soltas até o
@@ -18,7 +18,7 @@ GIANT=(450.2,226.4)                 # a ravina dos gigantes de pedra, ao norte d
 from scipy.spatial import cKDTree
 hbs=cv2.GaussianBlur(R.hb,(0,0),3)
 nz=R.noise(8,5,3,True);nzf=R.noise(30,3,33,True);rid=(1-np.abs(R.noise(14,4,9,True)))**2
-hd=hbs+0.02*nz+0.035*rid*sstep(0.45,0.6,hbs)
+hd=hbs+0.015*nz+0.022*rid*sstep(0.5,0.7,hbs)
 def dist(path):
     P,S=dense(path);T=cKDTree(P);d,i=T.query(np.stack([GX.ravel(),GY.ravel()],1));return d.reshape(GX.shape)
 # a sela do passo: a crista baixa um pouco onde a trilha cruza, e a trilha vira um caminho em plataforma
@@ -26,13 +26,13 @@ dp=dist(PATH)
 hs=cv2.GaussianBlur(hd,(0,0),2.5)
 hd=np.where(dp<1.6,hd+(hs-hd)*(1-sstep(0.25,1.6,dp))*0.85,hd)
 # paredão da caverna, ao norte da trilha
-cl=sstep(CAVE[1]+0.15,CAVE[1]-0.35,GY)*np.exp(-((GX-CAVE[0])/1.4)**2)*sstep(0,1,(CAVE[1]+0.6-GY))
+cl=sstep(CAVE[1]+0.1,CAVE[1]-0.25,GY)*np.exp(-((GX-CAVE[0])/0.9)**2)*np.exp(-((GY-CAVE[1]+0.4)/0.8)**2)
 zc0=float(hd[int((CAVE[1]+0.3-R.Y0)*5),int((CAVE[0]-R.X0)*5)])
-hd=hd+cl*np.maximum(0,zc0+0.09-hd)
+hd=hd+cl*np.maximum(0,zc0+0.014-hd)
 # paredão da porta dos fundos, voltado para o leste
-cb=sstep(BACK[0]+0.1,BACK[0]-0.4,GX)*np.exp(-((GY-BACK[1])/1.1)**2)
+cb=sstep(BACK[0]+0.1,BACK[0]-0.3,GX)*np.exp(-((GY-BACK[1])/0.8)**2)*np.exp(-((GX-BACK[0]+0.4)/0.7)**2)
 zb0=float(hd[int((BACK[1]-R.Y0)*5),int((BACK[0]+0.4-R.X0)*5)])
-hd=hd+cb*np.maximum(0,zb0+0.06-hd)
+hd=hd+cb*np.maximum(0,zb0+0.01-hd)
 # ravina dos gigantes
 hd=hd-0.05*np.exp(-(((GX-GIANT[0])/2.6)**2+((GY-GIANT[1])/0.7)**2))
 # a clareira: chão mais plano
@@ -58,19 +58,19 @@ img=R.paint(img,np.clip(R.line_mask([(GIANT[0]-2.2,GIANT[1]+0.1),(GIANT[0],GIANT
 img,pm=R.road(img,PATH,0.07,C(150,140,118),C(98,90,74))
 BPATH=[(BACK[0]+0.15,BACK[1]),(460.9,229.0)]
 img,_=R.road(img,BPATH,0.04,C(120,112,96),C(88,80,66))
-fin=R.light(img)
+fin=R.light(img,amb=0.74,dif=0.5)
 R.save_tex(fin)
 # ================= MODELOS =================
 M=R.MOD;rr=np.random.default_rng(3310)
 # a caverna: boca escura no paredão, com a rocha por cima, e os pôneis presos lá dentro na entrada
 zc=gz(CAVE[0],CAVE[1]+0.25)
-M.append(['blobA',CAVE[0],CAVE[1]-0.35,zc-0.05,[[0.55,0],[0.5,0.2],[0.35,0.38],[0,0.45]],9,'#7e7a74'])
-M.append(['discA',CAVE[0],CAVE[1]+0.02,zc+0.12,0,0.95,0.14,'#0a0908'])
+M.append(['blobA',CAVE[0],CAVE[1]-0.3,zc-0.05,[[0.6,0],[0.55,0.3],[0.4,0.55],[0,0.65]],9,'#7e7a74'])
+M.append(['discA',CAVE[0],CAVE[1]+0.04,zc+0.17,0,0.95,0.2,'#0a0908'])
 for k,(dx,col) in enumerate([(-0.12,'#6a4a2e'),(0.04,'#8a6a46'),(0.18,'#5a3e26')]):
     x,y=CAVE[0]+dx,CAVE[1]+0.2;z=gz(x,y)
     M.append(['boxA',x,y,0.045,0.016,z+0.03,z+0.07,0.2,col,None]);M.append(['boxA',x+0.04,y,0.012,0.01,z+0.05,z+0.1,0.2,col,None])
 # a fenda no fundo da caverna, por onde saíram os gobelins, e a luz da espada de Gandalf
-M.append(['boxA',CAVE[0],CAVE[1]-0.02,0.004,0.03,zc+0.02,zc+0.22,0,'#000000',None])
+M.append(['boxA',CAVE[0],CAVE[1]-0.0,0.004,0.04,zc+0.02,zc+0.3,0,'#000000',None])
 # os gigantes de pedra: rochas grandes jogadas pela ravina e lascas espalhadas
 for k in range(14):
     x,y=GIANT[0]+rr.uniform(-2.0,2.0),GIANT[1]+rr.uniform(-0.6,0.6);z=gz(x,y);s=rr.uniform(0.08,0.22)
