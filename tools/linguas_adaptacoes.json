@@ -1,0 +1,808 @@
+[
+  {
+    "nome": "Talion",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "Gondor e a convivência com outros povos do jogo dão contexto à língua comum. Não foi localizada identificação explícita do Westron nas suas falas.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Celebrimbor (versão Shadow)",
+    "linguas": "Sindarin (nome); Tengwar (escrita)",
+    "nota": "A editora identifica seu nome como Sindarin e relata a inscrição em Tengwar no Um Anel. Isso atesta o nome e o uso narrado da escrita, não o domínio falado de Sindarin, Quenya ou Língua Negra.",
+    "categoria": "grafia",
+    "certeza": "Adaptação — nome/escrita atestados",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Eltariel",
+    "linguas": "Línguas élficas (hipótese cultural)",
+    "nota": "A vinculação a Galadriel motiva investigar línguas élficas; não foi localizada confirmação do idioma de suas falas.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Carnán",
+    "linguas": "Não determinado",
+    "nota": "A personagem é um espírito da natureza nesta narrativa. Não se pode concluir que use Entês, Valarin ou a língua de outro povo. Não foi localizada indicação explícita.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — apresentação do jogo",
+        "https://shadowofwar.com/pt-br/about/"
+      ],
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ],
+      [
+        "Xbox Wire — apresentação oficial da personagem no trailer",
+        "https://news.xbox.com/en-us/2017/08/20/middle-earth-shadow-war-exclusive-trailer/"
+      ]
+    ]
+  },
+  {
+    "nome": "Baranor",
+    "linguas": "Fala Comum (hipótese cultural); fala do Harad incerta",
+    "nota": "O personagem vem do Harad, mas foi criado em Gondor. Não se sabe se conserva uma língua haradrim nem se o jogo identifica Westron.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Idril (Shadow of War)",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "Seu serviço em Minas Ithil contextualiza a comunicação com gondorianos. Não foi localizada identificação do idioma falado ou escrito por ela.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Castamir (Shadow of War)",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "A posição em Gondor sugere investigar a fala comum; não foi localizada indicação expressa de um idioma ficcional.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Ratbag",
+    "linguas": "Falas dos Orcs (hipótese cultural)",
+    "nota": "O trailer oficial apresenta um Uruk individual. Não foi localizada classificação de suas falas como língua orc específica ou Língua Negra; não confundir o áudio localizado com idioma interno.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Monolith / WB Games — trailer oficial de Ratbag",
+        "https://www.youtube.com/watch?v=Eq16MaIjMYs"
+      ]
+    ]
+  },
+  {
+    "nome": "Ranger (Olog-hai)",
+    "linguas": "Falas dos Orcs/Ologs (hipótese cultural)",
+    "nota": "O contexto dos Olog-hai é da adaptação. A página oficial não estabelece a língua usada por Ranger. Não deduzir Língua Negra por sua espécie.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — apresentação do jogo",
+        "https://shadowofwar.com/pt-br/about/"
+      ],
+      [
+        "Tolkien Gateway — resumo de Ratbag e Ranger (fonte secundária)",
+        "https://tolkiengateway.net/wiki/Ratbag_the_Meat_Hoarder"
+      ]
+    ]
+  },
+  {
+    "nome": "Bruz",
+    "linguas": "Falas dos Orcs/Ologs (hipótese cultural)",
+    "nota": "Brûz é identificado como Olog-hai no material da editora. Não foi localizada identificação do idioma ficcional das suas falas.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Zog",
+    "linguas": "Falas dos Orcs (hipótese cultural)",
+    "nota": "A fonte oficial situa Zog na sociedade orc; não identifica linguisticamente invocações ou diálogos. Não se presume Língua Negra ritual.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "A Mão Negra de Sauron",
+    "linguas": "Não determinado",
+    "nota": "Agente de Sauron nos jogos Shadow. A fonte publicada menciona sua atuação, mas não identifica suas falas. Servir Sauron não comprova Língua Negra.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "A Torre de Sauron",
+    "linguas": "Não determinado",
+    "nota": "Agente de Sauron nos jogos Shadow. A fonte publicada menciona sua atuação, mas não identifica suas falas. Servir Sauron não comprova Língua Negra.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "O Martelo de Sauron",
+    "linguas": "Não determinado",
+    "nota": "Agente de Sauron nos jogos Shadow. A fonte publicada menciona sua atuação, mas não identifica suas falas. Servir Sauron não comprova Língua Negra.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Agandaûr",
+    "linguas": "Não determinado",
+    "nota": "A descrição da edição Legacy o apresenta como númenóreano negro; Adûnaic e outras línguas são apenas possibilidades, sem identificação de fala individual.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Ficha da edição Legacy divulgada pela distribuidora",
+        "https://store.playstation.com/en-us/concept/10010865/"
+      ]
+    ]
+  },
+  {
+    "nome": "Eradan",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "O manual original o situa entre os Dúnedain do Norte. Não foi localizada documentação que lhe atribua Westron ou Sindarin como repertório confirmado.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Manual oficial de War in the North, personagens jogáveis, p. 5",
+        "https://steamcdn-a.akamaihd.net/steam/apps/32800/manuals/WITN%20PC-GFW%20manual%20online%20final.pdf#page=5"
+      ]
+    ]
+  },
+  {
+    "nome": "Farin",
+    "linguas": "Khuzdul (hipótese cultural)",
+    "nota": "O manual o vincula aos anões de Erebor. Não foi localizado exemplo de um idioma ficcional identificado para o seu grito de batalha ou diálogos.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Manual oficial de War in the North, personagens jogáveis, p. 5",
+        "https://steamcdn-a.akamaihd.net/steam/apps/32800/manuals/WITN%20PC-GFW%20manual%20online%20final.pdf#page=5"
+      ]
+    ]
+  },
+  {
+    "nome": "Andriel",
+    "linguas": "Línguas élficas (hipótese cultural)",
+    "nota": "A erudição e instrução em Valfenda descritas no manual tornam Sindarin ou Quenya possibilidades de pesquisa, não comprovação individual.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Manual oficial de War in the North, personagens jogáveis, p. 5",
+        "https://steamcdn-a.akamaihd.net/steam/apps/32800/manuals/WITN%20PC-GFW%20manual%20online%20final.pdf#page=5"
+      ]
+    ]
+  },
+  {
+    "nome": "Berethor",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "Gondor é o contexto da aventura. O comunicado da EA não identifica idiomas de personagens; a análise do jogo ajuda a identificar o herói. Não foi localizada prova de Westron falado.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Comunicado de Electronic Arts sobre The Third Age (republicação)",
+        "https://www.nintendoworldreport.com/pr/9525/ea-announces-the-third-age"
+      ],
+      [
+        "RPGFan — análise contemporânea do jogo (fonte secundária)",
+        "https://www.rpgfan.com/review/the-lord-of-the-rings-the-third-age-2/"
+      ]
+    ]
+  },
+  {
+    "nome": "Idrial",
+    "linguas": "Línguas élficas (hipótese cultural)",
+    "nota": "Companheira élfica no RPG; não foi localizado diálogo classificado por língua. Um nome élfico não confirma Sindarin ou Quenya falado.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Comunicado de Electronic Arts sobre The Third Age (republicação)",
+        "https://www.nintendoworldreport.com/pr/9525/ea-announces-the-third-age"
+      ],
+      [
+        "The One Ring — análise contemporânea do jogo (fonte secundária)",
+        "https://www.theonering.com/lord-of-the-rings-the-third-age-video-game-review-we-put-eas-new-lotr-rpg-under-the-microscope/"
+      ]
+    ]
+  },
+  {
+    "nome": "Elegost",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "Patrulheiro dúnadan no RPG, não elfo; a análise contemporânea esclarece o povo, mas não identifica a língua de seus diálogos.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Comunicado de Electronic Arts sobre The Third Age (republicação)",
+        "https://www.nintendoworldreport.com/pr/9525/ea-announces-the-third-age"
+      ],
+      [
+        "RPGFan — análise contemporânea do jogo (fonte secundária)",
+        "https://www.rpgfan.com/review/the-lord-of-the-rings-the-third-age-2/"
+      ]
+    ]
+  },
+  {
+    "nome": "Hadhod",
+    "linguas": "Khuzdul (hipótese cultural)",
+    "nota": "O contexto anão sugere investigar Khuzdul, mas a documentação localizada não confirma uso individual.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Comunicado de Electronic Arts sobre The Third Age (republicação)",
+        "https://www.nintendoworldreport.com/pr/9525/ea-announces-the-third-age"
+      ],
+      [
+        "RPGFan — análise contemporânea do jogo (fonte secundária)",
+        "https://www.rpgfan.com/review/the-lord-of-the-rings-the-third-age-2/"
+      ]
+    ]
+  },
+  {
+    "nome": "Morwen (The Third Age)",
+    "linguas": "Fala Comum / Rohírico (hipóteses culturais)",
+    "nota": "A região de Rohan fornece contexto, não prova da língua materna ou de outras línguas da personagem. Não foi localizada fala ficcional identificada.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Comunicado de Electronic Arts sobre The Third Age (republicação)",
+        "https://www.nintendoworldreport.com/pr/9525/ea-announces-the-third-age"
+      ],
+      [
+        "The One Ring — análise contemporânea do jogo (fonte secundária)",
+        "https://www.theonering.com/lord-of-the-rings-the-third-age-video-game-review-we-put-eas-new-lotr-rpg-under-the-microscope/"
+      ]
+    ]
+  },
+  {
+    "nome": "Eaoden",
+    "linguas": "Rohírico (hipótese cultural)",
+    "nota": "A ligação com o séquito de Rohan torna o Rohírico uma possível língua cultural. Não foi localizada declaração linguística individual.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Comunicado de Electronic Arts sobre The Third Age (republicação)",
+        "https://www.nintendoworldreport.com/pr/9525/ea-announces-the-third-age"
+      ],
+      [
+        "The One Ring — análise contemporânea do jogo (fonte secundária)",
+        "https://www.theonering.com/lord-of-the-rings-the-third-age-video-game-review-we-put-eas-new-lotr-rpg-under-the-microscope/"
+      ]
+    ]
+  },
+  {
+    "nome": "Eärnur (Battle for Middle-earth II)",
+    "linguas": "Não determinado",
+    "nota": "A referência secundária situa esta variante na expansão A Ascensão do Rei dos Bruxos. Não foi localizada fonte primária sobre as suas falas; não se importa automaticamente o repertório literário.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Electronic Arts — comunicado oficial de lançamento do jogo",
+        "https://ir.ea.com/press-releases/press-release-details/2006/EA-Ships-The-Lord-of-the-Rings-The-Battle-for-Middle-earth-II-and-The-Lord-of-the-Rings-The-Battle-for-Middle-earth-II-Collectors-Edition-Highly-Anticipated-PC-Game-Ships-Nationwide-Today/default.aspx"
+      ],
+      [
+        "Tolkien Gateway — seção de adaptação de Eärnur (fonte secundária)",
+        "https://tolkiengateway.net/wiki/E%C3%A4rnur"
+      ]
+    ]
+  },
+  {
+    "nome": "Glorfindel (Battle for Middle-earth II)",
+    "linguas": "Línguas élficas (hipótese cultural)",
+    "nota": "Herói da facção élfica nesta adaptação. As descrições promocionais não identificam Sindarin ou Quenya nas vozes do jogo.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Electronic Arts — comunicado oficial de lançamento do jogo",
+        "https://ir.ea.com/press-releases/press-release-details/2006/EA-Ships-The-Lord-of-the-Rings-The-Battle-for-Middle-earth-II-and-The-Lord-of-the-Rings-The-Battle-for-Middle-earth-II-Collectors-Edition-Highly-Anticipated-PC-Game-Ships-Nationwide-Today/default.aspx"
+      ],
+      [
+        "Material promocional da EA sobre as unidades élficas (republicado)",
+        "https://worthplaying.com/article/2006/2/13/news/31012-the-lord-of-the-rings-the-battle-for-middle-earth-ii-x360pc-elven-race-detailed/"
+      ]
+    ]
+  },
+  {
+    "nome": "Haldir (Battle for Middle-earth II)",
+    "linguas": "Línguas élficas (hipótese cultural)",
+    "nota": "O contexto élfico não confirma idioma dos comandos gravados. Não foi encontrada documentação explícita das suas falas.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Electronic Arts — comunicado oficial de lançamento do jogo",
+        "https://ir.ea.com/press-releases/press-release-details/2006/EA-Ships-The-Lord-of-the-Rings-The-Battle-for-Middle-earth-II-and-The-Lord-of-the-Rings-The-Battle-for-Middle-earth-II-Collectors-Edition-Highly-Anticipated-PC-Game-Ships-Nationwide-Today/default.aspx"
+      ],
+      [
+        "Material promocional da EA sobre as unidades élficas (republicado)",
+        "https://worthplaying.com/article/2006/2/13/news/31012-the-lord-of-the-rings-the-battle-for-middle-earth-ii-x360pc-elven-race-detailed/"
+      ]
+    ]
+  },
+  {
+    "nome": "Arwen (Battle for Middle-earth II)",
+    "linguas": "Línguas élficas (hipótese cultural)",
+    "nota": "A personagem jogável é apresentada como filha de Elrond. A fonte promocional não identifica o idioma de suas falas.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Electronic Arts — comunicado oficial de lançamento do jogo",
+        "https://ir.ea.com/press-releases/press-release-details/2006/EA-Ships-The-Lord-of-the-Rings-The-Battle-for-Middle-earth-II-and-The-Lord-of-the-Rings-The-Battle-for-Middle-earth-II-Collectors-Edition-Highly-Anticipated-PC-Game-Ships-Nationwide-Today/default.aspx"
+      ],
+      [
+        "Material promocional da EA sobre as unidades élficas (republicado)",
+        "https://worthplaying.com/article/2006/2/13/news/31012-the-lord-of-the-rings-the-battle-for-middle-earth-ii-x360pc-elven-race-detailed/"
+      ]
+    ]
+  },
+  {
+    "nome": "Lurtz",
+    "linguas": "Falas dos Uruk-hai (hipótese cultural)",
+    "nota": "Wētā confirma que é comandante Uruk-hai. O diretor informa que a trilogia emprega Língua Negra, mas isso não identifica as falas específicas de Lurtz.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Wētā Workshop — apresentação do personagem cinematográfico",
+        "https://www.wetanz.com/us/lurtz-hunter-of-men"
+      ],
+      [
+        "Peter Jackson — entrevista de 2001, idiomas da trilogia (transcrição)",
+        "https://www.theonering.net/torwp/2001/01/14/23022-pjs-qa-transcript-2/"
+      ]
+    ]
+  },
+  {
+    "nome": "Tauriel",
+    "linguas": "Élfico (fala atestada; variedade não confirmada)",
+    "nota": "As notas de produção de A Desolação de Smaug afirmam que a atriz conversa em élfico com os outros elfos. Lilly descreve seu treinamento. As fontes verificadas não individualizam a variedade de cada fala.",
+    "categoria": "fala",
+    "certeza": "Adaptação — fala atestada",
+    "fontes": [
+      [
+        "Notas de produção de A Desolação de Smaug (republicadas)",
+        "https://www.samdb.co.za/titleproductionnotes/1752"
+      ],
+      [
+        "Entrevista direta de Evangeline Lilly sobre a preparação de Tauriel",
+        "https://www.theonering.net/torwp/2013/10/31/81590-evangeline-lilly-explains-the-challenges-of-playing-tauriel-in-peter-jacksons-the-hobbit/"
+      ]
+    ]
+  },
+  {
+    "nome": "Alfrid Lickspittle",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "O diretor o apresenta como funcionário do Mestre da Cidade do Lago. Não foi localizada designação explícita da língua ficcional dos seus diálogos.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Peter Jackson — comunicado de elenco republicado pela imprensa",
+        "https://www.comingsoon.net/movies/news/77737-stephen-fry-confirmed-for-the-hobbit/xwp_curated_content"
+      ]
+    ]
+  },
+  {
+    "nome": "Adar",
+    "linguas": "Quenya (fala atestada); demais repertórios incertos",
+    "nota": "Sam Hazeldine identifica em entrevista uma saudação em Quenya que Adar dirige a Galadriel na segunda temporada. O ator comenta seu estudo de Sindarin e Língua Negra; isso não comprova o uso em cena ou o domínio dessas outras línguas.",
+    "categoria": "fala",
+    "certeza": "Adaptação — fala atestada",
+    "fontes": [
+      [
+        "Sam Hazeldine — entrevista direta sobre fala élfica de Adar",
+        "https://nerdist.com/article/the-rings-of-power-sam-hazeldine-tells-us-everything-there-is-to-know-about-adar-past-present-and-future/"
+      ],
+      [
+        "Bear McCreary, compositor da série — comentário de T1E4",
+        "https://bearmccreary.com/the-lord-of-the-rings-episode-104/"
+      ]
+    ]
+  },
+  {
+    "nome": "Arondir",
+    "linguas": "Sindarin (língua natal identificada)",
+    "nota": "No comentário de T2E6, o compositor identifica expressamente Sindarin como língua natal de Arondir. O texto coral é trilha sonora, não fala individual; a variedade específica não foi confirmada por uma transcrição.",
+    "categoria": "lingua",
+    "certeza": "Adaptação — língua explicitamente identificada",
+    "fontes": [
+      [
+        "Bear McCreary, compositor da série — comentário de T2E6",
+        "https://bearmccreary.com/the-lord-of-the-rings-episode-206/"
+      ],
+      [
+        "Prime Video / Amazon — elenco e personagens da 1ª temporada",
+        "https://www.aboutamazon.com/news/entertainment/meet-the-cast-and-characters-in-the-new-lord-of-the-rings-series"
+      ]
+    ]
+  },
+  {
+    "nome": "Bronwyn",
+    "linguas": "Fala das Terras do Sul (não nomeada)",
+    "nota": "O povo e a origem são descritos pela Prime Video. Não foi localizada identificação de idioma ficcional próprio. Não se aplica automaticamente o Westron da Terceira Era à série da Segunda Era.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Prime Video / Amazon — elenco e personagens da 1ª temporada",
+        "https://www.aboutamazon.com/news/entertainment/meet-the-cast-and-characters-in-the-new-lord-of-the-rings-series"
+      ]
+    ]
+  },
+  {
+    "nome": "Theo",
+    "linguas": "Fala das Terras do Sul (não nomeada)",
+    "nota": "O perfil da Prime Video identifica sua família e comunidade, não um idioma. A região não basta para atribuir língua Adûnaic, Westron ou outra.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Prime Video / Amazon — elenco e personagens da 1ª temporada",
+        "https://www.aboutamazon.com/news/entertainment/meet-the-cast-and-characters-in-the-new-lord-of-the-rings-series"
+      ]
+    ]
+  },
+  {
+    "nome": "Nori Brandifoot",
+    "linguas": "Fala dos pés-peludos; sotaque de base irlandesa",
+    "nota": "A preparadora de idiomas confirma a base irlandesa do sotaque do grupo. O sotaque de produção não constitui uma língua ficcional irlandesa. Elanor Nori Brandyfoot é o nome oficial; a outra ficha é do mesmo personagem.",
+    "categoria": "sotaque",
+    "certeza": "Adaptação — sotaque documentado",
+    "fontes": [
+      [
+        "Leith McPherson, preparadora de idiomas — entrevista direta",
+        "https://www.inverse.com/entertainment/amazon-lord-of-the-rings-rings-of-power-dialect-coach-leith-mcpherson"
+      ],
+      [
+        "Prime Video / Amazon — elenco e personagens da 1ª temporada",
+        "https://www.aboutamazon.com/news/entertainment/meet-the-cast-and-characters-in-the-new-lord-of-the-rings-series"
+      ]
+    ]
+  },
+  {
+    "nome": "Poppy Proudfellow",
+    "linguas": "Fala dos pés-peludos; sotaque de base irlandesa",
+    "nota": "O material oficial situa Poppy nesse grupo; a preparadora descreve o projeto de vozes dos pés-peludos. Não foi localizada identificação de uma língua ficcional própria de Poppy.",
+    "categoria": "sotaque",
+    "certeza": "Adaptação — sotaque documentado",
+    "fontes": [
+      [
+        "Leith McPherson, preparadora de idiomas — entrevista direta",
+        "https://www.inverse.com/entertainment/amazon-lord-of-the-rings-rings-of-power-dialect-coach-leith-mcpherson"
+      ],
+      [
+        "Prime Video / Amazon — apresentação oficial dos personagens",
+        "https://www.aboutamazon.com/news/entertainment/watch-the-new-teaser-trailer-for-the-lord-of-the-rings-the-rings-of-power"
+      ]
+    ]
+  },
+  {
+    "nome": "Disa",
+    "linguas": "Khuzdul da série (canto atestado)",
+    "nota": "Em T2E2, o compositor relata que Disa e duas companheiras cantam em cena a palavra «Meshard», glossada pela produção como promessa em Khuzdul. É evidência de performance da versão televisiva, não domínio integral nem forma necessariamente registrada por Tolkien.",
+    "categoria": "canto",
+    "certeza": "Adaptação — canto em cena atestado",
+    "fontes": [
+      [
+        "Bear McCreary, compositor da série — comentário de T2E2",
+        "https://bearmccreary.com/the-lord-of-the-rings-episode-202/"
+      ]
+    ]
+  },
+  {
+    "nome": "Durin IV (série)",
+    "linguas": "Khuzdul (hipótese cultural)",
+    "nota": "A trilha associada à sua casa e às suas cenas usa Khuzdul. Coros de fundo não comprovam uma fala individual do príncipe; não foi localizada identificação de diálogo próprio.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Bear McCreary, compositor da série — comentário de T2E6",
+        "https://bearmccreary.com/the-lord-of-the-rings-episode-206/"
+      ],
+      [
+        "Prime Video / Amazon — elenco e personagens da 1ª temporada",
+        "https://www.aboutamazon.com/news/entertainment/meet-the-cast-and-characters-in-the-new-lord-of-the-rings-series"
+      ]
+    ]
+  },
+  {
+    "nome": "Eärien",
+    "linguas": "Númenóreano (leitura/escrita ensaiadas)",
+    "nota": "Ema Horvath informa à Amazon que aprendeu a ler e escrever um pouco de númenóreano para o papel. Isso documenta a preparação da atriz; não confirma falas em Adûnaic ou proficiência em cena.",
+    "categoria": "producao",
+    "certeza": "Adaptação — preparação de produção",
+    "fontes": [
+      [
+        "Prime Video / Amazon — elenco e personagens da 1ª temporada",
+        "https://www.aboutamazon.com/news/entertainment/meet-the-cast-and-characters-in-the-new-lord-of-the-rings-series"
+      ]
+    ]
+  },
+  {
+    "nome": "Kemen",
+    "linguas": "Adûnaic (hipótese cultural)",
+    "nota": "A série o situa em Númenor; o compositor atribui Adûnaic à cultura da ilha. Isto não confirma diálogos de Kemen; não foi localizada fala individual identificada.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Bear McCreary, compositor da série — comentário de T1E4",
+        "https://bearmccreary.com/the-lord-of-the-rings-episode-104/"
+      ]
+    ]
+  },
+  {
+    "nome": "Elanor Brandyfoot",
+    "linguas": "Ver Nori Brandifoot — mesma pessoa",
+    "nota": "O perfil oficial usa Elanor «Nori» Brandyfoot. Esta ficha é uma variante do registro de Nori, não outra falante; o sotaque do grupo é documentado, mas não um idioma próprio.",
+    "categoria": "alias",
+    "certeza": "Adaptação — variante de registro",
+    "fontes": [
+      [
+        "Prime Video / Amazon — elenco e personagens da 1ª temporada",
+        "https://www.aboutamazon.com/news/entertainment/meet-the-cast-and-characters-in-the-new-lord-of-the-rings-series"
+      ],
+      [
+        "Leith McPherson, preparadora de idiomas — entrevista direta",
+        "https://www.inverse.com/entertainment/amazon-lord-of-the-rings-rings-of-power-dialect-coach-leith-mcpherson"
+      ]
+    ]
+  },
+  {
+    "nome": "Estrid",
+    "linguas": "Fala das Terras do Sul (não nomeada)",
+    "nota": "O compositor identifica sua origem regional. Não foi encontrada confirmação de idioma individual nem motivo para presumir que partilha a língua natal de Isildur.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Bear McCreary, compositor da série — comentário de T2E3",
+        "https://bearmccreary.com/the-lord-of-the-rings-episode-203/"
+      ]
+    ]
+  },
+  {
+    "nome": "Míriel (série)",
+    "linguas": "Adûnaic (hipótese cultural)",
+    "nota": "A trilha de Númenor contém Adûnaic, mas não é a fala da rainha. Sua atriz descreve treinamento linguístico geral da equipe, sem individualizar seu repertório falado. Não foi localizada confirmação em diálogos.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Bear McCreary, compositor da série — comentário de T1E4",
+        "https://bearmccreary.com/the-lord-of-the-rings-episode-104/"
+      ],
+      [
+        "Cynthia Addai-Robinson — entrevista direta sobre a preparação linguística",
+        "https://winteriscoming.net/posts/exclusive-the-rings-of-power-star-cynthia-addai-robinson-miriel-teases-the-back-half-of-season-2-01j74jpgqhch"
+      ]
+    ]
+  },
+  {
+    "nome": "Seregost (região de Shadow of War)",
+    "linguas": "Sindarin (topônimo identificado)",
+    "nota": "A página oficial identifica Seregost como nome sindarin de uma região, não uma pessoa. O nome do lugar não informa quais línguas os habitantes falam.",
+    "categoria": "registro",
+    "certeza": "Adaptação — registro não individual",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — regiões",
+        "https://shadowofwar.com/pt-br/regions/"
+      ]
+    ]
+  },
+  {
+    "nome": "Orcs do sistema Nêmesis",
+    "linguas": "Sem repertório individual fixo",
+    "nota": "A mecânica cria inimigos e seguidores variáveis. Não é um indivíduo; as línguas só podem ser atribuídas depois de documentar um caso concreto.",
+    "categoria": "registro",
+    "certeza": "Adaptação — registro não individual",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — apresentação do jogo",
+        "https://shadowofwar.com/pt-br/about/"
+      ]
+    ]
+  },
+  {
+    "nome": "Hirgon",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "O contexto de Gondor e dos rebeldes humanos sugere uma fala de comunicação. Não foi localizada fonte que identifique seu idioma ficcional individual.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — apresentação do jogo",
+        "https://shadowofwar.com/pt-br/about/"
+      ],
+      [
+        "Guia da missão The Outcasts (fonte secundária)",
+        "https://www.gamerguides.com/shadow-of-mordor/guide/walkthrough/questing-udun/the-outcasts/130"
+      ]
+    ]
+  },
+  {
+    "nome": "Lithariel",
+    "linguas": "Não determinado",
+    "nota": "O jogo situa a personagem na população de Núrnen. Não se presume o idioma dos habitantes da região a partir de sua liderança. Não foi localizada indicação individual.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — regiões",
+        "https://shadowofwar.com/pt-br/regions/"
+      ],
+      [
+        "Monolith — apresentação do jogo no PlayStation Blog",
+        "https://blog.playstation.com/?p=132777"
+      ],
+      [
+        "Warner Bros — comunicado sobre Power of Defiance (republicado)",
+        "https://www.theonering.net/torwp/2014/11/21/94840-middle-earth-shadow-of-mordor-free-new-character-skin-and-challenge-mode/"
+      ]
+    ]
+  },
+  {
+    "nome": "Marwen (Shadow of Mordor)",
+    "linguas": "Não determinado",
+    "nota": "A apresentação de Monolith confirma Marwen e a região de Núrnen. Não identifica a língua que utiliza nas suas falas ou visões.",
+    "categoria": "incerto",
+    "certeza": "Adaptação — não determinado",
+    "fontes": [
+      [
+        "Monolith — apresentação do jogo no PlayStation Blog",
+        "https://blog.playstation.com/?p=132777"
+      ]
+    ]
+  },
+  {
+    "nome": "Torvin",
+    "linguas": "Khuzdul (hipótese cultural)",
+    "nota": "O contexto do caçador anão sugere investigar Khuzdul, mas não foi localizada fala identificada em documentação primária. Não se atribui domínio automaticamente.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Monolith / Warner Bros — ficha oficial da expansão de Torvin",
+        "https://store.steampowered.com/app/318390/?l=portuguese"
+      ],
+      [
+        "Monolith / Warner Bros — comunicado da expansão (republicado)",
+        "https://www.dsogaming.com/news/middle-earth-shadow-of-mordor-lord-of-the-hunt-dlc-now-available/"
+      ]
+    ]
+  },
+  {
+    "nome": "Dirhael (Shadow of Mordor)",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "A ficha oficial de Ioreth identifica Dirhael como filho do casal, não sogro de Talion. O contexto de Gondor dá uma hipótese; não foi localizada indicação linguística própria.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Ioreth (Shadow of War)",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "Seu contexto familiar em Gondor está documentado no site do jogo, sem indicação explícita de idiomas usados individualmente.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  },
+  {
+    "nome": "Gollum (versão LEGO)",
+    "linguas": "Fala Comum (hipótese cultural)",
+    "nota": "A publicação do jogo confirma reaproveitamento de diálogos dos filmes. Isso não identifica um idioma ficcional específico de Gollum nesta versão; o repertório literário não se transfere automaticamente.",
+    "categoria": "cultura",
+    "certeza": "Adaptação — hipótese cultural",
+    "fontes": [
+      [
+        "Ficha oficial da publicadora de LEGO The Lord of the Rings no Steam",
+        "https://store.steampowered.com/app/214510/LEGO_The_Lord_of_the_Rings/"
+      ]
+    ]
+  },
+  {
+    "nome": "Senhor Luminoso (identidade nos jogos)",
+    "linguas": "Ver Celebrimbor (versão Shadow) e Talion",
+    "nota": "A descrição oficial distingue o título histórico de Celebrimbor e a identidade formada em sua união com Talion. Não é uma terceira pessoa; consultar as fichas correspondentes.",
+    "categoria": "alias",
+    "certeza": "Adaptação — variante de registro",
+    "fontes": [
+      [
+        "Site oficial de Sombras da Guerra — personagens",
+        "https://shadowofwar.com/pt-br/characters/"
+      ]
+    ]
+  }
+]
