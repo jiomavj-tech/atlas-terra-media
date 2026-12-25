@@ -1,10 +1,10 @@
 [
 {
-"n": "h1-geral",
+"n": "i1-geral",
 "globo": true
 },
 {
-"n": "h2-polo-norte",
+"n": "i2-polo-norte",
 "globo": true,
 "arda": [
 0,
@@ -13,7 +13,7 @@
 ]
 },
 {
-"n": "h3-polo-perto",
+"n": "i3-polo-perto",
 "globo": true,
 "arda": [
 -20,
@@ -22,7 +22,7 @@
 ]
 },
 {
-"n": "h4-valinor",
+"n": "i4-valinor",
 "globo": true,
 "arda": [
 -59,
@@ -31,7 +31,7 @@
 ]
 },
 {
-"n": "h5-numenor",
+"n": "i5-numenor",
 "globo": true,
 "arda": [
 -23,
@@ -40,7 +40,7 @@
 ]
 },
 {
-"n": "h6-polo-sul",
+"n": "i6-polo-sul",
 "globo": true,
 "arda": [
 40,
