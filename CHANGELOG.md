@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.63 — Passo Alto em 3D
+- Lugar novo de perto: o Passo Alto, nas Montanhas Sombrias, ao lado de Valfenda (O Hobbit, cap. 4 a 6). A trilha sobe pela sela entre os picos; a ravina onde os gigantes de pedra jogavam rochas na tempestade; a caverna onde a companhia se abrigou com os pôneis, de onde os gobelins os levaram; a porta dos fundos no lado leste, por onde Bilbo saiu com o Anel; a encosta de pedras soltas que escorregou até o pinhal; e a clareira dos wargs, com os pinheiros pegando fogo e as águias descendo.
+- Seis nomes de perto, todos com fonte, e a rota "Pelas Montanhas Sombrias". O Ninho das Águias continua junto da Carrocha, onde já estava.
+- Scripts: `regioes/passo_alto.py` (novo), `regioes/integrar_lote10.py` (nomes e rota); `refazer_regioes.py` conhece o lugar novo.
+
 ## 12.62 — Númenor no globo de Arda e nomes que faltavam
 - Globo de Arda: a ilha de Númenor, em forma de estrela, com o Meneltarma no meio, entre a Terra-média e Tol Eressëa (O Silmarillion, Akallabêth). Onze nomes novos, todos com fonte: Númenor, Meneltarma, Andúnië, Rómenna, Pelóri, Ezellohar, Salões de Mandos, Jardins de Lórien, Avathar, Utumno e Hildórien.
 - Mapa da Terra-média: doze nomes que faltavam, citados nos livros: Durthang, Isenmouthe, Morgai e o Mar de Núrnen (travessia de Mordor), a Estalagem Abandonada, Rhosgobel, Carn Dûm, a Baía Gelada de Forochel, a Foz do Anduin, Linhir, Calembel e as Travessias do Erui.
