@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## 12.69 — Água no nível das margens
+- Mapa 3D, mapa de fundo: o mar e os lagos ficavam todos abaixo do chão, cortados a pique, e a margem virava um degrau de uns 4 de altura (observação do usuário, com fotos da Cidade do Lago e dos Portos Cinzentos). Agora cada lago fica liso na altura das próprias margens, o mar fica raso junto à costa e a terra desce suave até a água nas últimas 4 unidades.
+- Lago Longo: comprido e afilado nas pontas, ligado ao Rio Corrente na saída sul (era um retângulo).
+- Sem neblina de vale sobre o mar: no Golfo do Lûn ela subia pelas encostas como uma cortina.
+- Os 34 lugares de perto foram refeitos a partir do mapa de fundo novo; textura, luz e altura do mapa de fundo também.
+- Scripts: `relevo/desenhar_terra_media.py` (margens rasas, Lago Longo), `relevo/embutir_base.py` (novo: põe altura, luz e textura do mapa de fundo no index), `mapa_limpo/neblina_mar.py`.
+
 ## 12.68 — Salão de Thranduil e lugares sem quadrado na borda
 - Salões de Thranduil: o portão era um bloco de pedra solto no meio da mata, com cara de brinquedo (observação do usuário). Agora os salões ficam dentro de uma colina, com um paredão de pedra onde se abrem as portas, o rio passa diante delas e a ponte o atravessa ("diante das grandes portas de pedra corria um rio", O Hobbit, cap. 8). Rio abaixo, no mesmo paredão, fica a comporta por onde saem os barris (cap. 9). Saíram as bolas de luz no alto da colina e as árvores gigantes em volta.
 - Todos os lugares de perto: a mata e o chão paravam de uma vez na borda do retângulo, e de longe o lugar parecia um quadrado posto em cima do mapa. Agora as árvores vão rareando nas últimas 8 unidades e a textura se emenda com o mapa de fora em 8 unidades (eram 5).

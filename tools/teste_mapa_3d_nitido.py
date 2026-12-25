@@ -1,11 +1,11 @@
-"""Testa a 12.58 a 12.68: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
+"""Testa a 12.58 a 12.69: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
 Confere nos dados: as 34 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
 as texturas. No navegador (servido por http, como no GitHub Pages): o relevo liga sem erro, o zoom de fora
 vai a 14x e, perto do Condado, o motor pede a textura dobrada.
 """
-import hashlib, http.server, json, re, sys, threading
+import base64, hashlib, http.server, json, re, struct, sys, threading, zlib
 from functools import partial
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -18,6 +18,28 @@ def confere(c, m):
     print(("OK   " if c else "FALHA") + " — " + m)
     if not c:
         falhas.append(m)
+
+
+def png_rgb(b64):
+    """Lê um PNG RGB de 8 bits (sem bibliotecas de imagem): devolve largura, altura e as linhas de bytes."""
+    raw = base64.b64decode(b64); pos = 8; w = h = 0; dat = b""
+    while pos < len(raw):
+        n, typ = struct.unpack(">I4s", raw[pos:pos + 8]); chunk = raw[pos + 8:pos + 8 + n]; pos += 12 + n
+        if typ == b"IHDR": w, h, bd, ct = struct.unpack(">IIBB", chunk[:10]); assert bd == 8 and ct == 2
+        elif typ == b"IDAT": dat += chunk
+    dat = zlib.decompress(dat); st = w * 3; rows = []; prev = bytearray(st); k = 0
+    for _ in range(h):
+        f = dat[k]; line = bytearray(dat[k + 1:k + 1 + st]); k += 1 + st
+        for i in range(st):
+            a = line[i - 3] if i >= 3 else 0; b = prev[i]; c = prev[i - 3] if i >= 3 else 0
+            if f == 1: line[i] = (line[i] + a) & 255
+            elif f == 2: line[i] = (line[i] + b) & 255
+            elif f == 3: line[i] = (line[i] + (a + b) // 2) & 255
+            elif f == 4:
+                pp = a + b - c; pa, pb, pc = abs(pp - a), abs(pp - b), abs(pp - c)
+                line[i] = (line[i] + (a if pa <= pb and pa <= pc else b if pb <= pc else c)) & 255
+        rows.append(bytes(line)); prev = line
+    return w, h, rows
 
 
 s = (RAIZ / "index.html").read_text(encoding="utf-8")
@@ -33,6 +55,18 @@ th = [d for d in dets if d["sid"] == "thranduil"]
 confere(bool(th) and not any(m[0] == "boxA" and m[3] == 0.3 and m[4] == 0.05 for m in th[0]["models"]) and not any(m[0] == "tree_big" for m in th[0]["models"]), "Thranduil sem o bloco solto do portão e sem as árvores gigantes")
 borda = [d["sid"] for d in dets if d["trees"] and sum(1 for t in d["trees"] if min(t[0] - d["rect"][0], d["rect"][2] - t[0], t[1] - d["rect"][1], d["rect"][3] - t[1]) < 0.4) > 0]
 confere(not borda, f"árvores rareando até a borda dos lugares {borda}")
+eng_ = s[s.index('<script id="atlas-v86-relevo">'):]
+hw, hh_, hrows = png_rgb(re.search(r"HM='data:image/png;base64,([A-Za-z0-9+/=]+)'", eng_).group(1))
+def alt(i, j): r = hrows[j]; return (r[i * 3] * 256 + r[i * 3 + 1]) / 65535 * 1.25 - 0.05
+# Lago Longo (perto de 673,160) e Golfo do Lûn: a água fica na altura das margens, sem o degrau de antes
+lago = [alt(int(673 / 984 * 491) + di, int(y / 877 * 437)) for di in (-1, 0, 1) for y in range(150, 172, 3)]
+margem = [alt(int(x / 984 * 491), int(160 / 877 * 437)) for x in (664, 682)]
+confere(min(lago) > 0.03 and max(margem) - min(lago) < 0.04, f"Lago Longo no nível das margens (água {min(lago):.3f}, margens {[round(m, 3) for m in margem]})")
+# na costa, o salto entre a água e a terra (antes 0,21 em 99% dos pontos; só serras na beira do mar passam de 0,08)
+saltos = sorted(abs(alt(i + 1, j) - alt(i, j)) for j in range(hh_) for i in range(hw - 1) if min(alt(i + 1, j), alt(i, j)) < 0.0 < max(alt(i + 1, j), alt(i, j)))
+salto = saltos[int(len(saltos) * 0.99)]
+confere(salto < 0.08, f"sem degrau entre a água e a terra no mapa de fundo (99% dos pontos da costa até {salto:.3f})")
+confere("hh[i]/(0.012*HS)" in s, "sem neblina de vale sobre o mar")
 confere("FOGFIX" in s and "a[i]-hh[i]" in s, "a neblina não enche o buraco antigo do lago Vesperturvo")
 pa = [d for d in dets if d["sid"] == "passo-alto"]
 confere(bool(pa) and pa[0]["rect"] == [447, 214, 483, 250] and len(pa[0]["models"]) > 300, "Passo Alto em 3D, ao lado de Valfenda sem sobrepor")
