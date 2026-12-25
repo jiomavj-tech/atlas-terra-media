@@ -26,6 +26,7 @@ with sync_playwright() as p:
     for v in VISTAS:
         if v.get("globo"):
             pg.evaluate("window.AtlasArdaGo&&window.AtlasArdaGo.fromME()"); pg.wait_for_timeout(6000)
+            if v.get("arda"): pg.evaluate("a=>window.AtlasArda.set(a[0],a[1],a[2])", v["arda"]); pg.wait_for_timeout(2500)
             if v.get("girar"): pg.evaluate("(()=>{const b=[...document.querySelectorAll('#arList button')].find(b=>b.textContent===%s);b&&b.click()})()" % json.dumps(v["girar"])); pg.wait_for_timeout(4000)
             pg.locator("#m3Stage").screenshot(path=str(SAIDA / (v["n"] + ".jpg")), type="jpeg", quality=82); print("ok", v["n"]); sys.stdout.flush()
             continue
