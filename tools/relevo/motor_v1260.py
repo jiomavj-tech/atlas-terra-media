@@ -73,8 +73,8 @@ if 'function fogTex(' not in s:
  rep("uniform float fog0,fog1;uniform vec3 sun;uniform sampler2D tMask;", "uniform float fog0,fog1;uniform vec3 sun;uniform sampler2D tMask,tFog;")
  rep("uniform sampler2D tDet,tGrain;uniform float fog0,fog1;", "uniform sampler2D tDet,tGrain,tFog;uniform float fog0,fog1;")
  NEV = ("{float fv=texture2D(tFog,MU).r;float wi=0.55+0.9*texture2D(tGrain,WP*0.035+vec2(0.13,0.71)).r*texture2D(tGrain,WP*0.011+vec2(0.6,0.2)).r*1.6;"
-        "float mz=clamp(fv*wi,0.0,1.0)*0.5*smoothstep(8.0,45.0,zc)*(1.0-smoothstep(700.0,1500.0,zc));OUT=mix(OUT,vec3(0.86,0.89,0.92),mz);}")
- rep("float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(lit", NEV.replace('MU','uv').replace('WP','wp').replace('OUT','lit') + "float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(lit")
- rep("float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(col", NEV.replace('MU','mu').replace('WP','(mu*vec2(984.0,877.0))').replace('OUT','col') + "float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(col")
+        "float mz=clamp(fv*wi,0.0,1.0)*FORCA*smoothstep(8.0,45.0,zc)*(1.0-smoothstep(700.0,1500.0,zc));OUT=mix(OUT,vec3(0.86,0.89,0.92),mz);}")
+ rep("float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(lit", NEV.replace('MU','uv').replace('WP','wp').replace('OUT','lit').replace('FORCA','0.42') + "float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(lit")
+ rep("float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(col", NEV.replace('MU','mu').replace('WP','(mu*vec2(984.0,877.0))').replace('OUT','col').replace('FORCA','0.26') + "float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(col")
 open(INDEX, 'w', encoding='utf-8').write(s)
 print('ok')
