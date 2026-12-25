@@ -28,6 +28,7 @@ for sid in re.findall(r'<script id="atlas-detail-([^"]+)"', s):
 confere(len(dets) == 32, f"32 lugares de perto, com Emyn Muil e Campos de Lis ({len(dets)})")
 ereb = [d for d in dets if d["sid"] == "erebor"]
 confere(bool(ereb) and "VISTA_ABRIR" in s and "Erebor:[669.6,127.4" in s, "o Erebor abre pelo vale do Portão da Frente")
+confere("function fogTex(" in s and s.count("texture2D(tFog") == 2, "neblina nos vales, no mapa de fora e nos lugares de perto")
 confere(s.count("varying vec3 vv;") == 4 and s.count("reflect(-sun,Nw)") == 2, "brilho na água no mapa de fora e nos lugares de perto")
 confere("function tiltEff(" in s, "nas encostas a câmera olha mais de cima (Erebor)")
 confere("faróis de Gondor acesos" in s, "faróis de Gondor acesos no mapa de fora")
