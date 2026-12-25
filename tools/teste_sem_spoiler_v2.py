@@ -71,6 +71,8 @@ with sync_playwright() as p:
   assert find('Durin').count()==1
   # Guardar progresso e retomar O Hobbit após recarregar.
   pg.reload(wait_until='load',timeout=180000)
+  # depois de recarregar, o Atlas devolve a leitura guardada ao seletor um pouco depois do load: espera até 15 s
+  pg.wait_for_function("()=>{const e=document.querySelector('#atlasLeitura');return !!e&&e.value==='silm:7'}",timeout=15000)
   assert select.input_value()=='silm:7'
   pg.get_by_role('button',name='Retomar O Hobbit').click()
   assert select.input_value()=='hobbit:5'
