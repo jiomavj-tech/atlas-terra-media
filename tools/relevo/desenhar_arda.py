@@ -69,6 +69,9 @@ green=np.array([0.36,0.50,0.24]);dry=np.array([0.62,0.55,0.32]);dark=np.array([0
 nz=noise(RW,RH,8,5,9)*0.5+0.5;fz=noise(RW,RH,34,4,11)
 col=green[None,None]*(1-nz[...,None])+dry[None,None]*nz[...,None]
 col=np.where((fz>0.25)[...,None],forest[None,None]*0.9+col*0.1,col)
+# v12.72: detalhe fino (bosques miúdos e variação de cor) para Aman e as ilhas não parecerem borradas de perto
+fz2=noise(RW,RH,140,3,23);col=np.where((fz2>0.62)[...,None]&(fz<=0.25)[...,None],forest[None,None]*0.8+col*0.2,col)
+col=col*(1+0.07*noise(RW,RH,220,3,24))[...,None]
 darkm=fill(LAND['escura']).astype(np.float32)/255;darkm=cv2.GaussianBlur(darkm,(0,0),20*S)
 col=col*(1-darkm[...,None]*0.65)+dark[None,None]*darkm[...,None]*0.65
 amanm=cv2.GaussianBlur(fill(LAND['aman']).astype(np.float32)/255,(0,0),10*S)
