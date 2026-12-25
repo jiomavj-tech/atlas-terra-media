@@ -1,6 +1,6 @@
 [
 {
-"n": "x1-rauros",
+"n": "y1-rauros",
 "x": 549,
 "y": 484,
 "z": 24,
@@ -8,7 +8,7 @@
 "nomes": false
 },
 {
-"n": "x2-rauros-norte",
+"n": "y2-rauros-norte",
 "x": 537,
 "y": 463,
 "z": 70,
@@ -16,7 +16,7 @@
 "nomes": false
 },
 {
-"n": "x3-portos",
+"n": "y3-portos",
 "x": 161,
 "y": 273,
 "z": 24,
@@ -24,7 +24,7 @@
 "nomes": false
 },
 {
-"n": "x4-portos-borda",
+"n": "y4-portos-borda",
 "x": 150,
 "y": 257,
 "z": 70,
@@ -32,7 +32,7 @@
 "nomes": false
 },
 {
-"n": "x5-lago",
+"n": "y5-lago",
 "x": 673,
 "y": 156,
 "z": 24,
@@ -40,7 +40,7 @@
 "nomes": false
 },
 {
-"n": "x6-lago-sul",
+"n": "y6-lago-sul",
 "x": 673,
 "y": 171,
 "z": 70,
@@ -48,7 +48,7 @@
 "nomes": false
 },
 {
-"n": "x7-annuminas",
+"n": "y7-annuminas",
 "x": 232,
 "y": 155,
 "z": 24,
@@ -56,7 +56,7 @@
 "nomes": false
 },
 {
-"n": "x8-geral-noroeste",
+"n": "y8-geral-noroeste",
 "x": 200,
 "y": 260,
 "z": 6,
@@ -64,7 +64,7 @@
 "nomes": false
 },
 {
-"n": "x9-geral-rhun",
+"n": "y9-geral-rhun",
 "x": 700,
 "y": 250,
 "z": 5,
