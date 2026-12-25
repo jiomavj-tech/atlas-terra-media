@@ -92,7 +92,27 @@ hgt=cv2.GaussianBlur(hgt,(0,0),1.0)
 rv_=cv2.GaussianBlur(np.clip(rivers*1.2,0,1),(0,0),14);rv_=np.clip(rv_/max(1e-6,rv_.max())*3,0,1)
 hgt=hgt-rv_*np.minimum(np.maximum(hgt-0.04,0)*0.35,0.02)
 sea=1-L;dist=cv2.distanceTransform((sea>0.5).astype(np.uint8),cv2.DIST_L2,5);depth=np.clip(dist/110,0,1)
-hgt=np.where(L>0.5,hgt,-(0.02+0.08*depth))
+hgt0=hgt.copy()
+# v12.69: margens rasas. Antes o mar e os lagos ficavam todos 0,02 abaixo do zero, cortados a pique da terra
+# (np.where), e a margem virava um paredão de uns 4 de altura no 3D (Cidade do Lago, Portos Cinzentos,
+# Nen Hithoel). Agora cada lago fica liso na altura das próprias margens, o mar fica raso junto à costa,
+# e a terra desce suave até a água nas últimas 4 unidades.
+from scipy import ndimage as _nd
+wb=L<=0.5
+lab,nlab=_nd.label(wb)
+borda=set(np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]])))-{0}
+WL=np.where(wb,-(0.006+0.094*depth),0).astype(np.float32)
+anel_k=np.ones((7,7),np.uint8)
+for k,sl in enumerate(_nd.find_objects(lab),1):
+    if k in borda or sl is None: continue
+    y0,y1=max(0,sl[0].start-6),min(H,sl[0].stop+6);x0,x1=max(0,sl[1].start-6),min(W,sl[1].stop+6)
+    cm=(lab[y0:y1,x0:x1]==k)
+    anel=(cv2.dilate(cm.astype(np.uint8),anel_k)>0)&~wb[y0:y1,x0:x1]
+    nv=float(np.percentile(hgt0[y0:y1,x0:x1][anel],20))-0.004 if anel.any() else -0.006
+    WL[y0:y1,x0:x1][cm]=nv
+dl,(iy,ix)=_nd.distance_transform_edt(~wb,return_indices=True)
+wln=WL[iy,ix];rampa=np.clip(dl/8.0,0,1);rampa=rampa*rampa*(3-2*rampa)
+hgt=np.where(wb,WL,wln+0.003+(hgt0-wln-0.003)*rampa)
 # ---------------- cores ----------------
 def soft(pts,b=30): return warp(poly(pts,b),2.2)
 C=lambda r,g,b: np.array([r,g,b],np.float32)/255
