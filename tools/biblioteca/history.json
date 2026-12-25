@@ -1,0 +1,237 @@
+[
+  {
+    "id": "home01",
+    "title": "O Livro dos Contos Perdidos 1",
+    "original": "The Book of Lost Tales, Part One",
+    "year": 1983,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Primeira Era — mitologia inicial",
+    "note": "As histórias enquadradas pela viagem de Eriol apresentam versões primitivas da criação de Arda, dos Valar e da rebelião élfica.",
+    "source": "A História da Terra-média, volume 1. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/o-livro-dos-contos-perdidos-1-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/o-livro-dos-contos-perdidos-1-a-historia-da-terra-media",
+    "digitalLabel": "E-book em português (Kobo, comercial)",
+    "topics": [
+      "arda",
+      "valar",
+      "morgoth"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home02",
+    "title": "O Livro dos Contos Perdidos 2",
+    "original": "The Book of Lost Tales, Part Two",
+    "year": 1984,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Primeira Era — mitologia inicial",
+    "note": "Continua o ciclo de Eriol, com versões antigas das histórias de Tinúviel e Túrin, do colar dos anões e da queda de Gondolin.",
+    "source": "A História da Terra-média, volume 2. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/o-livro-dos-contos-perdidos-2-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/o-livro-dos-contos-perdidos-2-a-historia-da-terra-media",
+    "digitalLabel": "E-book em português (Kobo, comercial)",
+    "topics": [
+      "gondolin",
+      "morgoth"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home03",
+    "title": "As Baladas de Beleriand",
+    "original": "The Lays of Beleriand",
+    "year": 1985,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Primeira Era — poesia",
+    "note": "Reúne tentativas de narrar as histórias de Túrin e Beren e Lúthien em versos, com variantes e comentários editoriais.",
+    "source": "A História da Terra-média, volume 3. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-2-livros-3-a-5-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/as-baladas-de-beleriand-a-historia-da-terra-media",
+    "digitalLabel": "E-book em português (Kobo, comercial)",
+    "topics": [
+      "primeira",
+      "silmarils"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home04",
+    "title": "A Formação da Terra-média",
+    "original": "The Shaping of Middle-earth",
+    "year": 1986,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Primeira Era — cosmologia e anais",
+    "note": "Mostra como Tolkien estruturou Arda e Beleriand em textos, mapas e datas; inclui o Ambarkanta, um esboço do Silmarillion e anais primitivos.",
+    "source": "A História da Terra-média, volume 4. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-2-livros-3-a-5-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-historia-da-terra-media-box-2-livros-3-a-5",
+    "digitalLabel": "E-book em português (Kobo, comercial) — caixa com vários volumes",
+    "topics": [
+      "arda",
+      "primeira"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home05",
+    "title": "A Estrada Perdida e Outros Escritos",
+    "original": "The Lost Road and Other Writings",
+    "year": 1987,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Primeira e Segunda Eras — mitologia e linguística",
+    "note": "Acompanha a elaboração das tradições de Númenor e dos anais até 1937, com uma narrativa inacabada sobre memória do passado e estudos linguísticos.",
+    "source": "A História da Terra-média, volume 5. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-2-livros-3-a-5-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-historia-da-terra-media-box-2-livros-3-a-5",
+    "digitalLabel": "E-book em português (Kobo, comercial) — caixa com vários volumes",
+    "topics": [
+      "numenor",
+      "arda"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home06",
+    "title": "O Retorno da Sombra",
+    "original": "The Return of the Shadow",
+    "year": 1988,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Terceira Era — composição de O Senhor dos Anéis",
+    "note": "Segue os primeiros rascunhos do romance, da abertura no Condado até Moria; evidencia mudanças de nomes, protagonistas e da função do Anel.",
+    "source": "A História da Terra-média, volume 6. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-3-livros-6-a-9-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-historia-da-terra-media-box-3-livros-6-a-9",
+    "digitalLabel": "E-book em português (Kobo, comercial) — caixa com vários volumes",
+    "topics": [
+      "frodo",
+      "ring",
+      "moria"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home07",
+    "title": "A Traição de Isengard",
+    "original": "The Treason of Isengard",
+    "year": 1989,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Terceira Era — composição de O Senhor dos Anéis",
+    "note": "Examina o avanço da composição para Lothlórien, Rohan e Isengard, com esboços de mapas e transformações nas personagens.",
+    "source": "A História da Terra-média, volume 7. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-3-livros-6-a-9-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-traicao-de-isengard-a-historia-da-terra-media",
+    "digitalLabel": "E-book em português (Kobo, comercial)",
+    "topics": [
+      "rohan",
+      "isengard"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home08",
+    "title": "A Guerra do Anel",
+    "original": "The War of the Ring",
+    "year": 1990,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Terceira Era — composição de O Senhor dos Anéis",
+    "note": "Acompanha alternativas para acontecimentos em Rohan, o percurso de Frodo e Sam e a guerra em Gondor, incluindo mapas de trabalho.",
+    "source": "A História da Terra-média, volume 8. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-3-livros-6-a-9-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-historia-da-terra-media-box-3-livros-6-a-9",
+    "digitalLabel": "E-book em português (Kobo, comercial) — caixa com vários volumes",
+    "topics": [
+      "frodo",
+      "sam",
+      "gondor"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home09",
+    "title": "Sauron Derrotado",
+    "original": "Sauron Defeated",
+    "year": 1992,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Segunda e Terceira Eras — composição de O Senhor dos Anéis",
+    "note": "Apresenta versões do desfecho do romance, incluindo um epílogo ausente da narrativa publicada, além de experiências literárias ligadas a Númenor.",
+    "source": "A História da Terra-média, volume 9. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-3-livros-6-a-9-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-historia-da-terra-media-box-3-livros-6-a-9",
+    "digitalLabel": "E-book em português (Kobo, comercial) — caixa com vários volumes",
+    "topics": [
+      "sauron",
+      "ring",
+      "numenor"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home10",
+    "title": "O Anel de Morgoth",
+    "original": "Morgoth's Ring",
+    "year": 1993,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Antes dos Dias e Primeira Era — revisões tardias",
+    "note": "Explora as revisões tardias de Aman e da cosmologia, com reflexões sobre corpo, alma, mortalidade e natureza do mal.",
+    "source": "A História da Terra-média, volume 10. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-4-livros-10-a-12-ecobag-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-historia-da-terra-media-box-4-livros-10-a-12",
+    "digitalLabel": "E-book em português (Kobo, comercial) — caixa com vários volumes",
+    "topics": [
+      "arda",
+      "morgoth",
+      "valar"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home11",
+    "title": "A Guerra das Joias",
+    "original": "The War of the Jewels",
+    "year": 1994,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Primeira Era — revisões tardias",
+    "note": "Segue o trabalho tardio sobre Beleriand por meio de anais, escritos sobre Húrin e estudos sobre os povos élficos e suas línguas.",
+    "source": "A História da Terra-média, volume 11. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-4-livros-10-a-12-ecobag-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-historia-da-terra-media-box-4-livros-10-a-12",
+    "digitalLabel": "E-book em português (Kobo, comercial) — caixa com vários volumes",
+    "topics": [
+      "primeira",
+      "silmarils",
+      "morgoth"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  },
+  {
+    "id": "home12",
+    "title": "Os Povos da Terra-média",
+    "original": "The Peoples of Middle-earth",
+    "year": 1996,
+    "editor": "J.R.R. Tolkien; edição de Christopher Tolkien",
+    "era": "Segunda a Quarta Eras — povos e línguas",
+    "note": "Reúne rascunhos do prólogo e apêndices do romance, estudos de genealogias e línguas e textos tardios, incluindo uma tentativa de continuação na Quarta Era.",
+    "source": "A História da Terra-média, volume 12. Rascunhos e comentários editoriais; não constituem narrativa definitiva.",
+    "url": "https://harpercollins.com.br/products/a-historia-da-terra-media-box-4-livros-10-a-12-ecobag-jrr-tolkien",
+    "digital": "https://www.kobo.com/br/pt/ebook/a-historia-da-terra-media-box-4-livros-10-a-12",
+    "digitalLabel": "E-book em português (Kobo, comercial) — caixa com vários volumes",
+    "topics": [
+      "arda",
+      "numenor",
+      "gondor"
+    ],
+    "group": "A História da Terra-média",
+    "kind": "Manuscritos e estudos"
+  }
+]
