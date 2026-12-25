@@ -1,0 +1,267 @@
+{
+  "Manwë": [
+    1,
+    "https://tolkiengateway.net/wiki/Ainulindal%C3%AB"
+  ],
+  "Ulmo": [
+    1,
+    "https://tolkiengateway.net/wiki/Ainulindal%C3%AB"
+  ],
+  "Aulë": [
+    1,
+    "https://tolkiengateway.net/wiki/Ainulindal%C3%AB"
+  ],
+  "Varda": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Yavanna": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Mandos": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Nienna": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Oromë": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Tulkas": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Sauron": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Melkor (Morgoth)": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Melian": [
+    2,
+    "https://tolkiengateway.net/wiki/Valaquenta"
+  ],
+  "Durin, o Imortal": [
+    4,
+    "https://tolkiengateway.net/wiki/Durin_I",
+    "Durin"
+  ],
+  "Thingol": [
+    6,
+    "https://tolkiengateway.net/wiki/Of_Thingol_and_Melian"
+  ],
+  "Fëanor": [
+    7,
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB"
+  ],
+  "Fingolfin": [
+    7,
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB"
+  ],
+  "Finarfin": [
+    7,
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB"
+  ],
+  "Turgon": [
+    7,
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB"
+  ],
+  "Galadriel": [
+    7,
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB"
+  ],
+  "Orodreth": [
+    7,
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB"
+  ],
+  "Aredhel": [
+    7,
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB"
+  ],
+  "Círdan": [
+    7,
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB"
+  ],
+  "Maedhros": [
+    7,
+    "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor"
+  ],
+  "Maglor": [
+    7,
+    "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor"
+  ],
+  "Celegorm": [
+    7,
+    "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor"
+  ],
+  "Curufin": [
+    7,
+    "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor"
+  ],
+  "Caranthir": [
+    7,
+    "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor"
+  ],
+  "Amrod": [
+    7,
+    "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor"
+  ],
+  "Amras": [
+    7,
+    "https://tolkiengateway.net/wiki/Sons_of_F%C3%ABanor"
+  ],
+  "Ungoliant": [
+    10,
+    "https://tolkiengateway.net/wiki/Of_the_Darkening_of_Valinor"
+  ],
+  "Gothmog (Balrog)": [
+    11,
+    "https://tolkiengateway.net/wiki/Gothmog_%28balrog%29"
+  ],
+  "Celeborn": [
+    15,
+    "https://tolkiengateway.net/wiki/Of_the_Return_of_the_Noldor"
+  ],
+  "Finrod Felagund": [
+    15,
+    "https://tolkiengateway.net/wiki/Of_the_Return_of_the_Noldor"
+  ],
+  "Glaurung": [
+    15,
+    "https://tolkiengateway.net/wiki/Of_the_Return_of_the_Noldor"
+  ],
+  "Eöl": [
+    18,
+    "https://tolkiengateway.net/wiki/Of_Maeglin"
+  ],
+  "Maeglin": [
+    18,
+    "https://tolkiengateway.net/wiki/Of_Maeglin"
+  ],
+  "Idril Celebrindal": [
+    18,
+    "https://tolkiengateway.net/wiki/Of_Maeglin"
+  ],
+  "Beren": [
+    19,
+    "https://tolkiengateway.net/wiki/Of_the_Coming_of_Men_into_the_West"
+  ],
+  "Húrin": [
+    20,
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Beleriand_and_the_Fall_of_Fingolfin"
+  ],
+  "Huor": [
+    20,
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Beleriand_and_the_Fall_of_Fingolfin"
+  ],
+  "Gil-galad": [
+    20,
+    "https://tolkiengateway.net/wiki/Gil-galad"
+  ],
+  "Beleg Cúthalion": [
+    20,
+    "https://tolkiengateway.net/wiki/Beleg"
+  ],
+  "Lúthien Tinúviel": [
+    21,
+    "https://tolkiengateway.net/wiki/Of_Beren_and_L%C3%BAthien"
+  ],
+  "Gwindor": [
+    22,
+    "https://tolkiengateway.net/wiki/Of_the_Fifth_Battle:_Nirnaeth_Arnoediad"
+  ],
+  "Túrin Turambar": [
+    23,
+    "https://tolkiengateway.net/wiki/Of_T%C3%BArin_Turambar"
+  ],
+  "Morwen Eledhwen": [
+    23,
+    "https://tolkiengateway.net/wiki/Of_T%C3%BArin_Turambar"
+  ],
+  "Nienor Níniel": [
+    23,
+    "https://tolkiengateway.net/wiki/Of_T%C3%BArin_Turambar"
+  ],
+  "Dior Eluchíl": [
+    24,
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath"
+  ],
+  "Nimloth": [
+    24,
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath"
+  ],
+  "Tuor": [
+    25,
+    "https://tolkiengateway.net/wiki/Of_Tuor_and_the_Fall_of_Gondolin"
+  ],
+  "Eärendil": [
+    25,
+    "https://tolkiengateway.net/wiki/Of_Tuor_and_the_Fall_of_Gondolin"
+  ],
+  "Glorfindel": [
+    25,
+    "https://tolkiengateway.net/wiki/Of_Tuor_and_the_Fall_of_Gondolin"
+  ],
+  "Ancalagon, o Negro": [
+    26,
+    "https://tolkiengateway.net/wiki/Of_the_Voyage_of_E%C3%A4rendil_and_the_War_of_Wrath"
+  ],
+  "Elrond": [
+    26,
+    "https://tolkiengateway.net/wiki/Of_the_Voyage_of_E%C3%A4rendil_and_the_War_of_Wrath"
+  ],
+  "Elros Tar-Minyatur": [
+    27,
+    "https://tolkiengateway.net/wiki/Elros"
+  ],
+  "Isildur": [
+    27,
+    "https://tolkiengateway.net/wiki/Akallab%C3%AAth"
+  ],
+  "Elendil": [
+    27,
+    "https://tolkiengateway.net/wiki/Akallab%C3%AAth"
+  ],
+  "Anárion": [
+    27,
+    "https://tolkiengateway.net/wiki/Akallab%C3%AAth"
+  ],
+  "Ar-Pharazôn": [
+    27,
+    "https://tolkiengateway.net/wiki/Akallab%C3%AAth"
+  ],
+  "Tar-Míriel": [
+    27,
+    "https://tolkiengateway.net/wiki/Tar-M%C3%ADriel"
+  ],
+  "Frodo Bolseiro": [
+    28,
+    "https://tolkiengateway.net/wiki/Of_the_Rings_of_Power_and_the_Third_Age"
+  ],
+  "Gandalf": [
+    28,
+    "https://tolkiengateway.net/wiki/Of_the_Rings_of_Power_and_the_Third_Age"
+  ],
+  "Radagast": [
+    28,
+    "https://tolkiengateway.net/wiki/Of_the_Rings_of_Power_and_the_Third_Age"
+  ],
+  "Saruman": [
+    28,
+    "https://tolkiengateway.net/wiki/Of_the_Rings_of_Power_and_the_Third_Age"
+  ],
+  "Aragorn II": [
+    28,
+    "https://tolkiengateway.net/wiki/Aragorn"
+  ],
+  "Thranduil": [
+    28,
+    "https://www.litcharts.com/lit/the-silmarillion/of-the-rings-of-power-and-the-third-age"
+  ]
+}
