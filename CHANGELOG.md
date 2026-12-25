@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.63 — Leitura por obra, modo sem spoilers ampliado
+- O Hobbit (19 capítulos), O Senhor dos Anéis (62 capítulos nos seis livros e opção de apêndices) e O Silmarillion (28 seções/capítulos), com progresso separado guardado no aparelho e migração da leitura anterior.
+- Referências de presença ou menção: 28 registros de O Hobbit, 91 de O Senhor dos Anéis e 66 de O Silmarillion, com cortes conservadores; entradas sem confirmação ficam ocultas. Os 39 resumos breves liberam apenas informações já alcançadas na leitura.
+- Galeria, busca do Início, favoritos e links diretos de ficha usam nomes seguros, sem retratos ou relações que adiantem a trama. A ficha completa exige confirmação; a Teia do Início fica oculta durante a leitura. Outras áreas continuam sem proteção, com aviso explícito; a busca por voz não filtrada fica suspensa.
+- Testes offline de 360/400 px, retrocompatibilidade, filtros, aliases, compartilhamento, retorno à galeria e progresso salvo.
+
 ## 12.62 — Númenor no globo de Arda e nomes que faltavam
 - Globo de Arda: a ilha de Númenor, em forma de estrela, com o Meneltarma no meio, entre a Terra-média e Tol Eressëa (O Silmarillion, Akallabêth). Onze nomes novos, todos com fonte: Númenor, Meneltarma, Andúnië, Rómenna, Pelóri, Ezellohar, Salões de Mandos, Jardins de Lórien, Avathar, Utumno e Hildórien.
 - Mapa da Terra-média: doze nomes que faltavam, citados nos livros: Durthang, Isenmouthe, Morgai e o Mar de Núrnen (travessia de Mordor), a Estalagem Abandonada, Rhosgobel, Carn Dûm, a Baía Gelada de Forochel, a Foz do Anduin, Linhir, Calembel e as Travessias do Erui.
