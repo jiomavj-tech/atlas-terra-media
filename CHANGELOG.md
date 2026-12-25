@@ -1,5 +1,13 @@
 # Histórico de mudanças
 
+## 12.60 — Erebor de verdade e mais lugares em 3D
+- Erebor redesenhado: a Montanha Solitária era um cone liso, íngreme por igual, que de perto virava uma parede. Agora tem pico, ombro largo e sete braços que descem para a planície, com vales entre eles, ravinas, camadas na rocha, cascalho no pé e neve só no alto. O Portão da Frente fica num paredão no fundo do vale do sul, a Colina do Corvo na ponta do braço sudoeste e a porta secreta numa enseada alta do flanco oeste.
+- Erebor abre pelo vale do Portão da Frente, vindo do sul, com a Montanha subindo atrás.
+- Emyn Muil e Sarn Gebir em 3D (lugar novo): as corredeiras com pedras pontudas e espuma, o desembarque e a trilha dos barcos na margem oeste, o labirinto de cristas e ravinas, o penhasco da corda élfica e Gollum pego ao pé da rocha (A Sociedade do Anel, livro II, cap. 9; As Duas Torres, livro IV, cap. 1). O nome de longe "Emyn Muil" foi para o meio das colinas.
+- Campos de Lis em 3D (lugar novo): o rio de Lis serpenteando até o Anduin, brejos com poças, juncos e lírios-amarelos, o lugar onde Isildur perdeu o Anel e o barquinho de Déagol e Sméagol (A Sociedade do Anel, livro I, cap. 2; Contos Inacabados, parte III, cap. 1).
+- Brilho na água: rios, lagos e mar refletem o céu quando vistos de lado e mostram o reflexo do sol em ondinhas.
+- Scripts: `regioes/erebor.py` (novo relevo e rocha), `regioes/emyn_muil.py`, `regioes/campos_lis.py`, `regioes/integrar_lote8.py` (nomes), `motor_v1260.py` (vista de abrir e brilho na água); `refazer_regioes.py --so=lugar1,lugar2` refaz só alguns lugares.
+
 ## 12.59 — Lugares novos no mapa 3D
 - Plano do mapa 3D: levantamento do que falta, comparando com o ennor-maps e com o map-of-middle-earth (os dois MIT; do segundo só ideias, porque ele segue os filmes e o Atlas segue os livros).
 - Pântanos Mortos em 3D (lugar novo): charcos de água parada, juncos, árvores mortas, as luzes pálidas dos mortos, Gollum guiando Frodo e Sam pela trilha de touceiras e um Nazgûl alado passando no alto (As Duas Torres, livro IV, cap. 2).

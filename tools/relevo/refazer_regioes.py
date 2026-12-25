@@ -23,7 +23,8 @@ PASTA_HI = os.path.join(REPO, 'imagens', 'relevo')
 
 # os 4 lugares mais antigos têm gerador próprio (escrevem na pasta atual)
 # lugares criados depois da 12.58: nome do arquivo de saída -> (identificador no index.html, nome mostrado)
-NOVOS = {'pantanos': ('pantanos-mortos', 'Pântanos Mortos'), 'trolls': ('colinas-trolls', 'Colinas dos Trolls')}
+NOVOS = {'pantanos': ('pantanos-mortos', 'Pântanos Mortos'), 'trolls': ('colinas-trolls', 'Colinas dos Trolls'),
+         'emynmuil': ('emyn-muil', 'Emyn Muil e Sarn Gebir'), 'lis': ('campos-lis', 'Campos de Lis')}
 ESPECIAIS = {'desenhar_condado.py': 'shire', 'desenhar_minas_tirith.py': 'mt',
              'desenhar_valfenda.py': 'vf', 'desenhar_montanha_perdicao.py': 'md'}
 

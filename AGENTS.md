@@ -17,7 +17,7 @@ Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo
 
 ## O que NÃO fazer
 
-- **Não divida o `index.html`** em vários arquivos, nem converta para React, Vue, TypeScript ou outro framework. A única exceção, decidida pelo dono em 25/12/2026 (etapa 5), são os retratos dos personagens, que ficam em `imagens/retratos/`, e, desde a 12.58, as texturas em resolução dobrada dos 28 lugares do mapa 3D, em `imagens/relevo/` (veja abaixo).
+- **Não divida o `index.html`** em vários arquivos, nem converta para React, Vue, TypeScript ou outro framework. A única exceção, decidida pelo dono em 25/12/2026 (etapa 5), são os retratos dos personagens, que ficam em `imagens/retratos/`, e, desde a 12.58, as texturas em resolução dobrada dos lugares do mapa 3D (32 desde a 12.60), em `imagens/relevo/` (veja abaixo).
 - **Não adicione bibliotecas nem CDNs externas.** O Atlas precisa funcionar offline.
 - **Não reescreva o arquivo inteiro.** Ele tem linhas enormes e imagens embutidas em base64. Faça substituições pontuais, por exemplo com um script Python que troca um trecho exato e confere que o trecho aparece só uma vez.
 - **Não altere, recomprima nem remova as imagens** (embutidas em `data:image/...` ou em `imagens/retratos/`). Os retratos já foram revisados pelo dono.
@@ -32,11 +32,11 @@ Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo
 - A pasta `retratos/` na raiz guarda originais antigos e o app não usa.
 
 ## Mapa 3D: lugares de perto (12.58)
-- Os lugares de perto (28 até a 12.58, 30 desde a 12.59; relevo, textura, construções e árvores) saem dos geradores em `tools/relevo/` (`regioes/*.py` e os quatro `desenhar_*.py` antigos). Eles são determinísticos: rodando de novo, saem idênticos. Para mudar um lugar, mude o gerador e rode `python tools/relevo/refazer_regioes.py` (precisa de numpy, opencv-python-headless, scipy e pillow). Ele grava no `index.html` o relevo, a textura leve, as construções e as árvores, e em `imagens/relevo/<lugar>-<impressão>.webp` a textura dobrada. Não edite essas imagens à mão.
+- Os lugares de perto (28 até a 12.58, 30 na 12.59, 32 desde a 12.60; relevo, textura, construções e árvores) saem dos geradores em `tools/relevo/` (`regioes/*.py` e os quatro `desenhar_*.py` antigos). Eles são determinísticos: rodando de novo, saem idênticos. Para mudar um lugar, mude o gerador e rode `python tools/relevo/refazer_regioes.py` (precisa de numpy, opencv-python-headless, scipy e pillow). Ele grava no `index.html` o relevo, a textura leve, as construções e as árvores, e em `imagens/relevo/<lugar>-<impressão>.webp` a textura dobrada. Não edite essas imagens à mão.
 - O dono aprovou em 25/12/2026 refazer as imagens dos lugares (relevo e textura) por esse caminho; a regra de não recomprimir imagens continua valendo para todas as outras.
 - O relevo dos lugares precisa ficar embutido (o motor lê ponto a ponto, e isso não funciona com arquivo aberto direto). A textura dobrada é só um reforço: se não abrir, o motor fica com a leve.
 - O `sw.js` guarda as texturas dobradas no celular junto com os retratos.
-- Lugar novo: crie o gerador em `tools/relevo/regioes/`, ponha o nome dele em `NOVOS` no `refazer_regioes.py`, rode-o e depois um `integrar_*.py` com os nomes de perto (veja `integrar_lote7.py`). O retângulo não pode encostar em outro lugar.
+- Lugar novo: crie o gerador em `tools/relevo/regioes/`, ponha o nome dele em `NOVOS` no `refazer_regioes.py`, rode-o e depois um `integrar_*.py` com os nomes de perto (veja `integrar_lote8.py`). O retângulo não pode encostar em outro lugar. Para refazer só alguns lugares: `refazer_regioes.py --so=erebor,campos_lis` (nomes dos arquivos dos geradores).
 - As imagens que o mapa 3D lê ponto a ponto (constantes `HM`, `LM`, `TEX`, `HGT` e os campos `hm` e `tex` das regiões) **continuam embutidas**: o navegador bloqueia essa leitura quando a página é aberta direto do disco, e os testes abrem assim.
 
 ## Estrutura do app
