@@ -1,6 +1,6 @@
-"""Testa a 12.58 a 12.62: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
+"""Testa a 12.58 a 12.63: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
-Confere nos dados: as 32 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
+Confere nos dados: as 33 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
 as texturas. No navegador (servido por http, como no GitHub Pages): o relevo liga sem erro, o zoom de fora
 vai a 14x e, perto do Condado, o motor pede a textura dobrada.
@@ -25,7 +25,9 @@ dets = []
 for sid in re.findall(r'<script id="atlas-detail-([^"]+)"', s):
     a = s.find('<script id="atlas-detail-%s"' % sid); a = s.find('>', a) + 1; b = s.find('</script>', a)
     body = s[a:b]; d = json.loads(body[body.find('push(') + 5:body.rfind(')')]); d["sid"] = sid; dets.append(d)
-confere(len(dets) == 32, f"32 lugares de perto, com Emyn Muil e Campos de Lis ({len(dets)})")
+confere(len(dets) == 33, f"33 lugares de perto, com o Passo Alto ({len(dets)})")
+pa = [d for d in dets if d["sid"] == "passo-alto"]
+confere(bool(pa) and pa[0]["rect"] == [447, 214, 483, 250] and len(pa[0]["models"]) > 300, "Passo Alto em 3D, ao lado de Valfenda sem sobrepor")
 ereb = [d for d in dets if d["sid"] == "erebor"]
 a_ = s.index('id="atlas-arda-script"'); ard = s[s.index("const PL=[", a_):s.index("\n];", s.index("const PL=[", a_))]
 falta_arda = [n for n in ["Númenor", "Meneltarma", "Andúnië", "Rómenna", "Pelóri", "Ezellohar", "Salões de Mandos", "Jardins de Lórien", "Avathar", "Utumno", "Hildórien"] if "'" + n + "'" not in ard]
@@ -43,7 +45,8 @@ NOMES = ["Pântanos Mortos", "Colinas dos Trolls", "Última Ponte", "Trolls de p
          "Corredeiras de Sarn Gebir", "Penhasco da corda", "Gollum capturado", "Onde Isildur caiu", "Déagol acha o Anel", "Rio de Lis",
          "Borda de Emyn Muil", "Ravina de Gollum",
          "Durthang", "Isenmouthe", "Morgai", "Mar de Núrnen", "Estalagem Abandonada", "Rhosgobel", "Carn Dûm",
-         "Baía Gelada de Forochel", "Foz do Anduin", "Linhir", "Calembel", "Travessias do Erui"]
+         "Baía Gelada de Forochel", "Foz do Anduin", "Linhir", "Calembel", "Travessias do Erui",
+         "Trilha do Passo Alto", "Gigantes de pedra", "Caverna da tempestade", "Porta dos fundos", "Encosta de pedras soltas", "Clareira dos wargs"]
 pins = s[s.index("const PINS=["):s.index("];", s.index("const PINS=["))]
 falta_nome = [n for n in NOMES if json.dumps(n, ensure_ascii=False) not in pins]
 confere(not falta_nome, f"nomes novos da 12.59 e da 12.60 no mapa {falta_nome}")
