@@ -6,7 +6,7 @@
 - Colinas dos Trolls em 3D (lugar novo): a Última Ponte sobre o Fontegris com a pedra élfica de Glorfindel, os três trolls de pedra na clareira, a caverna deles, o ouro enterrado e ruínas de torres nos morros (O Hobbit, cap. 2; A Sociedade do Anel, livro I, cap. 12).
 - Osgiliath mais rica, dentro da cena de Minas Tirith: muros de cais nas duas margens, torres partidas, arcadas, entulho e pedaços da ponte caídos no rio (746 para 900 peças).
 - Faróis de Gondor acesos: fogueira no alto dos sete morros, de Amon Dîn a Halifirien, no mapa de fora (O Retorno do Rei, livro V, cap. 1).
-- Montanhas no zoom máximo (Erebor, Caradhras, Moria): quando a encosta tapa a vista, a câmera olha mais de cima, sem mudar a inclinação escolhida.
+- Montanhas no zoom máximo (Erebor, Caradhras, Moria): quando a encosta tapa a vista, a câmera olha mais de cima, sem mudar a inclinação escolhida. E as encostas quase em pé deixam de ser um borrão de riscos (a textura de mapa esticada): viram rocha com camadas e sombra pelo lado do sol, no mapa de fora e nos lugares (script tools/relevo/motor_v1259_rocha.py).
 - Nomes que faltavam no mapa, cada um com a fonte: Pântanos Mortos, Colinas dos Trolls, Emyn Muil, Ithilien, Sarn Gebir, Campos de Lis, Passo Alto, Tharbad, Annúminas e Torres Brancas, mais 9 nomes de perto nos dois lugares novos.
 - Scripts: tools/relevo/regioes/pantanos_mortos.py, colinas_trolls.py e integrar_lote7.py; tools/relevo/motor_v1259.py; tools/mapa_lugares/integrar_1259.py. Teste: tools/teste_mapa_3d_nitido.py (agora com 30 lugares).
 

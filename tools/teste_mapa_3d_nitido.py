@@ -28,6 +28,7 @@ for sid in re.findall(r'<script id="atlas-detail-([^"]+)"', s):
 confere(len(dets) == 30, f"30 lugares de perto, com Pântanos Mortos e Colinas dos Trolls ({len(dets)})")
 confere("function tiltEff(" in s, "nas encostas a câmera olha mais de cima (Erebor)")
 confere("faróis de Gondor acesos" in s, "faróis de Gondor acesos no mapa de fora")
+confere(s.count("GL_OES_standard_derivatives") >= 4, "encostas íngremes desenhadas como rocha")
 NOMES = ["Pântanos Mortos", "Colinas dos Trolls", "Última Ponte", "Trolls de pedra", "Velas dos Mortos", "Emyn Muil", "Ithilien",
          "Sarn Gebir", "Campos de Lis", "Passo Alto", "Tharbad", "Annúminas", "Torres Brancas"]
 pins = s[s.index("const PINS=["):s.index("];", s.index("const PINS=["))]
