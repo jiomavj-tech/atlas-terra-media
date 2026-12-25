@@ -5,7 +5,7 @@ from reg import *
 # nos outros, Thorin e companhia se abrigam numa caverna e os gobelins os levam pela fenda do fundo para os túneis.
 # Bilbo sai pela porta dos fundos, mais abaixo do lado leste; a companhia desce uma encosta de pedras soltas até o
 # pinhal e cai na clareira onde os wargs se reúnem; sobem nas árvores, os gobelins põem fogo e as águias os salvam.
-R=Region('passo',446,214,482,250,PX=40,GR=5,seed=331,out='/tmp/claude-0/b10')
+R=Region('passo',447,214,483,250,PX=40,GR=5,seed=331,out='/tmp/claude-0/b10')
 GX,GY,UX,UY=R.GX,R.GY,R.UX,R.UY
 PATH=[(445.0,232.8),(448.0,232.4),(450.0,231.9),(452.2,231.4),(454.5,231.5),(456.5,232.2),(458.5,233.4),(460.5,234.6),
       (463.0,235.8),(466.0,237.2),(469.5,238.4),(473.0,239.6),(477.0,240.6),(483.0,241.6)]
@@ -73,10 +73,10 @@ M=R.MOD;rr=np.random.default_rng(3310)
 # a caverna: boca escura no paredão, com a rocha por cima, e os pôneis presos lá dentro na entrada
 zc=gz(CAVE[0],CAVE[1]+0.25)
 M.append(['blobA',CAVE[0],CAVE[1]-0.3,zc-0.05,[[0.6,0],[0.55,0.3],[0.4,0.55],[0,0.65]],9,'#7e7a74'])
-M.append(['boxA',CAVE[0],CAVE[1]+0.05,0.17,0.015,zc-0.02,zc+0.28,0,'#0a0908',None])
-for s_ in (-1,1): M.append(['boxA',CAVE[0]+s_*0.2,CAVE[1]+0.05,0.04,0.03,zc-0.03,zc+0.32,0,'#6e6a64',None])
+M.append(['boxA',CAVE[0],CAVE[1]+0.31,0.17,0.015,zc-0.02,zc+0.27,0,'#0a0908',None])
+for s_ in (-1,1): M.append(['boxA',CAVE[0]+s_*0.21,CAVE[1]+0.3,0.045,0.04,zc-0.03,zc+0.31,0,'#6e6a64',None])
 for k,(dx,col) in enumerate([(-0.12,'#6a4a2e'),(0.04,'#8a6a46'),(0.18,'#5a3e26')]):
-    x,y=CAVE[0]+dx,CAVE[1]+0.2;z=gz(x,y)
+    x,y=CAVE[0]+dx,CAVE[1]+0.45;z=gz(x,y)
     M.append(['boxA',x,y,0.045,0.016,z+0.03,z+0.07,0.2,col,None]);M.append(['boxA',x+0.04,y,0.012,0.01,z+0.05,z+0.1,0.2,col,None])
 # a fenda no fundo da caverna, por onde saíram os gobelins, e a luz da espada de Gandalf
 # os gigantes de pedra: rochas grandes jogadas pela ravina e lascas espalhadas
@@ -112,8 +112,9 @@ for k in range(9):
         M.append(['blobA',x,y,z+0.05,[[0.04,0],[0.03,0.06],[0,0.12]],6,[1.0,0.85,0.4,1.0]])
 for k,(dx,dy,h) in enumerate([(-0.4,-0.7,1.4),(0.5,-0.4,1.7),(0.1,0.6,1.25),(-0.8,0.3,1.9)]):
     x,y=G0+dx,G1+dy;zn=gz(x,y)+h
-    M.append(['blobA',x,y,zn,[[0.06,0],[0.09,0.08],[0.05,0.2],[0,0.24]],6,'#5a3e22'])
-    for s_ in (-1,1): M.append(['boxA',x+s_*0.32,y,0.3,0.08,zn+0.12,zn+0.15,0.25*s_,'#4a321c',None])
+    M.append(['capA',x,y,zn,0,0.06,6,'#5a3e22']);M.append(['capA',x,y-0.09,zn+0.01,0,0.035,6,'#d8c8a8'])
+    for s_ in (-1,1): M.append(['boxA',x+s_*0.3,y+0.02,0.27,0.07,zn+0.02,zn+0.04,0.12*s_,'#4a321c',None])
+    M.append(['boxA',x,y+0.12,0.04,0.06,zn+0.01,zn+0.03,0,'#4a321c',None])
 # pinheiros: pinhal fechado no flanco leste, mais ralo no alto, nenhum na rocha nem na neve
 for _ in range(40000):
     x,y=R.rng.uniform(R.X0,R.X1),R.rng.uniform(R.Y0,R.Y1)
