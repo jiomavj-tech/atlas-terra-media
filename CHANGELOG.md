@@ -9,6 +9,12 @@
 ## Próxima versão (a publicar) — Etapa 6: busca única
 - A busca do Início procura em personagens, lugares do mapa, obras e eras da Teia, palavras élficas e estudos de Fé, e mostra o resultado ali mesmo, em grupos. Não pula mais para a galeria na primeira letra.
 - Teste: tools/teste_busca.py.
+## 12.55 — Academia Linguística: aprofundamento e fontes
+- 26 verbetes de manuscritos históricos (separados do corpus tardio), 18 estudos de gramática e 10 de conjugação; 5.891 verbetes e 22 filtros linguísticos.
+- 54 fichas de adaptações revisadas com evidência delimitada, inferência cultural ou informação não determinada; preservadas as 136 literárias.
+- Cirth: quarta variante e comparação histórica de sinais. Tengwar: variantes do modo clássico, numerais em Beleriand e panorama de seis famílias. Sarati: dez direções/estilos do transcritor R17, seis valorações documentais, fontes originais preservadas.
+- 62 fichas do catálogo com 75 links individuais e referências bibliográficas; reconstruções modernas continuaram separadas do material de Tolkien.
+- Testes offline das quatro frentes em 360 e 400 px; preservação das outras áreas do Atlas.
 
 ## Próxima versão (a publicar) — Etapa 7: favoritos
 - Botão ☆ Favoritar nas fichas de personagem. O Início mostra "↩ Continuar" com a última ficha aberta e a lista de favoritos, guardados só no celular.

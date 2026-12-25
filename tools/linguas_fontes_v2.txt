@@ -1,0 +1,62 @@
+Quendiano primitivo|E:p|Quendi and Eldar (The War of the Jewels); Parma Eldalamberon 18|Reconstrução interna dos elfos; raízes e formas hipotéticas não são falas atestadas em diálogo.
+Eldarin comum|T:Common_Eldarin|Quenya Phonology (Parma Eldalamberon 19); Parma Eldalamberon 18|Estágio da Grande Jornada. Distinguir as mudanças dos Eldar das línguas dos Avari.|E:p
+Quenya|E:q|O Senhor dos Anéis, Apêndices E e F; Parma Eldalamberon 17 e 19|Corpus tardio; os textos de fases anteriores e criações modernas têm índices separados.
+Vanyarin|E:van|Parma Eldalamberon 19, Outline of Phonology; The Shibboleth of Fëanor (The Peoples of Middle-earth)|Poucas formas e particularidades fonéticas; não representa todo o Quenya de Aman.
+Ñoldorin (Quenya)|W:862041539|Quendi and Eldar (The War of the Jewels), p. 373; The Shibboleth of Fëanor (The Peoples of Middle-earth)|O termo tardio designa uma variedade quenya, distinta da concepção noldorin anterior.
+Quenya exílico|W:3315588465|O Senhor dos Anéis, Apêndice F; Parma Eldalamberon 19, Outline of Phonology|A variedade dos exilados se desenvolve a partir do Quenya noldor e preserva tradições escritas.|T:Exilic_Quenya
+Telerin comum|E:at|Parma Eldalamberon 18, Tengwesta Qenderinwa|Ancestral interno das várias línguas telerin; alguns desenvolvimentos fonéticos são hipotéticos.
+Telerin de Aman|E:t|Quendi and Eldar (The War of the Jewels), p. 381; Contos Inacabados|O termo Lindarin tardio também pode designar esta língua; não equivale ao Lindarin intermediário.|W:1172606357
+Sindarin|E:s|O Senhor dos Anéis, Apêndices E e F; Parma Eldalamberon 17|Aqui o léxico é da fase tardia. Noldorin e Gnomish têm índices distintos.
+Doriathrin|T:Doriathrin|Parma Eldalamberon 17, pp. 128, 132; The Etymologies (The Lost Road and Other Writings)|A documentação lexical mais extensa pertence à concepção anterior de Ilkorin; não a transportar integralmente para o dialeto sindarin tardio.|W:1453237589
+Sindarin do Norte|E:norths|Parma Eldalamberon 17; Quendi and Eldar (The War of the Jewels)|Mithrimin é a variedade do norte. O corpus separado é limitado.
+Sindarin dos Falathrim|T:Falathrin|The Etymologies (The Lost Road and Other Writings), AR2; Quendi and Eldar (The War of the Jewels), pp. 380, 411|Falathrin também é rótulo da concepção anterior; a denominação da variedade sindarin tardia é convencional e sua documentação escassa.
+Nandorin|E:nan|Quendi and Eldar (The War of the Jewels); Contos Inacabados, The History of Galadriel and Celeborn|Corpus tardio limitado. Não confundir com todo o Danian anterior.
+Ossiriandrin|T:Ossiriand|Quendi and Eldar (The War of the Jewels); O Silmarillion, Of the Coming of the Elves|O povo Laiquendi de Ossiriand é associado ao Nandorin. Não há um corpus tardio separado claramente definido; o Ossiriandic dos rascunhos pertence ao Danian.|E:nan
+Falas silvestres|T:Silvan_Elvish|Contos Inacabados, The History of Galadriel and Celeborn, apêndice A|Vestígios em nomes e diferenças regionais; nem toda forma sindarin constitui um exemplo de silvestre.
+Avarin|E:av|Quendi and Eldar (The War of the Jewels)|Conjunto de línguas aparentadas, com evidência fragmentária; não uma língua única de vocabulário amplo.
+Adûnaic|E:ad|Sauron Defeated, Lowdham’s Report on the Adunaic Language|Material gramatical autoral parcial e variações de concepção.
+Westron|E:wes|O Senhor dos Anéis, Apêndice F; The Peoples of Middle-earth, The Appendix on Languages|A narrativa traduz a Língua Comum por inglês; palavras inglesas não são automaticamente originais em Westron.
+Westron do Condado|T:Hobbitish|O Senhor dos Anéis, Apêndice F, On Translation|Há diferenças de registro, vocabulário e tratamento pronominal; não um léxico independente completo.
+Westron de Bri|T:Bree|O Senhor dos Anéis, Prólogo e Apêndice F; A Sociedade do Anel, At the Sign of the Prancing Pony|Referências narrativas e contexto regional, sem gramática publicada exclusiva de Bri.|T:Westron
+Westron de Gondor|T:Westron#Grammar|O Senhor dos Anéis, Apêndice F, On Translation|A comparação entre a fala dos gondorianos e dos hobbits fundamenta o contraste de registro; não uma língua independente.
+Rohírico|E:roh|O Senhor dos Anéis, Apêndice F, On Translation|O inglês antigo representa a fala de Rohan na tradução ficcional; não confundir a representação com as poucas formas originais.
+Língua de Valle|T:Language_of_Dale|O Senhor dos Anéis, Apêndice F, On Translation|A representação nórdica antiga de nomes não constitui corpus completo do idioma de Valle.
+Falas dos Homens do Norte|T:Northern_Mannish|O Senhor dos Anéis, Apêndice F; Contos Inacabados, Cirion and Eorl, nota 4|Categoria de línguas aparentadas, incluindo a ancestralidade das falas de Rohan e Valle.
+Terrapardense|E:dun|O Senhor dos Anéis, Apêndice F; As Duas Torres, Helm’s Deep|Evidência fragmentária, sem reconstrução de uma gramática inteira.
+Língua dos Drúedain|E:wos|Contos Inacabados, The Drúedain; O Retorno do Rei, The Ride of the Rohirrim|Wose é a categoria editorial inglesa; o corpus próprio é limitado.
+Línguas de Harad|T:Haradrim#Languages|Contos Inacabados, The Istari, pp. 382–384; O Senhor dos Anéis, Apêndice F|Há palavras isoladas ligadas à região, mas não uma gramática comum de todos os seus povos.
+Línguas de Rhûn|E:eas|O Senhor dos Anéis, Apêndice F; The Peoples of Middle-earth, Of Dwarves and Men|Easterling é categoria editorial coletiva. Não há corpus que comprove uma única língua de Rhûn.
+Khuzdul|E:kh|O Senhor dos Anéis, Apêndice F; The Peoples of Middle-earth, Of Dwarves and Men|Índice das formas atribuídas a Tolkien, não confundir com dicionários Neo-Khuzdul.
+Iglishmêk|T:Iglishmêk|The War of the Jewels, Quendi and Eldar, Appendix D|Sistema de sinais manuais dos anões; não há uma gramática gestual integral disponível.
+Valarin|E:val|Quendi and Eldar (The War of the Jewels), Appendix D|Só há um conjunto pequeno de nomes e palavras publicados; insuficiente para reconstruir a língua.
+Entês|E:ent|O Senhor dos Anéis, Apêndice F; As Duas Torres, Treebeard|O relato distingue fala dos ents e uso de outras línguas; sem léxico amplo.
+Língua Negra|E:bs|O Senhor dos Anéis, Apêndices E e F; A Sociedade do Anel, The Shadow of the Past|Restringe-se às formas atribuídas a Tolkien, sem assumir gramática Neo-Black Speech.
+Falas órquicas|T:Orkish|O Senhor dos Anéis, Apêndice F, Of Other Races|Variedades divergentes; os orcs também recorriam a outras línguas para comunicação.
+Fala dos trolls|T:Trolls|O Hobbit, Roast Mutton; O Senhor dos Anéis, Apêndice F, Of Other Races|As falas narrativas não estabelecem uma língua específica universal dos trolls.
+Sindarin de Gondor|T:Númenórean_Sindarin|Contos Inacabados, The History of Galadriel and Celeborn, nota 16; O Senhor dos Anéis, Apêndices E e F|Pronúncias e usos gondorianos são discutidos, sem uma gramática autônoma.
+Falas dos Edain|E:ed|The Peoples of Middle-earth, Of Dwarves and Men|Distinguir falas dos três povos e o estágio relacionado ao Adûnaic.
+Westron arcaico dos Grados|T:Stoors|O Senhor dos Anéis, Prólogo e Apêndice F|História da variedade dos Grados e contatos regionais, sem corpus específico da fala de Sméagol.|T:Hobbitish
+Fala das aves de Erebor|T:Thrush|O Hobbit, Inside Information; Fire and Water; The Gathering of the Clouds|A tradição dos homens de Valle explica a compreensão do tordo por Bard; Roäc fala a Língua Comum e serve de intérprete. Não há léxico próprio sistematizado.|T:Ravens|Corvos de Erebor e tordos; Bard compreende o tordo e Roäc traduz sua mensagem aos anões, usando a Língua Comum.
+Fala dos wargs|T:Wolf-language|O Hobbit, Out of the Frying-Pan into the Fire|Menção narrativa à fala dos lobos; não há corpus analisável da língua.
+Quenya antigo|E:aq|Parma Eldalamberon 19, Outline of Phonology|Estágio ancestral interno, distinto da concepção inicial do Qenya na vida de Tolkien.
+Sindarin antigo|E:os|Parma Eldalamberon 17 e 18|Estágio ancestral interno; não equivale integralmente ao Old Noldorin dos rascunhos.
+Adûnaic primitivo|E:pad|The Peoples of Middle-earth, Of Dwarves and Men; Sauron Defeated|Formas antigas e ascendência humana; corpus reduzido. Distinguir reconstruções internas de formas publicadas.
+Fala dos Beornings|T:Beornings|O Senhor dos Anéis, Apêndice F; A Sociedade do Anel, Many Meetings|Relação cultural com os homens do norte; não se conhece um corpus autônomo da fala própria dos Beornings.|T:Northern_Mannish
+Língua dos Haladin|T:Halethian|The Peoples of Middle-earth, Of Dwarves and Men|Testemunho tardio distingue a fala dos Haladin da família mais próxima de Bëor e Hador.
+Taliska|E:tal|The Lost Road and Other Writings, The Lhammas, comentário p. 192; The War of the Jewels|A nomenclatura e a genealogia mudaram. O material publicado é muito reduzido; não divulgar como a língua tardia completa dos Edain.|T:Taliska
+Lindarin (concepção anterior)|E:lin|Parma Eldalamberon 18, Tengwesta Qenderinwa; Parma Eldalamberon 19|Variante da concepção intermediária. A mesma denominação foi reaproveitada para o Telerin tardio.
+Gnomish (Goldogrin)|E:g|Parma Eldalamberon 11, Gnomish Lexicon|Corpus inicial historicamente distinto, não uma variante falada do Sindarin tardio.
+Noldorin antigo|E:on|The Lost Road and Other Writings, The Etymologies; Parma Eldalamberon 18|Estágio ancestral dentro do projeto intermediário de Noldorin, não Old Sindarin tardio.
+Noldorin (concepção anterior)|E:n|The Lost Road and Other Writings, The Etymologies; Parma Eldalamberon 18|Antecedente externo do Sindarin; não equivale ao Quenya noldorin.
+Ilkorin|E:ilk|The Lost Road and Other Writings, The Etymologies|O índice principal trata da fase intermediária; os testemunhos anteriores a 1930 têm outro índice.|E:eilk
+Doriathrin (Ilkorin histórico)|W:1913859495|The Lost Road and Other Writings, The Etymologies|Os rótulos dialetais do manuscrito histórico não comprovam a conservação de todo o corpus na fase tardia.|E:ilk
+Danian / Ossiriandic|E:dan|The Lost Road and Other Writings, The Lhammas; Parma Eldalamberon 19|Concepção intermediária dos elfos verdes, distinta do Nandorin tardio.
+Lemberin (Lembarin)|E:lem|The Lost Road and Other Writings, The Lhammas e The Etymologies|Rótulo da concepção intermediária das falas dos elfos escuros; comparação histórica, não equivalência com Avarin.
+Solosimpi / Telerin inicial|E:et|Parma Eldalamberon 13 e 14, escritos linguísticos iniciais|A língua da terceira tribo mudou de nome e concepção. Não mesclar automaticamente o vocabulário com Telerin tardio.
+Qenya (inicial e intermediário)|E:eq|Parma Eldalamberon 12, Qenya Lexicon; The Lost Road and Other Writings, The Etymologies|Estudos da fase inicial e da fase intermediária em índices separados.|E:mq
+Neo-Quenya|E:nq|-|Banco editorial moderno que agrega fases e neologismos. Não atribuir automaticamente as formas a Tolkien.
+Neo-Sindarin|E:ns|-|Banco editorial moderno com reconstruções. Marcas de procedência permitem distinguir neologismos.
+Neo-Khuzdul|H:https://www.dwarrowscholar.com/dictionary/|-|Dicionário moderno do projeto Dwarrow Scholar, para estudo pessoal; não é corpus autoral de Tolkien.
+Neo-Língua Negra (Neo-Black Speech)|T:Neo-Black_Speech|-|Panorama secundário dos projetos modernos; não existe uma única norma oficial.
+Neo-Adûnaic|H:https://realelvish.net/wordlists/adunaic/neo/|-|Proposta moderna de expansão, não material gramatical autoral de Tolkien.
+Neo-Élfico Primitivo (Neo-Primitive Elvish)|E:np|-|Seleção editorial moderna de formas e raízes de várias fases, inclusive reconstruções.
