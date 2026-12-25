@@ -8,6 +8,7 @@ e volta para a leve se a imagem não abrir (por exemplo, aberto direto do arquiv
 
 Uso:  python3 tools/relevo/refazer_regioes.py            (precisa de numpy, opencv, scipy, pillow)
       python3 tools/relevo/refazer_regioes.py --so-gerar (não mexe no index.html)
+      python3 tools/relevo/refazer_regioes.py --so=erebor,moria   (refaz só esses lugares)
 """
 import os, sys, json, glob, base64, hashlib, shutil, subprocess, re
 from concurrent.futures import ThreadPoolExecutor
@@ -22,7 +23,8 @@ PASTA_HI = os.path.join(REPO, 'imagens', 'relevo')
 
 # os 4 lugares mais antigos têm gerador próprio (escrevem na pasta atual)
 # lugares criados depois da 12.58: nome do arquivo de saída -> (identificador no index.html, nome mostrado)
-NOVOS = {'pantanos': ('pantanos-mortos', 'Pântanos Mortos'), 'trolls': ('colinas-trolls', 'Colinas dos Trolls')}
+NOVOS = {'pantanos': ('pantanos-mortos', 'Pântanos Mortos'), 'trolls': ('colinas-trolls', 'Colinas dos Trolls'),
+         'emynmuil': ('emyn-muil', 'Emyn Muil e Sarn Gebir'), 'lis': ('campos-lis', 'Campos de Lis')}
 ESPECIAIS = {'desenhar_condado.py': 'shire', 'desenhar_minas_tirith.py': 'mt',
              'desenhar_valfenda.py': 'vf', 'desenhar_montanha_perdicao.py': 'md'}
 
@@ -89,7 +91,15 @@ def main():
                      if not os.path.basename(f).startswith(('reg.py', 'integrar')))
     scripts += [os.path.join(AQUI, f) for f in ESPECIAIS]
     assert len(scripts) >= 28, len(scripts)
-    if os.path.exists(SAIDA): shutil.rmtree(SAIDA)
+    so = [a[5:].split(',') for a in sys.argv if a.startswith('--so=')]
+    if so:
+        scripts = [f for f in scripts if os.path.basename(f)[:-3] in so[0]]
+        assert len(scripts) == len(so[0]), ('lugar não achado', so[0])
+        for f in scripts:
+            for m in ('x1', 'x2'):
+                d = os.path.join(SAIDA, m, os.path.basename(f)[:-3])
+                if os.path.exists(d): shutil.rmtree(d)
+    elif os.path.exists(SAIDA): shutil.rmtree(SAIDA)
     with ThreadPoolExecutor(max_workers=max(1, min(4, os.cpu_count() or 1))) as ex:
         lo = list(ex.map(lambda f: rodar(f, 1), scripts))
         hi = list(ex.map(lambda f: rodar(f, 2), scripts))
