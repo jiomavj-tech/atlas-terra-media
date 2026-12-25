@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.66 — Lugares que eram só nome e o lago Vesperturvo
+- Annúminas em 3D (lugar novo): no mapa-base o lago Vesperturvo (Evendim) era um buraco quadrado de paredes retas, com uma mancha de neblina quadrada. Agora o lago tem a forma comprida do mapa dos livros, com a água no nível das margens, praias, o Brandevin saindo da ponta sul, e as ruínas da antiga capital de Arnor na margem (O Retorno do Rei, Apêndice A). Dois nomes de perto: Ruínas de Annúminas e Lago Vesperturvo.
+- A neblina dos vales não enche mais o buraco antigo do lago (`mapa_limpo/neblina_lago.py`).
+- Lugares do mapa de fora que eram só um nome ganharam o que os livros dizem que existe ali, pequeno e na cor da pedra e da madeira: a Pedra de Erech, Cair Andros, as ruínas e a ponte quebrada de Tharbad, Rhosgobel, Linhir e Calembel (`mapa_limpo/construcoes.py`).
+- Scripts: `regioes/annuminas.py` (novo), `regioes/integrar_lote11.py` (nomes).
+
 ## 12.65 — Botão dos nomes e Carn Dûm no lugar certo
 - Mapa 3D: botão 🏷️ na coluna da direita para esconder e mostrar os nomes dos lugares, para ver o relevo limpo. A escolha fica guardada no aparelho.
 - Carn Dûm: a torre preta e lisa que ficava em cima do nome Angmar parecia um brinquedo posto em cima do mapa e estava fora do lugar. Agora é uma fortaleza em ruínas, de pedra escura da cor das montanhas, no alto de um esporão, no ponto de Carn Dûm e no tamanho de um lugar (O Retorno do Rei, Apêndice A).
