@@ -1,6 +1,6 @@
-[{"n":"t1-portao","x":"PortoesThranduil","y":0,"z":90,"t":30,"nomes":false},
- {"n":"t2-portao-perto","x":"PortoesThranduil","y":0,"z":140,"t":25,"nomes":false},
- {"n":"t3-comporta","x":"AlcapaoBarris","y":0,"z":120,"t":30,"nomes":false},
- {"n":"t4-thranduil-geral","x":626,"y":132,"z":22,"t":45,"nomes":false},
- {"n":"t5-dolguldur","x":556,"y":380,"z":22,"t":45,"nomes":false},
- {"n":"t6-trolls","x":376,"y":259,"z":22,"t":45,"nomes":false}]
+[{"n":"u1-dolguldur","x":556,"y":380,"z":22,"t":45,"nomes":false},
+ {"n":"u2-trolls","x":376,"y":259,"z":22,"t":45,"nomes":false},
+ {"n":"u3-thranduil","x":626,"y":132,"z":22,"t":45,"nomes":false},
+ {"n":"u4-florestavelha","x":286,"y":292,"z":22,"t":45,"nomes":false},
+ {"n":"u5-lorien","x":491,"y":399,"z":22,"t":45,"nomes":false},
+ {"n":"u6-beorn","x":509,"y":178,"z":22,"t":45,"nomes":false}]
