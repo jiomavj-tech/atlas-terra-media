@@ -8,8 +8,27 @@ ys,xs=np.where(water>0.6);pts=np.stack([R.X0+xs/R.PX,R.Y0+ys/R.PX],1)
 c=pts[np.argmin(np.hypot(pts[:,0]-629,pts[:,1]-130))]
 GATE=(float(c[0]),float(c[1])-0.35);HALL=(GATE[0]+0.2,GATE[1]-1.2)
 hbs=cv2.GaussianBlur(R.hb,(0,0),3);nz=R.noise(8,5,3,True)
-hd=hbs+0.012*nz+0.05*gauss(HALL[0],HALL[1],1.3,GX,GY)
+# v12.67: os salões ficam DENTRO de uma colina (O Hobbit, cap. 8 e 9): a colina cresce e ganha um paredão de pedra
+# do lado do rio, onde ficam os portões e, rio abaixo, a comporta por onde saem os barris
+down0=pts[np.argmin(np.hypot(pts[:,0]-(GATE[0]+2.2),pts[:,1]-(GATE[1]+0.9)))]
+WG=(float(down0[0])-0.15,float(down0[1])-0.42)
+hd=hbs+0.012*nz+0.085*gauss(HALL[0],HALL[1]+0.2,1.7,GX,GY)+0.04*gauss((HALL[0]+WG[0])/2,(HALL[1]+WG[1])/2-0.2,1.3,GX,GY)
+from scipy.spatial import cKDTree
+CL=[(GATE[0]-1.1,GATE[1]-0.05),(GATE[0],GATE[1]-0.02),(WG[0]+0.6,WG[1]-0.05)]
+P_,S_=dense(CL);dc,ic=cKDTree(P_).query(np.stack([GX.ravel(),GY.ravel()],1));dc=dc.reshape(GX.shape)
+nx_,ny_=0.0,-1.0
+side=((GY-np.interp(GX,[c[0] for c in CL],[c[1] for c in CL]))<0)          # do lado da colina (norte da linha)
+zb_=float(hbs[int((GATE[1]+0.4-R.Y0)*R.GR),int((GATE[0]-R.X0)*R.GR)])
+cliff=side*np.exp(-(dc/0.9)**2)*sstep(GATE[0]-1.6,GATE[0]-0.9,GX)*(1-sstep(WG[0]+0.8,WG[0]+1.4,GX))
+hd=hd+cliff*np.maximum(0,zb_+0.075-hd)
+# v12.67: o rio passa DIANTE dos portões ("diante das grandes portas de pedra corria um rio", O Hobbit, cap. 8) e a
+# ponte o atravessa; antes o rio do mapa-base nascia em cima dos portões
+RUP=[(GATE[0]-4.0,GATE[1]-1.6),(GATE[0]-2.4,GATE[1]+0.1),(GATE[0]-1.0,GATE[1]+0.55),(GATE[0]+0.4,GATE[1]+0.62),(GATE[0]+1.3,GATE[1]+0.85)]
+Pr,Sr=dense(RUP);drv=cKDTree(Pr).query(np.stack([GX.ravel(),GY.ravel()],1))[0].reshape(GX.shape)
+zr_=float(hbs[int((GATE[1]+1.2-R.Y0)*R.GR),int((GATE[0]+1.6-R.X0)*R.GR)])
+hd=np.where(drv<0.5,np.minimum(hd,zr_-0.004+(hd-zr_)*sstep(0.18,0.5,drv)),hd)
 R.set_height(hd);gz=R.gz
+wup=np.clip(R.line_mask(RUP,0.3,1.0)*1.5,0,1);water=np.maximum(water,wup)
 img=np.zeros((R.TH,R.TW,3),np.float32)
 n1=R.noise(40,4,5)[...,None];n2=R.noise(200,3,6)[...,None]
 fl=C(50,72,42)*(1-np.clip(n1+0.5,0,1))+C(38,56,36)*np.clip(n1+0.5,0,1)
@@ -17,26 +36,27 @@ img+=(fl*0.6+R.base_tex(10)*1.0*0.4)*(1+n2*0.08)
 img=R.paint(img,np.clip(sstep(1.0,2.4,R.slope),0,1),C(104,100,92),0.7)
 img=R.paint(img,np.clip(cv2.dilate(water,np.ones((5,5),np.uint8))-water,0,1),C(70,84,56),0.4)
 img=R.paint(img,water,C(40,58,62))                           # rio escuro e rápido
-PATH=[(R.X0-1,GATE[1]+3.5),(612,GATE[1]+2.8),(618,GATE[1]+2.0),(624,GATE[1]+1.3),(GATE[0]-0.4,GATE[1]+0.75),(GATE[0],GATE[1]+0.6)]
+PATH=[(R.X0-1,GATE[1]+3.5),(612,GATE[1]+2.8),(618,GATE[1]+2.0),(624,GATE[1]+1.3),(GATE[0]-0.4,GATE[1]+1.15),(GATE[0],GATE[1]+1.05)]
 img,roadm=R.road(img,PATH,0.07,C(120,116,90),C(60,58,46))
 fin=R.light(img,amb=0.56)
 R.save_tex(fin)
 M=R.MOD;zg=gz(*GATE)
 ST='#8e8a7e'
 # a ponte sobre o rio e os grandes portões de pedra na encosta
-M.append(['bridge',GATE[0],GATE[1]+0.75,GATE[0],GATE[1]+0.05,0.14,1,'#9a968a'])
-M.append(['boxA',GATE[0],GATE[1]-0.02,0.3,0.05,zg-0.2,zg+0.85,0,'#7a766c','#6a665c'])
-M.append(['boxA',GATE[0],GATE[1]+0.035,0.12,0.012,zg,zg+0.55,0,'#2a3a2a',None])
-M.append(['discA',GATE[0],GATE[1]+0.05,zg+0.55,0,1,0.12,'#2a3a2a'])
-for s_ in (-1,1):
-    M.append(['cylA',GATE[0]+s_*0.2,GATE[1]+0.06,zg-0.1,zg+0.75,0.035,0.03,8,ST]);M.append(['capA',GATE[0]+s_*0.2,GATE[1]+0.06,zg+0.78,0,0.03,6,[0.7,1.0,0.75,1.0]])
+M.append(['bridge',GATE[0],GATE[1]+1.0,GATE[0],GATE[1]+0.2,0.14,1,'#9a968a'])
+zg=gz(GATE[0],GATE[1]+0.12)
+M.append(['boxA',GATE[0],GATE[1]+0.01,0.2,0.02,zg-0.05,zg+0.5,0,'#1c201a',None])          # vão escuro das portas abertas
+for s_ in (-1,1): M.append(['boxA',GATE[0]+s_*0.235,GATE[1]+0.03,0.035,0.035,zg-0.05,zg+0.58,0,'#6e6a62',None])   # ombreiras talhadas
+M.append(['boxA',GATE[0],GATE[1]+0.03,0.27,0.035,zg+0.5,zg+0.6,0,'#6e6a62',None])          # verga
+for s_ in (-1,1): M.append(['boxA',GATE[0]+s_*0.12,GATE[1]+0.09,0.02,0.1,zg-0.05,zg+0.48,s_*0.5,'#5e5a52',None])  # folhas de pedra abertas
+# a comporta: arco baixo no paredão, com a grade levantada, por onde o riacho de baixo dos salões sai para o rio
+zw_=gz(WG[0],WG[1]+0.1)
+M.append(['boxA',WG[0],WG[1]+0.01,0.16,0.02,zw_-0.08,zw_+0.2,0.15,'#141614',None])
+for q in range(5): M.append(['boxA',WG[0]-0.12+q*0.06,WG[1]+0.03,0.006,0.006,zw_+0.14,zw_+0.3,0.15,'#3a3630',None])
 # lanternas na floresta e o salão do rei (clarabóias no alto da colina)
-for k in range(6):
-    a=k/6*6.28;x,y=HALL[0]+math.cos(a)*0.5,HALL[1]+math.sin(a)*0.5;M.append(['capA',x,y,gz(x,y)+0.03,0,0.05,8,[1.0,0.85,0.5,0.8]])
 # o alçapão dos barris: a saída do riacho subterrâneo, rio abaixo
 down=pts[np.argmin(np.hypot(pts[:,0]-(GATE[0]+2.2),pts[:,1]-(GATE[1]+0.9)))]
-TRAP=(float(down[0]),float(down[1])-0.2);zt=gz(*TRAP)
-M.append(['discA',TRAP[0],TRAP[1],zt+0.1,0,1,0.1,'#0c0c0c'])
+TRAP=(WG[0],WG[1]+0.25);zt=gz(*TRAP)
 for k in range(7):
     q=pts[np.argmin(np.hypot(pts[:,0]-(TRAP[0]+0.5+k*0.45),pts[:,1]-(TRAP[1]+0.3+k*0.25)))]
     M.append(['cylA',float(q[0]),float(q[1]),gz(q[0],q[1])-0.01,gz(q[0],q[1])+0.045,0.03,0.03,7,'#9a7448'])
@@ -76,13 +96,9 @@ for k in range(8):
     M.append(['cylA',float(q[0]),float(q[1]),gz(q[0],q[1])-0.01,gz(q[0],q[1])+0.045,0.03,0.03,7,'#9a7448'])
 for k in range(4):
     x,y=TRAP[0]-0.25+k*0.07,TRAP[1]-0.18;z=gz(x,y);M.append(['cylA',x,y,z,z+0.07,0.028,0.028,7,'#8a6438'])
-# grandes árvores velhas em volta da colina dos salões
-BIG=[]
-for k in range(8):
-    a=k/8*6.28+0.4;x,y=HALL[0]+math.cos(a)*1.35,HALL[1]+math.sin(a)*1.1
-    if math.hypot(x-GATE[0],y-GATE[1])<0.6: continue
-    M.append(['tree_big',round(x,2),round(y,2),round(float(rr.uniform(0.45,0.6)),2)]);BIG.append((x,y))
-R.TREES=[t for t in R.TREES if all(math.hypot(t[0]-x,t[1]-y)>0.45 for x,y in BIG) and math.hypot(t[0]-FEAST[0],t[1]-FEAST[1])>0.75]
-R.TOPS=[[GATE[0],GATE[1],1.2,0.4]]
+R.TREES=[t for t in R.TREES if math.hypot(t[0]-FEAST[0],t[1]-FEAST[1])>0.75]
+# no paredão e na frente dos portões não nascem árvores
+R.TREES=[t for t in R.TREES if not (gz(t[0],t[1])>gz(GATE[0],GATE[1]+0.4)+1.5 and math.hypot(t[0]-GATE[0],t[1]-GATE[1])<1.2) and math.hypot(t[0]-GATE[0],t[1]-GATE[1]-0.3)>0.55 and math.hypot(t[0]-WG[0],t[1]-WG[1])>0.4]
+R.TOPS=[[GATE[0],GATE[1],0.8,0.4]]
 R.PL={'PortoesThranduil':GATE,'SalaoThranduil':HALL,'AlcapaoBarris':TRAP,'ClareiraElfos':FEAST,'TeiasAranhas':WEB,'RioFlorestaAlto':(float(down[0])+3.0,float(down[1])+1.6)}
 R.save_json()

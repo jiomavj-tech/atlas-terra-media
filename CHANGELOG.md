@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.68 — Salão de Thranduil e lugares sem quadrado na borda
+- Salões de Thranduil: o portão era um bloco de pedra solto no meio da mata, com cara de brinquedo (observação do usuário). Agora os salões ficam dentro de uma colina, com um paredão de pedra onde se abrem as portas, o rio passa diante delas e a ponte o atravessa ("diante das grandes portas de pedra corria um rio", O Hobbit, cap. 8). Rio abaixo, no mesmo paredão, fica a comporta por onde saem os barris (cap. 9). Saíram as bolas de luz no alto da colina e as árvores gigantes em volta.
+- Todos os lugares de perto: a mata e o chão paravam de uma vez na borda do retângulo, e de longe o lugar parecia um quadrado posto em cima do mapa. Agora as árvores vão rareando nas últimas 8 unidades e a textura se emenda com o mapa de fora em 8 unidades (eram 5).
+- Scripts: `regioes/thranduil.py`, `regioes/reg.py` (emenda), `refazer_regioes.py` (árvores rareando).
+
 ## 12.67 — Biblioteca de Tolkien e PDFs particulares
 - 29 fichas de obras e volumes: coleção de 12 volumes de A História da Terra-média, Tom Bombadil, os três volumes de O Senhor dos Anéis, cartas e referências complementares, mais o índice da coleção; edições oficiais e links digitais autorizados.
 - Filtros por coleção e busca única de títulos e títulos originais; distinção entre narrativas, manuscritos e estudos.
