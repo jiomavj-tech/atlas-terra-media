@@ -18,6 +18,11 @@
 - Cada ficha de personagem mostra os estudos de Fé que o citam; cada estudo mostra botões para as fichas dos personagens citados. As ligações vêm só da linha "Personagens" de cada estudo.
 - Teste: tools/teste_fe_ligada.py.
 
+## Próxima versão (a publicar) — Etapa 10: Teia completa
+- A Teia do Início passa a ter todos os 190 personagens das fichas, ligados pelas conexões auditadas, e filtros por obra: O Hobbit, O Senhor dos Anéis, O Silmarillion, Jogos e séries. O que fica fora do filtro aparece apagado.
+- O cartão de um personagem na Teia ganha "Abrir a ficha".
+- Teste: tools/teste_teia.py.
+
 ## 12.54 — Abrir na hora, Início sem pulos e testes automáticos
 - Abre na hora com a cópia guardada no celular; a versão nova é baixada por trás, conferida e trocada com um toque em "Abrir agora" (sw.js, cache atlas-v3).
 - Início já nasce na arrumação final: Explore, cartão da versão e Teia; Línguas e Fé na grade de atalhos. Letra mínima de 12 px em seis pontos.

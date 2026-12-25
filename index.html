@@ -376,6 +376,12 @@ body:not(.atlas-g3-on) #g3Canvas,body:not(.atlas-g3-on) #g3Tools,body:not(.atlas
 .atlas-fe-ligada button{min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid #8c784b;background:#18372e;color:#f1e2bb;font-size:14px;text-align:left}
 .atlas-fe-ligada button small{display:block;color:#b9cbb9;font-size:12px}
 </style>
+<style id="atlas-teia-filtros-css">
+#atlasHomeGraph .ahg-filtros{display:flex;gap:6px;overflow-x:auto;padding:8px 12px 0;scrollbar-width:none}
+#atlasHomeGraph .ahg-filtros::-webkit-scrollbar{display:none}
+#atlasHomeGraph .ahg-filtros button{flex:0 0 auto;min-height:40px;padding:6px 12px;border-radius:20px;border:1px solid #8c784b;background:#18372e;color:#f1e2bb;font-size:13.5px;white-space:nowrap}
+#atlasHomeGraph .ahg-filtros button[aria-pressed="true"]{background:#d4b16a;color:#102b25;font-weight:700}
+</style>
 </head><body class="atlas-ux" data-view="atlas-home"><section id="atlas-home" class="atlas-current">
 <div id="atlasShareHeader"><h2>Atlas da Terra-média</h2><button type="button" id="atlasShareHome" class="atlas-share" aria-label="Compartilhar Atlas" title="Compartilhar Atlas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.7 10.4l8.6-5.1M7.7 13.6l8.6 5.1"/><circle cx="5" cy="12" r="3"/><circle cx="19" cy="4" r="3"/><circle cx="19" cy="20" r="3"/></svg></button></div>
 <div class="atlas-v50-hero"><h2>✦ Explore a Terra-média</h2><p>Personagens, lugares, histórias, jornadas e conexões em um atlas offline.</p>
@@ -408,6 +414,7 @@ window.atlasFavoritosDesenhar();
 })()</script>
 <div id="atlasHomeGraph" aria-label="Teia completa da Terra-média em esfera">
 <div class="ahg-top"><h2>🕸️ Teia da Terra-média</h2><small id="ahgCount"></small></div>
+<div class="ahg-filtros" role="group" aria-label="Mostrar na Teia"><button type="button" data-f="" aria-pressed="true">Tudo</button><button type="button" data-f="hobbit" aria-pressed="false">O Hobbit</button><button type="button" data-f="sda" aria-pressed="false">O Senhor dos Anéis</button><button type="button" data-f="silm" aria-pressed="false">O Silmarillion</button><button type="button" data-f="jogos" aria-pressed="false">Jogos e séries</button></div>
 <canvas id="ahgCanvas" aria-label="Esfera girável com personagens, lugares, obras e eras"></canvas>
 <div class="ahg-tools"><button type="button" id="ahgSpin" aria-pressed="false">↻ Girar sozinha</button><button type="button" id="ahgReset">◎ Centralizar</button><button type="button" id="ahgOpen">⛶ Grafo completo</button></div>
 <p class="ahg-hint">Arraste com o dedo para girar a esfera • dois dedos para aproximar • toque num ponto para ver as conexões.</p>
@@ -2007,6 +2014,28 @@ const mul=(a,b)=>{const r=new Array(9);for(let i=0;i<3;i++)for(let j=0;j<3;j++)r
 function axisRot(x,y,z,ang){const c=Math.cos(ang),s=Math.sin(ang),t=1-c;return[t*x*x+c,t*x*y-s*z,t*x*z+s*y,t*x*y+s*z,t*y*y+c,t*y*z-s*x,t*x*z-s*y,t*y*z+s*x,t*z*z+c]}
 function rotate(dx,dy){const ang=Math.hypot(dx,dy);if(ang<1e-6)return;R=mul(axisRot(-dy/ang,dx/ang,0,ang),R);need=true}
 function apply(p){return[R[0]*p[0]+R[1]*p[1]+R[2]*p[2],R[3]*p[0]+R[4]*p[1]+R[5]*p[2],R[6]*p[0]+R[7]*p[1]+R[8]*p[2]]}
+/* v12.59: põe na esfera os personagens que faltavam, perto dos seus conhecidos, e liga pelas conexões auditadas */
+function completar(){const gente=window.atlasP1People||[];if(!gente.length)return;
+ const nm=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+ const porNome={};P.forEach((p,i)=>porNome[nm(p.n.name)]=i);
+ const porChave={};gente.forEach(g=>porChave[g.key]=g);
+ gente.forEach(g=>{const i=porNome[nm(g.name)];if(i!=null){if(!P[i].n.source)P[i].n.source=g.source;return}
+  const n={id:'pessoa:'+g.key,name:g.name,category:'Personagem',era:'',description:g.description||'',source:g.source||''};
+  P.push({n,v:[0,0,1],deg:0,novo:g});porNome[nm(g.name)]=P.length-1});
+ const ja=new Set(data.edges.map(([a,b])=>a<b?a+'-'+b:b+'-'+a));
+ gente.forEach(g=>{const a=porNome[nm(g.name)];(g.resolved_connection_keys||[]).forEach(k=>{const o=porChave[k];if(!o)return;const b=porNome[nm(o.name)];if(b==null||a===b)return;const id=a<b?a+'-'+b:b+'-'+a;if(ja.has(id))return;ja.add(id);data.edges.push([a,b,{a:P[a].n.id,b:P[b].n.id,label:'conexão'}])})});
+ /* posição: média dos vizinhos já posicionados, com um afastamento fixo; sem vizinhos, espiral */
+ const viz=i=>data.edges.filter(([a,b])=>a===i||b===i).map(([a,b])=>a===i?b:a);
+ P.forEach((p,i)=>{if(!p.novo)return;const vs=viz(i).filter(j=>!P[j].novo);let v=[0,0,0];vs.forEach(j=>{v[0]+=P[j].v[0];v[1]+=P[j].v[1];v[2]+=P[j].v[2]});
+  const a=i*2.39996;if(vs.length){v=[v[0]+Math.cos(a)*0.18*vs.length,v[1]+Math.sin(a)*0.18*vs.length,v[2]]}else{const z=1-2*((i%97)+0.5)/97,r=Math.sqrt(1-z*z);v=[Math.cos(a)*r,z,Math.sin(a)*r]}
+  const L=Math.hypot(v[0],v[1],v[2])||1;p.v=[v[0]/L,v[1]/L,v[2]/L]});
+ P.forEach(p=>p.deg=0);nb={};data.edges.forEach(([a,b,e])=>{P[a].deg++;P[b].deg++;(nb[a]=nb[a]||[]).push([b,e]);(nb[b]=nb[b]||[]).push([a,e])})}
+/* filtro por obra: o que fica de fora aparece apagado, sem nome */
+let FILTRO=null;
+const FILTROS={hobbit:/hobbit/,sda:/senhor dos aneis|lord of the rings$|sociedade do anel|duas torres|retorno do rei/,silm:/silmarillion|contos inacabados|filhos de hurin|beren|gondolin|primeira era/,jogos:/shadow of|battle for|war in the north|third age|rings of power|lego|gollum|jogo|filme|serie/};
+function casa(n,re){const t=(n.source+' '+n.name+' '+n.category+' '+n.era).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();return re.test(t)||n.category==='Universo'}
+function fora(i){return !!FILTRO&&!casa(P[i].n,FILTRO)}
+document.querySelectorAll('#atlasHomeGraph .ahg-filtros button').forEach(b=>b.addEventListener('click',()=>{FILTRO=FILTROS[b.dataset.f]||null;document.querySelectorAll('#atlasHomeGraph .ahg-filtros button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));sel=null;card.hidden=true;need=true;kick()}));
 function load(){
   if(typeof window.atlasGraphData!=='function')return false;
   data=window.atlasGraphData();if(!data||!data.N.length)return false;
@@ -2015,7 +2044,7 @@ function load(){
   const idx={};P.forEach((p,i)=>idx[p.n.id]=i);nb={};
   data.edges=data.E.map(e=>[idx[e.a],idx[e.b],e]).filter(x=>x[0]!=null&&x[1]!=null);
   data.edges.forEach(([a,b,e])=>{P[a].deg++;P[b].deg++;(nb[a]=nb[a]||[]).push([b,e]);(nb[b]=nb[b]||[]).push([a,e])});
-  count.textContent=P.length+' elementos • '+data.edges.length+' relações';
+  completar();count.textContent=P.length+' elementos • '+data.edges.length+' relações';
   return true;
 }
 function size(){const w=cv.parentNode.clientWidth||360;dpr=Math.min(2,window.devicePixelRatio||1);W=w;H=Math.round(Math.min(w,440));cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+'px';need=true}
@@ -2028,16 +2057,16 @@ function draw(){
   ctx.beginPath();ctx.arc(cx,cy,rad*1.02,0,Math.PI*2);ctx.strokeStyle='rgba(232,199,131,.18)';ctx.lineWidth=1;ctx.stroke();
   const hl=sel!=null?new Set((nb[sel]||[]).map(x=>x[0]).concat(sel)):null;
   ctx.lineWidth=1;
-  for(const [a,b] of data.edges){const A=proj[a],B=proj[b];const act=sel!=null&&(a===sel||b===sel);const depth=(A.z+B.z+2)/4;
+  for(const [a,b] of data.edges){if(fora(a)||fora(b))continue;const A=proj[a],B=proj[b];const act=sel!=null&&(a===sel||b===sel);const depth=(A.z+B.z+2)/4;
     ctx.strokeStyle=act?'rgba(245,204,117,.95)':`rgba(143,157,124,${(hl?0.06:0.12)+depth*(hl?0.08:0.28)})`;ctx.lineWidth=act?2.2:1;
     ctx.beginPath();ctx.moveTo(A.x,A.y);ctx.lineTo(B.x,B.y);ctx.stroke()}
   const order=proj.slice().sort((a,b)=>a.z-b.z);
   for(const q of order){const p=P[q.i],cat=p.n.category;const base=cat==='Universo'?9:cat==='Era'?7:3.2+Math.min(4,p.deg*0.35);const r=base*q.s*Math.sqrt(zoom);const dim=hl&&!hl.has(q.i);
-    ctx.globalAlpha=dim?0.25:0.35+0.65*((q.z+1)/2);ctx.beginPath();ctx.arc(q.x,q.y,r,0,Math.PI*2);ctx.fillStyle=data.colors[cat]||'#8a90a6';ctx.fill();
+    ctx.globalAlpha=fora(q.i)?0.07:dim?0.25:0.35+0.65*((q.z+1)/2);ctx.beginPath();ctx.arc(q.x,q.y,r,0,Math.PI*2);ctx.fillStyle=data.colors[cat]||'#8a90a6';ctx.fill();
     ctx.lineWidth=q.i===sel?2.5:1;ctx.strokeStyle=q.i===sel?'#fff':'#e7d19a';ctx.stroke();ctx.globalAlpha=1}
   // nomes: só na frente da esfera, dos maiores, do selecionado e dos vizinhos dele
   ctx.font='600 12px system-ui,sans-serif';ctx.textAlign='center';ctx.lineJoin='round';
-  for(const q of order){const p=P[q.i];const show=q.i===sel||(hl&&hl.has(q.i)&&q.z>-0.2)||(!hl&&q.z>0.55&&(p.deg>=6||p.n.category==='Era'||p.n.category==='Universo'));if(!show)continue;
+  for(const q of order){const p=P[q.i];const show=q.i===sel||(hl&&hl.has(q.i)&&q.z>-0.2)||(!hl&&q.z>0.55&&(p.deg>=6||p.n.category==='Era'||p.n.category==='Universo'));if(!show||fora(q.i))continue;
     const t=p.n.name.length>22?p.n.name.slice(0,21)+'…':p.n.name;ctx.lineWidth=4;ctx.strokeStyle='#10211b';ctx.strokeText(t,q.x,q.y-9*q.s-4);ctx.fillStyle=q.i===sel?'#ffe7a8':'#fff7e5';ctx.fillText(t,q.x,q.y-9*q.s-4)}
 }
 function loop(){raf=0;let moving=false;
@@ -2063,7 +2092,7 @@ function up(e){pts.delete(e.pointerId);if(pts.size>0)return;
 cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
 cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(0.7,Math.min(2.6,zoom*(e.deltaY<0?1.1:0.9)));need=true;kick()},{passive:false});
 function tap(x,y){const r=cv.getBoundingClientRect();x-=r.left;y-=r.top;let best=null,bd=26*26;
-  for(const q of proj){if(q.z<-0.15)continue;const d=(q.x-x)**2+(q.y-y)**2-q.z*40;if(d<bd){bd=d;best=q.i}}
+  for(const q of proj){if(q.z<-0.15||fora(q.i))continue;const d=(q.x-x)**2+(q.y-y)**2-q.z*40;if(d<bd){bd=d;best=q.i}}
   if(best==null){sel=null;card.hidden=true;need=true;kick();return}choose(best)}
 function choose(i,bring){sel=i;if(bring)focus={i};need=true;kick();
   const n=P[i].n,links=(nb[i]||[]).slice(0,14);
@@ -2072,7 +2101,9 @@ function choose(i,bring){sel=i;if(bring)focus={i};need=true;kick();
   for(const [j,e] of links){const b=document.createElement('button');b.type='button';b.textContent=P[j].n.name+' ';const sm=document.createElement('small');sm.textContent='— '+(e.label||'');b.append(sm);b.onclick=()=>choose(j,true);box.append(b)}
   if(!links.length){const s=document.createElement('p');s.textContent='Sem conexões cadastradas.';box.append(s)}
   const open=document.createElement('button');open.type='button';open.textContent='⛶ Ver no grafo completo';open.onclick=()=>openGrafo(n.id);
-  card.append(h,p,box,open);card.hidden=false}
+  const fic=document.createElement('button');fic.type='button';fic.textContent='👤 Abrir a ficha';fic.onclick=()=>document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:n.name}}));
+  const temFicha=n.category==='Personagem'&&(window.atlasP1People||[]).some(g=>g.name===n.name);
+  card.append(h,p,box);if(temFicha)card.append(fic);if(!String(n.id).startsWith('pessoa:'))card.append(open);card.hidden=false}
 function openGrafo(id){const s=document.getElementById('atlasUxSelect');if(s){s.value='grafo';s.dispatchEvent(new Event('change'))}
   if(id&&typeof window.atlasGraphSelect==='function')setTimeout(()=>{try{window.atlasGraphSelect(id)}catch(e){}},60)}
 spinBtn.onclick=()=>{spin=!spin;spinBtn.setAttribute('aria-pressed',String(spin));kick()};

@@ -33,6 +33,8 @@ jobs:
         run: python tools/teste_favoritos.py
       - name: Fé ligada às fichas
         run: python tools/teste_fe_ligada.py
+      - name: Teia com todos os personagens
+        run: python tools/teste_teia.py
       - name: Botão de compartilhar
         run: python tools/teste_compartilhar_atlas.py
       - name: Teste de fumaça (todas as seções)
