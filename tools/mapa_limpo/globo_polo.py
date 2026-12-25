@@ -22,7 +22,7 @@ FS1 = ('const FS=`#ifdef GL_FRAGMENT_PRECISION_HIGH\nprecision highp float;\n#el
        'void main(){vec3 g=normalize(o);float lat=degrees(asin(clamp(-g.y,-1.0,1.0))),lon=degrees(atan(g.x,g.z));'
        'vec2 tu=vec2((lon+104.0)/208.0,(72.0-lat)/144.0);float cl=cos(radians(lat));vec3 ek=vec3(0.05+0.03*cl,0.13+0.04*cl,0.30);'
        'vec3 tc=texture2D(tex,clamp(tu,0.0,1.0)).rgb;float ins=step(0.0,tu.x)*step(tu.x,1.0)*step(0.0,tu.y)*step(tu.y,1.0);vec3 c=mix(ek,tc,ins);'
-       'float nz=vn(g*7.0)*0.5+vn(g*17.0)*0.3+vn(g*41.0)*0.2;float ice=clamp((abs(lat)-70.0)/1.2+(nz-0.5)*5.0,0.0,1.0);ice=ice*ice*(3.0-2.0*ice);'
+       'float nz=vn(g*7.0)*0.5+vn(g*17.0)*0.3+vn(g*41.0)*0.2;float ice=clamp((abs(lat)-65.5)/1.2+(nz-0.5)*4.0,0.0,1.0);ice=ice*ice*(3.0-2.0*ice);'
        'float f=vn(g*12.0)*0.45+vn(g*29.0)*0.3+vn(g*71.0)*0.15+vn(g*160.0)*0.1;float rg=pow(1.0-abs(2.0*vn(g*55.0)-1.0),10.0);'
        'vec3 ic=mix(vec3(0.74,0.81,0.88),vec3(0.92,0.94,0.96),smoothstep(0.2,0.8,f))*(1.0-0.10*rg);c=mix(c,ic,ice);')
 seg = seg.replace(VS0, VS1).replace(FS0, FS1)

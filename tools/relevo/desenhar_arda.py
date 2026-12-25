@@ -107,12 +107,12 @@ def arda(LO,LA,cor=True):
     eh=cv2.remap(hgt.astype(np.float32),ux,vy,cv2.INTER_LINEAR)*fade-0.12*(1-fade)
     if not cor: return None,eh
     eq=cv2.remap(imgu8,ux,vy,cv2.INTER_LINEAR).astype(np.float32)
-    # fora do mapa: Ekkaia (oceano exterior), na mesma cor que o globo usa fora da textura; acima e abaixo do mapa,
-    # gelo (o globo cobre com o gelo do polo a partir de uns 66 graus), para a borda do mapa não aparecer
+    # fora do mapa: Ekkaia (oceano exterior), na mesma cor que o globo usa fora da textura; acima e abaixo do mapa o
+    # globo pinta o gelo do polo por cima, a partir de uns 65 graus, cobrindo a borda do mapa
     ek=np.dstack([0.05+0.03*np.cos(np.radians(LA)),0.13+0.04*np.cos(np.radians(LA)),np.full_like(LA,0.30)])*255
-    fU=np.clip(np.minimum(U+0.04,1.04-U)/0.04,0,1);fV=np.clip(np.minimum(V+0.04,1.04-V)/0.04,0,1)
-    gelo=np.array([0.83,0.88,0.93])*255
-    eq=eq*fU[...,None]+ek*(1-fU[...,None]);eq=eq*fV[...,None]+gelo*(1-fV[...,None])
+    # a emenda fica dentro do mapa: fora dele a imagem repetia a última linha e saíam riscos em leque perto do polo
+    fd=np.clip(np.minimum.reduce([U,1-U,V,1-V])/0.04,0,1)
+    eq=eq*fd[...,None]+ek*(1-fd[...,None])
     return eq,eh
 EW,EH=4096,2048
 LO,LA=grade(EW,EH,*TEXR[:2],TEXR[2]);eq,_=arda(LO,LA)
