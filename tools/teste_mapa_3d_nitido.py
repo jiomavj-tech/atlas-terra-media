@@ -1,4 +1,4 @@
-"""Testa a 12.58 a 12.64: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
+"""Testa a 12.58 a 12.65: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
 Confere nos dados: as 33 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
@@ -37,6 +37,8 @@ confere(bool(pm) and pm[0]["rect"] == [571, 463, 618, 496], "os Pântanos Mortos
 confere(bool(ereb) and "VISTA_ABRIR" in s and "Erebor:[669.6,127.4" in s, "o Erebor abre pelo vale do Portão da Frente")
 confere("function fogTex(" in s and s.count("texture2D(tFog") == 2, "neblina nos vales, no mapa de fora e nos lugares de perto")
 confere(s.count("varying vec3 vv;") == 4 and s.count("reflect(-sun,Nw)") == 2, "brilho na água no mapa de fora e nos lugares de perto")
+confere('id="m3Nomes"' in s and "m3-sem-nomes" in s, "botão para esconder e mostrar os nomes")
+confere("land(k,12)" in s and "P.CarnDum||P.Angmar" in s and "z+42,2.6,0,6,BLACK" not in s, "Carn Dûm no lugar certo, sem a torre preta gigante")
 confere("function tiltEff(" in s, "nas encostas a câmera olha mais de cima (Erebor)")
 confere("faróis de Gondor acesos" in s, "faróis de Gondor acesos no mapa de fora")
 confere(s.count("GL_OES_standard_derivatives") >= 4, "encostas íngremes desenhadas como rocha")
