@@ -6,6 +6,9 @@
 - O botão de compartilhar manda a tela ou a ficha aberta.
 - Testes: tools/teste_rotas.py; tools/medir_abertura.py mede o trabalho do celular para abrir.
 
+## Próxima versão (a publicar) — Etapa 6: busca única
+- A busca do Início procura em personagens, lugares do mapa, obras e eras da Teia, palavras élficas e estudos de Fé, e mostra o resultado ali mesmo, em grupos. Não pula mais para a galeria na primeira letra.
+- Teste: tools/teste_busca.py.
 ## 12.55 — Academia Linguística: aprofundamento e fontes
 - 26 verbetes de manuscritos históricos (separados do corpus tardio), 18 estudos de gramática e 10 de conjugação; 5.891 verbetes e 22 filtros linguísticos.
 - 54 fichas de adaptações revisadas com evidência delimitada, inferência cultural ou informação não determinada; preservadas as 136 literárias.
