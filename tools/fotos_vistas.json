@@ -1,6 +1,6 @@
 [
 {
-"n": "p1-portos",
+"n": "s1-portos",
 "x": 161,
 "y": 273,
 "z": 24,
@@ -8,7 +8,7 @@
 "nomes": false
 },
 {
-"n": "p2-portos-baixo",
+"n": "s2-portos-baixo",
 "x": 158,
 "y": 266,
 "z": 40,
@@ -16,7 +16,7 @@
 "nomes": false
 },
 {
-"n": "p3-portos-oeste",
+"n": "s3-portos-oeste",
 "x": 150,
 "y": 268,
 "z": 30,
@@ -25,7 +25,7 @@
 "nomes": false
 },
 {
-"n": "p4-portos-leste",
+"n": "s4-portos-leste",
 "x": 166,
 "y": 266,
 "z": 30,
@@ -34,7 +34,7 @@
 "nomes": false
 },
 {
-"n": "p5-foz-lhun",
+"n": "s5-foz-lhun",
 "x": 157,
 "y": 254,
 "z": 60,
@@ -42,7 +42,7 @@
 "nomes": false
 },
 {
-"n": "p6-globo-polo",
+"n": "s6-globo-polo",
 "globo": true,
 "arda": [
 0,
