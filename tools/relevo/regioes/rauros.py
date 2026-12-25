@@ -20,7 +20,8 @@ hbs=cv2.GaussianBlur(R.hb,(0,0),3);nz=R.noise(8,5,3,True)
 hd=hbs+0.012*nz
 hd=hd+0.07*gauss(*HEN,1.1,GX,GY)+0.06*gauss(*LHAW,1.2,GX,GY)
 # água plana: o lago num nível, o rio abaixo das quedas em outro
-L1,L2=0.075,0.0
+# v12.70: abaixo das quedas o rio fica na altura do Anduin do mapa de fundo (0,03); com 0,0 ele subia até a borda do lugar
+L1,L2=0.075,0.03
 lvl=L1+(L2-L1)*sstep(yf+0.1,yf+0.9,GY)
 wm=cv2.GaussianBlur((wg>0.45).astype(np.float32),(0,0),0.8)
 land=np.maximum(hd,lvl+0.012)

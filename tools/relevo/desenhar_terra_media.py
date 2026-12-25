@@ -91,6 +91,15 @@ hgt=np.maximum(hgt,pk*landB)
 hgt=cv2.GaussianBlur(hgt,(0,0),1.0)
 rv_=cv2.GaussianBlur(np.clip(rivers*1.2,0,1),(0,0),14);rv_=np.clip(rv_/max(1e-6,rv_.max())*3,0,1)
 hgt=hgt-rv_*np.minimum(np.maximum(hgt-0.04,0)*0.35,0.02)
+# v12.70: vale dos rios. A água do rio era pintada por cima do chão como estava, e onde o rio cruza serras (o Lhûn nas
+# Montanhas Azuis, o Anduin abaixo de Rauros) ela descia a encosta como uma rampa. Agora o leito acompanha a altura média
+# da região (bem suavizada), baixa nas planícies, e as margens sobem em umas 5 unidades.
+rvc=np.clip(rivers*1.4,0,1)*landB
+leito=cv2.dilate((rvc>0.3).astype(np.uint8),np.ones((5,5),np.uint8)).astype(np.float32)
+vale=np.clip(cv2.GaussianBlur(leito,(0,0),4)*1.6,0,1)
+tend=cv2.GaussianBlur(hgt,(0,0),30)
+fundo=0.03+np.clip(tend-0.05,0,None)*0.3
+hgt=hgt*(1-vale)+np.minimum(hgt,fundo)*vale
 sea=1-L;dist=cv2.distanceTransform((sea>0.5).astype(np.uint8),cv2.DIST_L2,5);depth=np.clip(dist/110,0,1)
 hgt0=hgt.copy()
 # v12.69: margens rasas. Antes o mar e os lagos ficavam todos 0,02 abaixo do zero, cortados a pique da terra
