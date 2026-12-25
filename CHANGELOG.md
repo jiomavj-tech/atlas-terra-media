@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Próxima versão (a publicar) — Etapa 8: sem spoiler
+- Em Pessoas, "📖 Até onde já li" (O Hobbit, cap. 1 a 19). Esconde os personagens que ainda não apareceram e cobre o resumo das fichas que contam coisas de capítulos mais adiante, com "Mostrar mesmo assim". A busca do Início também respeita.
+- Dados em tools/sem_spoiler/integrar.py (só números de capítulo). Teste: tools/teste_sem_spoiler.py.
+
 ## Próxima versão (a publicar) — Etapa 3: Voltar e links
 - Cada tela e cada ficha de personagem tem endereço próprio (#cronologia, #pessoa/frodo-bolseiro). O Voltar do celular volta uma tela em vez de fechar o Atlas.
 - Um link de ficha abre direto nela; o Voltar leva ao Início do Atlas.

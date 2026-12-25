@@ -382,6 +382,14 @@ body:not(.atlas-g3-on) #g3Canvas,body:not(.atlas-g3-on) #g3Tools,body:not(.atlas
 #atlasHomeGraph .ahg-filtros button{flex:0 0 auto;min-height:40px;padding:6px 12px;border-radius:20px;border:1px solid #8c784b;background:#18372e;color:#f1e2bb;font-size:13.5px;white-space:nowrap}
 #atlasHomeGraph .ahg-filtros button[aria-pressed="true"]{background:#d4b16a;color:#102b25;font-weight:700}
 </style>
+<style id="atlas-sem-spoiler-css">
+#atlasLeituraBox{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 10px;padding:10px 12px;border:1px solid #6d6346;border-radius:12px;background:#13261f;color:#d8cba6;font-size:14px}
+#atlasLeituraBox select{flex:1 1 220px;min-height:44px;padding:8px;border-radius:10px;border:1px solid #8c784b;background:#18372e;color:#f1e2bb;font-size:15px}
+#atlasLeituraAviso{flex:1 1 100%;margin:0;font-size:13px;color:#c8d3c8}
+.atlas-v50-card.atlas-spoiler{display:none!important}
+.atlas-spoiler-veu{margin:10px 0;padding:12px;border:1px dashed #d4b16a;border-radius:10px;background:#1d3a30;color:#f6e7bd;font-size:14px}
+.atlas-spoiler-veu button{margin-top:8px;min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid #d4b16a;background:#18372e;color:#f6e7bd}
+</style>
 </head><body class="atlas-ux" data-view="atlas-home"><section id="atlas-home" class="atlas-current">
 <div id="atlasShareHeader"><h2>Atlas da Terra-média</h2><button type="button" id="atlasShareHome" class="atlas-share" aria-label="Compartilhar Atlas" title="Compartilhar Atlas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.7 10.4l8.6-5.1M7.7 13.6l8.6 5.1"/><circle cx="5" cy="12" r="3"/><circle cx="19" cy="4" r="3"/><circle cx="19" cy="20" r="3"/></svg></button></div>
 <div class="atlas-v50-hero"><h2>✦ Explore a Terra-média</h2><p>Personagens, lugares, histórias, jornadas e conexões em um atlas offline.</p>
@@ -4491,7 +4499,7 @@ function item(lista,titulo,sub,acao){const b=document.createElement('button');b.
 function grupo(t){const h=document.createElement('h3');h.textContent=t;const l=document.createElement('div');l.className='ab-lista';box.append(h,l);return l}
 function buscar(){const q=norm(inp.value.trim());box.replaceChildren();if(q.length<2){box.hidden=true;return}
  const tem=t=>norm(t).includes(q);let total=0;
- const pessoas=(window.atlasP1People||[]).filter(p=>tem(p.name)||tem(p.people)||tem(p.origin));
+ const pessoas=(window.atlasP1People||[]).filter(p=>tem(p.name)||tem(p.people)||tem(p.origin)).filter(p=>!(window.AtlasLeitura&&AtlasLeitura.naoApareceu(p.name)));
  if(pessoas.length){const l=grupo('👤 Personagens ('+pessoas.length+')');pessoas.slice(0,5).forEach(p=>item(l,p.name,[p.people,p.origin].filter(Boolean).join(' · '),()=>document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:p.name}}))));
   if(pessoas.length>5)item(l,'Ver os '+pessoas.length+' na galeria','Personagens com “'+inp.value.trim()+'”',()=>{const s=document.getElementById('atlasV50Search');if(s){s.value=inp.value;ir('atlas-portraits');s.dispatchEvent(new Event('input'))}});total+=pessoas.length}
  const ls=lugares().filter(x=>tem(x.nome));
@@ -4555,6 +4563,46 @@ let t1=0,t2=0;
 if(perfil)new MutationObserver(()=>{clearTimeout(t1);t1=setTimeout(noPerfil,0)}).observe(perfil,{attributes:true,attributeFilter:['hidden'],childList:true});
 if(leitor)new MutationObserver(()=>{clearTimeout(t2);t2=setTimeout(noEstudo,0)}).observe(leitor,{attributes:true,attributeFilter:['data-study'],childList:true});
 noPerfil();
+})();
+</script>
+<script id="atlas-sem-spoiler-script">
+(()=>{'use strict';
+/* v12.60: modo "até onde já li" (O Hobbit). Esconde personagens que ainda não apareceram e
+   cobre o resumo da ficha quando ele conta coisas de capítulos que a pessoa ainda não leu. */
+const D={"Gandalf": [1, 0], "Bilbo Bolseiro": [1, 5], "Gollum (Sméagol)": [5, 99], "Bandobras Tûk": [1, 0], "Bard, o Arqueiro": [14, 19], "Beorn": [7, 18], "Thranduil": [8, 17], "Dáin II Pé-de-Ferro": [15, 99], "Thorin Escudo de Carvalho": [1, 18], "Balin": [1, 99], "Dwalin": [1, 0], "Fíli": [1, 18], "Kíli": [1, 18], "Óin": [1, 99], "Glóin": [1, 99], "Bifur": [1, 0], "Bofur": [1, 0], "Nori": [1, 0], "Dori": [1, 0], "Bombur": [1, 8], "Ori": [1, 99], "Thrór": [1, 0], "Thráin II": [1, 99], "Dís": [99, 99], "Smaug": [1, 14], "Azog": [1, 99], "Bolg": [17, 18]},CAPS={"1": "Uma festa inesperada", "2": "Carneiro assado", "3": "Um breve descanso", "4": "Montanha acima, montanha adentro", "5": "Adivinhas no escuro", "10": "Uma acolhida calorosa", "12": "Informação de dentro", "13": "Fora de casa", "16": "Um ladrão na noite", "17": "Explode a tempestade", "18": "A viagem de volta"};
+const galeria=document.getElementById('atlasV50Gallery'),perfil=document.getElementById('atlasV50Profile'),busca=document.getElementById('atlasV50Search');
+if(!galeria||!perfil)return;
+const ler=()=>{try{return JSON.parse(localStorage.getItem('atlasLeitura')||'null')}catch(e){return null}};
+let L=ler();
+function cap(){return L&&L.livro==='hobbit'?L.cap:null}
+function naoApareceu(n){const c=cap(),d=D[n];return c!=null&&d&&d[0]>c}
+function contaDemais(n){const c=cap(),d=D[n];return c!=null&&d&&d[1]>c}
+window.AtlasLeitura={naoApareceu,contaDemais,cap};
+/* seletor no alto de Pessoas */
+const box=document.createElement('div');box.id='atlasLeituraBox';
+const lab=document.createElement('label');lab.textContent='📖 Até onde já li:';lab.htmlFor='atlasLeitura';
+const s=document.createElement('select');s.id='atlasLeitura';
+const op=(v,t)=>{const o=document.createElement('option');o.value=v;o.textContent=t;s.append(o)};
+op('','Sem filtro (mostra tudo)');for(let i=1;i<=19;i++)op('hobbit:'+i,'O Hobbit — cap. '+i+(CAPS[i]?': '+CAPS[i]:''));op('hobbit:98','Terminei O Hobbit (esconde só O Senhor dos Anéis)');
+s.value=L?('hobbit:'+L.cap):'';
+const aviso=document.createElement('p');aviso.id='atlasLeituraAviso';
+box.append(lab,s,aviso);(busca||galeria).before(box);
+s.onchange=()=>{const v=s.value;L=v?{livro:'hobbit',cap:Number(v.split(':')[1])}:null;try{localStorage.setItem('atlasLeitura',JSON.stringify(L))}catch(e){};aplicar()};
+function nomeCard(c){const i=c.querySelector('img');return i?String(i.alt||'').replace(/^Ilustração artística de /,''):''}
+function aplicar(){let esc=0;galeria.querySelectorAll('.atlas-v50-card').forEach(c=>{const x=naoApareceu(nomeCard(c));c.classList.toggle('atlas-spoiler',x);if(x)esc++});
+ aviso.textContent=cap()==null?'Escolha o capítulo para esconder o que ainda não aconteceu na sua leitura.':esc?esc+' personagem(ns) de O Hobbit ainda não apareceram até aqui e estão escondidos.':'Nada escondido nesta lista até este capítulo.';
+ noPerfil()}
+function noPerfil(){if(perfil.hidden)return;const t=perfil.querySelector('h2');const n=t?t.textContent.trim():'';const old=perfil.querySelector('.atlas-spoiler-veu');
+ const intro=t&&t.nextElementSibling&&t.nextElementSibling.tagName==='P'?t.nextElementSibling:null;
+ if(!naoApareceu(n)&&!contaDemais(n)){if(old)old.remove();if(intro)intro.hidden=false;return}
+ if(old)return;const v=document.createElement('div');v.className='atlas-spoiler-veu';
+ v.textContent=naoApareceu(n)?'🙈 '+n+' ainda não apareceu no capítulo em que você está em O Hobbit.':'🙈 O resumo desta ficha conta coisas de mais adiante na sua leitura.';
+ const b=document.createElement('button');b.type='button';b.textContent='Mostrar mesmo assim';b.onclick=()=>{if(intro)intro.hidden=false;v.remove()};v.append(document.createElement('br'),b);
+ if(intro){intro.hidden=true;intro.before(v)}else if(t)t.after(v)}
+let a=0,b2=0;
+new MutationObserver(()=>{clearTimeout(a);a=setTimeout(aplicar,0)}).observe(galeria,{childList:true});
+new MutationObserver(()=>{clearTimeout(b2);b2=setTimeout(noPerfil,0)}).observe(perfil,{attributes:true,attributeFilter:['hidden'],childList:true});
+aplicar();
 })();
 </script>
 </body></html>
