@@ -70,6 +70,9 @@ with sync_playwright() as p:
   assert find('Durin, o Imortal').count()==0
   assert find('Durin').count()==1
   # Guardar progresso e retomar O Hobbit após recarregar.
+  # o Chromium grava o localStorage no disco em lotes; recarregar logo depois de mudar a leitura às vezes abre a
+  # página com o valor antigo (falhou assim na main e passou quando houve um pouco mais de tempo antes do reload)
+  pg.wait_for_timeout(1500)
   pg.reload(wait_until='load',timeout=180000)
   # depois de recarregar, o Atlas devolve a leitura guardada ao seletor um pouco depois do load: espera até 15 s
   pg.wait_for_function("()=>{const e=document.querySelector('#atlasLeitura');return !!e&&e.value==='silm:7'}",timeout=15000)
