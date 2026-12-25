@@ -23,6 +23,9 @@ for _ in range(3):
     f2=cv2.GaussianBlur(np.where(pit,fill,R.hb).astype(np.float32),(0,0),2*R.GR)
     fill=np.where(pit,f2,R.hb)
 base=np.where(pit,fill,R.hb).astype(np.float32)
+# a margem leste do quadrado antigo ficava num barranco quase em pé: suaviza essa faixa
+bs_=cv2.GaussianBlur(base,(0,0),1.6*R.GR);wE=sstep(241.0,244.5,GX)*(1-sstep(247.5,248.8,GX))*sstep(143,147,GY)*(1-sstep(165,169,GY))
+base=base*(1-wE)+bs_*wE
 # ---- o lago comprido, de nordeste a sudoeste, e o rio que sai da ponta sul
 C0=np.array([238.6,155.4]);U=np.array([0.5,-0.866]);V=np.array([0.866,0.5]);A,B=9.6,3.3
 def lake_mask(X,Y):
