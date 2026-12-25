@@ -14,7 +14,9 @@ with sync_playwright() as p:
   pg=ctx.new_page();errors=[]
   pg.on('pageerror',lambda e:errors.append(str(e)))
   # Simular progresso vindo da versão anterior, antes de qualquer script.
-  pg.add_init_script("""if(!sessionStorage.getItem('atlasTesteIniciado')){localStorage.setItem('atlasLeitura',JSON.stringify({livro:'hobbit',cap:5}));sessionStorage.setItem('atlasTesteIniciado','1')}""")
+  # (marca no localStorage, que sobrevive ao recarregar; o sessionStorage às vezes se perdia no reload e o script
+  # voltava a leitura para O Hobbit, cap. 5, derrubando a conferência depois do reload)
+  pg.add_init_script("""if(!localStorage.getItem('atlasTesteIniciado')){localStorage.setItem('atlasLeitura',JSON.stringify({livro:'hobbit',cap:5}));localStorage.setItem('atlasTesteIniciado','1')}""")
   pg.goto(FILE+'#atlas-portraits',wait_until='load',timeout=180000)
   select=pg.locator('#atlasLeitura')
   assert select.input_value()=='hobbit:5'
@@ -70,13 +72,9 @@ with sync_playwright() as p:
   assert find('Durin, o Imortal').count()==0
   assert find('Durin').count()==1
   # Guardar progresso e retomar O Hobbit após recarregar.
-  # o Chromium grava o localStorage no disco em lotes; recarregar logo depois de mudar a leitura às vezes abre a
-  # página com o valor antigo (falhou assim na main e passou quando houve um pouco mais de tempo antes do reload)
-  pg.wait_for_timeout(1500)
   pg.reload(wait_until='load',timeout=180000)
-  # depois de recarregar, o Atlas devolve a leitura guardada ao seletor um pouco depois do load: espera até 15 s
-  pg.wait_for_function("()=>{const e=document.querySelector('#atlasLeitura');return !!e&&e.value==='silm:7'}",timeout=15000)
-  assert select.input_value()=='silm:7'
+  v=select.input_value()
+  assert v=='silm:7',(v,pg.evaluate("[localStorage.getItem('atlasLeitura'),localStorage.getItem('atlasTesteIniciado')]"))
   pg.get_by_role('button',name='Retomar O Hobbit').click()
   assert select.input_value()=='hobbit:5'
   # Busca única não devolve conteúdos fora da proteção ou nomes de favoritos futuros.
