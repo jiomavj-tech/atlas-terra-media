@@ -16,13 +16,15 @@ R.fade=np.minimum(sstep(0,6.0,np.minimum.reduce([GX-R.X0,GY-R.Y0,R.Y1-GY])),sste
 wg=R.base_water_grid()>0.45
 lab,nl=nd.label(wg);sz=nd.sum(wg,lab,range(1,nl+1));sq=lab==(1+int(np.argmax(sz)))
 streams=wg&~sq
-pit=nd.binary_dilation(sq,iterations=8)|nd.binary_dilation(streams,iterations=3)
+pit=nd.binary_dilation(sq,iterations=17)|nd.binary_dilation(streams,iterations=3)
 ok=(~pit).astype(np.float32);sig=5*R.GR
 fill=cv2.GaussianBlur(R.hb*ok,(0,0),sig)/np.maximum(cv2.GaussianBlur(ok,(0,0),sig),1e-4)
 for _ in range(3):
     f2=cv2.GaussianBlur(np.where(pit,fill,R.hb).astype(np.float32),(0,0),2*R.GR)
     fill=np.where(pit,f2,R.hb)
-base=np.where(pit,fill,R.hb).astype(np.float32)
+wpit=np.clip(cv2.GaussianBlur(nd.binary_dilation(sq,iterations=12).astype(np.float32),(0,0),1.0*R.GR)*1.6,0,1)
+wpit=np.maximum(wpit,nd.binary_dilation(streams,iterations=2).astype(np.float32))
+base=(R.hb*(1-wpit)+fill*wpit).astype(np.float32)
 # a margem leste do quadrado antigo ficava num barranco quase em pé: suaviza essa faixa
 bs_=cv2.GaussianBlur(base,(0,0),1.6*R.GR);wE=sstep(241.0,244.5,GX)*(1-sstep(247.5,248.8,GX))*sstep(143,147,GY)*(1-sstep(165,169,GY))
 base=base*(1-wE)+bs_*wE
@@ -43,7 +45,7 @@ ring=(dlake>1.5)&(dlake<4.5)
 L=float(np.percentile(base[ring],25))-0.012
 nz=R.noise(10,4,5,True)
 land=base+0.008*nz
-shoreW=2.2
+shoreW=3.2
 land=np.where((land<L+0.008)&(dlake<3.0),np.minimum(L+0.008+0.003*dlake,land+(L+0.008-land)*(1-sstep(1.5,3.0,dlake))),land)
 bl=sstep(0.0,shoreW,dlake);land=L+0.006+(land-L-0.006)*bl
 hd=np.where(lake,L-0.004*sstep(0,1.2,-lm),land)
