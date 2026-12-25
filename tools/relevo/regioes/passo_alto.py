@@ -48,8 +48,16 @@ alp=sstep(0.42,0.55,R.HT);img=R.paint(img,alp,C(146,140,108)*(1+R.noise(60,3,17)
 rk=np.clip(sstep(0.9,3.2,R.slope)+sstep(0.6,0.7,R.HT),0,1)
 img=R.paint(img,rk,C(130,126,120)*(1+R.noise(80,4,8)[...,None]*0.14),0.92)
 snow=sstep(0.76,0.84,R.HT+0.03*R.noise(50,3,9));img=R.paint(img,snow,C(232,236,242))
-scree=np.clip(R.line_mask(SCREE,0.55,1.2)*1.3,0,1)*(1+0*UX)
-img=R.paint(img,scree,C(150,146,138)*(1+R.noise(300,2,21)[...,None]*0.18),0.85)
+def fan(pts,w0,w1):
+    P=np.array(pts,np.float32);L=[];Rr=[]
+    for i,(x,y) in enumerate(P):
+        a=P[min(i+1,len(P)-1)]-P[max(i-1,0)];a=a/np.linalg.norm(a);n=np.array([-a[1],a[0]]);w=w0+(w1-w0)*i/(len(P)-1)
+        L.append(R.tp(*(P[i]+n*w)));Rr.append(R.tp(*(P[i]-n*w)))
+    m=np.zeros((R.TH,R.TW),np.float32);cv2.fillPoly(m,[np.array(L+Rr[::-1],np.int32)],1.0)
+    return m
+scree=fan(SCREE,0.15,0.75);scree=cv2.GaussianBlur(scree,(0,0),0.35*R.PX)
+scree=np.clip((scree+0.35*R.noise(60,3,23))*1.6-0.4,0,1)
+img=R.paint(img,scree,C(140,136,128)*(1+R.noise(300,2,21)[...,None]*0.22),0.7)
 gm=1-sstep(0.55,1.0,np.hypot(UX-GLADE[0],UY-GLADE[1]))
 img=R.paint(img,gm,C(108,112,70),0.7)
 burn=(1-sstep(0.7,1.25,np.hypot((UX-GLADE[0])/1.1,(UY-GLADE[1])/0.95)))*sstep(0.45,0.7,np.hypot(UX-GLADE[0],UY-GLADE[1]))
@@ -65,12 +73,12 @@ M=R.MOD;rr=np.random.default_rng(3310)
 # a caverna: boca escura no paredão, com a rocha por cima, e os pôneis presos lá dentro na entrada
 zc=gz(CAVE[0],CAVE[1]+0.25)
 M.append(['blobA',CAVE[0],CAVE[1]-0.3,zc-0.05,[[0.6,0],[0.55,0.3],[0.4,0.55],[0,0.65]],9,'#7e7a74'])
-M.append(['discA',CAVE[0],CAVE[1]+0.04,zc+0.17,0,0.95,0.2,'#0a0908'])
+M.append(['boxA',CAVE[0],CAVE[1]+0.05,0.17,0.015,zc-0.02,zc+0.28,0,'#0a0908',None])
+for s_ in (-1,1): M.append(['boxA',CAVE[0]+s_*0.2,CAVE[1]+0.05,0.04,0.03,zc-0.03,zc+0.32,0,'#6e6a64',None])
 for k,(dx,col) in enumerate([(-0.12,'#6a4a2e'),(0.04,'#8a6a46'),(0.18,'#5a3e26')]):
     x,y=CAVE[0]+dx,CAVE[1]+0.2;z=gz(x,y)
     M.append(['boxA',x,y,0.045,0.016,z+0.03,z+0.07,0.2,col,None]);M.append(['boxA',x+0.04,y,0.012,0.01,z+0.05,z+0.1,0.2,col,None])
 # a fenda no fundo da caverna, por onde saíram os gobelins, e a luz da espada de Gandalf
-M.append(['boxA',CAVE[0],CAVE[1]-0.0,0.004,0.04,zc+0.02,zc+0.3,0,'#000000',None])
 # os gigantes de pedra: rochas grandes jogadas pela ravina e lascas espalhadas
 for k in range(14):
     x,y=GIANT[0]+rr.uniform(-2.0,2.0),GIANT[1]+rr.uniform(-0.6,0.6);z=gz(x,y);s=rr.uniform(0.08,0.22)
@@ -79,15 +87,16 @@ for k,(x,y) in enumerate([(GIANT[0]-1.4,GIANT[1]-1.6),(GIANT[0]+1.6,GIANT[1]+1.4
     z=gz(x,y);M.append(['blobA',x,y,z-0.1,[[0.3,0],[0.28,0.4],[0.18,0.75],[0.22,0.9],[0.12,1.05],[0,1.12]],8,'#7a766e'])
 # a porta dos fundos: abertura baixa no paredão, a porta de pedra entreaberta e dois gobelins de guarda
 zb=gz(BACK[0]+0.2,BACK[1])
-M.append(['boxA',BACK[0]+0.03,BACK[1],0.02,0.1,zb,zb+0.18,0,'#0c0b0a',None])
-M.append(['boxA',BACK[0]+0.09,BACK[1]+0.13,0.012,0.07,zb,zb+0.18,0.9,'#5a5650',None])
+M.append(['boxA',BACK[0]+0.03,BACK[1],0.02,0.13,zb-0.02,zb+0.26,0,'#0c0b0a',None])
+M.append(['blobA',BACK[0]-0.25,BACK[1],zb-0.05,[[0.4,0],[0.36,0.22],[0.25,0.4],[0,0.48]],8,'#7a766e'])
+M.append(['boxA',BACK[0]+0.1,BACK[1]+0.16,0.012,0.08,zb-0.02,zb+0.24,0.9,'#5a5650',None])
 for dy in (-0.22,0.22):
     x,y=BACK[0]+0.3,BACK[1]+dy;z=gz(x,y)
     M.append(['cylA',x,y,z,z+0.05,0.012,0.01,6,'#3a3e2a']);M.append(['capA',x,y,z+0.06,0,0.011,6,'#4a4e36'])
 # a encosta de pedras soltas que escorregou com a companhia
 for k in range(240):
     t=rr.uniform(0,1);i=min(int(t*(len(SCREE)-1)),len(SCREE)-2);u=t*(len(SCREE)-1)-i
-    x=SCREE[i][0]+(SCREE[i+1][0]-SCREE[i][0])*u+rr.normal(0,0.18);y=SCREE[i][1]+(SCREE[i+1][1]-SCREE[i][1])*u+rr.normal(0,0.22)
+    w=0.12+0.5*t;x=SCREE[i][0]+(SCREE[i+1][0]-SCREE[i][0])*u+rr.normal(0,w*0.5);y=SCREE[i][1]+(SCREE[i+1][1]-SCREE[i][1])*u+rr.normal(0,w)
     z=gz(x,y);s=rr.uniform(0.012,0.04);M.append(['capA',x,y,z-s*0.3,0,s,5,['#9a968c','#86827a','#aaa69c'][k%3]])
 # a clareira dos wargs: wargs em roda, fogo nos pinheiros da borda e as águias descendo
 G0,G1=GLADE
@@ -103,8 +112,8 @@ for k in range(9):
         M.append(['blobA',x,y,z+0.05,[[0.04,0],[0.03,0.06],[0,0.12]],6,[1.0,0.85,0.4,1.0]])
 for k,(dx,dy,h) in enumerate([(-0.4,-0.7,1.4),(0.5,-0.4,1.7),(0.1,0.6,1.25),(-0.8,0.3,1.9)]):
     x,y=G0+dx,G1+dy;zn=gz(x,y)+h
-    M.append(['blobA',x,y,zn,[[0.04,0],[0.06,0.05],[0.03,0.13],[0,0.15]],6,'#5a3e22'])
-    for s_ in (-1,1): M.append(['boxA',x+s_*0.2,y,0.18,0.05,zn+0.08,zn+0.1,0.3*s_,'#4a321c',None])
+    M.append(['blobA',x,y,zn,[[0.06,0],[0.09,0.08],[0.05,0.2],[0,0.24]],6,'#5a3e22'])
+    for s_ in (-1,1): M.append(['boxA',x+s_*0.32,y,0.3,0.08,zn+0.12,zn+0.15,0.25*s_,'#4a321c',None])
 # pinheiros: pinhal fechado no flanco leste, mais ralo no alto, nenhum na rocha nem na neve
 for _ in range(40000):
     x,y=R.rng.uniform(R.X0,R.X1),R.rng.uniform(R.Y0,R.Y1)
