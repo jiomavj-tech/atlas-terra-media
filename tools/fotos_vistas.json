@@ -1,51 +1,53 @@
 [
 {
-"n": "k1-geral",
-"globo": true
+"n": "m1-portos",
+"x": 161,
+"y": 273,
+"z": 24,
+"t": 55,
+"nomes": false
 },
 {
-"n": "k2-polo-norte",
+"n": "m2-portos-baixo",
+"x": 158,
+"y": 266,
+"z": 40,
+"t": 72,
+"nomes": false
+},
+{
+"n": "m3-portos-oeste",
+"x": 150,
+"y": 268,
+"z": 30,
+"t": 65,
+"h": 90,
+"nomes": false
+},
+{
+"n": "m4-portos-leste",
+"x": 166,
+"y": 266,
+"z": 30,
+"t": 65,
+"h": -90,
+"nomes": false
+},
+{
+"n": "m5-foz-lhun",
+"x": 157,
+"y": 254,
+"z": 60,
+"t": 65,
+"nomes": false
+},
+{
+"n": "m6-globo-polo",
 "globo": true,
 "arda": [
 0,
 72,
 1.6
-]
-},
-{
-"n": "k3-polo-perto",
-"globo": true,
-"arda": [
--20,
-80,
-4.0
-]
-},
-{
-"n": "k4-valinor",
-"globo": true,
-"arda": [
--59,
-5,
-4.6
-]
-},
-{
-"n": "k5-numenor",
-"globo": true,
-"arda": [
--23,
--2,
-4.6
-]
-},
-{
-"n": "k6-polo-sul",
-"globo": true,
-"arda": [
-40,
--74,
-1.8
 ]
 }
 ]
