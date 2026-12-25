@@ -1,6 +1,6 @@
-"""Põe no index.html a altura (HM), a luz (LM) do mapa de fundo do 3D, a partir de height_hi.png e light_hi.png
-e a textura (TEX), a partir de height_hi.png, light_hi.png e me_tex.webp gerados por desenhar_terra_media.py +
-assar_terra_media.py (pasta /tmp/claude-0/me/).
+"""Põe no index.html a altura (HM), a luz (LM) e a textura (TEX) do mapa de fundo do 3D, a partir de
+height_hi.png, light_hi.png e me_tex.webp gerados por desenhar_terra_media.py + assar_terra_media.py
+(pasta /tmp/claude-0/me/).
 Uso: python3 tools/relevo/embutir_base.py [pasta]"""
 import base64, re, sys, os
 ME = sys.argv[1] if len(sys.argv) > 1 else '/tmp/claude-0/me/'
