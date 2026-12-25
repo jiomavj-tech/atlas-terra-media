@@ -89,7 +89,9 @@ class Region:
         cool=np.array([0.55,0.62,0.82]);warm=np.array([1.10,1.02,0.88])
         bt=crop_up(tex,2);bl=crop_up(lm,1);Lb=bl[...,0]*1.3;mb=np.clip(Lb,0,1.2)[...,None]/1.2
         base=bt*(cool*(1-mb)+warm*mb)*Lb[...,None];wcb=bl[...,2][...,None]*0.8;sky=np.array([0.62,0.70,0.76]);base=base*(1-wcb)+(bt*0.3+sky*0.38)*wcb
-        bw=np.clip((np.minimum.reduce([s.UX-s.X0,s.X1-s.UX,s.UY-s.Y0,s.Y1-s.UY])-0.5)/5.0,0,1)[...,None]**1.5
+        # v12.67: emenda da textura com o mapa de fora em 8 unidades (era 5); com 5 a mata escura dos lugares de floresta
+        # aparecia como um quadrado
+        bw=np.clip((np.minimum.reduce([s.UX-s.X0,s.X1-s.UX,s.UY-s.Y0,s.Y1-s.UY])-0.5)/min(8.0,0.3*min(s.X1-s.X0,s.Y1-s.Y0)),0,1)[...,None]**1.5
         out=np.clip(fin*bw+base*(1-bw),0,1)
         cv2.imwrite(os.path.join(s.out,s.name+'_tex.webp'),cv2.cvtColor((out*255).astype(np.uint8),cv2.COLOR_RGB2BGR),[cv2.IMWRITE_WEBP_QUALITY,88])
         Image.fromarray((out*255).astype(np.uint8)).resize((s.TW//2,s.TH//2)).save(os.path.join(s.out,'prev.png'))
