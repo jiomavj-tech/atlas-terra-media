@@ -2362,9 +2362,9 @@ precision mediump float;
 const FT=`#extension GL_OES_standard_derivatives : enable
 ${PREC}uniform sampler2D tMap,tLight,tGrain;uniform float fog0,fog1;uniform vec3 sun;uniform sampler2D tMask,tFog;varying vec2 uv;varying float zc;varying float hz;varying vec3 vv;
 void main(){if(texture2D(tMask,uv).r>0.5)discard;vec3 sky=vec3(0.62,0.70,0.76);vec3 col=texture2D(tMap,uv).rgb;vec3 lm=texture2D(tLight,uv).rgb;float L=lm.r*1.3;
- vec2 wp=uv*vec2(984.0,877.0);float gn=1.0-smoothstep(90.0,420.0,zc);
+ vec2 wp=uv*vec2(984.0,877.0);float gn=1.0-smoothstep(90.0,420.0,zc);float fl=1.0;
 #ifdef GL_OES_standard_derivatives
- {vec3 Pw=vec3(wp,hz);vec3 N=normalize(cross(dFdx(Pw),dFdy(Pw)));if(N.z<0.0)N=-N;float st=smoothstep(0.5,0.82,1.0-N.z);
+ {vec3 Pw=vec3(wp,hz);vec3 N=normalize(cross(dFdx(Pw),dFdy(Pw)));if(N.z<0.0)N=-N;float st=smoothstep(0.5,0.82,1.0-N.z);fl=1.0-smoothstep(0.25,0.55,1.0-N.z);
   if(st>0.001){vec3 bl=texture2D(tMap,uv,3.5).rgb;float ax=abs(N.x)+1e-4,ay=abs(N.y)+1e-4;
    float g=(texture2D(tGrain,vec2(wp.y,hz)*0.42).r*ax+texture2D(tGrain,vec2(wp.x,hz)*0.42).r*ay)/(ax+ay);
    float g2=texture2D(tGrain,vec2(wp.x*0.6+wp.y*0.8,hz*2.6)*0.8).r;float sh=0.7+0.5*max(dot(N,sun),0.0);
@@ -2373,8 +2373,8 @@ void main(){if(texture2D(tMask,uv).r>0.5)discard;vec3 sky=vec3(0.62,0.70,0.76);v
  float g=(texture2D(tGrain,wp*0.11).r-0.5)*0.22+(texture2D(tGrain,wp*0.47+0.31).r-0.5)*0.16;col*=1.0+g*gn*(1.0-0.75*lm.b);
  vec3 lit=col*mix(vec3(0.55,0.62,0.82),vec3(1.10,1.02,0.88),clamp(L,0.0,1.2))*L;
  lit=mix(lit,vec3(0.94,0.96,1.0)*(0.55+0.5*L),lm.g*0.75);
- vec3 wcol=mix(col*0.55,sky*0.85,0.45)+vec3(0.10,0.12,0.12)*smoothstep(0.75,1.1,L);lit=mix(lit,wcol,lm.b*0.8);
- {vec3 V=normalize(vv);vec2 rp=wp*2.3;float r1=texture2D(tGrain,rp*0.9).r-0.5,r2=texture2D(tGrain,rp*0.9+vec2(0.37,0.11)).r-0.5;vec3 Nw=normalize(vec3(r1*0.32,r2*0.32,1.0));float fres=pow(1.0-clamp(V.z,0.0,1.0),4.0);float sp=pow(max(dot(reflect(-sun,Nw),V),0.0),60.0)*(1.0-smoothstep(60.0,260.0,zc));lit=mix(lit,sky*0.95+vec3(0.02,0.04,0.06),lm.b*fres*0.45)+vec3(1.0,0.96,0.86)*sp*lm.b*0.7;}{float fv=texture2D(tFog,uv).r;float wi=0.55+0.9*texture2D(tGrain,wp*0.035+vec2(0.13,0.71)).r*texture2D(tGrain,wp*0.011+vec2(0.6,0.2)).r*1.6;float mz=clamp(fv*wi,0.0,1.0)*0.24*smoothstep(8.0,45.0,zc)*(1.0-smoothstep(700.0,1500.0,zc));lit=mix(lit,vec3(0.86,0.89,0.92),mz);}float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(lit,sky,fg*0.85),1.0);}`;
+ vec3 wcol=mix(col*0.55,sky*0.85,0.45)+vec3(0.10,0.12,0.12)*smoothstep(0.75,1.1,L);float wb=lm.b*fl;lit=mix(lit,wcol,wb*0.8);
+ {vec3 V=normalize(vv);vec2 rp=wp*2.3;float r1=texture2D(tGrain,rp*0.9).r-0.5,r2=texture2D(tGrain,rp*0.9+vec2(0.37,0.11)).r-0.5;vec3 Nw=normalize(vec3(r1*0.32,r2*0.32,1.0));float fres=pow(1.0-clamp(V.z,0.0,1.0),4.0);float sp=pow(max(dot(reflect(-sun,Nw),V),0.0),60.0)*(1.0-smoothstep(60.0,260.0,zc));lit=mix(lit,sky*0.95+vec3(0.02,0.04,0.06),wb*fres*0.45)+vec3(1.0,0.96,0.86)*sp*wb*0.7;}{float fv=texture2D(tFog,uv).r;float wi=0.55+0.9*texture2D(tGrain,wp*0.035+vec2(0.13,0.71)).r*texture2D(tGrain,wp*0.011+vec2(0.6,0.2)).r*1.6;float mz=clamp(fv*wi,0.0,1.0)*0.24*smoothstep(8.0,45.0,zc)*(1.0-smoothstep(700.0,1500.0,zc));lit=mix(lit,vec3(0.86,0.89,0.92),mz*mix(0.25,1.0,fl));}float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(lit,sky,fg*0.85),1.0);}`;
 const VM=`attribute vec3 p;attribute vec3 n;attribute vec4 c;${CAMV}uniform vec3 sun;varying vec4 vc;varying float zc;
 void main(){float z;gl_Position=proj(p,z);zc=z;float d=max(dot(normalize(n),sun),0.0);vc=vec4(mix(c.rgb*(0.38+0.85*d),c.rgb*1.15,c.a),1.0);}`;
 const FM=`precision mediump float;uniform float fog0,fog1;varying vec4 vc;varying float zc;
@@ -2402,15 +2402,15 @@ const VD=`attribute vec3 p;${CAMV}uniform vec4 rect;varying vec2 uv;varying vec2
 varying vec3 vv;varying vec2 mu;void main(){float z;gl_Position=proj(p,z);zc=z;uv=(p.xy-rect.xy)/(rect.zw-rect.xy);wp=p.xy-rect.xy;wz=p.z;vv=C-p;mu=vec2(p.x/${MW}.0,p.y/${MH}.0);}`;
 const FD=`#extension GL_OES_standard_derivatives : enable
 ${PREC}uniform sampler2D tDet,tGrain,tFog;uniform float fog0,fog1;uniform vec3 sun;varying vec2 uv;varying vec2 wp;varying float zc;varying float wz;varying vec3 vv;varying vec2 mu;
-void main(){vec3 sky=vec3(0.62,0.70,0.76);vec3 col=texture2D(tDet,uv).rgb;
+void main(){vec3 sky=vec3(0.62,0.70,0.76);vec3 col=texture2D(tDet,uv).rgb;float fl=1.0;
 #ifdef GL_OES_standard_derivatives
- {vec3 Pw=vec3(wp,wz);vec3 N=normalize(cross(dFdx(Pw),dFdy(Pw)));if(N.z<0.0)N=-N;float st=smoothstep(0.5,0.82,1.0-N.z);
+ {vec3 Pw=vec3(wp,wz);vec3 N=normalize(cross(dFdx(Pw),dFdy(Pw)));if(N.z<0.0)N=-N;float st=smoothstep(0.5,0.82,1.0-N.z);fl=1.0-smoothstep(0.25,0.55,1.0-N.z);
   if(st>0.001){vec3 bl=texture2D(tDet,uv,3.5).rgb;float ax=abs(N.x)+1e-4,ay=abs(N.y)+1e-4;
    float g=(texture2D(tGrain,vec2(wp.y,wz)*0.42).r*ax+texture2D(tGrain,vec2(wp.x,wz)*0.42).r*ay)/(ax+ay);
    float g2=texture2D(tGrain,vec2(wp.x*0.6+wp.y*0.8,wz*2.6)*0.8).r;float sh=0.7+0.5*max(dot(N,sun),0.0);
    col=mix(col,bl*(0.72+0.56*g)*(0.86+0.28*g2)*sh,st*0.85);}}
 #endif
-float gn=1.0-smoothstep(30.0,170.0,zc),wat=smoothstep(0.02,0.12,col.b-max(col.r,col.g)*0.95);float g=(texture2D(tGrain,wp*0.31).r-0.5)*0.14+(texture2D(tGrain,wp*1.37+0.17).r-0.5)*0.11;col*=1.0+g*gn*(1.0-0.75*wat);{vec3 V=normalize(vv);vec2 rp=wp*2.3;float r1=texture2D(tGrain,rp*0.9).r-0.5,r2=texture2D(tGrain,rp*0.9+vec2(0.37,0.11)).r-0.5;vec3 Nw=normalize(vec3(r1*0.32,r2*0.32,1.0));float fres=pow(1.0-clamp(V.z,0.0,1.0),4.0);float sp=pow(max(dot(reflect(-sun,Nw),V),0.0),60.0)*(1.0-smoothstep(60.0,260.0,zc));col=mix(col,sky*0.95+vec3(0.02,0.04,0.06),wat*fres*0.45)+vec3(1.0,0.96,0.86)*sp*wat*0.7;}{float fv=texture2D(tFog,mu).r;float wi=0.55+0.9*texture2D(tGrain,(mu*vec2(984.0,877.0))*0.035+vec2(0.13,0.71)).r*texture2D(tGrain,(mu*vec2(984.0,877.0))*0.011+vec2(0.6,0.2)).r*1.6;float mz=clamp(fv*wi,0.0,1.0)*0.24*smoothstep(8.0,45.0,zc)*(1.0-smoothstep(700.0,1500.0,zc));col=mix(col,vec3(0.86,0.89,0.92),mz);}float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(col,sky,fg*0.85),1.0);}`;
+float gn=1.0-smoothstep(30.0,170.0,zc),wat=smoothstep(0.02,0.12,col.b-max(col.r,col.g)*0.95)*fl;float g=(texture2D(tGrain,wp*0.31).r-0.5)*0.14+(texture2D(tGrain,wp*1.37+0.17).r-0.5)*0.11;col*=1.0+g*gn*(1.0-0.75*wat);{vec3 V=normalize(vv);vec2 rp=wp*2.3;float r1=texture2D(tGrain,rp*0.9).r-0.5,r2=texture2D(tGrain,rp*0.9+vec2(0.37,0.11)).r-0.5;vec3 Nw=normalize(vec3(r1*0.32,r2*0.32,1.0));float fres=pow(1.0-clamp(V.z,0.0,1.0),4.0);float sp=pow(max(dot(reflect(-sun,Nw),V),0.0),60.0)*(1.0-smoothstep(60.0,260.0,zc));col=mix(col,sky*0.95+vec3(0.02,0.04,0.06),wat*fres*0.45)+vec3(1.0,0.96,0.86)*sp*wat*0.7;}{float fv=texture2D(tFog,mu).r;float wi=0.55+0.9*texture2D(tGrain,(mu*vec2(984.0,877.0))*0.035+vec2(0.13,0.71)).r*texture2D(tGrain,(mu*vec2(984.0,877.0))*0.011+vec2(0.6,0.2)).r*1.6;float mz=clamp(fv*wi,0.0,1.0)*0.24*smoothstep(8.0,45.0,zc)*(1.0-smoothstep(700.0,1500.0,zc));col=mix(col,vec3(0.86,0.89,0.92),mz*mix(0.25,1.0,fl));}float fg=smoothstep(fog0,fog1,zc);gl_FragColor=vec4(mix(col,sky,fg*0.85),1.0);}`;
 async function addDetail(d){
   const hm=await load(d.hm);
   const c=document.createElement('canvas');c.width=hm.width;c.height=hm.height;const x2=c.getContext('2d');x2.drawImage(hm,0,0);const px=x2.getImageData(0,0,hm.width,hm.height).data;
