@@ -5,6 +5,7 @@
    compartilhar está no tamanho certo, que o "Explore" vem antes da Teia e
    que nada passa da largura da tela. No fim confere que o Início não pulou.
 2. Cópia guardada: abre uma vez com internet, depois abre sem internet.
+   Sem internet, o retrato de uma ficha também abre (etapa 5: retratos em imagens/).
 3. Versão nova: publica uma versão de mentira no servidor de teste; o Atlas
    tem que abrir a versão guardada na hora, baixar a nova por trás, mostrar
    "pronta" e trocar com um toque.
@@ -103,6 +104,16 @@ def teste_carregamento(nav, url):
     ctx.close()
 
 
+def retrato_ok(pg, url, slug):
+    """abre a ficha pelo link e diz se o retrato carregou de verdade"""
+    pg.goto(url + "?ficha=" + slug + "#pessoa/" + slug, wait_until="domcontentloaded", timeout=120000)
+    try:
+        pg.wait_for_function("s=>{const i=document.querySelector('#atlasV50Profile img');return !!(i&&i.alt.toLowerCase().includes(s)&&i.complete&&i.naturalWidth>0)}", arg=slug, timeout=60000)
+        return True
+    except Exception:
+        return False
+
+
 def teste_copia_e_versao(nav, pasta, url):
     print("\n[2] Cópia guardada e [3] versão nova por trás")
     ctx = nav.new_context(viewport={"width": 400, "height": 800})
@@ -120,12 +131,22 @@ def teste_copia_e_versao(nav, pasta, url):
     pg.reload(wait_until="domcontentloaded", timeout=120000)
     seg = time.time() - t
     confere(pg.evaluate("window.ATLAS_VERSAO") == v0, f"sem internet abre a cópia guardada (v{v0}, {seg:.1f} s)")
+    confere(retrato_ok(pg, url, "gandalf"), "sem internet o retrato do Gandalf aparece (guardado no celular)")
     ctx.set_offline(False)
 
     # publica uma "versão nova" no servidor de teste
     nova = "99.0-teste"
     idx = pasta / "index.html"
-    idx.write_text(idx.read_text(encoding="utf-8").replace(f"window.ATLAS_VERSAO='{v0}'", f"window.ATLAS_VERSAO='{nova}'", 1), encoding="utf-8")
+    texto = idx.read_text(encoding="utf-8").replace(f"window.ATLAS_VERSAO='{v0}'", f"window.ATLAS_VERSAO='{nova}'", 1)
+    # a versão nova traz um retrato com nome novo: tem que chegar ao celular antes do aviso "pronta"
+    import re
+    m = re.search(r'"key":"Legolas"[^{}]*?"image":"(imagens/retratos/[^"]+)"', texto)
+    retrato_novo = None
+    if m:
+        retrato_novo = m.group(1).replace(".webp", "-v2.webp")
+        shutil.copy(pasta / m.group(1), pasta / retrato_novo)
+        texto = texto.replace(m.group(1), retrato_novo, 1)
+    idx.write_text(texto, encoding="utf-8")
     (pasta / "versao.json").write_text('{"versao":"%s"}\n' % nova)
     pg.reload(wait_until="domcontentloaded", timeout=120000)
     confere(pg.evaluate("window.ATLAS_VERSAO") == v0, "com versão nova no servidor, abre na hora a versão guardada")
@@ -140,6 +161,11 @@ def teste_copia_e_versao(nav, pasta, url):
         with pg.expect_navigation(wait_until="domcontentloaded", timeout=120000):
             pg.click("#atlasNovaVersao button")
         confere(pg.evaluate("window.ATLAS_VERSAO") == nova, "um toque em 'Abrir agora' abre a versão nova")
+        if retrato_novo:
+            ctx.set_offline(True)
+            confere(retrato_ok(pg, url, "legolas"), "sem internet, o retrato novo da versão nova já está no celular")
+            ctx.set_offline(False)
+            pg.goto(url, wait_until="load", timeout=240000)
     confere(not erros, f"sem erros de JavaScript: {erros[:3]}")
 
     # medidor: 5 toques no número da versão
@@ -157,6 +183,8 @@ def main():
     for nome in ("index.html", "sw.js", "versao.json", "manifest.webmanifest",
                  "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"):
         shutil.copy(RAIZ / nome, pasta / nome)
+    if (RAIZ / "imagens").exists():
+        shutil.copytree(RAIZ / "imagens", pasta / "imagens")
     srv, url = servir(pasta)
     with sync_playwright() as p:
         nav = p.chromium.launch()

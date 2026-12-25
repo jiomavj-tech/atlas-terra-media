@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## Próxima versão (a publicar) — Etapa 5: arquivo mais leve
+- Os 190 retratos saíram de dentro do index.html e viraram arquivos em imagens/retratos/, com os mesmos bytes (nada recomprimido). O index.html caiu de 18,3 para 11,8 MB.
+- O sw.js guarda os retratos no celular junto com a página, então o Atlas continua abrindo inteiro sem internet. Numa versão nova, só baixa os retratos que mudaram, antes de avisar "pronta".
+- As imagens que o mapa 3D lê ponto a ponto (relevo e regiões) continuam embutidas.
+- Script tools/arquivo_leve/extrair_retratos.py. Testes: tools/teste_arquivo_leve.py e tools/teste_abertura.py (retrato sem internet e retrato novo numa versão nova).
+
 ## 12.56 — Voltar e links, busca única, favoritos, sem spoiler, Teia completa e Fé ligada
 ### Etapa 3: Voltar e links
 - Cada tela e cada ficha de personagem tem endereço próprio (#cronologia, #pessoa/frodo-bolseiro). O Voltar do celular volta uma tela em vez de fechar o Atlas.

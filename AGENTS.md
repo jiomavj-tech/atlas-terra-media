@@ -1,6 +1,6 @@
 # Regras para agentes (Codex, Claude e outros)
 
-Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo único** (`index.html`, cerca de 2 MB) sobre o universo de Tolkien. O dono usa principalmente pelo **Chrome no Android**. Ele não é programador, então descreva as mudanças em português simples.
+Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo único** (`index.html`) mais a pasta de retratos `imagens/retratos/` sobre o universo de Tolkien. O dono usa principalmente pelo **Chrome no Android**. Ele não é programador, então descreva as mudanças em português simples.
 
 ## Como trabalhar
 
@@ -17,12 +17,20 @@ Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo
 
 ## O que NÃO fazer
 
-- **Não divida o `index.html`** em vários arquivos, nem converta para React, Vue, TypeScript ou outro framework.
+- **Não divida o `index.html`** em vários arquivos, nem converta para React, Vue, TypeScript ou outro framework. A única exceção, decidida pelo dono em 25/12/2026 (etapa 5), são os retratos dos personagens, que ficam em `imagens/retratos/` (veja abaixo).
 - **Não adicione bibliotecas nem CDNs externas.** O Atlas precisa funcionar offline.
 - **Não reescreva o arquivo inteiro.** Ele tem linhas enormes e imagens embutidas em base64. Faça substituições pontuais, por exemplo com um script Python que troca um trecho exato e confere que o trecho aparece só uma vez.
-- **Não altere, recomprima nem remova as imagens embutidas** (`data:image/...`). Os retratos já foram revisados pelo dono.
+- **Não altere, recomprima nem remova as imagens** (embutidas em `data:image/...` ou em `imagens/retratos/`). Os retratos já foram revisados pelo dono.
 - **Não apague seções, conteúdo nem dados de personagens**, a menos que a tarefa peça.
 - **Não reative animações contínuas.** Elas foram desligadas porque travavam no Android.
+
+## Retratos fora do arquivo (etapa 5, v12.57)
+
+- Os retratos dos 190 personagens ficam em `imagens/retratos/<nome>-<10 primeiros dígitos do SHA-256>.webp`, com os mesmos bytes que tinham embutidos. No `index.html`, o campo `"image"` de cada personagem aponta para o arquivo.
+- O `sw.js` lê a lista de retratos do próprio `index.html` e guarda todos no celular, junto com a página. Por isso o Atlas continua abrindo sem internet. Numa versão nova, ele guarda os retratos novos **antes** de avisar "Versão nova pronta".
+- Retrato novo ou trocado: grave o arquivo novo com a impressão digital no nome (nunca reaproveite o nome de outro arquivo). Se um script embutir um retrato em `data:image/...`, rode `python tools/arquivo_leve/extrair_retratos.py` antes de abrir o PR.
+- A pasta `retratos/` na raiz guarda originais antigos e o app não usa.
+- As imagens que o mapa 3D lê ponto a ponto (constantes `HM`, `LM`, `TEX`, `HGT` e os campos `hm` e `tex` das regiões) **continuam embutidas**: o navegador bloqueia essa leitura quando a página é aberta direto do disco, e os testes abrem assim.
 
 ## Estrutura do app
 
