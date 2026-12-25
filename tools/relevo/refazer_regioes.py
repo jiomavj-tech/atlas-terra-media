@@ -84,6 +84,19 @@ def detalhes(s):
     return E
 
 
+
+def rarear(trees, rect):
+    """v12.67: as árvores de cada lugar paravam de uma vez na borda do retângulo, e a mata aparecia como um
+    quadrado de árvores posto em cima do mapa. Aqui elas vão rareando nas últimas 8 unidades até a borda (a escolha
+    de quais ficam vem da posição, então refazer dá sempre o mesmo resultado)."""
+    x0, y0, x1, y1 = rect; out = []
+    for t in trees:
+        d = min(t[0] - x0, x1 - t[0], t[1] - y0, y1 - t[1])
+        k = max(0.0, min(1.0, (d - 0.4) / 7.6)); k = k * k * (3 - 2 * k)
+        h = (int(abs(t[0]) * 7919 + abs(t[1]) * 104729) % 1000) / 1000.0
+        if h < k: out.append(t)
+    return out
+
 def main():
     so_gerar = '--so-gerar' in sys.argv
     preparar()
@@ -129,7 +142,7 @@ def main():
                 'hm': b64(os.path.join(dl, n + '_h.png'), 'png'),
                 'tex': b64(os.path.join(dl, n + '_tex.webp'), 'webp'),
                 'texHi': nomehi,
-                'models': J['models'], 'trees': J['trees'], 'tops': J.get('tops', d.get('tops', []))}
+                'models': J['models'], 'trees': rarear(J['trees'], J['rect']), 'tops': J.get('tops', d.get('tops', []))}
         print('%-20s modelos %4d  árvores %5d  textura dobrada %4d KB' % (sid, len(J['models']), len(J['trees']), len(hib) // 1024))
         if so_gerar: continue
         for velho in glob.glob(os.path.join(PASTA_HI, sid + '-*.webp')): os.remove(velho)
