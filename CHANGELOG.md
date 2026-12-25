@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Próxima versão (a publicar) — Etapa 9: lugares novos no mapa
+- 12 lugares no Mapa 3D: Pedra de Erech, os sete faróis de Gondor (Amon Dîn, Eilenach, Nardol, Erelas, Min-Rimmon, Calenhad e Halifirien), Floresta Drúadan, Cair Andros, Campo de Cormallen e Emyn Arnen. Cada ficha diz o capítulo de O Retorno do Rei. Posições marcadas à mão sobre o desenho; a lista foi conferida com o ennor-maps (MIT), creditado em Dados abertos.
+- Script tools/mapa_lugares/integrar.py. Teste: tools/teste_mapa_lugares.py.
+
 ## 12.56 — Voltar e links, busca única, favoritos, sem spoiler, Teia completa e Fé ligada
 ### Etapa 3: Voltar e links
 - Cada tela e cada ficha de personagem tem endereço próprio (#cronologia, #pessoa/frodo-bolseiro). O Voltar do celular volta uma tela em vez de fechar o Atlas.
