@@ -1,0 +1,7 @@
+[{"n":"m1-mordor","x":660,"y":560,"z":4,"t":40},
+ {"n":"m2-sul-gondor","x":530,"y":630,"z":4,"t":40},
+ {"n":"m3-norte","x":330,"y":90,"z":3,"t":30},
+ {"n":"m4-floresta","x":510,"y":220,"z":5,"t":40},
+ {"n":"g1-globo","globo":true},
+ {"n":"g2-globo-numenor","globo":true,"girar":"Númenor"},
+ {"n":"g3-globo-valinor","globo":true,"girar":"Ezellohar"}]
