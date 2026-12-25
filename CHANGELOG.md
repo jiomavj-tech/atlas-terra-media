@@ -1,6 +1,6 @@
 # Histórico de mudanças
 
-## Próxima versão (a publicar) — Etapas 3, 6, 7, 8, 10 e 12 do plano
+## 12.56 — Voltar e links, busca única, favoritos, sem spoiler, Teia completa e Fé ligada
 ### Etapa 3: Voltar e links
 - Cada tela e cada ficha de personagem tem endereço próprio (#cronologia, #pessoa/frodo-bolseiro). O Voltar do celular volta uma tela em vez de fechar o Atlas.
 - Um link de ficha abre direto nela; o Voltar leva ao Início do Atlas.
