@@ -1,0 +1,36 @@
+name: Testes do Atlas
+# Roda em todo PR e em toda mudança na main que mexa no app ou nos testes.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ['index.html', 'sw.js', 'versao.json', 'tools/teste_*.py', '.github/workflows/testes-atlas.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar o navegador de teste
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Estilos do Início no cabeçalho
+        run: python tools/teste_estilo_no_cabecalho.py
+      - name: Abertura como no celular (carregamento lento, cópia guardada, versão nova)
+        run: python tools/teste_abertura.py
+      - name: Teste de fumaça (todas as seções)
+        run: python tools/teste_fumaca.py
+      - name: Fotos da abertura
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fotos-da-abertura
+          path: saida-testes/
+          if-no-files-found: ignore
