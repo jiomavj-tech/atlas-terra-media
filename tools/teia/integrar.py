@@ -80,6 +80,7 @@ na_esfera("card.append(h,p,box,open);card.hidden=false}",
           "const fic=document.createElement('button');fic.type='button';fic.textContent='👤 Abrir a ficha';fic.onclick=()=>document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:n.name}}));\n"
           "  const temFicha=n.category==='Personagem'&&(window.atlasP1People||[]).some(g=>g.name===n.name);\n"
           "  card.append(h,p,box);if(temFicha)card.append(fic);if(!String(n.id).startsWith('pessoa:'))card.append(open);card.hidden=false}")
+na_esfera('window.AtlasEsfera={choose:i=>choose(i,true),find:name=>P.findIndex(p=>p.n.name===name)', "window.AtlasEsfera={choose:i=>choose(i,true),find:name=>{let i=P.findIndex(p=>p.n.name===name);if(i<0){const t=x=>String(x||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();i=P.findIndex(p=>t(p.n.name)===t(name))}return i}")  # busca por nome sem ligar para acento
 h = h[:_a] + esfera + h[_b:]
 ARQ.write_text(h, encoding='utf-8')
 print('Etapa 10 integrada.')
