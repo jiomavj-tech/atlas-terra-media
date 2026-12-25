@@ -87,12 +87,12 @@ def detalhes(s):
 
 def rarear(trees, rect):
     """v12.67: as árvores de cada lugar paravam de uma vez na borda do retângulo, e a mata aparecia como um
-    quadrado de árvores posto em cima do mapa. Aqui elas vão rareando nas últimas 5 unidades até a borda (a escolha
+    quadrado de árvores posto em cima do mapa. Aqui elas vão rareando nas últimas 8 unidades até a borda (a escolha
     de quais ficam vem da posição, então refazer dá sempre o mesmo resultado)."""
     x0, y0, x1, y1 = rect; out = []
     for t in trees:
         d = min(t[0] - x0, x1 - t[0], t[1] - y0, y1 - t[1])
-        k = max(0.0, min(1.0, (d - 0.4) / 4.6)); k = k * k * (3 - 2 * k)
+        k = max(0.0, min(1.0, (d - 0.4) / 7.6)); k = k * k * (3 - 2 * k)
         h = (int(abs(t[0]) * 7919 + abs(t[1]) * 104729) % 1000) / 1000.0
         if h < k: out.append(t)
     return out

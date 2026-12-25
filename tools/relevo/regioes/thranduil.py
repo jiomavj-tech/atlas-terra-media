@@ -21,7 +21,14 @@ side=((GY-np.interp(GX,[c[0] for c in CL],[c[1] for c in CL]))<0)          # do 
 zb_=float(hbs[int((GATE[1]+0.4-R.Y0)*R.GR),int((GATE[0]-R.X0)*R.GR)])
 cliff=side*np.exp(-(dc/0.9)**2)*sstep(GATE[0]-1.6,GATE[0]-0.9,GX)*(1-sstep(WG[0]+0.8,WG[0]+1.4,GX))
 hd=hd+cliff*np.maximum(0,zb_+0.075-hd)
+# v12.67: o rio passa DIANTE dos portões ("diante das grandes portas de pedra corria um rio", O Hobbit, cap. 8) e a
+# ponte o atravessa; antes o rio do mapa-base nascia em cima dos portões
+RUP=[(GATE[0]-4.0,GATE[1]-1.6),(GATE[0]-2.4,GATE[1]+0.1),(GATE[0]-1.0,GATE[1]+0.55),(GATE[0]+0.4,GATE[1]+0.62),(GATE[0]+1.3,GATE[1]+0.85)]
+Pr,Sr=dense(RUP);drv=cKDTree(Pr).query(np.stack([GX.ravel(),GY.ravel()],1))[0].reshape(GX.shape)
+zr_=float(hbs[int((GATE[1]+1.2-R.Y0)*R.GR),int((GATE[0]+1.6-R.X0)*R.GR)])
+hd=np.where(drv<0.5,np.minimum(hd,zr_-0.004+(hd-zr_)*sstep(0.18,0.5,drv)),hd)
 R.set_height(hd);gz=R.gz
+wup=np.clip(R.line_mask(RUP,0.3,1.0)*1.5,0,1);water=np.maximum(water,wup)
 img=np.zeros((R.TH,R.TW,3),np.float32)
 n1=R.noise(40,4,5)[...,None];n2=R.noise(200,3,6)[...,None]
 fl=C(50,72,42)*(1-np.clip(n1+0.5,0,1))+C(38,56,36)*np.clip(n1+0.5,0,1)
@@ -29,14 +36,14 @@ img+=(fl*0.6+R.base_tex(10)*1.0*0.4)*(1+n2*0.08)
 img=R.paint(img,np.clip(sstep(1.0,2.4,R.slope),0,1),C(104,100,92),0.7)
 img=R.paint(img,np.clip(cv2.dilate(water,np.ones((5,5),np.uint8))-water,0,1),C(70,84,56),0.4)
 img=R.paint(img,water,C(40,58,62))                           # rio escuro e rápido
-PATH=[(R.X0-1,GATE[1]+3.5),(612,GATE[1]+2.8),(618,GATE[1]+2.0),(624,GATE[1]+1.3),(GATE[0]-0.4,GATE[1]+0.75),(GATE[0],GATE[1]+0.6)]
+PATH=[(R.X0-1,GATE[1]+3.5),(612,GATE[1]+2.8),(618,GATE[1]+2.0),(624,GATE[1]+1.3),(GATE[0]-0.4,GATE[1]+1.15),(GATE[0],GATE[1]+1.05)]
 img,roadm=R.road(img,PATH,0.07,C(120,116,90),C(60,58,46))
 fin=R.light(img,amb=0.56)
 R.save_tex(fin)
 M=R.MOD;zg=gz(*GATE)
 ST='#8e8a7e'
 # a ponte sobre o rio e os grandes portões de pedra na encosta
-M.append(['bridge',GATE[0],GATE[1]+0.75,GATE[0],GATE[1]+0.05,0.14,1,'#9a968a'])
+M.append(['bridge',GATE[0],GATE[1]+1.0,GATE[0],GATE[1]+0.2,0.14,1,'#9a968a'])
 zg=gz(GATE[0],GATE[1]+0.12)
 M.append(['boxA',GATE[0],GATE[1]+0.01,0.2,0.02,zg-0.05,zg+0.5,0,'#1c201a',None])          # vão escuro das portas abertas
 for s_ in (-1,1): M.append(['boxA',GATE[0]+s_*0.235,GATE[1]+0.03,0.035,0.035,zg-0.05,zg+0.58,0,'#6e6a62',None])   # ombreiras talhadas
