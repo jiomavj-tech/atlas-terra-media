@@ -1,8 +1,15 @@
 # Histórico de mudanças
 
-## Próxima versão (a publicar) — Etapa 9: lugares novos no mapa
+## 12.57 — Lugares novos no mapa e retratos fora do arquivo
+### Etapa 9: lugares novos no mapa
 - 12 lugares no Mapa 3D: Pedra de Erech, os sete faróis de Gondor (Amon Dîn, Eilenach, Nardol, Erelas, Min-Rimmon, Calenhad e Halifirien), Floresta Drúadan, Cair Andros, Campo de Cormallen e Emyn Arnen. Cada ficha diz o capítulo de O Retorno do Rei. Posições marcadas à mão sobre o desenho; a lista foi conferida com o ennor-maps (MIT), creditado em Dados abertos.
 - Script tools/mapa_lugares/integrar.py. Teste: tools/teste_mapa_lugares.py.
+
+### Etapa 5: arquivo mais leve
+- Os 190 retratos saíram de dentro do index.html e viraram arquivos em imagens/retratos/, com os mesmos bytes (nada recomprimido). O index.html caiu de 18,9 para 11,8 MB (abertura de 2,3 para 1,8 s, medida com processador 4x mais lento).
+- O sw.js guarda os retratos no celular junto com a página, então o Atlas continua abrindo inteiro sem internet. Numa versão nova, só baixa os retratos que mudaram, antes de avisar "pronta".
+- As imagens que o mapa 3D lê ponto a ponto (relevo e regiões) continuam embutidas.
+- Script tools/arquivo_leve/extrair_retratos.py. Testes: tools/teste_arquivo_leve.py e tools/teste_abertura.py (retrato sem internet e retrato novo numa versão nova).
 
 ## 12.56 — Voltar e links, busca única, favoritos, sem spoiler, Teia completa e Fé ligada
 ### Etapa 3: Voltar e links
