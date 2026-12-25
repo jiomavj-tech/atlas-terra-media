@@ -1,4 +1,4 @@
-"""Testa a 12.58 a 12.69: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
+"""Testa a 12.58 a 12.70: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
 Confere nos dados: as 34 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
@@ -66,6 +66,10 @@ confere(min(lago) > 0.03 and max(margem) - min(lago) < 0.04, f"Lago Longo no ní
 saltos = sorted(abs(alt(i + 1, j) - alt(i, j)) for j in range(hh_) for i in range(hw - 1) if min(alt(i + 1, j), alt(i, j)) < 0.0 < max(alt(i + 1, j), alt(i, j)))
 salto = saltos[int(len(saltos) * 0.99)]
 confere(salto < 0.08, f"sem degrau entre a água e a terra no mapa de fundo (99% dos pontos da costa até {salto:.3f})")
+# Lhûn entre as Montanhas Azuis (perto de 150,230): o leito fica baixo, num vale, e não sobe a serra
+lhun = min(alt(int(x / 984 * 491), int(y / 877 * 437)) for x in range(140, 160) for y in range(228, 240))
+confere(lhun < 0.12, f"o Lhûn corre num vale nas Montanhas Azuis (leito {lhun:.3f})")
+confere("L1,L2=0.075,0.03" in (RAIZ / "tools/relevo/regioes/rauros.py").read_text(encoding="utf-8"), "abaixo de Rauros o rio fica na altura do Anduin de fora")
 confere("hh[i]/(0.012*HS)" in s, "sem neblina de vale sobre o mar")
 confere("FOGFIX" in s and "a[i]-hh[i]" in s, "a neblina não enche o buraco antigo do lago Vesperturvo")
 pa = [d for d in dets if d["sid"] == "passo-alto"]
