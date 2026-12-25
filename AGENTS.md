@@ -52,7 +52,7 @@ Este repositório guarda o **Atlas da Terra-média**: um aplicativo de **arquivo
 ## Globo de Arda e zoom contínuo (v12.0)
 
 - O globo (`#arStage`, script `atlas-arda-script`) é uma **camada dentro do `#m3Stage`**, não uma seção separada. O script `atlas-v105-arda-go-script` faz a passagem: `AtlasArdaGo.fromME()` e `toME()`.
-- A Terra-média do mapa 3D está colada na textura do globo em **projeção ortográfica** centrada em lon 12°, lat 35°, com 36° de largura (`tools/relevo/desenhar_arda.py`). É isso que faz o globo coincidir com a vista de cima do mapa (`AtlasMapa3D.flatPose()`). Se mudar o mapa-base, rode `desenhar_arda.py` de novo.
+- A Terra-média do mapa 3D está colada na textura do globo em **projeção ortográfica** centrada em lon 12°, lat 35°, com 36° de largura (`tools/relevo/desenhar_arda.py`). É isso que faz o globo coincidir com a vista de cima do mapa (`AtlasMapa3D.flatPose()`). Se mudar o mapa-base, rode `desenhar_arda.py` de novo (numa pasta qualquer) e depois `python tools/relevo/embutir_arda.py <pasta>` para pôr a textura e o relevo do globo no `index.html`. Desde a 12.62 o globo mostra Númenor.
 - A seção antiga `atlas-arda` continua existindo só para redirecionar para o mapa com o globo aberto.
 - Navegação: Mapa, Teia e Grafo 3D ficam no grupo `mapa` ("Explorar") do array `G`.
 

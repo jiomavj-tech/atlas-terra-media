@@ -12,6 +12,17 @@ LAND={
 'escura':[(0.44,1.0),(0.47,0.90),(0.52,0.82),(0.58,0.77),(0.65,0.74),(0.70,0.68),(0.73,0.58),(0.75,0.45),(0.76,0.33),(0.775,0.24),(0.80,0.22),(0.81,0.35),(0.81,0.55),(0.80,0.75),(0.78,0.90),(0.74,1.0)],
 'leste':[(0.86,0.26),(0.885,0.24),(0.91,0.32),(0.92,0.45),(0.91,0.58),(0.89,0.66),(0.87,0.60),(0.865,0.45)],
 }
+# Númenor (Akallabêth): a ilha da Segunda Era em forma de estrela de cinco pontas, no Grande Mar, entre a
+# Terra-média e Tol Eressëa, com o Meneltarma no meio. Afundou no fim da Segunda Era; o globo mostra Arda antes da
+# Mudança do Mundo (com Valinor), por isso ela aparece.
+NUM=(0.385,0.515)
+def star(cx,cy,r_out,r_in,n=5,rot=-90):
+    pts=[];asp=RW/RH
+    for k in range(2*n):
+        a=np.radians(rot+k*180/n);r=r_out if k%2==0 else r_in
+        pts.append((cx+np.cos(a)*r,cy+np.sin(a)*r*asp))
+    return pts
+LAND['numenor']=star(NUM[0],NUM[1],0.052,0.019)
 land=np.zeros((RH,RW),np.uint8)
 for k,v in LAND.items(): land=np.maximum(land,fill(v))
 for x,y,r in [(0.300,0.47,0.014)]+[(0.285+0.02*np.sin(t*0.9),0.25+t*0.035,0.004) for t in range(11)]:
@@ -41,6 +52,7 @@ mount=np.maximum(mount,ridge([(0.70,0.10),(0.715,0.20),(0.705,0.30)],12,0.65))  
 mount=np.maximum(mount,ridge([(0.79,0.28),(0.795,0.50),(0.79,0.72)],12,0.6))     # Montanhas do Sol? (leste)
 mount=np.maximum(mount,ridge([(0.90,0.30),(0.905,0.45),(0.895,0.60)],10,0.55))   # Muralhas do Sol (Terras do Leste)
 yy,xx=np.mgrid[0:RH,0:RW];tq=np.exp(-(((xx-0.205*RW)**2+(yy-0.46*RH)**2)/(2*(0.012*RW)**2)))*1.5  # Taniquetil
+tq=tq+np.exp(-(((xx-NUM[0]*RW)**2+(yy-NUM[1]*RH)**2)/(2*(0.006*RW)**2)))*0.9                          # Meneltarma
 hgt=hgt+L*(mount*(0.45+0.65*rid)+tq)
 hgt=cv2.GaussianBlur(hgt,(0,0),1.2)
 sea=1-L
