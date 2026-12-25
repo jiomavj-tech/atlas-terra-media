@@ -23,8 +23,8 @@ def rep(a, b, n=1):
 
 rep("function camera(cam,W,H){const f=(H/2)/Math.tan(FOV/2),dist=f/cam.z,hr=cam.h*Math.PI/180,tr=cam.t*Math.PI/180;",
     "/* encosta perto do alvo: quanto mais o terreno em volta sobe em relação à distância da câmera, mais de cima ela olha */\n"
-    "function tiltEff(cam,dist){if(cam.t<=24||dist>120)return cam.t;const h0=height(cam.x,cam.y);let up=0;const r=dist*0.32;\n"
-    "  for(let k=0;k<12;k++){const a=k/12*Math.PI*2,v=height(cam.x+Math.cos(a)*r,cam.y+Math.sin(a)*r)-h0;if(v>up)up=v}\n"
+    "function tiltEff(cam,dist){if(cam.t<=24||dist>120)return cam.t;const h0=height(cam.x,cam.y);let up=0;\n"
+    "  for(const f of [0.1,0.2,0.32])for(let k=0;k<12;k++){const a=k/12*Math.PI*2,r=dist*f,v=height(cam.x+Math.cos(a)*r,cam.y+Math.sin(a)*r)-h0;if(v>up)up=v}\n"
     "  const q=up*EX/dist,m=Math.min(1,Math.max(0,(q-0.12)/0.33)),w=m*m*(3-2*m);return cam.t+(Math.min(cam.t,24)-cam.t)*w}\n"
     "function camera(cam,W,H){const f=(H/2)/Math.tan(FOV/2),dist=f/cam.z,hr=cam.h*Math.PI/180,tr=tiltEff(cam,dist)*Math.PI/180;")
 

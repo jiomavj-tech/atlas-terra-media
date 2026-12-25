@@ -2440,8 +2440,8 @@ function setModels(P){if(!ok)return;lastP=P;if(bufM){gl.deleteBuffer(bufM);bufM=
   const all=new Float32Array(M);bufM=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bufM);gl.bufferData(gl.ARRAY_BUFFER,all,gl.STATIC_DRAW);nM=all.length/10}
 /* ---- câmera ---- */
 /* encosta perto do alvo: quanto mais o terreno em volta sobe em relação à distância da câmera, mais de cima ela olha */
-function tiltEff(cam,dist){if(cam.t<=24||dist>120)return cam.t;const h0=height(cam.x,cam.y);let up=0;const r=dist*0.32;
-  for(let k=0;k<12;k++){const a=k/12*Math.PI*2,v=height(cam.x+Math.cos(a)*r,cam.y+Math.sin(a)*r)-h0;if(v>up)up=v}
+function tiltEff(cam,dist){if(cam.t<=24||dist>120)return cam.t;const h0=height(cam.x,cam.y);let up=0;
+  for(const f of [0.1,0.2,0.32])for(let k=0;k<12;k++){const a=k/12*Math.PI*2,r=dist*f,v=height(cam.x+Math.cos(a)*r,cam.y+Math.sin(a)*r)-h0;if(v>up)up=v}
   const q=up*EX/dist,m=Math.min(1,Math.max(0,(q-0.12)/0.33)),w=m*m*(3-2*m);return cam.t+(Math.min(cam.t,24)-cam.t)*w}
 function camera(cam,W,H){const f=(H/2)/Math.tan(FOV/2),dist=f/cam.z,hr=cam.h*Math.PI/180,tr=tiltEff(cam,dist)*Math.PI/180;
   const U=[-Math.sin(hr),-Math.cos(hr)],R=[Math.cos(hr),-Math.sin(hr),0];const st=Math.sin(tr),ct=Math.cos(tr);
