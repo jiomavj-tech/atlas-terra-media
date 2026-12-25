@@ -359,6 +359,16 @@ body:not(.atlas-g3-on) #g3Canvas,body:not(.atlas-g3-on) #g3Tools,body:not(.atlas
 #atlasBusca .ab-palavra b{color:#f6dfa0;font-size:15px}
 #atlasBusca .ab-nada{color:#c8d3c8;font-size:14px;margin:0}
 </style>
+<style id="atlas-favoritos-css">
+#atlasFavoritosInicio{margin:12px 0;padding:12px 14px;border:1px solid #6d6346;border-radius:14px;background:#13261f}
+#atlasFavoritosInicio[hidden]{display:none!important}
+#atlasFavoritosInicio h3{margin:0 0 8px;font-size:15px;color:#e8c783;font-family:system-ui,sans-serif}
+#atlasFavoritosInicio .af-lista{display:flex;flex-wrap:wrap;gap:8px}
+#atlasFavoritosInicio button{min-height:44px;padding:8px 12px;border-radius:22px;border:1px solid #8c784b;background:#18372e;color:#f1e2bb;font-size:14px}
+#atlasFavoritosInicio .af-continuar{display:block;width:100%;margin-bottom:10px;border-radius:12px;text-align:left;background:#1d3a30;border-color:#d4b16a}
+.atlas-fav-btn{margin:0 0 10px;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid #d4b16a;background:#18372e;color:#f6e7bd;font-size:15px}
+.atlas-fav-btn[aria-pressed="true"]{background:#d4b16a;color:#102b25;font-weight:700}
+</style>
 </head><body class="atlas-ux" data-view="atlas-home"><section id="atlas-home" class="atlas-current">
 <div id="atlasShareHeader"><h2>Atlas da Terra-média</h2><button type="button" id="atlasShareHome" class="atlas-share" aria-label="Compartilhar Atlas" title="Compartilhar Atlas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.7 10.4l8.6-5.1M7.7 13.6l8.6 5.1"/><circle cx="5" cy="12" r="3"/><circle cx="19" cy="4" r="3"/><circle cx="19" cy="20" r="3"/></svg></button></div>
 <div class="atlas-v50-hero"><h2>✦ Explore a Terra-média</h2><p>Personagens, lugares, histórias, jornadas e conexões em um atlas offline.</p>
@@ -376,6 +386,19 @@ body:not(.atlas-g3-on) #g3Canvas,body:not(.atlas-g3-on) #g3Tools,body:not(.atlas
 </div></div>
 <div id="atlasAtualizar"><span>Você está na <b id="atlasVersaoNum" title="Toque 5 vezes para medir a abertura">versão</b>. Se algo parecer antigo, atualize.</span><button type="button">🔄 Forçar atualização</button><div id="atlasMedidor" hidden></div></div>
 <script>(function(){var b=document.getElementById('atlasVersaoNum');if(b)b.textContent='versão '+window.ATLAS_VERSAO})()</script>
+<div id="atlasFavoritosInicio" hidden></div>
+<script>(function(){
+/* v12.57: favoritos e "continuar de onde parei" já aparecem no lugar certo, sem esperar o resto do Atlas */
+function ler(k,d){try{return JSON.parse(localStorage.getItem(k)||'')||d}catch(e){return d}}
+window.atlasFavoritosDesenhar=function(){var box=document.getElementById('atlasFavoritosInicio');if(!box)return;
+ var fav=ler('atlasFavoritos',[]),ult=ler('atlasUltimaFicha',null);box.innerHTML='';
+ function abrir(n){document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:n}}))}
+ if(ult&&ult.nome){var c=document.createElement('button');c.type='button';c.className='af-continuar';c.textContent='↩ Continuar: '+ult.nome;c.onclick=function(){abrir(ult.nome)};box.appendChild(c)}
+ if(fav.length){var h=document.createElement('h3');h.textContent='⭐ Seus favoritos';box.appendChild(h);var l=document.createElement('div');l.className='af-lista';
+  fav.forEach(function(f){var b=document.createElement('button');b.type='button';b.textContent=f.nome;b.onclick=function(){abrir(f.nome)};l.appendChild(b)});box.appendChild(l)}
+ box.hidden=!(fav.length||(ult&&ult.nome))};
+window.atlasFavoritosDesenhar();
+})()</script>
 <div id="atlasHomeGraph" aria-label="Teia completa da Terra-média em esfera">
 <div class="ahg-top"><h2>🕸️ Teia da Terra-média</h2><small id="ahgCount"></small></div>
 <canvas id="ahgCanvas" aria-label="Esfera girável com personagens, lugares, obras e eras"></canvas>
@@ -4252,6 +4275,26 @@ let t=0;
 inp.addEventListener('input',e=>{e.stopImmediatePropagation();clearTimeout(t);t=setTimeout(buscar,120)},true);
 inp.addEventListener('keydown',e=>{if(e.key==='Enter'){const b=box.querySelector('button');if(b){e.preventDefault();b.click()}}else if(e.key==='Escape'){box.hidden=true}});
 window.AtlasBusca={buscar};
+})();
+</script>
+<script id="atlas-favoritos-script">
+(()=>{'use strict';
+/* v12.57: estrela nas fichas de personagem; o Início lembra a última ficha aberta */
+const perfil=document.getElementById('atlasV50Profile');if(!perfil)return;
+const ler=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||'')||d}catch(e){return d}};
+const gravar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+function nomeAberto(){if(perfil.hidden)return'';const t=perfil.querySelector('h2,h3');return t?t.textContent.trim():''}
+function botao(){const n=nomeAberto();if(!n)return;
+ gravar('atlasUltimaFicha',{nome:n,em:Date.now()});
+ let b=perfil.querySelector('.atlas-fav-btn');
+ if(!b){b=document.createElement('button');b.type='button';b.className='atlas-fav-btn';
+  b.onclick=()=>{const m=nomeAberto();let f=ler('atlasFavoritos',[]);const tem=f.some(x=>x.nome===m);f=tem?f.filter(x=>x.nome!==m):[{nome:m,em:Date.now()}].concat(f).slice(0,30);gravar('atlasFavoritos',f);marcar(b,!tem);if(window.atlasFavoritosDesenhar)atlasFavoritosDesenhar()};
+  const voltar=perfil.querySelector('.atlas-v50-back');voltar?voltar.after(b):perfil.prepend(b)}
+ marcar(b,ler('atlasFavoritos',[]).some(x=>x.nome===n));
+ if(window.atlasFavoritosDesenhar)atlasFavoritosDesenhar()}
+function marcar(b,on){b.setAttribute('aria-pressed',String(on));b.textContent=on?'★ Nos favoritos':'☆ Favoritar'}
+let t=0;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(botao,0)}).observe(perfil,{attributes:true,attributeFilter:['hidden'],childList:true});
+botao();
 })();
 </script>
 </body></html>

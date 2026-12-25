@@ -10,6 +10,10 @@
 - A busca do Início procura em personagens, lugares do mapa, obras e eras da Teia, palavras élficas e estudos de Fé, e mostra o resultado ali mesmo, em grupos. Não pula mais para a galeria na primeira letra.
 - Teste: tools/teste_busca.py.
 
+## Próxima versão (a publicar) — Etapa 7: favoritos
+- Botão ☆ Favoritar nas fichas de personagem. O Início mostra "↩ Continuar" com a última ficha aberta e a lista de favoritos, guardados só no celular.
+- Teste: tools/teste_favoritos.py.
+
 ## 12.54 — Abrir na hora, Início sem pulos e testes automáticos
 - Abre na hora com a cópia guardada no celular; a versão nova é baixada por trás, conferida e trocada com um toque em "Abrir agora" (sw.js, cache atlas-v3).
 - Início já nasce na arrumação final: Explore, cartão da versão e Teia; Línguas e Fé na grade de atalhos. Letra mínima de 12 px em seis pontos.
