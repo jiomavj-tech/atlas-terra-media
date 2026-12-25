@@ -1,50 +1,51 @@
 [
 {
-"n": "r1-portos",
-"x": 161,
-"y": 273,
-"z": 24,
-"t": 55,
-"nomes": false
+"n": "j1-geral",
+"globo": true
 },
 {
-"n": "r2-portos-oeste",
-"x": 146,
-"y": 268,
-"z": 50,
-"t": 60,
-"nomes": false
+"n": "j2-polo-norte",
+"globo": true,
+"arda": [
+0,
+72,
+1.6
+]
 },
 {
-"n": "r3-rauros",
-"x": 549,
-"y": 484,
-"z": 24,
-"t": 55,
-"nomes": false
+"n": "j3-polo-perto",
+"globo": true,
+"arda": [
+-20,
+80,
+4.0
+]
 },
 {
-"n": "r4-rauros-sul",
-"x": 553,
-"y": 500,
-"z": 45,
-"t": 60,
-"nomes": false
+"n": "j4-valinor",
+"globo": true,
+"arda": [
+-59,
+5,
+4.6
+]
 },
 {
-"n": "r5-lhun",
-"x": 140,
-"y": 235,
-"z": 12,
-"t": 55,
-"nomes": false
+"n": "j5-numenor",
+"globo": true,
+"arda": [
+-23,
+-2,
+4.6
+]
 },
 {
-"n": "r6-lago",
-"x": 673,
-"y": 156,
-"z": 24,
-"t": 55,
-"nomes": false
+"n": "j6-polo-sul",
+"globo": true,
+"arda": [
+40,
+-74,
+1.8
+]
 }
 ]
