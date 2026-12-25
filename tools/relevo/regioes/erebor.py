@@ -116,15 +116,21 @@ R.save_tex(fin)
 # ================= MODELOS =================
 M=R.MOD;zg=gz(GATE[0],GATE[1]+0.2)
 STONE='#8e8a86';GOLD=[1.0,0.78,0.3,0.7]
-# o Portão da Frente: arco alto na rocha, com estátuas de anões e ameias
-M.append(['boxA',GATE[0],GATE[1]-0.03,0.34,0.05,zg-0.1,zg+1.1,0,'#7a7672','#6a6662'])
-M.append(['boxA',GATE[0],GATE[1]+0.03,0.13,0.02,zg,zg+0.62,0,'#0c0b0c',None])
-M.append(['discA',GATE[0],GATE[1]+0.055,zg+0.62,0,1,0.13,'#0c0b0c'])
-M.append(['discA',GATE[0],GATE[1]+0.06,zg+0.3,0,1,0.05,GOLD])
+# o Portão da Frente (O Hobbit, cap. 11 e 13): uma porta escura e alta, em arco, aberta no paredão do fundo do
+# vale do sul, de onde sai o Rio Corrente; em volta, pilares e ameias de pedra lavrada. Na frente, o muro de
+# pedra que Thorin e os anões ergueram atravessando a entrada quando souberam que vinha um exército (cap. 15),
+# deixando só uma passagem estreita.
+M.append(['boxA',GATE[0],GATE[1]-0.04,0.52,0.07,zg-0.15,zg+1.75,0,'#7a7672','#6a6662'])        # a face lavrada no paredão
+M.append(['boxA',GATE[0],GATE[1]+0.04,0.2,0.02,zg,zg+0.98,0,'#0b0a0b',None])                   # a porta escura
+M.append(['discA',GATE[0],GATE[1]+0.065,zg+0.98,0,1,0.2,'#0b0a0b'])                             # o arco
+M.append(['discA',GATE[0],GATE[1]+0.07,zg+0.45,0,1,0.06,GOLD])                                 # um brilho de ouro lá dentro
 for s_ in (-1,1):
-    M.append(['boxA',GATE[0]+s_*0.24,GATE[1]+0.08,0.05,0.05,zg-0.05,zg+0.8,0,STONE,STONE])
-    M.append(['cylA',GATE[0]+s_*0.24,GATE[1]+0.08,zg+0.8,zg+0.95,0.04,0.02,6,STONE])
-for k in range(7): M.append(['boxA',GATE[0]-0.3+k*0.1,GATE[1]-0.03,0.03,0.05,zg+1.1,zg+1.18,0,'#7a7672',None])
+    M.append(['boxA',GATE[0]+s_*0.36,GATE[1]+0.07,0.06,0.06,zg-0.05,zg+1.3,0,STONE,STONE])     # pilares
+    M.append(['cylA',GATE[0]+s_*0.36,GATE[1]+0.07,zg+1.3,zg+1.46,0.06,0.03,6,STONE])
+for k in range(11): M.append(['boxA',GATE[0]-0.5+k*0.1,GATE[1]-0.04,0.03,0.07,zg+1.75,zg+1.84,0,'#7a7672',None])   # ameias
+# o muro dos anões atravessando a entrada
+for s_ in (-1,1): M.append(['boxA',GATE[0]+s_*0.17,GATE[1]+0.2,0.13,0.05,zg-0.05,zg+0.36,0,'#857e74','#8e877c'])
+M.append(['boxA',GATE[0],GATE[1]+0.2,0.04,0.05,zg+0.12,zg+0.36,0,'#857e74','#8e877c'])
 # Valle: a cidade reconstruída, com muralha, torres e telhados coloridos
 zd=gz(*DALE)
 ROOFS=['#a8482e','#b86a2e','#8a3a2a','#c08a3a','#4a6a8a'];WALLS=['#e2d6ba','#d6c8a6','#eadfc8']
