@@ -41,7 +41,7 @@ L=float(np.percentile(base[ring],25))-0.012
 nz=R.noise(10,4,5,True)
 land=base+0.008*nz
 shoreW=2.2
-land=np.where(land<L+0.008,L+0.008+0.003*dlake,land)
+land=np.where((land<L+0.008)&(dlake<3.0),np.minimum(L+0.008+0.003*dlake,land+(L+0.008-land)*(1-sstep(1.5,3.0,dlake))),land)
 bl=sstep(0.0,shoreW,dlake);land=L+0.006+(land-L-0.006)*bl
 hd=np.where(lake,L-0.004*sstep(0,1.2,-lm),land)
 # rio: leito do nível do lago até o nível da base na borda sul
