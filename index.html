@@ -2619,7 +2619,7 @@ function fogTex(){const w=GW,h=GH,a=new Float32Array(w*h),b=new Float32Array(w*h
   const box=(src,dst,R,hor)=>{for(let j=0;j<(hor?h:w);j++){let acc=0,n=0;const L=hor?w:h,at=k=>hor?src[j*w+k]:src[k*w+j];for(let k=0;k<Math.min(L,R);k++){acc+=at(k);n++}
     for(let k=0;k<L;k++){if(k+R<L){acc+=at(k+R);n++}if(k-R-1>=0){acc-=at(k-R-1);n--}const v=acc/n;if(hor)dst[j*w+k]=v;else dst[k*w+j]=v}}};
   const R=Math.max(4,Math.round(w/49));box(a,b,R,true);box(b,a,R,false);box(a,b,R,true);box(b,a,R,false);
-  const d=new Float32Array(w*h);let mx=0;for(let i=0;i<w*h;i++){d[i]=Math.max(0,a[i]-hh[i]);if(d[i]>mx)mx=d[i]}
+  const d=new Float32Array(w*h);let mx=0;for(let i=0;i<w*h;i++){d[i]=Math.max(0,a[i]-hh[i])*Math.min(1,Math.max(0,hh[i]/(0.012*HS)));if(d[i]>mx)mx=d[i]}
   const srt=Array.from(d).filter(v=>v>0).sort((x,y)=>x-y),p95=srt.length?srt[Math.floor(srt.length*0.95)]:1;
   const u=new Uint8Array(w*h);for(let i=0;i<w*h;i++){const t=Math.min(1,d[i]/(p95||1));u[i]=Math.round(255*t*t*(3-2*t))}
   const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,gl.LUMINANCE,w,h,0,gl.LUMINANCE,gl.UNSIGNED_BYTE,u);
