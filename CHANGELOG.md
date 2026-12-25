@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## Próxima versão (a publicar) — Etapa 3: Voltar e links
+- Cada tela e cada ficha de personagem tem endereço próprio (#cronologia, #pessoa/frodo-bolseiro). O Voltar do celular volta uma tela em vez de fechar o Atlas.
+- Um link de ficha abre direto nela; o Voltar leva ao Início do Atlas.
+- O botão de compartilhar manda a tela ou a ficha aberta.
+- Testes: tools/teste_rotas.py; tools/medir_abertura.py mede o trabalho do celular para abrir.
+
 ## 12.55 — Academia Linguística: aprofundamento e fontes
 - 26 verbetes de manuscritos históricos (separados do corpus tardio), 18 estudos de gramática e 10 de conjugação; 5.891 verbetes e 22 filtros linguísticos.
 - 54 fichas de adaptações revisadas com evidência delimitada, inferência cultural ou informação não determinada; preservadas as 136 literárias.

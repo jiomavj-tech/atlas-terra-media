@@ -25,12 +25,18 @@ jobs:
         run: python tools/teste_estilo_no_cabecalho.py
       - name: Abertura como no celular (carregamento lento, cópia guardada, versão nova)
         run: python tools/teste_abertura.py
+      - name: Endereços e botão Voltar
+        run: python tools/teste_rotas.py
+      - name: Botão de compartilhar
+        run: python tools/teste_compartilhar_atlas.py
       - name: Estudos linguísticos offline (360 e 400 px)
         run: |
           python tools/teste_linguas_expansao.py
           python tools/teste_linguas_v2.py
       - name: Teste de fumaça (todas as seções)
         run: python tools/teste_fumaca.py
+      - name: Medir o trabalho do celular na abertura (só informa)
+        run: python tools/medir_abertura.py
       - name: Fotos da abertura
         if: always()
         uses: actions/upload-artifact@v4

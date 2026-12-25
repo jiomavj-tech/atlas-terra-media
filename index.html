@@ -4338,7 +4338,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script id="atlas-share-script">
 (()=>{'use strict';
 const URL_PUBLICA='https://jiomavj-tech.github.io/atlas-terra-media/';
-const data={title:'Atlas da Terra-média',text:'Conheça o Atlas da Terra-média: explore personagens, mapas e histórias de Tolkien!',url:URL_PUBLICA};
+function dados(){const r=window.AtlasRotas?AtlasRotas.atual():'atlas-home';
+ /* v12.55: manda o link da tela ou da ficha aberta */
+ if(r.startsWith('pessoa/')){const t=document.querySelector('#atlasV50Profile h2,#atlasV50Profile h3');const n=t?t.textContent.trim():'';return{title:n+' — Atlas da Terra-média',text:'Veja a ficha de '+n+' no Atlas da Terra-média.',url:URL_PUBLICA+'#'+r}}
+ return{title:'Atlas da Terra-média',text:'Conheça o Atlas da Terra-média: explore personagens, mapas e histórias de Tolkien!',url:r==='atlas-home'?URL_PUBLICA:URL_PUBLICA+'#'+r}}
 const top=document.getElementById('atlasUxTop');
 if(top)top.insertAdjacentHTML('beforeend','<button type="button" id="atlasShareTop" class="atlas-share" aria-label="Compartilhar Atlas" title="Compartilhar Atlas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.7 10.4l8.6-5.1M7.7 13.6l8.6 5.1"/><circle cx="5" cy="12" r="3"/><circle cx="19" cy="4" r="3"/><circle cx="19" cy="20" r="3"/></svg></button>');
 const feedback=document.createElement('div');
@@ -4347,14 +4350,51 @@ let timer;
 function aviso(texto){feedback.textContent=texto;feedback.hidden=false;clearTimeout(timer);timer=setTimeout(()=>feedback.hidden=true,3000)}
 async function compartilhar(){
   if(typeof navigator.share==='function'){
+    const data=dados();
     try{await navigator.share(data);return}catch(e){if(e&&e.name==='AbortError')return}
   }
   if(navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
-    try{await navigator.clipboard.writeText(URL_PUBLICA);aviso('Link do Atlas copiado!');return}catch(e){}
+    try{await navigator.clipboard.writeText(dados().url);aviso('Link do Atlas copiado!');return}catch(e){}
   }
-  window.prompt('Copie o link do Atlas para compartilhar:',URL_PUBLICA);
+  window.prompt('Copie o link do Atlas para compartilhar:',dados().url);
 }
 ['atlasShareHome','atlasShareTop'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',compartilhar)});
+})();
+</script>
+<script id="atlas-rotas-script">
+(()=>{'use strict';
+/* v12.55: cada tela e cada ficha de personagem tem o seu endereço (#teia-viva, #pessoa/frodo-bolseiro).
+   O Voltar do celular volta uma tela, e o link de uma ficha abre direto nela. */
+const sel=document.getElementById('atlasUxSelect'),perfil=document.getElementById('atlasV50Profile');
+if(!sel||!window.history||!history.pushState)return;
+const slug=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+function nomes(){try{return window.atlasRelationsAuditV76().map(p=>p.name)}catch(e){return[]}}
+function nomeDe(s){return nomes().find(n=>slug(n)===s)}
+function perfilAberto(){return document.body.dataset.view==='atlas-portraits'&&perfil&&!perfil.hidden}
+function rotaAtual(){const v=document.body.dataset.view||'atlas-home';if(perfilAberto()){const t=perfil.querySelector('h2,h3');if(t&&t.textContent.trim())return'pessoa/'+slug(t.textContent)}return v}
+function lerHash(){let r='';try{r=decodeURIComponent(location.hash.slice(1))}catch(e){}return r||'atlas-home'}
+let atual=rotaAtual(),aplicando=0,agendado=0;
+function registrar(){agendado=0;if(aplicando)return;const r=rotaAtual();
+ /* mesma tela: o código antigo pode ter trocado o endereço mesmo assim (ex.: reabrir a mesma ficha) */
+ if(r===atual){if(location.hash!=='#'+r)history.replaceState({atlas:r},'','#'+r);return}
+ /* o código antigo troca o endereço da tela anterior; devolvo o dela e abro uma entrada nova */
+ history.replaceState({atlas:atual},'','#'+atual);history.pushState({atlas:r},'','#'+r);atual=r;
+ document.dispatchEvent(new CustomEvent('atlas:rota',{detail:{rota:r}}))}
+function agendar(){if(!agendado){agendado=1;setTimeout(registrar,0)}}
+function aplicar(r){aplicando++;
+ try{
+  if(r.startsWith('pessoa/')){const n=nomeDe(r.slice(7));if(n)document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:n}}))}
+  else{if(perfilAberto()&&r==='atlas-portraits'){const b=perfil.querySelector('.atlas-v50-back');if(b)b.click()}
+   if(document.body.dataset.view!==r&&(document.getElementById(r)||[...sel.options].some(o=>o.value===r))){sel.value=r;sel.dispatchEvent(new Event('change'))}}
+ }finally{setTimeout(()=>{aplicando--;atual=rotaAtual();history.replaceState({atlas:atual},'','#'+atual)},0)}}
+window.addEventListener('popstate',()=>{const r=lerHash();if(r!==rotaAtual())aplicar(r);else atual=r});
+new MutationObserver(agendar).observe(document.body,{attributes:true,attributeFilter:['data-view']});
+if(perfil)new MutationObserver(agendar).observe(perfil,{attributes:true,attributeFilter:['hidden'],childList:true});
+/* abriu por um link de ficha: entra no Início e abre a ficha por cima, para o Voltar levar ao Início */
+const inicial=lerHash();
+history.replaceState({atlas:'atlas-home'},'','#'+(inicial.startsWith('pessoa/')?'atlas-home':atual));
+if(inicial.startsWith('pessoa/')&&nomeDe(inicial.slice(7))){atual='atlas-home';setTimeout(()=>{document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:nomeDe(inicial.slice(7))}}))},0)}
+window.AtlasRotas={atual:()=>rotaAtual(),slug,nomeDe,ir:r=>{if(r!==rotaAtual())aplicar(r)}};
 })();
 </script>
 </body></html>
