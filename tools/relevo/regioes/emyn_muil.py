@@ -34,7 +34,7 @@ ridge=np.clip(1-np.abs(aniso(5,A,16,5.0)),0,1)**1.5
 ridge2=np.clip(1-np.abs(aniso(6,A+0.5,10,3.2)),0,1)**2.0
 ravine=cv2.GaussianBlur(np.clip(1-np.abs(aniso(7,A-0.15,20,3.0)),0,1)**2.5,(0,0),1.0)
 plateau=0.30+0.03*R.noise(4,3,8,True)
-hm=plateau+0.07*ridge+0.035*ridge2-0.07*ravine
+hm=plateau+0.036*ridge+0.018*ridge2-0.045*ravine
 # paredões: o planalto quebra em degraus
 low=hbs*0.92
 hd=low+(hm-low)*hills
