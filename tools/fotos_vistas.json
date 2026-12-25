@@ -1,0 +1,6 @@
+[{"n":"a1-carndum","x":412,"y":100,"z":5,"t":45},
+ {"n":"a2-carndum-perto","x":415,"y":92,"z":14,"t":45},
+ {"n":"a3-sem-nomes","x":412,"y":100,"z":5,"t":45,"nomes":false},
+ {"n":"a4-farois","x":525,"y":570,"z":6,"t":45,"nomes":true},
+ {"n":"a5-farol-perto","x":546,"y":578,"z":20,"t":45},
+ {"n":"a6-thranduil","x":626,"y":131,"z":40,"t":45}]
