@@ -1,6 +1,6 @@
-"""Testa a 12.58: mapa 3D mais nítido e de perto. Uso: python tools/teste_mapa_3d_nitido.py
+"""Testa a 12.58 e a 12.59: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
-Confere nos dados: as 28 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
+Confere nos dados: as 30 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
 as texturas. No navegador (servido por http, como no GitHub Pages): o relevo liga sem erro, o zoom de fora
 vai a 14x e, perto do Condado, o motor pede a textura dobrada.
@@ -25,7 +25,20 @@ dets = []
 for sid in re.findall(r'<script id="atlas-detail-([^"]+)"', s):
     a = s.find('<script id="atlas-detail-%s"' % sid); a = s.find('>', a) + 1; b = s.find('</script>', a)
     body = s[a:b]; d = json.loads(body[body.find('push(') + 5:body.rfind(')')]); d["sid"] = sid; dets.append(d)
-confere(len(dets) == 28, f"28 lugares de perto ({len(dets)})")
+confere(len(dets) == 30, f"30 lugares de perto, com Pântanos Mortos e Colinas dos Trolls ({len(dets)})")
+confere("function tiltEff(" in s, "nas encostas a câmera olha mais de cima (Erebor)")
+confere("faróis de Gondor acesos" in s, "faróis de Gondor acesos no mapa de fora")
+confere(s.count("GL_OES_standard_derivatives") >= 4, "encostas íngremes desenhadas como rocha")
+NOMES = ["Pântanos Mortos", "Colinas dos Trolls", "Última Ponte", "Trolls de pedra", "Velas dos Mortos", "Emyn Muil", "Ithilien",
+         "Sarn Gebir", "Campos de Lis", "Passo Alto", "Tharbad", "Annúminas", "Torres Brancas"]
+pins = s[s.index("const PINS=["):s.index("];", s.index("const PINS=["))]
+falta_nome = [n for n in NOMES if json.dumps(n, ensure_ascii=False) not in pins]
+confere(not falta_nome, f"nomes novos da 12.59 no mapa {falta_nome}")
+sem_fonte = []
+for n in NOMES:
+    q = json.dumps(n, ensure_ascii=False)
+    if q in pins and "Fonte:" not in pins[pins.index(q):pins.index(q) + 900].split("]")[0]: sem_fonte.append(n)
+confere(not sem_fonte, f"cada nome novo diz a fonte nos livros {sem_fonte}")
 ruins = []
 for d in dets:
     f = RAIZ / d.get("texHi", "-")
