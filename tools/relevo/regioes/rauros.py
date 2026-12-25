@@ -80,6 +80,26 @@ for _ in range(22000):
     if math.hypot(x-HEN[0],y-HEN[1])<0.45 or math.hypot(x-PARTH[0],y-PARTH[1])<0.7 or math.hypot(x-LHAW[0],y-LHAW[1])<0.4: continue
     near=min(math.hypot(x-HEN[0],y-HEN[1]),math.hypot(x-LHAW[0],y-LHAW[1]))
     if R.rng.random()<(0.14 if near<3.5 else 0.02): R.tree(x,y,R.rng.uniform(0.55,0.9),1 if R.rng.random()<0.6 else 0,C(52,86,44)*R.rng.uniform(0.85,1.15))
+# ===== v12.58: mais detalhe (A Sociedade do Anel, livro II, cap. 9 e 10) =====
+rr=np.random.default_rng(16101)
+# os Argonath: "em cada mão direita havia um machado" (a esquerda erguida, em aviso)
+for (x,y),s_ in zip(ARG,(-1,1)):
+    z=gz(x,y);K=2.4;hx=x+s_*0.2*K
+    M.append(['cylA',hx,y+0.1*K,z+1.0*K,z+2.0*K,0.018*K,0.018*K,5,STONE])
+    M.append(['boxA',hx+s_*0.06*K,y+0.1*K,0.06*K,0.012*K,z+1.75*K,z+1.98*K,0,'#9a9486',None])
+# a escada de muitos degraus que sobe de Parth Galen ao Assento da Visão
+for k in range(16):
+    t=(k+0.5)/16;x,y=PARTH[0]+(HEN[0]-PARTH[0])*t+0.25*math.sin(t*3.1),PARTH[1]+(HEN[1]-PARTH[1])*t;z=gz(x,y)
+    M.append(['boxA',x,y,0.07,0.035,z-0.05,z+0.02,math.atan2(HEN[1]-PARTH[1],HEN[0]-PARTH[0])+1.571,'#b0aa9a',None])
+# a Escada do Norte, o caminho de carga na margem oeste, descendo ao lado das quedas
+xs_=shore_x(yf+0.2,-1)-0.35
+for k in range(14):
+    y=yf-0.6+k*0.18;x=xs_-0.05*math.sin(k*0.7);z=gz(x,y)
+    M.append(['boxA',x,y,0.08,0.04,z-0.06,z+0.02,0,'#a49e8e',None])
+# rochedos nas águas ao pé de Tol Brandir, onde ninguém jamais pisou
+for k in range(9):
+    a=k/9*6.28+rr.uniform(-0.2,0.2);r=rr.uniform(0.55,0.85);x,y=TOL[0]+math.cos(a)*r,TOL[1]+math.sin(a)*r
+    M.append(['blobA',x,y,ZL-0.06,[[0.08,0],[0.07,0.06],[0.03,0.12],[0,0.14]],6,'#7a746a'])
 R.TOPS=[[ARG[0][0],ARG[0][1],6.9,0.8],[ARG[1][0],ARG[1][1],6.9,0.8],[TOL[0],TOL[1],3.2,0.5]]
 R.PL={'Argonath':((ARG[0][0]+ARG[1][0])/2,ARG[0][1]),'NenHithoel':(lake_mid(yf-9),yf-9),'ParthGalen':PARTH,'AssentoVisao':HEN,'TolBrandir':TOL,'AmonLhaw':LHAW,'QuedasRauros':(FALL[0],FALL[1]+0.5),'MorteBoromir':BOR}
 R.save_json()

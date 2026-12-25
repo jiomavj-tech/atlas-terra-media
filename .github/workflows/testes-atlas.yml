@@ -41,6 +41,8 @@ jobs:
         run: python tools/teste_mapa_lugares.py
       - name: Retratos fora do arquivo (etapa 5)
         run: python tools/teste_arquivo_leve.py
+      - name: Mapa 3D mais nítido e de perto (12.58)
+        run: python tools/teste_mapa_3d_nitido.py
       - name: Botão de compartilhar
         run: python tools/teste_compartilhar_atlas.py
       - name: Estudos linguísticos offline (360 e 400 px)

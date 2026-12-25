@@ -41,7 +41,8 @@ LUGARES = [
     ("Floresta Drúadan", "FlorestaDruadan", (541, 577),
      "Floresta aos pés das Montanhas Brancas, lar dos Homens Selvagens. Ghân-buri-Ghân guiou os Rohirrim por um vale escondido, contornando o exército de Mordor que bloqueava a estrada para Minas Tirith. Fonte: O Retorno do Rei, livro V, cap. 5.",
      "Ghân-buri-Ghân, Théoden, Merry, Elfhelm"),
-    ("Cair Andros", "CairAndros", (633, 522),
+    # v12.58: no meio do Anduin do relevo 3D, ao norte de Osgiliath (na 12.57 tinha caído dentro do Portão Negro)
+    ("Cair Andros", "CairAndros", (574.5, 543),
      "Ilha fortificada no meio do Anduin, ao norte de Osgiliath, que guardava a travessia para Anórien. Caiu diante do exército vindo do Portão Negro pouco antes do cerco de Minas Tirith. Fonte: O Retorno do Rei, livro V, cap. 4.",
      "Faramir, Denethor"),
     ("Campo de Cormallen", "Cormallen", (617, 536),

@@ -2,7 +2,7 @@ import numpy as np, cv2, json, math
 from PIL import Image
 rng=np.random.default_rng(42)
 X0,Y0,X1,Y1=184.0,244.0,268.0,290.0          # retângulo do Condado (unidades do mapa)
-PX=24                                          # pixels por unidade na textura
+PX=24*int(__import__('os').environ.get('ATLAS_PX_MULT','1'))                                          # pixels por unidade na textura
 TW,TH=int((X1-X0)*PX),int((Y1-Y0)*PX)          # 2016 x 1104
 GR=4                                           # vértices por unidade na malha
 GW,GH=int((X1-X0)*GR)+1,int((Y1-Y0)*GR)+1      # 337 x 185
@@ -17,11 +17,17 @@ ux=np.linspace(X0,X1,TW,dtype=np.float32);uy=np.linspace(Y0,Y1,TH,dtype=np.float
 def gauss(cx,cy,s,X=UX,Y=UY): return np.exp(-((X-cx)**2+(Y-cy)**2)/(2*s*s))
 # ---------- água (mesma do mapa-base, ampliada) ----------
 wbase=np.load(ME+'water.npy')
-crop=wbase[int(Y0*2)-2:int(Y1*2)+2,int(X0*2)-2:int(X1*2)+2]
-up=cv2.resize(crop,(TW+4*PX//2*2,TH+4*PX//2*2),interpolation=cv2.INTER_CUBIC)[PX:PX+TH,PX:PX+TW]
-water=np.clip((up-0.45)/0.08,0,1)
-for cx,cy,r in [(221.6,261.6,0.75)]: water=np.maximum(water,np.clip((r-np.hypot(UX-cx,UY-cy))*6,0,1))   # lagoa de Beirágua
-water=cv2.GaussianBlur(water,(0,0),0.9)
+def make_water(P):
+    tw,th=int((X1-X0)*P),int((Y1-Y0)*P);ux_,uy_=np.meshgrid(np.linspace(X0,X1,tw,dtype=np.float32),np.linspace(Y0,Y1,th,dtype=np.float32))
+    crop=wbase[int(Y0*2)-2:int(Y1*2)+2,int(X0*2)-2:int(X1*2)+2]
+    up=cv2.resize(crop,(tw+4*P//2*2,th+4*P//2*2),interpolation=cv2.INTER_CUBIC)[P:P+th,P:P+tw]
+    w=np.clip((up-0.45)/0.08,0,1)
+    for cx,cy,r in [(221.6,261.6,0.75)]: w=np.maximum(w,np.clip((r-np.hypot(ux_-cx,uy_-cy))*6,0,1))   # lagoa de Beirágua
+    return cv2.GaussianBlur(w,(0,0),0.9)
+water=make_water(PX)
+# as casas e tocas são postas conferindo a água sempre na resolução normal (24), para caírem nos mesmos
+# lugares na textura de resolução dobrada
+WATER24=water if PX==24 else make_water(24)
 # ---------- relevo ----------
 hm=np.asarray(Image.open(ME+'height_hi.png').convert('RGB')).astype(np.float32)
 h492=((hm[...,0]*256+hm[...,1])/65535*1.25-0.05)
@@ -155,11 +161,16 @@ img=img*(1-bank[...,None]*0.35)+C(110,118,74)*bank[...,None]*0.35
 img=img*(1-water[...,None])+wcol*water[...,None]
 # ---------- casas, tocas e outros modelos ----------
 MOD=[];SUB=[];TREES=[]
-def onwater(x,y): px,py=tp(x,y);return 0<=px<TW and 0<=py<TH and water[min(TH-1,py),min(TW-1,px)]>0.2
+def onwater(x,y): px,py=int(round((x-X0)*24)),int(round((y-Y0)*24));h_,w_=WATER24.shape;return 0<=px<w_ and 0<=py<h_ and WATER24[min(h_-1,py),min(w_-1,px)]>0.2
 def smial(x,y,r,face,door):MOD.append(['smial',round(x,2),round(y,2),max(r,0.4),round(face,2),door])
 def house(x,y,w,d,rot,wall,roof,h=0.32):MOD.append(['house',round(x,2),round(y,2),w,d,round(rot,2),wall,roof,h])
 DOORS=['#2f7a3a','#c9a227','#8a2f2f','#2f4f8a','#5a3a1e','#d0d0c0']
 WALLS=['#e8dcc0','#dccfae','#efe6cf','#d8c49c'];ROOFS=['#9a7a3c','#8a6a34','#a88a4a','#6e5a3a']
+# Ponto de sorteio: a textura de resolução dobrada sorteia mais pontos (flores) e desandaria o resto do
+# sorteio; aqui ela retoma exatamente de onde a resolução normal estava, para as casas e tocas caírem iguais.
+_rp=__import__('os').environ.get('ATLAS_RNG_PONTO')
+if _rp and PX==24: __import__('pickle').dump(rng.bit_generator.state,open(_rp,'wb'))
+elif _rp: rng.bit_generator.state=__import__('pickle').load(open(_rp,'rb'))
 gardens=np.zeros((TH,TW),np.float32)
 def garden(x,y,r):
     global gardens

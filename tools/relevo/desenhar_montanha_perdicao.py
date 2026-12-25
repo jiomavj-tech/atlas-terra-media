@@ -2,7 +2,7 @@ import numpy as np, cv2, json, math
 from PIL import Image
 rng=np.random.default_rng(23)
 X0,Y0,X1,Y1=663.0,544.0,715.0,588.0
-PX=32;TW,TH=int((X1-X0)*PX),int((Y1-Y0)*PX)
+PX=32*int(__import__('os').environ.get('ATLAS_PX_MULT','1'));TW,TH=int((X1-X0)*PX),int((Y1-Y0)*PX)
 GR=5;GW,GH=int((X1-X0)*GR)+1,int((Y1-Y0)*GR)+1
 HSW=46*1.35
 ME='/tmp/claude-0/me/'
@@ -23,7 +23,7 @@ hm=np.asarray(Image.open(ME+'height_hi.png').convert('RGB')).astype(np.float32)
 h492=((hm[...,0]*256+hm[...,1])/65535*1.25-0.05)
 fx=GX/984*491;fy=GY/877*437;i0=np.floor(fx).astype(int);j0=np.floor(fy).astype(int);u=fx-i0;v=fy-j0
 hb=(h492[j0,i0]*(1-u)+h492[j0,i0+1]*u)*(1-v)+(h492[j0+1,i0]*(1-u)+h492[j0+1,i0+1]*u)*v
-fade=np.clip(np.minimum.reduce([GX-X0,X1-GX,GY-Y0,Y1-GY])/4.0,0,1)
+_fd=np.clip(np.minimum.reduce([GX-X0,X1-GX,GY-Y0,Y1-GY])/6.0,0,1);fade=_fd*_fd*(3-2*_fd)  # transição suave de 6 unidades para o mapa de fora (era reta em 4)
 nzg=noise(8,5,3,GW,GH);nzf=noise(30,4,4,GW,GH)
 # planalto de Gorgoroth: cinza ondulada, com valas e montes
 plain=0.16+0.012*nzg+0.006*nzf

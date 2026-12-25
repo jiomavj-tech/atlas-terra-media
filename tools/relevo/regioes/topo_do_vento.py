@@ -15,7 +15,7 @@ hd=hd+ridge
 # o Topo do Vento: cone de topo achatado
 d=np.hypot(GX-WT[0],GY-WT[1])
 top=float(hd[int((WT[1]-R.Y0)*5),int((WT[0]-R.X0)*5)])+0.045
-cone=top-0.09*sstep(0.55,4.2,d)
+cone=top-0.17*sstep(0.55,5.0,d)  # o cone desce até abaixo do terreno em volta (antes parava 0,09 abaixo do topo e virava um platô do tamanho da região)
 hd=np.maximum(hd,cone)
 # clareira (depressão) a oeste
 hd=hd-0.012*np.exp(-((GX-DELL[0])**2+(GY-DELL[1])**2)/(2*0.25**2))
@@ -59,6 +59,27 @@ for _ in range(9000):
     x,y=R.rng.uniform(R.X0,R.X1),R.rng.uniform(R.Y0,R.Y1)
     if R.at(roadm,x,y)>0.05 or math.hypot(x-WT[0],y-WT[1])<1.6: continue
     if R.rng.random()<0.012: R.tree(x,y,R.rng.uniform(0.45,0.7),1 if R.rng.random()<0.6 else 0,C(62,88,48)*R.rng.uniform(0.85,1.1))
+# ===== v12.58: mais detalhe (A Sociedade do Anel, livro I, cap. 11, "Um punhal no escuro") =====
+rr=np.random.default_rng(9101)
+# no alto, "um largo anel de alvenaria antiga, desmoronando ou coberta de capim": o muro externo da velha torre
+n=44
+for k in range(n):
+    if rr.random()<0.28: continue
+    a=k/n*2*math.pi;x,y=WT[0]+math.cos(a)*0.86,WT[1]+math.sin(a)*0.8;z=gz(x,y)
+    M.append(['boxA',x,y,0.07,0.05,z-0.12,z+rr.uniform(0.03,0.15),a+math.pi/2,'#8e8a7c','#6e7a4e'])
+# no centro do anel, um monte de pedras partidas, enegrecidas como que pelo fogo
+for k in range(10):
+    a=rr.uniform(0,6.28);r=rr.uniform(0,0.11);x,y=WT[0]-0.12+math.cos(a)*r,WT[1]-0.06+math.sin(a)*r
+    M.append(['blobA',x,y,zt-0.01,[[0.05,0],[0.045,0.035],[0,0.065]],6,'#2e2a28'])
+# blocos caídos da torre pelas encostas do morro
+for k in range(16):
+    a=rr.uniform(0,6.28);r=rr.uniform(1.0,2.7);x,y=WT[0]+math.cos(a)*r,WT[1]+math.sin(a)*r;z=gz(x,y)
+    M.append(['boxA',x,y,rr.uniform(0.03,0.06),rr.uniform(0.025,0.045),z-0.03,z+rr.uniform(0.03,0.07),rr.uniform(0,3.1),'#9a968a',None])
+# nas Colinas do Vento ao norte, muros e diques cobertos de verde e restos de antigas obras de pedra
+for pts in ([(337.3,242.2),(337.15,244.6),(337.0,246.2)],[(336.85,247.2),(336.7,249.4),(336.6,250.6)],[(338.6,244.0),(339.6,244.6)],[(335.0,248.4),(335.9,248.9)]):
+    M.append(['wall',[list(p) for p in pts],0.07,'#5e6a44',0.11])
+for (x,y) in [(337.25,243.4),(336.75,248.3),(339.1,244.3)]:
+    z=gz(x,y);M.append(['boxA',x,y,0.12,0.09,z-0.1,z+0.16,0.3,'#8a867a','#6e7a4e'])
 R.TOPS=[[WT[0],WT[1],0.6,0.5]]
 R.PL={'AmonSul':WT,'PedraGandalf':GS,'ClareiraTopo':DELL,'EstradaTopo':(334.0,258.8),'ColinasVento':(336.5,246.5)}
 R.save_json()

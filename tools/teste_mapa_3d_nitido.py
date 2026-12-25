@@ -1,0 +1,102 @@
+"""Testa a 12.58: mapa 3D mais nítido e de perto. Uso: python tools/teste_mapa_3d_nitido.py
+
+Confere nos dados: as 28 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
+Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
+as texturas. No navegador (servido por http, como no GitHub Pages): o relevo liga sem erro, o zoom de fora
+vai a 14x e, perto do Condado, o motor pede a textura dobrada.
+"""
+import hashlib, http.server, json, re, sys, threading
+from functools import partial
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+RAIZ = Path(__file__).resolve().parent.parent
+falhas = []
+
+
+def confere(c, m):
+    print(("OK   " if c else "FALHA") + " — " + m)
+    if not c:
+        falhas.append(m)
+
+
+s = (RAIZ / "index.html").read_text(encoding="utf-8")
+dets = []
+for sid in re.findall(r'<script id="atlas-detail-([^"]+)"', s):
+    a = s.find('<script id="atlas-detail-%s"' % sid); a = s.find('>', a) + 1; b = s.find('</script>', a)
+    body = s[a:b]; d = json.loads(body[body.find('push(') + 5:body.rfind(')')]); d["sid"] = sid; dets.append(d)
+confere(len(dets) == 28, f"28 lugares de perto ({len(dets)})")
+ruins = []
+for d in dets:
+    f = RAIZ / d.get("texHi", "-")
+    if not f.is_file() or hashlib.sha256(f.read_bytes()).hexdigest()[:10] not in f.name:
+        ruins.append(d["sid"])
+confere(not ruins, f"cada lugar tem a textura dobrada com a impressão digital certa {ruins}")
+sobra = {p.name for p in (RAIZ / "imagens" / "relevo").glob("*.webp")} - {Path(d.get("texHi", "")).name for d in dets}
+confere(not sobra, f"nenhuma textura dobrada sobrando na pasta {sorted(sobra)}")
+P = dict((k, [float(v) for v in xy.split(",")]) for k, xy in re.findall(r"([A-Za-z0-9_]+):\[([^\]]*)\]", s[s.index("const P={Condado:") + 8:s.index("};", s.index("const P={Condado:"))]))
+ca = P["CairAndros"]
+mor = [d for d in dets if d["sid"] == "morannon"][0]["rect"]
+confere(not (mor[0] <= ca[0] <= mor[2] and mor[1] <= ca[1] <= mor[3]), f"Cair Andros fora do Portão Negro {ca}")
+confere(abs(ca[0] - 574.5) < 3 and abs(ca[1] - 543) < 3, f"Cair Andros no Anduin, ao norte de Osgiliath {ca}")
+confere("return zFit*110;return zFit*14}" in s, "zoom fora dos lugares vai a 14x")
+confere('id="atlas-m3-ajuda"' in s and "atlas-m3-ajuda-vista" in s, "a ajuda dos dedos some depois do primeiro toque")
+confere("tGrain" in s and "grainTex()" in s, "grão fino de perto no chão")
+sw = (RAIZ / "sw.js").read_text(encoding="utf-8")
+confere("(?:retratos|relevo)" in sw, "o sw.js guarda as texturas dobradas no celular")
+
+
+class Calado(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+
+
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), partial(Calado, directory=str(RAIZ)))
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+url = "http://127.0.0.1:%d/index.html" % srv.server_address[1]
+
+with sync_playwright() as p:
+    nav = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+    ctx = nav.new_context(viewport={"width": 400, "height": 860}, service_workers="block")
+    pg = ctx.new_page()
+    erros, pedidos = [], []
+    pg.on("pageerror", lambda e: erros.append(str(e)[:200]))
+    falta = []
+    pg.on("console", lambda m: erros.append(m.text[:200]) if m.type == "error" and "Failed to load resource" not in m.text else None)
+    pg.on("response", lambda r: falta.append(r.url.rsplit("/", 1)[-1]) if r.status >= 400 and "/imagens/" in r.url else None)
+    pg.on("request", lambda r: pedidos.append(r.url) if "/imagens/relevo/" in r.url else None)
+    pg.goto(url + "#mapas-originais", wait_until="load", timeout=180000)
+    pg.wait_for_timeout(2500)
+    pg.evaluate("document.getElementById('m3Stage')?.scrollIntoView()")
+    ok = False
+    for i in range(60):
+        ok = pg.evaluate("!!(window.AtlasRelevo&&window.AtlasRelevo.ok)")
+        if ok: break
+        if i == 10: pg.evaluate("document.getElementById('m3Relief')?.click()")
+        pg.wait_for_timeout(1000)
+    confere(ok, "o relevo 3D liga (os sombreadores novos compilam)")
+    if ok:
+        zf = pg.evaluate("AtlasMapa3D.zFit()")
+        confere(not pg.evaluate("document.getElementById('m3Help').hidden"), "a ajuda aparece na primeira vez")
+        pg.locator("#m3Stage").click(position={"x": 30, "y": 400})
+        pg.wait_for_timeout(200)
+        confere(pg.evaluate("document.getElementById('m3Help').hidden"), "a ajuda some depois do primeiro toque")
+        pg.evaluate("c=>AtlasMapa3D.setCam(c)", {"x": 360, "y": 300, "z": zf * 40, "t": 48, "h": 0})
+        pg.wait_for_timeout(600)
+        pg.evaluate("AtlasMapa3D.render()")
+        for _ in range(14):
+            pg.locator("#m3In").click(); pg.wait_for_timeout(250)
+        pg.wait_for_timeout(800)
+        zz = pg.evaluate("AtlasMapa3D.cam().z")
+        confere(zz > zf * 10 and zz <= zf * 14.01, f"fora dos lugares o zoom passa de 7x e para em 14x ({zz/zf:.1f}x)")
+        r = [d for d in dets if d["sid"] == "condado"][0]["rect"]
+        pg.evaluate("c=>AtlasMapa3D.setCam(c)", {"x": (r[0] + r[2]) / 2, "y": (r[1] + r[3]) / 2, "z": zf * 60, "t": 50, "h": 0})
+        for _ in range(12):
+            pg.wait_for_timeout(700); pg.evaluate("AtlasMapa3D.render()")
+            if any("condado-" in u for u in pedidos): break
+        confere(any("condado-" in u for u in pedidos), f"perto do Condado o motor pede a textura dobrada ({[u.rsplit('/', 1)[-1] for u in pedidos]})")
+    confere(not falta, f"nenhuma imagem faltando no servidor {falta[:3]}")
+    confere(not erros, f"sem erros de JavaScript {erros[:3]}")
+    nav.close()
+srv.shutdown()
+print("Resultado:", "TUDO OK" if not falhas else f"{len(falhas)} falha(s)")
+sys.exit(1 if falhas else 0)

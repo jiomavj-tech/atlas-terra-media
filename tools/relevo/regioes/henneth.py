@@ -60,6 +60,30 @@ for _ in range(26000):
     if R.at(water,x,y)>0.05 or R.at(roadm,x,y)>0.05 or R.at(rk,x,y)>0.5: continue
     if math.hypot(x-AMB[0],y-AMB[1])<0.5 or math.hypot(x-POOL[0],y-POOL[1])<0.7: continue
     if R.rng.random()<0.07: R.tree(x,y,R.rng.uniform(0.55,0.9),[1,1,0,2][R.rng.integers(4)],[C(60,104,50),C(84,120,56),C(44,84,48),C(110,130,60)][R.rng.integers(4)]*R.rng.uniform(0.85,1.1))
+# ===== v12.58: mais detalhe (As Duas Torres, livro IV, cap. 4, 5 e 6) =====
+rr=np.random.default_rng(26101)
+# a escada estreita cortada na rocha, da caverna até a beira do Lago Proibido
+for k in range(10):
+    t=(k+0.5)/10;x,y=HA[0]-0.05+(POOL[0]+0.3-HA[0]+0.05)*t,HA[1]+0.3+0.15*t;z=gz(x,y)
+    M.append(['boxA',x,y,0.035,0.05,z-0.05,z+0.015,0.2,'#8a8476',None])
+# as pedras em volta da bacia do lago
+for k in range(12):
+    a=k/12*6.28;x,y=POOL[0]+math.cos(a)*0.62,POOL[1]+math.sin(a)*0.47
+    M.append(['blobA',x,y,gz(x,y)-0.02,[[0.05,0],[0.045,0.035],[0,0.06]],6,'#8a8476'])
+# mais homens de Faramir, de verde e marrom, escondidos nas encostas
+for k in range(10):
+    a=rr.uniform(0,6.28);r=rr.uniform(0.9,2.2);x,y=HA[0]+0.4+math.cos(a)*r,HA[1]+math.sin(a)*r;z=gz(x,y)
+    M.append(['cylA',x,y,z,z+0.09,0.014,0.01,5,['#3a5a34','#5a4a30'][k%2]])
+# Ithilien, o jardim de Gondor (cap. 4): cedros e zimbros escuros, e arbustos em flor
+GARD=[]
+for k in range(16):
+    x,y=rr.uniform(614.5,621.0),rr.uniform(549.0,557.5);z=gz(x,y)
+    if math.hypot(x-AMB[0],y-AMB[1])<1.0: continue
+    M.append(['cylA',x,y,z-0.02,z+0.08,0.02,0.018,5,'#4a3a28']);M.append(['cylA',x,y,z+0.06,z+rr.uniform(0.45,0.7),0.13,0.0,7,'#2c4a2c']);GARD.append((x,y))
+for k in range(22):
+    x,y=rr.uniform(612.0,622.0),rr.uniform(547.0,558.0);z=gz(x,y)
+    M.append(['blobA',x,y,z-0.01,[[0.07,0],[0.08,0.05],[0.05,0.1],[0,0.12]],7,['#b07ab8','#e0c850','#f0ece8','#c86a8a'][k%4]])
+R.TREES=[t for t in R.TREES if all(math.hypot(t[0]-x,t[1]-y)>0.3 for x,y in GARD)]
 R.TOPS=[[AMB[0],AMB[1],0.9,0.4]]
 R.PL={'JanelaPoente':HA,'LagoProibido':POOL,'EmboscadaHaradrim':AMB,'FogueiraSam':FIRE,'EstradaIthilien':(604.8,541.0),'JardimGondor':(617.0,553.0)}
 R.save_json()

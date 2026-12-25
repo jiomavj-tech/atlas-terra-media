@@ -51,6 +51,34 @@ for _ in range(12000):
     if R.at(water,x,y)>0.03 or R.at(roadm,x,y)>0.05 or math.hypot(x-HOUSE[0],y-HOUSE[1])<1.6: continue
     east=x>CAR[0]+14
     if R.rng.random()<(0.1 if east else 0.012): R.tree(x,y,R.rng.uniform(0.55,0.95),1 if R.rng.random()<0.7 else 0,(C(36,60,36) if east else C(64,100,50))*R.rng.uniform(0.85,1.1))
+# ===== v12.58: mais detalhe (O Hobbit, cap. 7 "Estranhos alojamentos") =====
+rr=np.random.default_rng(24101)
+H0,H1=HOUSE
+# o portão de madeira na cerca de espinhos
+gx,gy=H0+1.3*math.cos(0.12),H1+1.0*math.sin(0.12);z=gz(gx,gy)
+for s_ in (-1,1): M.append(['cylA',gx,gy+s_*0.12,z-0.02,z+0.28,0.025,0.025,6,'#5a4228'])
+M.append(['boxA',gx,gy,0.02,0.11,z+0.02,z+0.2,0,'#7a5a38',None])
+# dentro do cercado: celeiro, estábulo e galpões de madeira
+for dx,dy,w,d,rot in [(0.72,0.28,0.42,0.24,0.25),(-0.78,0.12,0.36,0.22,1.4),(0.55,-0.68,0.26,0.18,0.1),(-0.62,-0.62,0.22,0.16,0.9)]:
+    M.append(['house',round(H0+dx,3),round(H1+dy,3),w,d,rot,'#6e5232','#7a6a3e',0.2])
+# mais colmeias de palha, em fileiras, perto dos campos de trevo
+for k in range(14):
+    x,y=H0-1.0+(k%7)*0.12,H1+0.66+(k//7)*0.12;M.append(['blobA',x,y,gz(x,y)-0.01,[[0.035,0],[0.04,0.03],[0.025,0.07],[0,0.085]],7,'#d8b860'])
+# os animais de Beorn: cavalos, carneiros e cães grandes
+for k in range(4):
+    x,y=H0+rr.uniform(-0.5,0.5),H1+rr.uniform(0.15,0.55);r=rr.uniform(0,6.28);z=gz(x,y)
+    M.append(['boxA',x,y,0.055,0.022,z+0.05,z+0.1,r,'#4a3020',None]);M.append(['boxA',x+math.cos(r)*0.065,y+math.sin(r)*0.065,0.022,0.015,z+0.08,z+0.13,r,'#4a3020',None])
+    for dd in (-0.04,0.04): M.append(['cylA',x+math.cos(r)*dd,y+math.sin(r)*dd,z,z+0.06,0.007,0.007,4,'#3a2618'])
+for k in range(6):
+    x,y=H0+rr.uniform(-2.4,2.4),H1+rr.uniform(1.4,2.4);M.append(['sheep',round(x,2),round(y,2),round(float(rr.uniform(0,6.28)),2)])
+for k in range(2):
+    x,y=gx-0.25,gy+(k-0.5)*0.2;z=gz(x,y);M.append(['boxA',x,y,0.035,0.015,z+0.02,z+0.055,0.1,'#6a6a66',None])
+# um cinturão de carvalhos altos em volta da casa
+OAK=[]
+for k in range(9):
+    a=k/9*6.28+0.35;x,y=H0+math.cos(a)*1.95,H1+math.sin(a)*1.55
+    M.append(['tree_big',round(x,2),round(y,2),round(float(rr.uniform(0.42,0.55)),2)]);OAK.append((x,y))
+R.TREES=[t for t in R.TREES if all(math.hypot(t[0]-x,t[1]-y)>0.45 for x,y in OAK)]
 R.TOPS=[[CAR[0],CAR[1],1.5,0.4],[HOUSE[0],HOUSE[1],0.7,0.6],[EYRIE[0],EYRIE[1],2.8,0.4]]
 R.PL={'RochedoCarrocha':CAR,'CasaBeorn':HOUSE,'ColmeiasBeorn':(HOUSE[0]-0.5,HOUSE[1]+0.5),'NinhoAguias':EYRIE,'VauCarrocha':(CAR[0]+1.2,CAR[1]+0.3),'BordaTrevas':(CAR[0]+17.0,181.0)}
 R.save_json()
