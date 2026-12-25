@@ -29,6 +29,7 @@ confere(len(dets) == 34, f"34 lugares de perto, com o Passo Alto e Annúminas ({
 an = [d for d in dets if d["sid"] == "annuminas"]
 confere(bool(an) and an[0]["rect"] == [214, 134, 249, 174], "Annúminas e o lago em 3D, sem encostar em Fornost")
 confere("// lugares que eram só nome" in s and all(("P." + k) in s for k in ["PedraErech", "Tharbad", "Rhosgobel", "Linhir", "Calembel"]), "construções nos lugares que eram só nome")
+confere("FOGFIX" in s and "a[i]-hh[i]" in s, "a neblina não enche o buraco antigo do lago Vesperturvo")
 pa = [d for d in dets if d["sid"] == "passo-alto"]
 confere(bool(pa) and pa[0]["rect"] == [447, 214, 483, 250] and len(pa[0]["models"]) > 300, "Passo Alto em 3D, ao lado de Valfenda sem sobrepor")
 ereb = [d for d in dets if d["sid"] == "erebor"]
