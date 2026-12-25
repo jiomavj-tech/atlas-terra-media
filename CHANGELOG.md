@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## 12.70 — Rios em vale, Rauros e Portos Cinzentos
+- Mapa 3D, mapa de fundo: a água dos rios era pintada por cima do chão como ele estava, e onde o rio cruza serras ela descia a encosta como uma rampa (o Lhûn nas Montanhas Azuis, observação do usuário sobre os Portos Cinzentos). Agora o leito dos rios acompanha a altura média da região, baixa nas planícies, e as margens sobem em umas 5 unidades.
+- Rauros: abaixo das quedas o rio fica na altura do Anduin do mapa de fundo; antes ficava mais baixo e a água subia até a borda do lugar.
+- Portos Cinzentos: o golfo fica na altura do mar de fora; antes, na borda oeste, a água descia em rampa.
+- Os 34 lugares de perto foram refeitos a partir do mapa de fundo novo.
+- Scripts: `relevo/desenhar_terra_media.py` (vale dos rios), `regioes/rauros.py`, `regioes/mithlond.py`.
+
 ## 12.69 — Água no nível das margens
 - Mapa 3D, mapa de fundo: o mar e os lagos ficavam todos abaixo do chão, cortados a pique, e a margem virava um degrau de uns 4 de altura (observação do usuário, com fotos da Cidade do Lago e dos Portos Cinzentos). Agora cada lago fica liso na altura das próprias margens, o mar fica raso junto à costa e a terra desce suave até a água nas últimas 4 unidades.
 - Lago Longo: comprido e afilado nas pontas, ligado ao Rio Corrente na saída sul (era um retângulo).

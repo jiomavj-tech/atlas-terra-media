@@ -8,7 +8,8 @@ def shore_y(x,side):
 HX=160.4;S=(HX,shore_y(HX,1));N=(HX+2.0,shore_y(HX+2.0,-1))
 hbs=cv2.GaussianBlur(R.hb,(0,0),3);nz=R.noise(8,5,3,True)
 hd=hbs+0.01*nz
-lvl=0.0
+# v12.70: o golfo na altura do mar do mapa de fundo (era 0,0, e na borda oeste a água descia em rampa até o mar de fora)
+lvl=float(np.median(R.hb[wg>0.45]))
 dist=cv2.distanceTransform((wg<0.45).astype(np.uint8),cv2.DIST_L2,5)/R.GR
 hd=np.where(wg>0.45,lvl,lvl+0.006+(np.maximum(hd,lvl+0.01)-lvl)*sstep(0.3,5.0,dist)*0.8)
 R.set_height(hd);gz=R.gz;ZW=lvl*HSW
