@@ -60,7 +60,9 @@ with sync_playwright() as p:
     pg = ctx.new_page()
     erros, pedidos = [], []
     pg.on("pageerror", lambda e: erros.append(str(e)[:200]))
-    pg.on("console", lambda m: erros.append(m.text[:200]) if m.type == "error" else None)
+    falta = []
+    pg.on("console", lambda m: erros.append(m.text[:200]) if m.type == "error" and "Failed to load resource" not in m.text else None)
+    pg.on("response", lambda r: falta.append(r.url.rsplit("/", 1)[-1]) if r.status >= 400 and "/imagens/" in r.url else None)
     pg.on("request", lambda r: pedidos.append(r.url) if "/imagens/relevo/" in r.url else None)
     pg.goto(url + "#mapas-originais", wait_until="load", timeout=180000)
     pg.wait_for_timeout(2500)
@@ -92,6 +94,7 @@ with sync_playwright() as p:
             pg.wait_for_timeout(700); pg.evaluate("AtlasMapa3D.render()")
             if any("condado-" in u for u in pedidos): break
         confere(any("condado-" in u for u in pedidos), f"perto do Condado o motor pede a textura dobrada ({[u.rsplit('/', 1)[-1] for u in pedidos]})")
+    confere(not falta, f"nenhuma imagem faltando no servidor {falta[:3]}")
     confere(not erros, f"sem erros de JavaScript {erros[:3]}")
     nav.close()
 srv.shutdown()

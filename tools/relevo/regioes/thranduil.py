@@ -81,7 +81,7 @@ BIG=[]
 for k in range(8):
     a=k/8*6.28+0.4;x,y=HALL[0]+math.cos(a)*1.35,HALL[1]+math.sin(a)*1.1
     if math.hypot(x-GATE[0],y-GATE[1])<0.6: continue
-    M.append(['tree_big',round(x,2),round(y,2),round(float(rr.uniform(0.9,1.25)),2)]);BIG.append((x,y))
+    M.append(['tree_big',round(x,2),round(y,2),round(float(rr.uniform(0.45,0.6)),2)]);BIG.append((x,y))
 R.TREES=[t for t in R.TREES if all(math.hypot(t[0]-x,t[1]-y)>0.45 for x,y in BIG) and math.hypot(t[0]-FEAST[0],t[1]-FEAST[1])>0.75]
 R.TOPS=[[GATE[0],GATE[1],1.2,0.4]]
 R.PL={'PortoesThranduil':GATE,'SalaoThranduil':HALL,'AlcapaoBarris':TRAP,'ClareiraElfos':FEAST,'TeiasAranhas':WEB,'RioFlorestaAlto':(float(down[0])+3.0,float(down[1])+1.6)}

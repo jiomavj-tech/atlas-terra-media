@@ -77,7 +77,7 @@ for k in range(2):
 OAK=[]
 for k in range(9):
     a=k/9*6.28+0.35;x,y=H0+math.cos(a)*1.95,H1+math.sin(a)*1.55
-    M.append(['tree_big',round(x,2),round(y,2),round(float(rr.uniform(0.85,1.15)),2)]);OAK.append((x,y))
+    M.append(['tree_big',round(x,2),round(y,2),round(float(rr.uniform(0.42,0.55)),2)]);OAK.append((x,y))
 R.TREES=[t for t in R.TREES if all(math.hypot(t[0]-x,t[1]-y)>0.45 for x,y in OAK)]
 R.TOPS=[[CAR[0],CAR[1],1.5,0.4],[HOUSE[0],HOUSE[1],0.7,0.6],[EYRIE[0],EYRIE[1],2.8,0.4]]
 R.PL={'RochedoCarrocha':CAR,'CasaBeorn':HOUSE,'ColmeiasBeorn':(HOUSE[0]-0.5,HOUSE[1]+0.5),'NinhoAguias':EYRIE,'VauCarrocha':(CAR[0]+1.2,CAR[1]+0.3),'BordaTrevas':(CAR[0]+17.0,181.0)}

@@ -104,7 +104,9 @@ class Region:
         return cv2.GaussianBlur(np.clip((up-thr)/soft,0,1),(0,0),0.9)
     def base_water_grid(s):
         crop=s._water_crop()
-        return cv2.resize(crop,(s.GW,s.GH),interpolation=cv2.INTER_AREA)
+        # ampliar com INTER_AREA repete cada ponto (blocos de meia unidade, que viravam degraus na margem);
+        # com INTER_LINEAR a margem fica contínua
+        return cv2.resize(crop,(s.GW,s.GH),interpolation=cv2.INTER_AREA if s.name in AGUA_ORIGINAL else cv2.INTER_LINEAR)
     def tree(s,x,y,sz,t,c): s.TREES.append([round(x,2),round(y,2),round(sz,2),t,round(float(c[0]),2),round(float(c[1]),2),round(float(c[2]),2)])
     def save_json(s):
         def _c(o):
