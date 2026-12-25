@@ -6,6 +6,13 @@
 - O botão de compartilhar manda a tela ou a ficha aberta.
 - Testes: tools/teste_rotas.py; tools/medir_abertura.py mede o trabalho do celular para abrir.
 
+## 12.55 — Academia Linguística: aprofundamento e fontes
+- 26 verbetes de manuscritos históricos (separados do corpus tardio), 18 estudos de gramática e 10 de conjugação; 5.891 verbetes e 22 filtros linguísticos.
+- 54 fichas de adaptações revisadas com evidência delimitada, inferência cultural ou informação não determinada; preservadas as 136 literárias.
+- Cirth: quarta variante e comparação histórica de sinais. Tengwar: variantes do modo clássico, numerais em Beleriand e panorama de seis famílias. Sarati: dez direções/estilos do transcritor R17, seis valorações documentais, fontes originais preservadas.
+- 62 fichas do catálogo com 75 links individuais e referências bibliográficas; reconstruções modernas continuaram separadas do material de Tolkien.
+- Testes offline das quatro frentes em 360 e 400 px; preservação das outras áreas do Atlas.
+
 ## 12.54 — Abrir na hora, Início sem pulos e testes automáticos
 - Abre na hora com a cópia guardada no celular; a versão nova é baixada por trás, conferida e trocada com um toque em "Abrir agora" (sw.js, cache atlas-v3).
 - Início já nasce na arrumação final: Explore, cartão da versão e Teia; Línguas e Fé na grade de atalhos. Letra mínima de 12 px em seis pontos.
