@@ -25,6 +25,10 @@ jobs:
         run: python tools/teste_estilo_no_cabecalho.py
       - name: Abertura como no celular (carregamento lento, cópia guardada, versão nova)
         run: python tools/teste_abertura.py
+      - name: Estudos linguísticos offline (360 e 400 px)
+        run: |
+          python tools/teste_linguas_expansao.py
+          python tools/teste_linguas_v2.py
       - name: Teste de fumaça (todas as seções)
         run: python tools/teste_fumaca.py
       - name: Fotos da abertura

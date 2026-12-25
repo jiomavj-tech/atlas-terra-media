@@ -1,0 +1,500 @@
+{
+  "gramatica": [
+    [
+      "Dual: pares naturais",
+      "Quenya tardio",
+      [
+        "O dual distingue um par associado, como duas mãos da mesma pessoa, do plural geral. Tolkien descreveu -t e -u; a escolha depende da forma da palavra e mudou entre estudos (Carta 347; VT39/9).",
+        "Atestados: máryat = suas duas mãos (SdA, Namárië); peu = os dois lábios (VT39/9). Não se deve acrescentar -t a qualquer palavra para formar um par."
+      ],
+      "https://eldamo.org/content/words/word-1147827707.html"
+    ],
+    [
+      "Pronomes relativos",
+      "Quenya tardio",
+      [
+        "Formas i e ya podem introduzir uma oração relativa. O contexto distingue i relativo de i artigo definido. Tolkien variou a análise em textos e notas (WJ/391; PE23/98).",
+        "Compare ya com yá temporal, que pode introduzir a ideia de quando (VT49/23). Não tratar todas as variantes fonéticas como sinônimos."
+      ],
+      "https://eldamo.org/content/words/word-309865621.html"
+    ],
+    [
+      "Plural coletivo: grupos",
+      "Sindarin",
+      [
+        "Além dos plurais comuns, há formas que designam uma classe ou a totalidade de um grupo em certo contexto. Tolkien registra -ath e elementos coletivos como -rim ou -hoth (Carta 347).",
+        "Exemplos: elenath, conjunto de estrelas; Rohirrim, povo dos senhores dos cavalos. Esses elementos não se aplicam indiferentemente a todos os nomes."
+      ],
+      "https://eldamo.org/content/words/word-2990539277.html"
+    ],
+    [
+      "Genitivo por justaposição",
+      "Sindarin",
+      [
+        "O genitivo que identifica um referente pode ser expresso pela posição de dois nomes adjacentes (PE17/25), sem a preposição de do português.",
+        "Exemplos e condições variam; não confundir o genitivo por identificação com origem, movimento e relações partitivas. Compare a discussão em PE17/25."
+      ],
+      "https://eldamo.org/content/words/word-2756034301.html"
+    ],
+    [
+      "Plurais atestados",
+      "Telerin de Aman",
+      [
+        "Exemplos em Quendi and Eldar: Abar → Abari (WJ/380), Ello → Elloi (WJ/373, 376), Linda → Lindai (WJ/382). O último nome identifica os Cantores.",
+        "Há exemplos em -i e alterações nos encontros de vogais. Não aplicar automaticamente o plural do Quenya, nem misturar as versões Telerin de décadas diferentes."
+      ],
+      "https://eldamo.org/content/words/word-2905724953.html"
+    ],
+    [
+      "Possessivo: posição e sufixo",
+      "Telerin de Aman",
+      [
+        "Em WJ/369, Tolkien apresenta Olue cava e cava Olue, para a casa de Olwë, além de cavaria Olue, que marca a relação possessiva também na primeira palavra.",
+        "São exemplos documentados de alternativas possíveis no contexto apresentado; não constituem uma regra universal."
+      ],
+      "https://eldamo.org/content/words/word-1304318309.html"
+    ],
+    [
+      "Os três casos nominais",
+      "Adûnaic — Lowdham's Report (anos 1940)",
+      [
+        "Caso normal: forma geral, inclusive para o objeto direto comum. Caso subjetivo: marca normalmente o sujeito. Caso objetivo: aparece sobretudo em compostos, e não equivale ao acusativo do português (SD/428–429).",
+        "O número pode ser singular, dual ou plural nos casos normal e subjetivo. A descrição preservada do objetivo é singular; o sistema pode diferir dos nomes de fase tardia."
+      ],
+      "https://eldamo.org/content/words/word-800757039.html"
+    ],
+    [
+      "Plural forte e fraco",
+      "Adûnaic — anos 1940",
+      [
+        "A flexão depende da estrutura do substantivo. Nas formas fortes, a última vogal breve pode ser substituída por î; nas fracas, a flexão pode vir como sufixo.",
+        "Exemplos documentados: Nimir → Nimîr, elfo/elfos (SD/436; WJ/386); azra → azrî, mar/mares (SD/431); bâr → bârî, senhor/senhores (SD/438)."
+      ],
+      "https://eldamo.org/content/words/word-1625949611.html"
+    ],
+    [
+      "Ordem de palavras e compostos",
+      "Adûnaic — anos 1940",
+      [
+        "Nos exemplos de Lowdham é comum a sequência sujeito–verbo–objeto, mas existem construções diferentes. Elementos em caso objetivo podem preceder o componente verbal de um composto.",
+        "Balkumagân é um nome de profissão, construtor de navios. Serve para estudar a composição, sem demonstrar uma regra obrigatória para toda frase."
+      ],
+      "https://eldamo.org/content/words/word-184552615.html"
+    ],
+    [
+      "Plural por alteração interna",
+      "Khuzdul",
+      [
+        "O conjunto consonantal pode permanecer reconhecível enquanto as vogais mudam no plural. Tolkien deu exemplos em PE17/85: bark → baruk, machado/machados; Khuzd → Khazâd, anão/anões.",
+        "Não há dados suficientes para um flexionador completo; não transportar paradigmas hebraicos ou árabes para o Khuzdul sem documentação."
+      ],
+      "https://eldamo.org/content/words/word-1317801541.html"
+    ],
+    [
+      "Relações nominais na inscrição",
+      "Khuzdul",
+      [
+        "Na inscrição da tumba de Balin, Fundinul identifica a relação de parentesco com Fundin. A outra relação nominal é observada em Khazaddûmu, vinculada ao senhorio de Moria (PE17/47; TI/186).",
+        "-ul e -u aparecem nessas formas, mas a amostra é insuficiente para estabelecer toda a declinação dos anões."
+      ],
+      "https://eldamo.org/content/words/word-1946334321.html"
+    ],
+    [
+      "Sufixos verbais na inscrição do Anel",
+      "Língua Negra",
+      [
+        "Tolkien descreveu -at em PE17/11 como terminação semelhante a um particípio, e identificou elementos de objeto e totalidade. As formas mostram que vários componentes podem se reunir após o radical.",
+        "Os poucos exemplos não demonstram uma tabela de todos os tempos e pessoas. Consulte a aba Conjugação para análise de duas formas realmente registradas."
+      ],
+      "https://eldamo.org/content/words/word-2038612191.html"
+    ],
+    [
+      "Plurais em Ilkorin e Doriathrin",
+      "Ilkorin / Doriathrin — concepção dos anos 1930",
+      [
+        "Nos registros de The Etymologies, muitos plurais empregam -in e podem perder vogais internas: adar → edrin (Ety/ATA). Em doriathrin há exemplos sem a mesma alteração vocálica: roth → rodhin (Ety/ROD).",
+        "A comparação de orth → urthin (Ilkorin) e orth → orthin (Doriathrin) mostra diferenças entre os dialetos dessa concepção anterior."
+      ],
+      "https://eldamo.org/content/words/word-984092927.html"
+    ],
+    [
+      "Genitivo em Ilkorin e Doriathrin",
+      "Ilkorin / Doriathrin — concepção dos anos 1930",
+      [
+        "As formas documentadas principalmente em compostos indicam terminações -a(n) e -ion no plural. Exemplos: naugol → naugla (Ety/NAUK) e thorn → thurnion (Ety/THOR).",
+        "A possibilidade de outras terminações é hipótese de linguistas, não regra integral atestada."
+      ],
+      "https://eldamo.org/content/words/word-1196190471.html"
+    ],
+    [
+      "Plural variável nos primeiros escritos",
+      "Qenya inicial — anos 1910–1920",
+      [
+        "A ficha de alda preserva plurais diferentes em textos da fase inicial: i aldas (LT1/85), aldalin (CPT/259) e aldar (VT40/8).",
+        "Os manuscritos apresentam ensaios e revisões. Não usar a existência de uma variante para confirmar automaticamente sua validade no Quenya tardio."
+      ],
+      "https://eldamo.org/content/words/word-3824712185.html"
+    ],
+    [
+      "Mudanças de plural no Goldogrin",
+      "Gnomish — anos 1910",
+      [
+        "O antigo léxico dá golma → golmath (GL/41). Já gôf → gôvin está em GL/38,40. Esses exemplos bastam para mostrar que o plural não tinha uma única terminação.",
+        "Os exemplos de Goldogrin pertencem ao estágio inicial da criação de Tolkien; não são palavras automaticamente válidas em uma língua posterior."
+      ],
+      "https://eldamo.org/content/words/word-1218613309.html"
+    ],
+    [
+      "O idioma por trás da tradução",
+      "Westron",
+      [
+        "No Apêndice F de O Senhor dos Anéis, Tolkien explica a convenção de representar o Westron por equivalentes em inglês e tratar de modo especial outras línguas relacionadas.",
+        "Por isso, diálogos em português do livro não podem ser colados num tradutor como Westron. Os termos realmente documentados são escassos; o Léxico distingue as ocorrências dos manuscritos."
+      ],
+      "https://eldamo.org/content/language-pages/lang-wes.html"
+    ],
+    [
+      "Empréstimos não são flexões",
+      "Valarin",
+      [
+        "Em Quendi and Eldar, a forma valarin ayanūz está ligada ao termo quenya Ainu (WJ/399). Isso documenta uma relação entre línguas, não uma flexão valarin.",
+        "O corpus não permite deduzir uma tabela geral de declinação ou conjugação a partir dessas poucas formas; evitar criar regras fictícias."
+      ],
+      "https://eldamo.org/content/words/word-2956615905.html"
+    ]
+  ],
+  "conjugacao": [
+    [
+      "anta- · dar",
+      "Quenya tardio",
+      [
+        "antane — passado regular (PE17/91, 147; VT49/14).",
+        "†áne — passado forte arcaico, apresentado como tal em PE17/147; ānie — perfeito no mesmo conjunto de notas.",
+        "antanen — passado com primeira pessoa singular (VT49/14). A ficha reúne formas de diferentes notas, não um paradigma artificial."
+      ],
+      "https://eldamo.org/content/words/word-101426213.html"
+    ],
+    [
+      "tir- · vigiar, observar",
+      "Quenya tardio",
+      [
+        "tire — aoristo (PE17/94); tíra — presente (PE17/86).",
+        "tirila — particípio ativo (PE22/155); tiruvantes — futuro, ação de guardar algo por um sujeito plural (UT/305,317).",
+        "Não se atribui um passado sem fonte tardia; a forma anterior tirne aparece nas Etimologias."
+      ],
+      "https://eldamo.org/content/words/word-2692213205.html"
+    ],
+    [
+      "anna- · dar",
+      "Sindarin",
+      [
+        "ónen — dei, passado 1ª singular, no Apêndice A de O Senhor dos Anéis (LotR/1061; PE17/117).",
+        "ón — deu (PE17/147); anno — forma imperativa na tradução de oração por Tolkien (VT44/21).",
+        "O radical e a evolução fonológica sofreram revisões. Formas não registadas não foram completadas por analogia."
+      ],
+      "https://eldamo.org/content/words/word-1272131327.html"
+    ],
+    [
+      "kalab- · cair",
+      "Adûnaic — manuscritos dos anos 1940",
+      [
+        "kallaba — forma registrada para caiu (SD/429); ukallaba incorpora u-, prefixo masculino singular.",
+        "hikalba — forma com hi-, pronome feminino, no lamento publicado em VT24/12; hikallaba consta de SD/427.",
+        "A distinção exata entre formas chamadas aoristo/passado é discutida; Tolkien não concluiu a gramática verbal."
+      ],
+      "https://eldamo.org/content/words/word-1302717391.html"
+    ],
+    [
+      "auta- e delia- · ir, partir",
+      "Telerin de Aman",
+      [
+        "vāne e vante — duas formas de passado de auta-, atestadas em WJ/367.",
+        "delle — passado de delia- (WJ/364).",
+        "Exemplos registrados em Quendi and Eldar, não desinências gerais para todo verbo."
+      ],
+      "https://eldamo.org/content/words/word-1707385053.html"
+    ],
+    [
+      "mat- e sil- · comer, brilhar",
+      "Telerin de Aman",
+      [
+        "mamāta- — presente de mat- (PE22/130); sīla — presente de sil- (WJ/407).",
+        "Tolkien deu exemplos diferentes; não se trata de uma única fórmula aplicável a qualquer radical."
+      ],
+      "https://eldamo.org/content/words/word-2869057513.html"
+    ],
+    [
+      "anna- · dar (versão anterior)",
+      "Noldorin — anos 1930",
+      [
+        "anno — infinitivo de anna- nas Etimologias (Ety/ANA¹).",
+        "Uma forma graficamente idêntica figura depois como imperativo em outro estágio da criação. Não copiar mecanicamente a função gramatical de um estágio a outro."
+      ],
+      "https://eldamo.org/content/words/word-3824802207.html"
+    ],
+    [
+      "antha- · dar (Goldogrin)",
+      "Gnomish — anos 1910",
+      [
+        "antha- — radical registrado em GL/19. ôni (também ōni) aparece como passado em GG/11 e GL/19.",
+        "Os exemplos contextuais da gramática desse período permitem verificar o passado, não uma tabela de tempos completa."
+      ],
+      "https://eldamo.org/content/words/word-3824802207.html"
+    ],
+    [
+      "thrak- e krimp- · análise de formas",
+      "Língua Negra",
+      [
+        "thrakatulûk — radical thrak- (trazer à força), terminação -at, elemento -ul de objeto plural e -ûk de totalidade (PE17/11).",
+        "krimpatul — radical krimp- (atar) e os elementos -at e -ul, sem a marca final de totalidade.",
+        "São duas formas da inscrição do Anel, não uma conjugação completa."
+      ],
+      "https://eldamo.org/content/words/word-938573111.html"
+    ],
+    [
+      "tiri- · vigiar (concepção inicial)",
+      "Qenya inicial — anos 1910–1920",
+      [
+        "tīre — passado no Qenya Lexicon (QL/93); tiruva — futuro no texto publicado em MC/214.",
+        "A grafia e as formas pertencem a fontes anteriores à consolidação do Quenya tardio. Não combinar estas formas com tir- tardio em um paradigma único."
+      ],
+      "https://eldamo.org/content/words/word-48369989.html"
+    ]
+  ],
+  "verbetes": [
+    [
+      "eq",
+      "ailinon",
+      "nenúfar; planta aquática",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-997311725.html",
+      "QL/29; PME/29 — léxicos dos anos 1910"
+    ],
+    [
+      "eq",
+      "aiwe",
+      "ave; pássaro",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-2550686991.html",
+      "GL/17; PE16/147 — forma inicial"
+    ],
+    [
+      "eq",
+      "alalmë",
+      "olmo",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-510323773.html",
+      "QL/29 — grafia atestada"
+    ],
+    [
+      "eq",
+      "alda",
+      "árvore; ramo",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-3824712185.html",
+      "QL/29; PE16/139 — forma inicial"
+    ],
+    [
+      "eq",
+      "alkana-",
+      "flamejar",
+      "verbo",
+      0,
+      "https://eldamo.org/content/words/word-49380903.html",
+      "QL/30 — léxico dos anos 1910"
+    ],
+    [
+      "eq",
+      "alkara",
+      "brilhante; luminoso",
+      "adj.",
+      0,
+      "https://eldamo.org/content/words/word-2105876065.html",
+      "QL/30; PE16/75 — forma inicial"
+    ],
+    [
+      "eq",
+      "liqilla",
+      "poça de água límpida",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-574936327.html",
+      "QL/54 — léxico dos anos 1910"
+    ],
+    [
+      "g",
+      "gôf",
+      "fruto; fruta",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-3509258495.html",
+      "GL/38,40 — Gnomish Lexicon"
+    ],
+    [
+      "g",
+      "golma",
+      "sabedoria; saber antigo",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-1218613309.html",
+      "GL/41 — Gnomish Lexicon"
+    ],
+    [
+      "g",
+      "goloth",
+      "floresta",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-3628581097.html",
+      "GL/41 — Gnomish Lexicon"
+    ],
+    [
+      "g",
+      "gonn",
+      "rocha; pedra grande",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-3106829471.html",
+      "GL/41 — Gnomish Lexicon"
+    ],
+    [
+      "g",
+      "grail",
+      "anel; círculo",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-2276378431.html",
+      "GL/42 — Gnomish Lexicon"
+    ],
+    [
+      "g",
+      "antha-",
+      "dar",
+      "verbo",
+      0,
+      "https://eldamo.org/content/words/word-3824802207.html",
+      "GL/19; GG/11 — seção Gnomish"
+    ],
+    [
+      "g",
+      "gail",
+      "estrela",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-60902367.html",
+      "GL/42 — forma Gnomish citada no histórico de gil"
+    ],
+    [
+      "n",
+      "alagos",
+      "vendaval; tempestade de vento",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-1230532329.html",
+      "Ety/ÁLAK — Etimologias"
+    ],
+    [
+      "n",
+      "amlug",
+      "dragão",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-3910310993.html",
+      "Ety/ANGWA, LOK — Etimologias"
+    ],
+    [
+      "n",
+      "ammarth",
+      "destino; fado",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-3678314303.html",
+      "Ety/MBARAT — Etimologias"
+    ],
+    [
+      "n",
+      "ang",
+      "ferro",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-1651666321.html",
+      "Ety/ANGĀ — Etimologias"
+    ],
+    [
+      "n",
+      "anna-",
+      "dar",
+      "verbo",
+      0,
+      "https://eldamo.org/content/words/word-3824802207.html",
+      "Ety/ANA¹ — Etimologias"
+    ],
+    [
+      "n",
+      "annon",
+      "portão; porta grande",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-1863817855.html",
+      "Ety/AD — Etimologias"
+    ],
+    [
+      "ilk",
+      "alch",
+      "cisne",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-1122477231.html",
+      "Ety/ÁLAK — Etimologias; Ilkorin"
+    ],
+    [
+      "ilk",
+      "celon",
+      "rio",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-1342376965.html",
+      "Ety/KEL — revisto de Noldorin para Ilkorin"
+    ],
+    [
+      "ilk",
+      "cîr",
+      "navio",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-139463809.html",
+      "PE21/57 — grafia cīr nos manuscritos, cîr no índice"
+    ],
+    [
+      "ilk",
+      "dorn",
+      "carvalho",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-1103117595.html",
+      "Ety/DÓRON — forma doriathrin"
+    ],
+    [
+      "ilk",
+      "el",
+      "estrela",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-3319040599.html",
+      "Ety/EL — forma doriathrin"
+    ],
+    [
+      "ilk",
+      "gald",
+      "árvore",
+      "subst.",
+      0,
+      "https://eldamo.org/content/words/word-4058183179.html",
+      "Ety/GALAD — forma doriathrin"
+    ]
+  ]
+}
