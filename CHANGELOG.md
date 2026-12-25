@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.54 — Abrir na hora, Início sem pulos e testes automáticos
+- Abre na hora com a cópia guardada no celular; a versão nova é baixada por trás, conferida e trocada com um toque em "Abrir agora" (sw.js, cache atlas-v3).
+- Início já nasce na arrumação final: Explore, cartão da versão e Teia; Línguas e Fé na grade de atalhos. Letra mínima de 12 px em seis pontos.
+- Medidor de abertura: tocar 5 vezes no número da versão.
+- Testes: tools/teste_abertura.py (4G simulado, sem internet, versão nova) e roteiro "Testes do Atlas" em cada PR.
+
 ## 12.53 — Correção do carregamento
 - Botão de compartilhar: o estilo dele foi para o cabeçalho do arquivo. Antes ficava no fim (depois de ~16 MB) e, enquanto o Atlas carregava no celular, o ícone aparecia como um quadro verde gigante com três bolas pretas.
 - Teste novo `tools/teste_estilo_no_cabecalho.py`: avisa se algum estilo do Início ficar depois do conteúdo que ele enfeita.
