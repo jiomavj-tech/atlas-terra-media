@@ -66,8 +66,8 @@ with sync_playwright() as p:
   # A busca única encontra os volumes que não existiam na Teia.
   pg.goto(FILE+'#atlas-home',wait_until='load',timeout=180000)
   pg.locator('#atlasV50HomeSearch').fill('A Guerra das Joias')
-  pg.locator('#atlasBusca').get_by_role('button',name='A Guerra das Joias',exact=False).wait_for()
-  pg.locator('#atlasBusca').get_by_role('button',name='A Guerra das Joias',exact=False).click()
+  pg.locator('#atlasBusca').get_by_role('button',name='A Guerra das Joias A História da Terra-média',exact=True).wait_for()
+  pg.locator('#atlasBusca').get_by_role('button',name='A Guerra das Joias A História da Terra-média',exact=True).click()
   assert detail.get_by_role('heading',name='A Guerra das Joias',exact=True).is_visible()
   assert pg.evaluate('document.documentElement.scrollWidth') <= width+1
   assert not errors,errors
