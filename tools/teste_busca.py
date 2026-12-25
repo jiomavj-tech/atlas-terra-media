@@ -43,7 +43,7 @@ with sync_playwright() as p:
     confere(any("Obras" in t for t in titulos()), f"acha obras da Teia: {titulos()}")
     pg.fill("#atlasV50HomeSearch", "valfenda")
     pg.wait_for_timeout(400)
-    pg.click("#atlasBusca button:has-text('Valfenda')")
+    pg.click("#atlasBusca button:has-text('Abrir no mapa')")  # o botão do lugar, não um personagem de Valfenda
     pg.wait_for_timeout(1500)
     confere(view() == "mapas-originais", f"tocar num lugar abre o mapa ({view()})")
     confere(not erros, f"sem erros de JavaScript {erros[:3]}")
