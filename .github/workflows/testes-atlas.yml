@@ -31,6 +31,10 @@ jobs:
         run: python tools/teste_busca.py
       - name: Botão de compartilhar
         run: python tools/teste_compartilhar_atlas.py
+      - name: Estudos linguísticos offline (360 e 400 px)
+        run: |
+          python tools/teste_linguas_expansao.py
+          python tools/teste_linguas_v2.py
       - name: Teste de fumaça (todas as seções)
         run: python tools/teste_fumaca.py
       - name: Medir o trabalho do celular na abertura (só informa)
