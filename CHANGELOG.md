@@ -1,9 +1,10 @@
 # Histórico de mudanças
 
 ## 12.58 — Mapa 3D mais nítido e de perto
-- Os 28 lugares de perto foram refeitos pelos próprios geradores (que refazem os lugares antigos idênticos, bit a bit). Cada um ganhou uma textura em resolução dobrada, em imagens/relevo/ (5,8 MB no total, fora do index.html, que continua com 11,8 MB). O motor só usa a dobrada no lugar onde a câmera está, quando chega perto, e um lugar por vez, para não pesar na memória do celular. Sem servidor (arquivo aberto direto), fica a textura leve de antes.
+- Os 28 lugares de perto foram refeitos pelos próprios geradores (que refazem os lugares antigos idênticos, bit a bit). Cada um ganhou uma textura em resolução dobrada, em imagens/relevo/ (5,1 MB no total, fora do index.html, que continua com 11,7 MB). O motor só usa a dobrada no lugar onde a câmera está, quando chega perto, e um lugar por vez, para não pesar na memória do celular. Sem servidor (arquivo aberto direto), fica a textura leve de antes.
 - Fim das "paredes de maquete" em volta dos lugares: no Topo do Vento o morro virava um platô do tamanho da região inteira (o cone do morro não descia até o chão); nos outros, a passagem do lugar para o mapa de fora era uma rampa reta de 4 unidades e agora é uma curva suave de até 6.
 - Margens de rio e de mar sem escadinha: o mapa de água (2 pontos por unidade) é desfocado de leve antes de ser ampliado. Em Rauros a água fica como era, porque as quedas e as ruínas são medidas nela. O relevo da margem também passou a ser ampliado sem blocos (antes a água do relevo vinha em blocos de meia unidade). Os nomes de perto que mudaram um pouco de lugar (Valfenda, Portos Cinzentos, Thranduil) acompanharam o desenho.
+- Fim do xadrez fino que aparecia na luz e nas rochas dos lugares quando se chegava perto: vinha da grade do relevo ampliada; agora ela é suavizada antes de virar luz e sombra.
 - Grão fino no chão de perto (mapa de fora e lugares), no lugar do ruído quadriculado antigo. Some sozinho de longe e é mais fraco na água.
 - Zoom fora dos 28 lugares: de 7x para 14x.
 - Quando o relevo fica entre a câmera e o lugar (morros e montanhas no zoom alto), a câmera sobe mais para enxergar por cima.

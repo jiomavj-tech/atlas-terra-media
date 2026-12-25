@@ -50,6 +50,10 @@ class Region:
         enc=np.clip((hd+0.05)/1.25,0,1)*65535
         Image.fromarray(np.dstack([(enc//256).astype(np.uint8),(enc%256).astype(np.uint8),np.zeros((s.GH,s.GW),np.uint8)]),'RGB').save(os.path.join(s.out,s.name+'_h.png'),optimize=True)
         s.HT=cv2.resize(hd,(s.TW,s.TH),interpolation=cv2.INTER_CUBIC)
+        # o relevo ampliado da malha (5 pontos por unidade) deixa a grade marcada na luz e nas rochas (xadrez de perto);
+        # um desfoque de meia célula apaga a grade sem mudar a forma do terreno
+        cel=s.PX/s.GR
+        if cel>2: s.HT=cv2.GaussianBlur(s.HT,(0,0),0.45*cel)
         s.slope=np.hypot(*np.gradient(cv2.GaussianBlur(s.HT,(0,0),2)*HSW,1/s.PX,1/s.PX))
     def soften(s,hd,k=0.55,sig=8.0):
         m=cv2.GaussianBlur(hd.astype(np.float32),(0,0),sig*s.GR);return m+(hd-m)*k

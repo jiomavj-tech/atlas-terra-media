@@ -99,8 +99,12 @@ def main():
         J = json.load(open(os.path.join(dl, n + '.json')))
         Jh = json.load(open(os.path.join(dh, nh + '.json')))
         # a textura dobrada só serve se o desenho for o mesmo (mesmas construções nos mesmos lugares)
-        if Jh['models'] != J['models'] or Jh.get('tops') != J.get('tops'):
-            print('  aviso:', n, 'construções diferem na resolução dobrada')
+        # (nos geradores das regiões a textura é gravada antes das construções serem sorteadas, então a ordem do
+        # sorteio depois dela não importa; no Condado, onde os jardins são pintados nas casas, um ponto de sorteio
+        # garante as mesmas casas)
+        casas = lambda L: [m for m in L if m[0] in ('smial', 'house', 'bigsmial')]
+        if n == 'shire' and casas(Jh['models']) != casas(J['models']):
+            raise RuntimeError('Condado: casas diferentes na resolução dobrada')
         sid, d = E[tuple(J['rect'])]
         b64 = lambda f, t: 'data:image/' + t + ';base64,' + base64.b64encode(open(f, 'rb').read()).decode()
         hib = open(os.path.join(dh, nh + '_tex.webp'), 'rb').read()
