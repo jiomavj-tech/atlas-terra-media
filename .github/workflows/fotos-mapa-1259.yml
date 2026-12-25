@@ -1,0 +1,23 @@
+name: Fotos do mapa 3D 12.59 (diagnóstico)
+on:
+  push:
+    branches: [fotos-mapa-1259]
+permissions:
+  contents: write
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: (python -m http.server 8765 >/dev/null 2>&1 &) && sleep 2 && python tools/fotos_mapa.py
+      - name: Guardar as fotos num ramo
+        run: |
+          mkdir /tmp/r && cp -r fotos-mapa /tmp/r/
+          cd /tmp/r && git init -q -b fotos-mapa-1259-resultado && git add -A
+          git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "fotos do mapa 3D"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fotos-mapa-1259-resultado
