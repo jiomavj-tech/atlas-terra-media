@@ -6,7 +6,7 @@
 - Emyn Muil e Sarn Gebir em 3D (lugar novo): as corredeiras com pedras pontudas e espuma, o desembarque e a trilha dos barcos na margem oeste, o labirinto de cristas e ravinas, o penhasco da corda élfica e Gollum pego ao pé da rocha (A Sociedade do Anel, livro II, cap. 9; As Duas Torres, livro IV, cap. 1). O nome de longe "Emyn Muil" foi para o meio das colinas.
 - Campos de Lis em 3D (lugar novo): o rio de Lis serpenteando até o Anduin, brejos com poças, juncos e lírios-amarelos, o lugar onde Isildur perdeu o Anel e o barquinho de Déagol e Sméagol (A Sociedade do Anel, livro I, cap. 2; Contos Inacabados, parte III, cap. 1).
 - Brilho na água: rios, lagos e mar refletem o céu quando vistos de lado e mostram o reflexo do sol em ondinhas.
-- Neblina nos vales: uma névoa clara, em fiapos, nos fundos de vale e nas baixadas, mais visível de média distância; some no mapa inteiro e fica rala bem de perto.
+- Neblina nos vales: uma névoa clara, em fiapos, nos fundos de vale e nas baixadas, mais visível de média distância; some no mapa inteiro e fica rala bem de perto. A força é a mesma no mapa de fora e nos lugares de perto, para a borda dos lugares não aparecer.
 - Scripts: `regioes/erebor.py` (novo relevo e rocha), `regioes/emyn_muil.py`, `regioes/campos_lis.py`, `regioes/integrar_lote8.py` (nomes), `motor_v1260.py` (vista de abrir, brilho na água e neblina); `refazer_regioes.py --so=lugar1,lugar2` refaz só alguns lugares.
 
 ## 12.59 — Lugares novos no mapa 3D
