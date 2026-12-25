@@ -1,0 +1,29 @@
+OK    — 33 lugares de perto, com o Passo Alto (33)
+OK    — Passo Alto em 3D, ao lado de Valfenda sem sobrepor
+OK    — nomes novos no globo de Arda, com fonte []
+OK    — os Pântanos Mortos vão até a descida de Emyn Muil
+OK    — o Erebor abre pelo vale do Portão da Frente
+OK    — neblina nos vales, no mapa de fora e nos lugares de perto
+OK    — brilho na água no mapa de fora e nos lugares de perto
+OK    — nas encostas a câmera olha mais de cima (Erebor)
+OK    — faróis de Gondor acesos no mapa de fora
+OK    — encostas íngremes desenhadas como rocha
+OK    — nomes novos da 12.59 e da 12.60 no mapa []
+OK    — cada nome novo diz a fonte nos livros []
+OK    — cada lugar tem a textura dobrada com a impressão digital certa []
+OK    — nenhuma textura dobrada sobrando na pasta []
+OK    — Cair Andros fora do Portão Negro [574.5, 543.0]
+OK    — Cair Andros no Anduin, ao norte de Osgiliath [574.5, 543.0]
+OK    — zoom fora dos lugares vai a 14x
+OK    — a ajuda dos dedos some depois do primeiro toque
+OK    — grão fino de perto no chão
+OK    — o sw.js guarda as texturas dobradas no celular
+OK    — o relevo 3D liga (os sombreadores novos compilam)
+OK    — a ajuda aparece na primeira vez
+OK    — a ajuda some depois do primeiro toque
+OK    — fora dos lugares o zoom passa de 7x e para em 14x (14.0x)
+OK    — perto do Condado o motor pede a textura dobrada (['condado-62edbb9e40.webp'])
+OK    — nenhuma imagem faltando no servidor []
+OK    — sem erros de JavaScript []
+Resultado: TUDO OK
+saida 0

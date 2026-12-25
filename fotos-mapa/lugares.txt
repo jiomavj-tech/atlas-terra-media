@@ -1,0 +1,7 @@
+OK    — os 12 lugares estão no mapa (12): faltam []
+OK    — todos dentro do desenho do mapa (12)
+OK    — a busca do Início acha o Campo de Cormallen
+OK    — a ficha do lugar abre com a fonte ('Campo de CormallenCampo de Ithilien, perto de Henneth Annûn, onde o exército do ')
+OK    — sem erros de JavaScript []
+Resultado: TUDO OK
+saida 0

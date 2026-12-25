@@ -1,0 +1,6 @@
+ANTES 360 ['{"livro":"silm","cap":7}', '1', 'silm:7']
+DEPOIS 360 ['{"livro":"silm","cap":7}', '1', 'silm:7']
+OK — 360px offline: migração, 3 obras, 6 livros do SdA, aliases, ficha compartilhada, confirmação, favoritos e busca.
+ANTES 400 ['{"livro":"silm","cap":7}', '1', 'silm:7']
+DEPOIS 400 ['{"livro":"silm","cap":7}', '1', 'silm:7']
+OK — 400px offline: migração, 3 obras, 6 livros do SdA, aliases, ficha compartilhada, confirmação, favoritos e busca.

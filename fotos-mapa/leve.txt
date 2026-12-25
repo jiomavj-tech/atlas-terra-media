@@ -1,0 +1,9 @@
+OK    — nenhum retrato embutido no index.html
+OK    — os 190 personagens apontam para um arquivo de retrato (190)
+OK    — cada arquivo existe e bate com a impressão digital do nome []
+OK    — index.html bem menor (12.7 MB)
+OK    — o retrato do Frodo aparece na ficha
+OK    — os retratos da galeria aparecem (12/12)
+OK    — sem erros de JavaScript []
+Resultado: TUDO OK
+saida 0

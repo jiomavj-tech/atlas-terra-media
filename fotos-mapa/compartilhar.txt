@@ -1,0 +1,4 @@
+OK — 360px: botão, compartilhar, cancelar, copiar, fallback e navegação.
+OK — 400px: botão, compartilhar, cancelar, copiar, fallback e navegação.
+OK — 1280px: botão, compartilhar, cancelar, copiar, fallback e navegação.
+saida 0
