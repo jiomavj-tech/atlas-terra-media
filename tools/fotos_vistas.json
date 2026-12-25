@@ -1,39 +1,10 @@
-[
-{
-"n": "m1-emyn-medio",
-"x": 558,
-"y": 446,
-"z": 22,
-"t": 52
-},
-{
-"n": "m2-sarn-gebir",
-"x": "SarnGebirCorredeiras",
-"y": 0,
-"z": 60,
-"t": 55,
-"h": -20
-},
-{
-"n": "m3-trilha-barcos",
-"x": "TrilhaBarcos",
-"y": 0,
-"z": 90,
-"t": 55
-},
-{
-"n": "m4-labirinto",
-"x": "LabirintoEmynMuil",
-"y": 0,
-"z": 50,
-"t": 52
-},
-{
-"n": "m5-penhasco",
-"x": "PenhascoCorda",
-"y": 0,
-"z": 70,
-"t": 58,
-"h": 90
-}
-]
+[{"n":"n1-anduin-vale","x":545,"y":420,"z":5,"t":55},
+ {"n":"n2-rohan","x":470,"y":500,"z":6,"t":55},
+ {"n":"n3-valfenda-longe","x":420,"y":285,"z":8,"t":58},
+ {"n":"n4-montanhas","x":440,"y":330,"z":10,"t":60},
+ {"n":"n5-ithilien","x":600,"y":545,"z":10,"t":58},
+ {"n":"n6-mapa-inteiro","x":492,"y":456,"z":1.15,"t":48},
+ {"n":"n7-erebor","x":669.6,"y":127.4,"z":20,"t":50},
+ {"n":"n8-lis","x":495,"y":292,"z":22,"t":52},
+ {"n":"n9-emyn","x":558,"y":446,"z":22,"t":52},
+ {"n":"n10-condado","x":230,"y":240,"z":14,"t":55}]
