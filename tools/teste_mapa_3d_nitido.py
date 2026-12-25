@@ -1,4 +1,4 @@
-"""Testa a 12.58 a 12.60: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
+"""Testa a 12.58 a 12.61: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
 Confere nos dados: as 32 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
@@ -27,6 +27,8 @@ for sid in re.findall(r'<script id="atlas-detail-([^"]+)"', s):
     body = s[a:b]; d = json.loads(body[body.find('push(') + 5:body.rfind(')')]); d["sid"] = sid; dets.append(d)
 confere(len(dets) == 32, f"32 lugares de perto, com Emyn Muil e Campos de Lis ({len(dets)})")
 ereb = [d for d in dets if d["sid"] == "erebor"]
+pm = [d for d in dets if d["sid"] == "pantanos-mortos"]
+confere(bool(pm) and pm[0]["rect"] == [571, 463, 618, 496], "os Pântanos Mortos vão até a descida de Emyn Muil")
 confere(bool(ereb) and "VISTA_ABRIR" in s and "Erebor:[669.6,127.4" in s, "o Erebor abre pelo vale do Portão da Frente")
 confere("function fogTex(" in s and s.count("texture2D(tFog") == 2, "neblina nos vales, no mapa de fora e nos lugares de perto")
 confere(s.count("varying vec3 vv;") == 4 and s.count("reflect(-sun,Nw)") == 2, "brilho na água no mapa de fora e nos lugares de perto")
@@ -35,7 +37,8 @@ confere("faróis de Gondor acesos" in s, "faróis de Gondor acesos no mapa de fo
 confere(s.count("GL_OES_standard_derivatives") >= 4, "encostas íngremes desenhadas como rocha")
 NOMES = ["Pântanos Mortos", "Colinas dos Trolls", "Última Ponte", "Trolls de pedra", "Velas dos Mortos", "Emyn Muil", "Ithilien",
          "Sarn Gebir", "Campos de Lis", "Passo Alto", "Tharbad", "Annúminas", "Torres Brancas",
-         "Corredeiras de Sarn Gebir", "Penhasco da corda", "Gollum capturado", "Onde Isildur caiu", "Déagol acha o Anel", "Rio de Lis"]
+         "Corredeiras de Sarn Gebir", "Penhasco da corda", "Gollum capturado", "Onde Isildur caiu", "Déagol acha o Anel", "Rio de Lis",
+         "Borda de Emyn Muil", "Ravina de Gollum"]
 pins = s[s.index("const PINS=["):s.index("];", s.index("const PINS=["))]
 falta_nome = [n for n in NOMES if json.dumps(n, ensure_ascii=False) not in pins]
 confere(not falta_nome, f"nomes novos da 12.59 e da 12.60 no mapa {falta_nome}")

@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.61 — Descida de Emyn Muil e Portão do Erebor
+- Descida de Emyn Muil até os Pântanos Mortos em 3D: o lugar dos Pântanos foi estendido para oeste e agora começa na borda das colinas de rocha, com o paredão quebrado, cascalho no pé, encostas de capim seco e a ravina por onde Gollum levou Frodo e Sam até a beira dos charcos (As Duas Torres, livro IV, cap. 1 e 2). Dois nomes novos: Borda de Emyn Muil e Ravina de Gollum.
+- Portão da Frente do Erebor mais alto e mais rico: face lavrada no paredão, porta escura em arco, pilares, ameias e o muro que os anões ergueram atravessando a entrada (O Hobbit, cap. 11, 13 e 15).
+- Scripts: `regioes/pantanos_mortos.py` (retângulo maior e a descida), `regioes/erebor.py` (Portão), `regioes/integrar_lote9.py` (nomes).
+
 ## 12.60 — Erebor de verdade e mais lugares em 3D
 - Erebor redesenhado: a Montanha Solitária era um cone liso, íngreme por igual, que de perto virava uma parede. Agora tem pico, ombro largo e sete braços que descem para a planície, com vales entre eles, ravinas, camadas na rocha, cascalho no pé e neve só no alto. O Portão da Frente fica num paredão no fundo do vale do sul, a Colina do Corvo na ponta do braço sudoeste e a porta secreta numa enseada alta do flanco oeste.
 - Erebor abre pelo vale do Portão da Frente, vindo do sul, com a Montanha subindo atrás.
