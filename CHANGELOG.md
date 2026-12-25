@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.71 — Globo de Arda sem a mancha no polo, e a foz do Lhûn
+- Globo de Arda: o gelo do polo era uma mancha branca borrada, com riscos em volta, que tomava a tela de perto (observação do usuário, com fotos). A cor agora é calculada em cada ponto do globo, e não nos cantos dos triângulos que se espremem no polo; o gelo dos polos é desenhado pelo próprio globo, com borda recortada, sem esticar a imagem; e a emenda do mapa fica por dentro dele, sem os riscos em leque.
+- Globo mais nítido de perto: o desenho de Arda tem o dobro de resolução, a imagem cobre só a faixa onde há mapa (com o dobro de pontos por grau), as contas da cor usam precisão alta quando o aparelho tem, e a tela vai até 2x. O Taniquetil tem neve só no alto, em vez de uma bola branca.
+- Portos Cinzentos: perto da foz, o leito do Lhûn desce até o nível do mar antes do golfo; antes ele chegava ao golfo descendo em rampa.
+- Scripts: `relevo/desenhar_arda.py`, `mapa_limpo/globo_polo.py` (novo), `relevo/desenhar_terra_media.py` (foz dos rios).
+
 ## 12.70 — Rios em vale, Rauros e Portos Cinzentos
 - Mapa 3D, mapa de fundo: a água dos rios era pintada por cima do chão como ele estava, e onde o rio cruza serras ela descia a encosta como uma rampa (o Lhûn nas Montanhas Azuis, observação do usuário sobre os Portos Cinzentos). Agora o leito dos rios acompanha a altura média da região, baixa nas planícies, e as margens sobem em umas 5 unidades.
 - Rauros: abaixo das quedas o rio fica na altura do Anduin do mapa de fundo; antes ficava mais baixo e a água subia até a borda do lugar.

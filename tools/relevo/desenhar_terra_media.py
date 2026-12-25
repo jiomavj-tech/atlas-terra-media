@@ -99,6 +99,9 @@ leito=cv2.dilate((rvc>0.3).astype(np.uint8),np.ones((5,5),np.uint8)).astype(np.f
 vale=np.clip(cv2.GaussianBlur(leito,(0,0),4)*1.6,0,1)
 tend=cv2.GaussianBlur(hgt,(0,0),30)
 fundo=0.03+np.clip(tend-0.05,0,None)*0.3
+# perto da foz o leito desce até o nível do mar ou do lago (senão o rio chegava ao golfo do Lhûn descendo em rampa)
+dagua=cv2.distanceTransform((L>0.5).astype(np.uint8),cv2.DIST_L2,5)
+fundo=np.minimum(fundo,-0.004+dagua*0.0006)
 hgt=hgt*(1-vale)+np.minimum(hgt,fundo)*vale
 sea=1-L;dist=cv2.distanceTransform((sea>0.5).astype(np.uint8),cv2.DIST_L2,5);depth=np.clip(dist/110,0,1)
 hgt0=hgt.copy()
