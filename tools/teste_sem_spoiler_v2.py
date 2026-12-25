@@ -91,7 +91,7 @@ with sync_playwright() as p:
   choose('')
   assert prof.locator('.atlas-spoiler-veu').count()==0
   prof.get_by_role('button',name='← Voltar à galeria').click()
-  assert find('Talion').count()==1
+  assert find('Talion').filter(has=pg.get_by_text('Talion',exact=True)).count()==1
   assert gal.locator('img').count()>=1
   assert pg.evaluate('document.documentElement.scrollWidth')<=width+1
   assert not errors,errors
