@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.65 — Botão dos nomes e Carn Dûm no lugar certo
+- Mapa 3D: botão 🏷️ na coluna da direita para esconder e mostrar os nomes dos lugares, para ver o relevo limpo. A escolha fica guardada no aparelho.
+- Carn Dûm: a torre preta e lisa que ficava em cima do nome Angmar parecia um brinquedo posto em cima do mapa e estava fora do lugar. Agora é uma fortaleza em ruínas, de pedra escura da cor das montanhas, no alto de um esporão, no ponto de Carn Dûm e no tamanho de um lugar (O Retorno do Rei, Apêndice A).
+- Scripts: `mapa_limpo/botao_nomes.py`, `mapa_limpo/carn_dum.py`.
+
 ## 12.64 — Passo Alto em 3D
 - Lugar novo de perto: o Passo Alto, nas Montanhas Sombrias, ao lado de Valfenda (O Hobbit, cap. 4 a 6). A trilha sobe pela sela entre os picos; a ravina onde os gigantes de pedra jogavam rochas na tempestade; a caverna onde a companhia se abrigou com os pôneis, de onde os gobelins os levaram; a porta dos fundos no lado leste, por onde Bilbo saiu com o Anel; a encosta de pedras soltas que escorregou até o pinhal; e a clareira dos wargs, com os pinheiros pegando fogo e as águias descendo.
 - Seis nomes de perto, todos com fonte, e a rota "Pelas Montanhas Sombrias". O Ninho das Águias continua junto da Carrocha, onde já estava.
