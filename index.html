@@ -4185,7 +4185,9 @@ function perfilAberto(){return document.body.dataset.view==='atlas-portraits'&&p
 function rotaAtual(){const v=document.body.dataset.view||'atlas-home';if(perfilAberto()){const t=perfil.querySelector('h2,h3');if(t&&t.textContent.trim())return'pessoa/'+slug(t.textContent)}return v}
 function lerHash(){let r='';try{r=decodeURIComponent(location.hash.slice(1))}catch(e){}return r||'atlas-home'}
 let atual=rotaAtual(),aplicando=0,agendado=0;
-function registrar(){agendado=0;if(aplicando)return;const r=rotaAtual();if(r===atual)return;
+function registrar(){agendado=0;if(aplicando)return;const r=rotaAtual();
+ /* mesma tela: o código antigo pode ter trocado o endereço mesmo assim (ex.: reabrir a mesma ficha) */
+ if(r===atual){if(location.hash!=='#'+r)history.replaceState({atlas:r},'','#'+r);return}
  /* o código antigo troca o endereço da tela anterior; devolvo o dela e abro uma entrada nova */
  history.replaceState({atlas:atual},'','#'+atual);history.pushState({atlas:r},'','#'+r);atual=r;
  document.dispatchEvent(new CustomEvent('atlas:rota',{detail:{rota:r}}))}
