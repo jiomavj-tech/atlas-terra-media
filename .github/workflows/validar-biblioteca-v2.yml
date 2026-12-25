@@ -1,0 +1,62 @@
+name: Validar biblioteca de Tolkien
+on:
+  push:
+    branches: [biblioteca-tolkien-20261225]
+    paths:
+      - 'tools/**'
+      - '.github/workflows/validar-biblioteca-v2.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  testar:
+    if: github.ref_name == 'biblioteca-tolkien-20261225'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar biblioteca e conferir integridade
+        run: |
+          python tools/biblioteca/integrar.py
+          cp index.html /tmp/atlas-biblioteca.html
+          python tools/biblioteca/integrar.py
+          cmp index.html /tmp/atlas-biblioteca.html
+          python - <<'PY'
+          from pathlib import Path
+          import re,subprocess
+          p=Path('index.html')
+          a=subprocess.check_output(['git','show','HEAD:index.html'])
+          b=p.read_bytes()
+          for expr in [rb'data:image/[^"\s]+',rb'imagens/(?:relevo|retratos)/[^"\s]+']:
+              assert re.findall(expr,a)==re.findall(expr,b),expr
+          assert b.count(b"window.ATLAS_VERSAO='12.66'")==1
+          p.write_bytes(b.replace(b"window.ATLAS_VERSAO='12.66'",b"window.ATLAS_VERSAO='12.67'",1))
+          Path('versao.json').write_text('{"versao":"12.67"}\n')
+          PY
+      - name: Instalar navegador de teste
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar catálogo e PDF pessoal offline
+        run: python tools/teste_biblioteca_v2.py
+      - name: Validar busca, rotas, leitura e aplicativo
+        run: |
+          python tools/teste_estilo_no_cabecalho.py
+          python tools/teste_abertura.py
+          python tools/teste_busca.py
+          python tools/teste_rotas.py
+          python tools/teste_sem_spoiler.py
+          python tools/teste_sem_spoiler_v2.py
+          python tools/teste_linguas_expansao.py
+          python tools/teste_linguas_v2.py
+          python tools/teste_fumaca.py
+      - name: Gravar versão validada na branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html versao.json
+          git diff --cached --quiet || git commit -m "Gerar e validar Atlas 12.67"
+          git push origin HEAD:biblioteca-tolkien-20261225

@@ -39,6 +39,8 @@ jobs:
         run: python tools/teste_sem_spoiler.py
       - name: Modo leitura por obra (offline)
         run: python tools/teste_sem_spoiler_v2.py
+      - name: Biblioteca e PDF particular (offline)
+        run: python tools/teste_biblioteca_v2.py
       - name: Lugares novos do mapa
         run: python tools/teste_mapa_lugares.py
       - name: Retratos fora do arquivo (etapa 5)

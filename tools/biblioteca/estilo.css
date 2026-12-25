@@ -1,0 +1,10 @@
+#obras .works-tools select{max-width:100%;min-width:0}
+#obras .works-biblio{margin:14px 0;padding:12px;background:#142c23;border:1px solid #6c7c5e;border-radius:12px;box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+#obras .works-biblio h4{margin:3px 0 8px;color:#e9c77d}
+#obras .works-biblio a{color:#f4d88e;text-decoration:underline;overflow-wrap:anywhere}
+#obras .works-pessoal label{display:block;font-size:14px;margin:9px 0 4px}
+#obras .works-pessoal select,#obras .works-pessoal input{display:block;box-sizing:border-box;max-width:100%;width:100%;min-height:44px;padding:8px;background:#20372d;border:1px solid #81916d;border-radius:8px;color:#f1e6cc}
+#obras .works-pdf-local{margin-top:18px;padding-top:12px;border-top:1px solid #6c7c5e}
+#obras .works-pdf-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#obras .works-pdf-actions a,#obras .works-pdf-actions button{display:inline-flex;align-items:center;min-height:44px;padding:7px 10px;background:#20372d;border:1px solid #928555;border-radius:8px}
+#obras .works-pessoal p{font-size:13px}
