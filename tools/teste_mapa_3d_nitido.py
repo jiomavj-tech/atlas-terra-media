@@ -1,4 +1,4 @@
-"""Testa a 12.58 a 12.66: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
+"""Testa a 12.58 a 12.67: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
 Confere nos dados: as 34 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
@@ -29,6 +29,10 @@ confere(len(dets) == 34, f"34 lugares de perto, com o Passo Alto e Annúminas ({
 an = [d for d in dets if d["sid"] == "annuminas"]
 confere(bool(an) and an[0]["rect"] == [214, 134, 249, 174], "Annúminas e o lago em 3D, sem encostar em Fornost")
 confere("// lugares que eram só nome" in s and all(("P." + k) in s for k in ["PedraErech", "Tharbad", "Rhosgobel", "Linhir", "Calembel"]), "construções nos lugares que eram só nome")
+th = [d for d in dets if d["sid"] == "thranduil"]
+confere(bool(th) and not any(m[0] == "boxA" and m[3] == 0.3 and m[4] == 0.05 for m in th[0]["models"]) and not any(m[0] == "tree_big" for m in th[0]["models"]), "Thranduil sem o bloco solto do portão e sem as árvores gigantes")
+borda = [d["sid"] for d in dets if d["trees"] and sum(1 for t in d["trees"] if min(t[0] - d["rect"][0], d["rect"][2] - t[0], t[1] - d["rect"][1], d["rect"][3] - t[1]) < 0.4) > 0]
+confere(not borda, f"árvores rareando até a borda dos lugares {borda}")
 confere("FOGFIX" in s and "a[i]-hh[i]" in s, "a neblina não enche o buraco antigo do lago Vesperturvo")
 pa = [d for d in dets if d["sid"] == "passo-alto"]
 confere(bool(pa) and pa[0]["rect"] == [447, 214, 483, 250] and len(pa[0]["models"]) > 300, "Passo Alto em 3D, ao lado de Valfenda sem sobrepor")
