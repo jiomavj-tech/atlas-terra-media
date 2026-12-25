@@ -1,0 +1,47 @@
+{
+ "hobbit": {
+  "Bilbo Bolseiro":[1,"Hobbit de Bolsão que recebe uma visita inesperada."],
+  "Gandalf":[1,"Mago que chega à casa de Bilbo e participa dos preparativos da viagem."],
+  "Thorin Escudo de Carvalho":[1,"Anão que reúne uma companhia para viajar em direção à Montanha Solitária."],
+  "Smaug":[1,"Dragão mencionado no relato do passado de Erebor."],
+  "Gollum (Sméagol)":[5,"Criatura que Bilbo encontra sob as Montanhas Sombrias."],
+  "Beorn":[7,"Anfitrião encontrado pela companhia depois da passagem pelas montanhas."],
+  "Bard, o Arqueiro":[14,"Arqueiro da Cidade do Lago."],
+  "Thranduil":[8,"Rei élfico da Floresta das Trevas."],
+  "Balin":[1,"Um dos anões reunidos na casa de Bilbo."],
+  "Bombur":[1,"Um dos companheiros de Thorin."]
+ },
+ "lotr": {
+  "Frodo Bolseiro":[1,"Hobbit ligado a Bilbo, na celebração de aniversário em Vila dos Hobbits."],
+  "Samwise Gamgi":[1,"Jovem hobbit do Condado, ligado à casa de Bolsão."],
+  "Bilbo Bolseiro":[1,"Hobbit que celebra seu aniversário no Condado."],
+  "Gandalf":[1,"Mago que visita o Condado para a festa de Bilbo."],
+  "Sauron":[2,"Senhor do Escuro mencionado no relato de Gandalf sobre o passado do Anel."],
+  "Gollum (Sméagol)":[2,"Figura do passado do Anel, apresentada por Gandalf em seu relato."],
+  "Aragorn II":[10,"Viajante encontrado pelos hobbits em Bri."],
+  "Arwen Undómiel":[13,"Elfa apresentada em Valfenda."],
+  "Elrond":[13,"Senhor de Valfenda, anfitrião dos viajantes."],
+  "Gimli":[14,"Anão presente no Conselho de Elrond."],
+  "Legolas":[14,"Elfo presente no Conselho de Elrond."],
+  "Boromir":[14,"Homem de Gondor que participa do Conselho de Elrond."],
+  "Galadriel":[19,"Senhora de Lothlórien, encontrada pela Sociedade."],
+  "Celeborn":[19,"Senhor de Lothlórien, encontrado pela Sociedade."],
+  "Éomer":[24,"Cavaleiro de Rohan encontrado durante a viagem."],
+  "Faramir":[37,"Homem de Gondor encontrado por Frodo e Sam."]
+ },
+ "silm": {
+  "Manwë":[1,"Um dos Ainur apresentados no relato da Música dos Ainur."],
+  "Ulmo":[1,"Um dos Ainur associados às águas de Arda."],
+  "Aulë":[1,"Um dos Ainur, ligado à matéria e ao trabalho artesanal."],
+  "Varda":[2,"Vala apresentada na Valaquenta, associada à luz das estrelas."],
+  "Yavanna":[2,"Vala associada aos seres vivos que crescem na terra."],
+  "Melian":[2,"Maia apresentada na Valaquenta."],
+  "Sauron":[2,"Maia mencionado na Valaquenta."],
+  "Fëanor":[7,"Elfo dos Noldor apresentado entre os príncipes de Eldamar."],
+  "Fingolfin":[7,"Elfo dos Noldor e um dos filhos de Finwë."],
+  "Finarfin":[7,"Elfo dos Noldor e um dos filhos de Finwë."],
+  "Galadriel":[7,"Elfa dos Noldor apresentada entre a família de Finwë."],
+  "Thingol":[6,"Elfo ligado ao relato de Thingol e Melian."],
+  "Turgon":[7,"Elfo dos Noldor apresentado entre os príncipes de Eldamar."]
+ }
+}
