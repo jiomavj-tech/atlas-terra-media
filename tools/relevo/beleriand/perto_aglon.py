@@ -11,12 +11,12 @@ def paredes(xs, ys):
     return suave((d-1.4)/2.6)
 def relevo(L, xs, ys, base, w, h):
     p = paredes(xs, ys)
-    fundo = np.minimum(base, 0.10)
+    fundo = np.minimum(base, 0.12)
     d = np.abs(xs-eixo(ys))
     # a oeste, a borda de Dorthonion vira um paredão; a leste, um espigão de Himring que desce aos poucos
     oeste = xs < eixo(ys)
     crista = np.where(oeste, 1.15*suave((d-1.4)/3.0)*np.exp(-np.maximum(d-7.0, 0)/6.0), suave((d-1.4)/3.0)*np.exp(-np.maximum(d-4.0, 0)/5.0))
-    return fundo*(1-p)+np.maximum(base, 0.12)*p+0.30*crista
+    return fundo*(1-p)+np.maximum(base, 0.12)*p+0.15*crista
 def pinta(L, T):
     xs, ys, n1 = T['xs'], T['ys'], T['n1']
     p = paredes(xs, ys)
