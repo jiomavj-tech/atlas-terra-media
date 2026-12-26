@@ -6,7 +6,7 @@ MW, MH = 800, 760
 P = {
  'Thangorodrim': (0.480, 0.068), 'Angband': (0.480, 0.098), 'EredEngrin': (0.70, 0.030),
  'Anfauglith': (0.515, 0.150), 'Lothlann': (0.770, 0.130), 'Himring': (0.672, 0.225), 'PassoMaglor': (0.800, 0.200),
- 'Aglon': (0.648, 0.235), 'Dorthonion': (0.520, 0.245), 'Aeluin': (0.570, 0.252), 'EredGorgoroth': (0.535, 0.322),
+ 'Aglon': (0.6231, 0.2276), 'Dorthonion': (0.520, 0.245), 'Aeluin': (0.570, 0.252), 'EredGorgoroth': (0.535, 0.322),
  'NanDungortheb': (0.540, 0.352), 'Hithlum': (0.270, 0.110), 'Mithrim': (0.272, 0.150), 'DorLomin': (0.210, 0.250),
  'EredWethrin': (0.330, 0.205), 'EredLomin': (0.140, 0.110), 'Lammoth': (0.075, 0.100), 'Drengist': (0.090, 0.172),
  'Helcaraxe': (0.030, 0.035), 'Nevrast': (0.090, 0.255), 'Vinyamar': (0.0463, 0.2987), 'Taras': (0.030, 0.320),
