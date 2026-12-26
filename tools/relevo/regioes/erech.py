@@ -72,11 +72,12 @@ for q in range(12):
     M.append(['boxA',x,y,0.12,0.09,zz-0.03,zz+0.11,a,'#9a8e78','#6a4e3c'])
 zz=gz(*CAL);M.append(['boxA',CAL[0],CAL[1],0.22,0.12,zz-0.03,zz+0.16,0.4,'#a09482','#5e4636'])
 # árvores: pinheiros nas encostas da montanha, folhosas no vale, salgueiros no rio
+wbank=np.clip(cv2.dilate(water,np.ones((15,15),np.uint8))-water,0,1)
 for _ in range(16000):
     x,y=R.rng.uniform(R.X0,R.X1),R.rng.uniform(R.Y0,R.Y1)
     if R.at(water,x,y)>0.05 or R.at(roadm,x,y)>0.05 or math.hypot(x-STONE[0],y-STONE[1])<1.6 or math.hypot(x-CAL[0],y-CAL[1])<1.1: continue
     if R.at(rk,x,y)>0.5 or R.at(ravT,x,y)>0.2: continue
-    sh=R.at(np.clip(cv2.dilate(water,np.ones((15,15),np.uint8))-water,0,1),x,y)
+    sh=R.at(wbank,x,y)
     if sh>0.3 and R.rng.random()<0.06: R.tree(x,y,R.rng.uniform(0.45,0.65),2,C(84,112,58)*R.rng.uniform(0.85,1.1))
     elif y<575 and R.rng.random()<0.03: R.tree(x,y,R.rng.uniform(0.5,0.8),0,C(46,70,44)*R.rng.uniform(0.85,1.1))
     elif R.rng.random()<(0.03 if R.at(bank,x,y)>0.15 else 0.008): R.tree(x,y,R.rng.uniform(0.5,0.8),1,C(66,92,46)*R.rng.uniform(0.85,1.1))

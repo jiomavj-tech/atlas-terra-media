@@ -8,26 +8,26 @@ import os
 IDX = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'index.html')
 s = open(IDX, encoding='utf-8').read()
 a = s.index('id="atlas-arda-script"'); b = s.index('</script>', a); seg = s[a:b]
-i = seg.index('float nz=vn(g*7.0)'); j = seg.index('c=mix(c,ic,', i); j = seg.index(');', j) + 2
+i = seg.index('float nz=vn(g*7.0)'); j = seg.index('c=mix(c,', seg.index('vec3 ic=', i)); j = seg.index(');', j) + 2
 novo = ('float nz=vn(g*7.0)*0.5+vn(g*17.0)*0.3+vn(g*41.0)*0.2;'
-        'float lw=vn(g*2.2)*0.6+vn(g*5.0)*0.4;float hel=1.0-smoothstep(0.06,0.20,distance(g,vec3(-0.143,-0.9085,0.393)));'
+        'float lw=vn(g*1.6)*0.5+vn(g*3.4)*0.3+vn(g*7.5)*0.2;float hel=1.0-smoothstep(0.06,0.20,distance(g,vec3(-0.143,-0.9085,0.393)));'
         # terra perto: 8 amostras da textura em volta (o mar do desenho é azul); o gelo preso à costa desce mais
         'float sea=1.0-ins*smoothstep(0.02,0.10,tc.r-tc.b+0.08);float nl=0.0;'
         'for(int k=0;k<8;k++){float an=float(k)*0.7854;vec2 q=tu+vec2(cos(an)*0.018,sin(an)*0.025);'
         'vec3 t2=texture2D(tex,clamp(q,0.0,1.0)).rgb;float in2=step(0.0,q.x)*step(q.x,1.0)*step(0.0,q.y)*step(q.y,1.0);'
         'nl+=in2*smoothstep(0.02,0.10,t2.r-t2.b+0.08);}nl/=8.0;'
-        'float thr=69.0+(lw-0.5)*6.0-6.0*hel-5.0*nl;'
-        'float ice=clamp((abs(lat)-thr)/5.0+(nz-0.5)*1.1,0.0,1.0);'
+        'float thr=70.0+(lw-0.5)*16.0-7.0*hel-5.0*nl;'
+        'float ice=clamp((abs(lat)-thr)/4.0+(nz-0.5)*0.9,0.0,1.0);'
         'float fn=vn(g*70.0)*0.55+vn(g*170.0)*0.3+vn(g*420.0)*0.15;'
-        'float pk=smoothstep(0.38,0.62,fn+(ice-0.5)*1.8);'
+        'float pk=smoothstep(0.47,0.53,fn+(ice-0.5)*1.8);'
         'float f=vn(g*12.0)*0.45+vn(g*29.0)*0.3+vn(g*71.0)*0.15+vn(g*160.0)*0.1;'
         'float bh=vn(g*26.0)*0.6+vn(g*63.0)*0.4;float bx=vn(g*26.0+vec3(0.025,0.018,0.0))*0.6+vn(g*63.0+vec3(0.025,0.018,0.0))*0.4;'
         'float sh=clamp(0.92+(bh-bx)*3.5,0.75,1.08);'
         'float rg=pow(1.0-abs(2.0*vn(g*38.0)-1.0),8.0);'
-        'vec3 ic=mix(vec3(0.64,0.72,0.79),vec3(0.84,0.88,0.91),smoothstep(0.25,0.75,f))*sh+vec3(0.05)*rg;'
+        'vec3 ic=mix(vec3(0.70,0.77,0.83),vec3(0.80,0.85,0.89),smoothstep(0.3,0.7,f))*mix(1.0,sh,0.5)+vec3(0.04)*rg;'
         # no mar, placas de gelo; na terra, neve leve por cima do desenho (deixa ver o relevo e a costa)
         'vec3 sn=mix(c,vec3(0.86,0.89,0.92),0.55)*sh;'
-        'c=mix(c,mix(sn,ic,sea),pk*(0.3+0.55*ice)*(0.85+0.15*lw));')
+        'c=mix(c,mix(sn,ic,sea),pk*(0.45+0.45*ice));')
 seg = seg[:i] + novo + seg[j:]
 s = s[:a] + seg + s[b:]
 open(IDX, 'w', encoding='utf-8').write(s)
