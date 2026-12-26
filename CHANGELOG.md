@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.108 — Tol Sirion de perto
+- Beleriand 3D: Tol Sirion de perto. A ilha no lago do Passo do Sirion, com a torre de vigia que Finrod ergueu (Minas Tirith), a muralha em volta do alto e a ponte de pedra para a margem oeste, onde Lúthien cantou e Huan lutou com os lobos de Sauron. O desenho do lugar é do Atlas.
+- Script: `relevo/beleriand/perto_tol_sirion.py`.
+
 ## 12.107 — Portas do Sirion de perto
 - Beleriand 3D: as Portas do Sirion de perto. Ao sul dos Lagos do Crepúsculo, o Sirion corre num desfiladeiro até um paredão e some numa caverna; por cima passa a Andram, a Longa Muralha; ao pé dela o rio volta à luz por uma boca de pedra e segue para o sul. Ficha nova "Portas do Sirion", com o capítulo de O Silmarillion. O desenho do lugar é do Atlas.
 - Script: `relevo/beleriand/perto_portas_sirion.py`.
