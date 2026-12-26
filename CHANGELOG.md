@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.92 — Compartilhar fichas bibliográficas
+- Links públicos individuais para as 82 fichas bibliográficas, com cópia, compartilhamento e navegação Voltar/Avançar.
+- No modo leitura, sinopses e conexões permanecem recolhidas ao abrir o link. PDFs, inventário e páginas de leitura nunca integram o endereço.
+
 ## 12.91 — Gelo do polo liso por dentro
 - Globo de Arda: o meio do gelo do polo tinha manchas fofas e parecia algodão. Agora fica liso, de um branco-azulado, só com cristas finas; as placas soltas continuam na borda.
 - Script: `mapa_limpo/globo_gelo.py`.

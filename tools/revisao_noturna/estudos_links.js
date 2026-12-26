@@ -1,10 +1,10 @@
 (()=>{
 'use strict';
 const PUBLICO='https://jiomavj-tech.github.io/atlas-terra-media/';
-const fe=window.AtlasFe,literatura=window.AtlasEstudosLiterarios;
+const fe=window.AtlasFe,literatura=window.AtlasEstudosLiterarios,biblioteca=window.AtlasBiblioteca;
 const dialog=document.getElementById('atlasFeDialog'),reader=document.getElementById('afReader'),text=document.getElementById('afReaderText');
 const root=document.getElementById('atlasEstudosLiterarios');
-if(!fe||!literatura||!dialog||!reader||!text||!root)return;
+if(!fe||!literatura||!biblioteca||!dialog||!reader||!text||!root)return;
 // IDs públicos opacos e estáveis, independentes da ordem e do título da ficha.
 // O URL não leva consultas, marcações, nomes de arquivos ou páginas lidas.
 function codigo(tipo,id){
@@ -15,7 +15,7 @@ function codigo(tipo,id){
 const cards=[...root.querySelectorAll('.ael-estudo[id^="ael-"]')];
 const litIds=cards.map(c=>c.id.slice(4));
 const mapa=new Map();
-for(const [tipo,ids] of [['fe',fe.ids()],['estudo',litIds]]){
+for(const [tipo,ids] of [['fe',fe.ids()],['estudo',litIds],['livro',biblioteca.ids()]]){
  for(const id of ids){const key=tipo+'/'+codigo(tipo,id);if(mapa.has(key))throw new Error('Identificador público de estudo repetido');mapa.set(key,{tipo,id})}
 }
 const reconhece=r=>mapa.has(r);
@@ -51,18 +51,21 @@ for(const [node,attr] of [[dialog,'open'],[reader,'hidden'],[text,'data-study']]
 }
 function rota(){
  if(dialog.open&&!reader.hidden&&text.dataset.study){const r=chave('fe',text.dataset.study);if(r)return r}
+ if(document.body.dataset.view==='obras'&&biblioteca.rotaId())return chave('livro',biblioteca.rotaId());
  if(document.body.dataset.view==='fontes-tolkien'&&ativo){const c=document.getElementById('ael-'+ativo);if(c?.open&&c.parentElement.open)return chave('estudo',ativo)}
  return ''
 }
 function sair(r){
  if(!r.startsWith('fe/')&&dialog.open)dialog.close();
- if(r==='fontes-tolkien')limparLiteratura()
+ if(r==='fontes-tolkien')limparLiteratura();
+ if(!r.startsWith('livro/'))biblioteca.limparRota()
 }
 function abrir(r,proteger=true){
  const target=mapa.get(r);if(!target)return false;
  if(rota()===r)return true;
  // Um link que chega de outro leitor não revela enredo automaticamente
  // a quem está no modo sem spoilers. A leitura só é aberta após autorização.
+ if(target.tipo==='livro'){if(dialog.open)dialog.close();biblioteca.abrir(target.id);return true}
  if(proteger&&window.AtlasLeitura?.ativo()&&!window.confirm('Este conteúdo pode revelar acontecimentos ainda não lidos. Abrir mesmo assim?'))return false;
  if(target.tipo==='fe'){fe.abrirEstudo(target.id);return true}
  if(dialog.open)dialog.close();
@@ -71,10 +74,11 @@ function abrir(r,proteger=true){
 async function copiar(tipo,id,status){
  const r=chave(tipo,id);if(!r)return false;
  const url=PUBLICO+'#'+r;
+ const descricao=tipo==='livro'?'desta ficha':'deste estudo';
  if(navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
-  try{await navigator.clipboard.writeText(url);status.textContent='Link deste estudo copiado.';return true}catch(e){}
+  try{await navigator.clipboard.writeText(url);status.textContent='Link '+descricao+' copiado.';return true}catch(e){}
  }
- window.prompt('Copie o endereço do estudo:',url);
+ window.prompt('Copie o endereço '+descricao+':',url);
  status.textContent='Endereço disponível para copiar.';return true
 }
 function controles(tipo,idFn,container,antes){
@@ -86,5 +90,5 @@ function controles(tipo,idFn,container,antes){
 }
 controles('fe',()=>text.dataset.study,reader,text);
 for(const c of cards){const body=c.querySelector('.ael-corpo');if(body)controles('estudo',()=>c.id.slice(4),body,body.querySelector('label'))}
-window.AtlasEstudosLinks={rota,reconhece,abrir,sair,chave};
+window.AtlasEstudosLinks={rota,reconhece,abrir,sair,chave,copiarLivro:(id,status)=>copiar('livro',id,status)};
 })();
