@@ -10,13 +10,13 @@ s = open(IDX, encoding='utf-8').read()
 a = s.index('id="atlas-arda-script"'); b = s.index('</script>', a); seg = s[a:b]
 i = seg.index('float nz=vn(g*7.0)'); j = seg.index('c=mix(c,', seg.index('vec3 ic=', i)); j = seg.index(');', j) + 2
 novo = ('float nz=vn(g*7.0)*0.5+vn(g*17.0)*0.3+vn(g*41.0)*0.2;'
-        'float lw=vn(g*1.6)*0.5+vn(g*3.4)*0.3+vn(g*7.5)*0.2;float hel=1.0-smoothstep(0.06,0.20,distance(g,vec3(-0.143,-0.9085,0.393)));'
+        'float lw=vn(g*4.0)*0.55+vn(g*9.0)*0.3+vn(g*19.0)*0.15;float hel=1.0-smoothstep(0.06,0.20,distance(g,vec3(-0.143,-0.9085,0.393)));'
         # terra perto: 8 amostras da textura em volta (o mar do desenho é azul); o gelo preso à costa desce mais
         'float sea=1.0-ins*smoothstep(0.02,0.10,tc.r-tc.b+0.08);float nl=0.0;'
         'for(int k=0;k<8;k++){float an=float(k)*0.7854;vec2 q=tu+vec2(cos(an)*0.018,sin(an)*0.025);'
         'vec3 t2=texture2D(tex,clamp(q,0.0,1.0)).rgb;float in2=step(0.0,q.x)*step(q.x,1.0)*step(0.0,q.y)*step(q.y,1.0);'
         'nl+=in2*smoothstep(0.02,0.10,t2.r-t2.b+0.08);}nl/=8.0;'
-        'float thr=70.0+(lw-0.5)*16.0-7.0*hel-5.0*nl;'
+        'float thr=67.0+(lw-0.5)*15.0-6.0*hel-5.0*nl;'
         'float ice=clamp((abs(lat)-thr)/4.0+(nz-0.5)*0.9,0.0,1.0);'
         'float fn=vn(g*70.0)*0.55+vn(g*170.0)*0.3+vn(g*420.0)*0.15;'
         'float pk=smoothstep(0.47,0.53,fn+(ice-0.5)*1.8);'
