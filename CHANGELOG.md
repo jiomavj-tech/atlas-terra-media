@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.153 — Tarn Aeluin sem buraco
+- Beleriand 3D: no Tarn Aeluin de perto, o lago fica quase rente à charneca e a margem desce em rampa suave; antes o lago parecia o fundo de um buraco, com paredes cinzentas em volta.
+
 ## 12.152 — Pedra mais natural nos lugares de perto
 - Beleriand 3D: nos 25 lugares de perto, a pedra cinza agora aparece só nas encostas bem íngremes e leva um pouco da cor do lugar. Antes, morros e serras inteiros ficavam acinzentados de perto (Tarn Aeluin, Aglon, Amon Ereb, Himring e outros), diferente do mapa de longe.
 
