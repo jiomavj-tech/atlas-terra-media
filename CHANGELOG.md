@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.105 — Um desenho só para cada lugar do mapa 3D
+- Mapa 3D: cada lugar com relevo de perto agora tem um desenho só, de longe e de perto. Antes, a Montanha da Perdição aparecia de longe como um cone escuro com a ponta laranja e, de perto, como o vulcão com os rios de lava; o mesmo acontecia com Barad-dûr, Minas Tirith e os outros lugares de perto (e, em Beleriand, Gondolin, Menegroth, Nargothrond e Angband). Agora o modelo simples de longe saiu, e o lugar de perto é carregado de mais longe, então se vê sempre o mesmo desenho, só que menor.
+- Continuam no máximo quatro lugares de perto carregados ao mesmo tempo, para não pesar no celular.
+- Script: `relevo/desenho_unico.py`.
+
 ## 12.104 — Linha do tempo abre o mapa
 - Aba História (linha do tempo): os botões "Explorar … no mapa" não faziam nada. Agora abrem o mapa no lugar do acontecimento: a Primeira Era em Beleriand (rotas de Beren e Lúthien, dos Noldor e de Tuor, ou Angband), os Dias Antigos e Númenor no globo de Arda, e a Segunda, a Terceira e a Quarta Era no mapa da Terra-média (Azevim, Dagorlad, Campos de Lis, Erebor, Valfenda, Pelennor, Montanha da Perdição, Portos Cinzentos, Minas Tirith e Rath Dínen).
 - Scripts: `historia/historia_mapa.py` e teste `teste_historia_mapa.py`.
