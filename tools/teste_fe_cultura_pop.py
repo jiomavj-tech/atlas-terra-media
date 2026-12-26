@@ -13,7 +13,7 @@ with sync_playwright() as p:
     page=browser.new_page(viewport={"width":400,"height":800},is_mobile=True,has_touch=True)
     page.on("pageerror",lambda e:errors.append(str(e)))
     page.goto((ROOT/"index.html").as_uri())
-    page.wait_for_function("() => window.AtlasFe && window.AtlasFe.studyCount===207")
+    page.wait_for_function("() => window.AtlasFe && window.AtlasFe.studyCount===229")
     page.evaluate("() => AtlasFe.open('')")
     for area,count in counts.items():
         page.locator("#atlasFeFilter").select_option(label=area)
@@ -43,4 +43,4 @@ with sync_playwright() as p:
     assert page.locator('[data-study="nerd-noturno"]').count()==1
     assert not errors,errors
     browser.close()
-print("OK: 207 fichas, 66 novas acessíveis, todos os links, pesquisa e paginação móvel.")
+print("OK: 229 fichas, 66 registros da expansão cultural acessíveis, todos os links, pesquisa e paginação móvel.")
