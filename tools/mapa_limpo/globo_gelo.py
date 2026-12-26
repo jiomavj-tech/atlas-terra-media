@@ -17,8 +17,9 @@ novo = ('float nz=vn(g*7.0)*0.5+vn(g*17.0)*0.3+vn(g*41.0)*0.2;'
         'float f=vn(g*12.0)*0.45+vn(g*29.0)*0.3+vn(g*71.0)*0.15+vn(g*160.0)*0.1;'
         'float bh=vn(g*26.0)*0.6+vn(g*63.0)*0.4;float bx=vn(g*26.0+vec3(0.025,0.018,0.0))*0.6+vn(g*63.0+vec3(0.025,0.018,0.0))*0.4;'
         'float sh=clamp(0.92+(bh-bx)*3.5,0.75,1.08);'
-        'vec3 ic=mix(vec3(0.66,0.74,0.81),vec3(0.86,0.90,0.93),smoothstep(0.2,0.8,f))*sh;'
-        'c=mix(c,ic,pk*(0.25+0.65*ice));')
+        'float rg=pow(1.0-abs(2.0*vn(g*38.0)-1.0),8.0);float ld=1.0-smoothstep(0.015,0.04,abs(vn(g*14.0)-0.5));'
+        'vec3 ic=mix(vec3(0.62,0.70,0.77),vec3(0.82,0.86,0.89),smoothstep(0.25,0.75,f))*sh+vec3(0.06)*rg;'
+        'c=mix(c,ic,pk*(0.25+0.6*ice)*(1.0-0.65*ld)*(0.8+0.2*lw));')
 seg = seg[:i] + novo + seg[j:]
 s = s[:a] + seg + s[b:]
 open(IDX, 'w', encoding='utf-8').write(s)
