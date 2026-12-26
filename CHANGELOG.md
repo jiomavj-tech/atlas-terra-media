@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.83 — A mata continua além da borda dos lugares
+- Mapa 3D: de perto de um lugar, as árvores grandes do mapa de fora somem, e a mata de lugares como Dol Guldur, Thranduil e Beorn aparecia como um tapete de árvores num campo liso. Agora, em volta dos lugares abertos, cada árvore do mapa de fora vira um bosque miúdo, do tamanho das árvores dos lugares, e a floresta continua além da borda.
+- As árvores grandes do mapa de fora somem um pouco mais longe (antes ficavam gigantes ao lado de Thranduil, de Beorn e dos Pântanos Mortos quando se olhava o lugar inteiro).
+- Script: `mapa_limpo/arvores_perto.py` (novo). Teste do mapa 3D confere a mata em volta.
+
 ## 12.82 — Erech e o vale do Morthond em 3D
 - Mapa 3D: Erech de perto, o 35º lugar. A colina redonda com a Pedra negra no alto (metade enterrada, aumentada para se ver), o vale do Morthond descendo das montanhas, a boca das Sendas dos Mortos no alto do vale, casas e campos do povo que fugiu, e Calembel sobre a sua colina. Fonte: O Retorno do Rei, livro V, cap. 2.
 - Nomes de perto: Colina de Erech, Saída das Sendas dos Mortos e Vale do Morthond. A Pedra de Erech e Calembel continuam com o nome de sempre.
