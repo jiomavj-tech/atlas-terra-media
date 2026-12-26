@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.109 — Cantos de Gondolin com a cor do mapa
+- Beleriand 3D: em Gondolin de perto, a parte de fora do anel das Echoriath agora tem a mesma cor do mapa em volta. Antes, os cantos do quadrado apareciam mais claros, e isso se via ao lado de Tol Sirion.
+
 ## 12.108 — Tol Sirion de perto
 - Beleriand 3D: Tol Sirion de perto. A ilha no lago do Passo do Sirion, com a torre de vigia que Finrod ergueu (Minas Tirith), a muralha em volta do alto e a ponte de pedra para a margem oeste, onde Lúthien cantou e Huan lutou com os lobos de Sauron. O desenho do lugar é do Atlas.
 - Script: `relevo/beleriand/perto_tol_sirion.py`.

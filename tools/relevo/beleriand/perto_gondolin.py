@@ -92,6 +92,9 @@ bt = cv2.resize(tex[Y0*2:Y1*2, X0*2:X1*2], (TW, TH), interpolation=cv2.INTER_CUB
 lm = cv2.cvtColor(cv2.imread(os.path.join(SRC, 'blr_lm.png')), cv2.COLOR_BGR2RGB).astype(np.float32)/255
 bl = cv2.resize(lm[Y0:Y1, X0:X1], (TW, TH), interpolation=cv2.INTER_CUBIC); Lb = bl[..., 0]*1.3; mb = np.clip(Lb, 0, 1.2)[..., None]/1.2
 bt = bt*(cool*(1-mb)+warm*mb)*Lb[..., None]
+# fora do anel das Echoriath, o desenho de perto passa a ser o mesmo do mapa de fora (senão os cantos do retângulo aparecem mais claros)
+_k = np.clip((r-28.0)/5.0, 0, 1)[..., None]; _k = _k*_k*(3-2*_k)
+out = out*(1-_k)+bt*_k
 bw = np.clip((np.minimum.reduce([xs-X0, X1-xs, ys-Y0, Y1-ys])-0.5)/8.0, 0, 1)[..., None]**1.5
 out = out*bw+bt*(1-bw)
 os.makedirs(DST, exist_ok=True)
