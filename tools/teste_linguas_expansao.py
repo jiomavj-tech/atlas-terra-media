@@ -107,7 +107,7 @@ with sync_playwright() as p:
         assert pg.evaluate("document.querySelector('#atlasLinguas').scrollWidth<=document.querySelector('#atlasLinguas').clientWidth+1")
         pg.locator('#atlasLinguasFechar').click()
         assert not dialog.is_visible()
-        assert pg.evaluate('AtlasFe.studyCount')==207
+        assert pg.evaluate('AtlasFe.studyCount')==229
         assert not errors, errors
         pg.close()
         print(f'OK — {width}px offline: catálogo, história, gramática, conjugação, consulta, 190 personagens, Cirth, Tengwar e léxico.')

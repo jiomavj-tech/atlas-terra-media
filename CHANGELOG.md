@@ -1,8 +1,13 @@
 # Histórico de mudanças
 
-## 12.86 — Lothlórien fechada e maior
+## 12.87 — Lothlórien fechada e maior
 - Mapa 3D, Lothlórien: a Floresta Dourada era rala (bolas amarelas espalhadas num campo) e ficava como uma ilha, porque no mapa de fundo a floresta era um quadrado pequeno dentro do lugar. Agora a floresta do lugar é fechada, o dourado varia entre ouro e verde-ouro, e no mapa de fundo Lórien vai do sopé das montanhas ao Anduin, com árvores douradas e de copa redonda em volta do lugar.
 - Scripts: `relevo/regioes/lothlorien.py`, `relevo/desenhar_terra_media.py` (Lórien maior), `relevo/arvores_novas_florestas.py` (novo: acrescenta árvores só onde a floresta cresceu, sem mudar as outras). Teste do mapa 3D confere a floresta.
+
+## 12.86 — Fontes editoriais e culturais verificadas
+- Seis fontes legadas qualificadas com editoras, estúdios e textos originais; oito complementos, duas referências oficiais de edições de Nárnia e Harry Potter; consultas secundárias preservadas.
+- Seis fichas e quatro classificações revistas, distinguindo tradição, ficção, adaptação e evidência autoral.
+- Testes legados de compartilhamento e línguas sincronizados com 229 fichas; regressão integral validada.
 
 ## 12.85 — Sem árvores gigantes ao lado dos lugares
 - Mapa 3D: quando se toca num lugar, a câmera para um pouco mais longe do que a distância em que a mata miúda da 12.83 entrava, e as árvores grandes do mapa de fora ainda apareciam gigantes ao lado das casas (Minas Tirith e Ithilien, Thranduil). Agora a mata miúda vale até essa distância, numa faixa de 45 unidades em volta dos lugares abertos.
