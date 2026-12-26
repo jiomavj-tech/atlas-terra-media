@@ -1,5 +1,5 @@
 [
-{"n": "l1-lorien", "x": 491, "y": 396, "z": 20, "t": 55, "nomes": false},
-{"n": "l2-lorien-mergulho", "x": 491, "y": 396, "z": 14, "t": 55, "nomes": false},
-{"n": "l3-caras-galadhon", "x": 497, "y": 402, "z": 45, "t": 55, "nomes": false}
+{"n": "o1-lorien", "x": 491, "y": 396, "z": 20, "t": 55, "nomes": false},
+{"n": "o2-lorien-mergulho", "x": 491, "y": 396, "z": 14, "t": 55, "nomes": false},
+{"n": "o3-caras-galadhon", "x": 497, "y": 402, "z": 45, "t": 55, "nomes": false}
 ]
