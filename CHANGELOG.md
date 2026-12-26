@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.78 — Bibliografia acadêmica, artística e estudos de Tolkien
+- 20 fichas adicionais com fontes diretas: nove publicações acadêmicas/artísticas com participação de Tolkien e onze estudos de terceiros; 68 fichas bibliográficas incluindo o índice.
+- Mantidas as 48 fichas anteriores, antologias sobrepostas identificadas, seis fontes antigas livres e galerias oficiais para consulta. Três novas trilhas de estudo e filtros de posse/leitura por categoria.
+- Busca por título, autor/editor e coleção; PDF pessoal e progresso independentes, sem publicar arquivos particulares.
+
 ## 12.77 — Revisão aprofundada de todas as fichas de Fé
 - 140 novos aprofundamentos: 50 estudos Tolkien, 45 cultura e 45 cinema; as 207 fichas anteriores contam agora com ensaios originais.
 - 31 novas fontes verificadas, incluindo cartas do Tolkien Estate, edição autorizada de Vinyar Tengwar 43, pesquisas acadêmicas e documentos oficiais católicos.
