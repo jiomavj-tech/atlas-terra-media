@@ -121,7 +121,7 @@ def _c(o):
     if isinstance(o, (np.floating, float)): return round(float(o), 3)
     if isinstance(o, np.integer): return int(o)
     return o
-d = {'nome': 'Hírilorn', 'rect': [X0, Y0, X1, Y1], 'hm': f_h, 'tex': f_t, 'models': _c(MOD), 'trees': [], 'tops': _c(TOPS), 'c': [round(IX, 2), round(IY, 2)], 'seed': 83, 'arv': [200, 4.2, 30.0]}
+d = {'nome': 'Hírilorn', 'rect': [X0, Y0, X1, Y1], 'hm': f_h, 'tex': f_t, 'models': _c(MOD), 'trees': [], 'tops': _c(TOPS), 'c': [round(IX, 2), round(IY, 2)], 'seed': 83, 'arv': [200, 4.2, 30.0], 'tipos': [1, 2]}
 json.dump(d, open(os.path.join(SRC, 'perto_hirilorn.json'), 'w'), separators=(',', ':'))
 cv2.imwrite(os.path.join(SRC, 'hirilorn_prev.jpg'), cv2.cvtColor((cv2.resize(out, (600, 600))*255).astype(np.uint8), cv2.COLOR_RGB2BGR))
 print(f_h, len(b1), f_t, len(b2), 'modelos', len(MOD), 'árvores', len(TREES), 'grade', GW, GH, GW*GH)

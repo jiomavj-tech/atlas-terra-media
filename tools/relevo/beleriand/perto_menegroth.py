@@ -118,7 +118,7 @@ def _c(o):
     if isinstance(o, (np.floating, float)): return round(float(o), 3)
     if isinstance(o, np.integer): return int(o)
     return o
-d = {'nome': 'Menegroth', 'rect': [X0, Y0, X1, Y1], 'hm': f_h, 'tex': f_t, 'models': _c(MOD), 'trees': [], 'tops': _c(TOPS), 'c': [round(CX, 2), round(CY, 2)], 'seed': 41, 'arv': [260, 8.0, 21.0]}
+d = {'nome': 'Menegroth', 'rect': [X0, Y0, X1, Y1], 'hm': f_h, 'tex': f_t, 'models': _c(MOD), 'trees': [], 'tops': _c(TOPS), 'c': [round(CX, 2), round(CY, 2)], 'seed': 41, 'arv': [260, 8.0, 21.0], 'tipos': [1, 2]}
 json.dump(d, open(os.path.join(SRC, 'perto_menegroth.json'), 'w'), separators=(',', ':'))
 cv2.imwrite(os.path.join(SRC, 'menegroth_prev.jpg'), cv2.cvtColor((cv2.resize(out, (600, 600))*255).astype(np.uint8), cv2.COLOR_RGB2BGR))
 print(f_h, len(b1), f_t, len(b2), 'modelos', len(MOD), 'árvores', len(TREES), 'grade', GW, GH, GW*GH)
