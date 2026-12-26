@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.130 — Aglon de perto
+- Beleriand 3D: novo lugar de perto, o Desfiladeiro de Aglon, a passagem estreita entre o paredão de Dorthonion e um espigão de Himring, fechada por uma muralha com portão e torres de Celegorm e Curufin. O nome no mapa foi para a passagem.
+
 ## 12.129 — Helevorn de perto
 - Beleriand 3D: novo lugar de perto, o Lago Helevorn, fundo e escuro, com margens altas e matas escuras subindo para o Monte Rerir e a casa fortificada de Caranthir na margem norte. O nome no mapa foi para o meio do lago.
 
