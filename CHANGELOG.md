@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.86 — Fontes editoriais e culturais verificadas
+- Seis fontes legadas qualificadas com editoras, estúdios e textos originais; oito complementos, duas referências oficiais de edições de Nárnia e Harry Potter; consultas secundárias preservadas.
+- Seis fichas e quatro classificações revistas, distinguindo tradição, ficção, adaptação e evidência autoral.
+- Testes legados de compartilhamento e línguas sincronizados com 229 fichas; regressão integral validada.
+
 ## 12.85 — Sem árvores gigantes ao lado dos lugares
 - Mapa 3D: quando se toca num lugar, a câmera para um pouco mais longe do que a distância em que a mata miúda da 12.83 entrava, e as árvores grandes do mapa de fora ainda apareciam gigantes ao lado das casas (Minas Tirith e Ithilien, Thranduil). Agora a mata miúda vale até essa distância, numa faixa de 45 unidades em volta dos lugares abertos.
 - Script: `mapa_limpo/arvores_perto2.py` (novo, depois do `arvores_perto.py`).
