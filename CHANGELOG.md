@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.98 — Gondolin de perto
+- Beleriand em 3D: Gondolin de perto. Dentro do anel das Echoriath, a planície verde de Tumladen com árvores soltas, a colina de Amon Gwareth e a cidade branca no alto, com muralha, torres, casas, o palácio e a Torre do Rei; no pátio, as imagens das Duas Árvores, Glingal e Belthil.
+- Pode-se aproximar bem mais ali do que no resto de Beleriand, e aparecem os nomes de perto (Tumladen, Amon Gwareth e Torre do Rei), com ficha e capítulo.
+- O relevo de perto fica em `imagens/relevo/` e só é baixado quando a câmera chega perto de Gondolin.
+- Scripts: `relevo/beleriand/perto_gondolin.py`.
+
 ## 12.97 — Gelo do polo como gelo de mar
 - Globo de Arda: o gelo do polo parecia uma tampa branca e fofa, com a borda cortada. Agora é menor e cinza-azulado, com fendas escuras de água no meio e uma faixa larga de placas soltas que vão ficando raras até o mar aberto.
 - Script: `mapa_limpo/globo_gelo.py`.

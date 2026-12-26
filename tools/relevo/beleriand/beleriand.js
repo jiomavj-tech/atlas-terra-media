@@ -36,14 +36,15 @@ function build(){
 }
 function measure(){W=stage.clientWidth||360;H=stage.clientHeight||420;zFit=Math.min(W/MW*1.05,H/MH*1.6)}
 function zMin(){return Math.min(zFit*0.6,Math.min(W/MW,H/MH)*0.9)}
-function clampCam(){cam.z=Math.max(zMin(),Math.min(zFit*16,cam.z));cam.t=Math.max(0,Math.min(65,cam.t));cam.x=Math.max(0,Math.min(MW,cam.x));cam.y=Math.max(0,Math.min(MH,cam.y))}
+function perto(){return (D.perto||[]).some(p=>cam.x>p.rect[0]-6&&cam.x<p.rect[2]+6&&cam.y>p.rect[1]-6&&cam.y<p.rect[3]+6)}
+function clampCam(){cam.z=Math.max(zMin(),Math.min(zFit*(perto()?70:16),cam.z));cam.t=Math.max(0,Math.min(65,cam.t));cam.x=Math.max(0,Math.min(MW,cam.x));cam.y=Math.max(0,Math.min(MH,cam.y))}
 function req(){if(!raf)raf=requestAnimationFrame(()=>{raf=0;render()})}
 function render(){if(!box||box.hidden||!ok)return;clampCam();R.draw(cam,W,H);place();desenhaRota();const c=box.querySelector('#blrNorte span');if(c)c.style.transform=`rotate(${cam.h}deg)`}
 /* nomes: os mais importantes primeiro; um nome que encosta em outro já posto fica escondido */
 function place(){if(!names){return}
-  const lvl=cam.z<zFit*1.8?1:cam.z<zFit*4.5?2:3,placed=[];
+  const lvl=cam.z<zFit*1.8?1:cam.z<zFit*4.5?2:cam.z<zFit*10?3:4,placed=[];
   const rank={reg:0,lug:1,mt:2,agua:3},order=pins.slice().sort((a,b)=>a.p.n-b.p.n||rank[a.p.tipo]-rank[b.p.tipo]);
-  for(const q of order){const p=q.p,e=q.e;let show=p.n<=lvl;if(show&&p.tipo==='reg'&&cam.z>zFit*7)show=false;
+  for(const q of order){const p=q.p,e=q.e;let show=p.n<=lvl&&!(lvl===4&&p.n<3&&p.tipo!=='lug')&&!(lvl===4&&p.k==='Gondolin');if(show&&p.tipo==='reg'&&p.n<4&&cam.z>zFit*7)show=false;
     if(show){const [x,y]=P[p.k];const s=R.project(x,y,cam,W,H);show=s[2]>0&&s[0]>-40&&s[0]<W+40&&s[1]>-20&&s[1]<H+40;
       if(show){if(e.style.display==='none')e.style.display='';if(!q.w){q.w=e.offsetWidth;q.h=e.offsetHeight}
         const lift=p.tipo==='lug'?q.h:q.h/2,r={l:s[0]-q.w/2,r:s[0]+q.w/2,t:s[1]-lift,b:s[1]-lift+q.h};
@@ -124,16 +125,20 @@ function models(P,h){const {cyl,box,g,land,mark}=h;const WH=[0.92,0.90,0.86],ST=
   {const [x,y]=at('Angband'),z=g(x,y);mark();box(x,y,5,1.4,z-1,z+7,DK,0,[0.30,0.10,0.06]);box(x-6,y,1.6,1.6,z-1,z+9,DK,0);box(x+6,y,1.6,1.6,z-1,z+9,DK,0);land('Angband',9)}
   for(const k of ['Belegost','Nogrod']){const [x,y]=at(k),z=g(x,y);mark();box(x,y,3,0.8,z-0.8,z+5,ST,1.57,ST);land(k,5)}
 }
-let files=0;
+/* lugares de perto: casas e árvores sorteadas aqui, sempre iguais (semente fixa), para não pesar no index.html */
+function expande(p,base){const o={...p,name:p.nome,hm:base+p.hm,tex:base+p.tex,models:[...(p.models||[])],trees:[...(p.trees||[])]};let sd=p.seed||7;const rnd=()=>(sd=(sd*1103515245+12345)&0x7fffffff)/0x7fffffff;const [x0,y0,x1,y1]=p.rect;
+  if(p.arv){const [n,r0,r1]=p.arv,[cx,cy]=p.c;let k=0,t=0;while(k<n&&t++<n*60){const x=x0+3+rnd()*(x1-x0-6),y=y0+3+rnd()*(y1-y0-6),rr=Math.hypot(x-cx,(y-cy)*1.05);if(rr<r0||rr>r1)continue;o.trees.push([x,y,0.7+rnd()*0.5,Math.floor(rnd()*3),0.17+rnd()*0.07,0.33+rnd()*0.1,0.17]);k++}}
+  if(p.casas){const [n,R]=p.casas,[cx,cy]=p.c;let k=0,t=0;while(k<n&&t++<n*60){const a=rnd()*Math.PI*2,rr=Math.sqrt(0.04+rnd()*0.96)*R,x=cx+Math.cos(a)*rr,y=cy+Math.sin(a)*rr;if(Math.abs(x-cx)<1.3&&Math.abs(y-cy)<1.3)continue;const w=0.3+rnd()*0.25,d=0.25+rnd()*0.2,h=0.35+rnd()*0.45;o.models.push(['box',x,y,w/2,d/2,-0.1,h,a,'#e8e4da','#7f93a8']);k++}}
+  return o}
 function start(){if(R||busy)return;busy=true;msg.hidden=false;msg.textContent='Carregando Beleriand…';
   if(!window.AtlasRelevoFab||!window.AtlasRelevo||!window.AtlasRelevo.supported()){msg.textContent='Este aparelho não consegue mostrar o mapa em 3D.';busy=false;return}
   const A=D.arquivos,base='imagens/relevo/';
-  R=window.AtlasRelevoFab({HM:base+A.relevo,LM:base+A.luz,TEX:base+A.textura,MW,MH,id:'blrGl',details:()=>[],matas,models,perdido:()=>{ok=false;R=null;msg.hidden=false;msg.textContent='O mapa 3D parou. Feche e abra Beleriand de novo.'}});
+  R=window.AtlasRelevoFab({HM:base+A.relevo,LM:base+A.luz,TEX:base+A.textura,MW,MH,id:'blrGl',details:()=>(D.perto||[]).map(p=>expande(p,base)),matas,models,perdido:()=>{ok=false;R=null;msg.hidden=false;msg.textContent='O mapa 3D parou. Feche e abra Beleriand de novo.'}});
   R.init(stage).then(v=>{busy=false;if(!v){msg.textContent='Não consegui montar Beleriand neste aparelho.';R=null;return}
     try{R.setModels(P)}catch(e){console.warn('beleriand',e)}ok=true;msg.hidden=true;measure();cam.x=MW*0.5;cam.y=MH*0.52;cam.z=zFit*0.7;cam.t=30;cam.h=0;render();home()})
    .catch(e=>{busy=false;R=null;console.warn('beleriand',e);msg.textContent='Não consegui baixar o relevo de Beleriand. Ele precisa da internet na primeira vez, ou do Atlas aberto pelo site.'})}
 function open(k){if(!box)build();box.hidden=false;document.body.classList.add('blr-on');measure();if(ok){render();if(k)openCard(k)}else start()}
 function close(){if(!box)return;box.hidden=true;card.hidden=true;document.body.classList.remove('blr-on');cancelAnimationFrame(anim);anim=0}
-window.AtlasBeleriand={rota:id=>iniciaRota(id),passo:n=>{if(rota){passo=n;mostraPasso()}},open,close,get ok(){return ok},cam:()=>({...cam}),setCam:c=>{Object.assign(cam,c);render()},fly:(c,ms)=>new Promise(r=>fly(c,ms,r)),zFit:()=>zFit,P,card:k=>openCard(k)};
+window.AtlasBeleriand={detalhes:()=>R&&ok?R.details():[],rota:id=>iniciaRota(id),passo:n=>{if(rota){passo=n;mostraPasso()}},open,close,get ok(){return ok},cam:()=>({...cam}),setCam:c=>{Object.assign(cam,c);render()},fly:(c,ms)=>new Promise(r=>fly(c,ms,r)),zFit:()=>zFit,P,card:k=>openCard(k)};
 const btn=document.getElementById('m3BtnBeleriand');if(btn)btn.addEventListener('click',()=>open());
 })();

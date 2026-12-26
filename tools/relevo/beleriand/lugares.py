@@ -21,4 +21,6 @@ P = {
  'Ossiriand': (0.860, 0.600), 'SarnAthrad': (0.787, 0.468), 'TolGalen': (0.872, 0.787), 'Thargelion': (0.850, 0.320),
  'Helevorn': (0.876, 0.282), 'Rerir': (0.885, 0.205), 'EredLuin': (0.945, 0.560), 'Belegost': (0.945, 0.360),
  'Nogrod': (0.955, 0.475), 'Dolmed': (0.940, 0.415), 'Arvernien': (0.345, 0.835),
+ # Gondolin de perto
+ 'Tumladen': (0.3413, 0.3692), 'AmonGwareth': (0.355, 0.3674), 'TorreRei': (0.3557, 0.3595),
 }
