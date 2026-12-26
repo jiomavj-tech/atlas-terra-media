@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.101 — Menegroth de perto
+- Beleriand em 3D: Menegroth de perto. A colina das Mil Cavernas na margem do Esgalduin, com as portas e a ponte de pedra, a única entrada, no meio das faias de Doriath. Novo nome de perto: Ponte de Menegroth, com ficha.
+- Script: `relevo/beleriand/perto_menegroth.py`.
+
 ## 12.100 — Nargothrond de perto
 - Beleriand em 3D: Nargothrond de perto. O vale do Narog com o paredão do Alto Faroth na margem oeste, o terraço e as portas da fortaleza, e a ponte que Túrin mandou fazer sobre o rio; matas nas terras altas do Faroth. Novo nome de perto: Portas de Nargothrond, com ficha.
 - Thangorodrim de perto: a borda do lugar de perto passa mais devagar para o desenho de fora.

@@ -22,5 +22,5 @@ P = {
  'Helevorn': (0.876, 0.282), 'Rerir': (0.885, 0.205), 'EredLuin': (0.945, 0.560), 'Belegost': (0.945, 0.360),
  'Nogrod': (0.955, 0.475), 'Dolmed': (0.940, 0.415), 'Arvernien': (0.345, 0.835),
  # Gondolin de perto
- 'PortasNargothrond': (0.2741, 0.5838), 'Tumladen': (0.3413, 0.3692), 'AmonGwareth': (0.355, 0.3674), 'TorreRei': (0.3557, 0.3595),
+ 'PonteMenegroth': (0.5404, 0.492), 'PortasNargothrond': (0.2741, 0.5838), 'Tumladen': (0.3413, 0.3692), 'AmonGwareth': (0.355, 0.3674), 'TorreRei': (0.3557, 0.3595),
 }
