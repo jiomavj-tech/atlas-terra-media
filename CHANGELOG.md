@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.90 — Caradhras, o Chifre Vermelho
+- Mapa 3D, Moria: o Caradhras ficava na borda do lugar e aparecia como um dente de neve liso e branco, o pico do mapa de fora. O lugar agora sobe 12 unidades ao norte, e o Caradhras, o Chifre Vermelho, tem cristas, cume quebrado e rocha vermelha, com neve no alto e nas fendas.
+- Scripts: `relevo/regioes/moria.py`, `relevo/refazer_regioes.py` (acha um lugar cujo retângulo mudou).
+
 ## 12.89 — Lothlórien fechada e maior
 - Mapa 3D, Lothlórien: a Floresta Dourada era rala (bolas amarelas espalhadas num campo) e ficava como uma ilha, porque no mapa de fundo a floresta era um quadrado pequeno dentro do lugar. Agora a floresta do lugar é fechada, o dourado varia entre ouro e verde-ouro, e no mapa de fundo Lórien vai do sopé das montanhas ao Anduin, com árvores douradas e de copa redonda em volta do lugar.
 - Scripts: `relevo/regioes/lothlorien.py`, `relevo/desenhar_terra_media.py` (Lórien maior), `relevo/arvores_novas_florestas.py` (novo: acrescenta árvores só onde a floresta cresceu, sem mudar as outras). Teste do mapa 3D confere a floresta.
