@@ -26,7 +26,9 @@ jobs:
       - name: Abertura como no celular (carregamento lento, cópia guardada, versão nova)
         run: python tools/teste_abertura.py
       - name: Endereços públicos de estudos e proteção de leitura
-        run: python tools/revisao_noturna/teste_estudos_links.py
+        run: |
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/revisao_noturna/teste_estudos_biblioteca.py
       - name: Endereços e botão Voltar
         run: python tools/teste_rotas.py
       - name: Busca única no Início

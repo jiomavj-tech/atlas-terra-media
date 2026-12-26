@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.93 — Leituras conectadas entre Fé, estudos e biblioteca
+- 175 indicações bibliográficas internas para 77 estudos de Fé e 12 roteiros literários; fichas de livros também permitem voltar aos estudos relacionados.
+- As indicações distinguem edições e leituras complementares de citações de página. Conexões inversas ficam recolhidas e são ocultadas no modo leitura protegido.
+
 ## 12.92 — Compartilhar fichas bibliográficas
 - Links públicos individuais para as 82 fichas bibliográficas, com cópia, compartilhamento e navegação Voltar/Avançar.
 - No modo leitura, sinopses e conexões permanecem recolhidas ao abrir o link. PDFs, inventário e páginas de leitura nunca integram o endereço.
