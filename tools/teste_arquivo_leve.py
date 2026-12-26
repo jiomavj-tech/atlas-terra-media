@@ -28,7 +28,7 @@ for r in refs:
     if not f.exists() or not dig or hashlib.sha256(f.read_bytes()).hexdigest()[:10] != dig.group(1):
         ruins.append(r)
 confere(not ruins, f"cada arquivo existe e bate com a impressão digital do nome {ruins[:3]}")
-confere(len(s.encode()) < 13_000_000, f"index.html bem menor ({len(s.encode()) / 1e6:.1f} MB)")
+confere(len(s.encode()) < 14_000_000, f"index.html abaixo de 14 MB ({len(s.encode()) / 1e6:.1f} MB)")
 
 with sync_playwright() as p:
     nav = p.chromium.launch()
