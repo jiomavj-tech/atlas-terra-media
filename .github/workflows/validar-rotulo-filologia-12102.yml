@@ -1,0 +1,51 @@
+name: Validar rótulo de filologia
+on:
+  push:
+    branches: [rotulo-filologia-12102]
+    paths: ['tools/**','.github/workflows/validar-rotulo-filologia-12102.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Aplicar rótulo e versão
+        run: |
+          python tools/revisao_noturna/rotulo_filologia.py
+          cp index.html /tmp/atlas-filologia.html
+          python tools/revisao_noturna/rotulo_filologia.py
+          cmp /tmp/atlas-filologia.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.101'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.101'",b"window.ATLAS_VERSAO='12.102'",1))
+          Path('versao.json').write_text('{"versao":"12.102"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          assert s.startswith('# Histórico de mudanças\n\n')
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.102 — Nome claro para a filologia\n- Fé e Filosofia: o filtro agora mostra Línguas e textos (Filologia), mantendo a classificação e os estudos existentes.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar navegador
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Verificar filtro e regressões
+        run: |
+          python tools/revisao_noturna/teste_rotulo_filologia.py
+          python tools/revisao_noturna/teste_fe_progresso.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/teste_fe_trilhas.py
+          python tools/teste_fumaca.py
+      - name: Gravar versão testada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md
+          git diff --cached --quiet || git commit -m 'Clarificar o filtro de filologia no Atlas 12.102'
+          git push origin HEAD:rotulo-filologia-12102
