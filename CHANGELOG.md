@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.102 — Linha do tempo abre o mapa
+- Aba História (linha do tempo): os botões "Explorar … no mapa" não faziam nada. Agora abrem o mapa no lugar do acontecimento: a Primeira Era em Beleriand (rotas de Beren e Lúthien, dos Noldor e de Tuor, ou Angband), os Dias Antigos e Númenor no globo de Arda, e a Segunda, a Terceira e a Quarta Era no mapa da Terra-média (Azevim, Dagorlad, Campos de Lis, Erebor, Valfenda, Pelennor, Montanha da Perdição, Portos Cinzentos, Minas Tirith e Rath Dínen).
+- Scripts: `historia/historia_mapa.py` e teste `teste_historia_mapa.py`.
+
 ## 12.101 — Menegroth de perto
 - Beleriand em 3D: Menegroth de perto. A colina das Mil Cavernas na margem do Esgalduin, com as portas e a ponte de pedra, a única entrada, no meio das faias de Doriath. Novo nome de perto: Ponte de Menegroth, com ficha.
 - Script: `relevo/beleriand/perto_menegroth.py`.
