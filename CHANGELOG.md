@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.107 — Portas do Sirion de perto
+- Beleriand 3D: as Portas do Sirion de perto. Ao sul dos Lagos do Crepúsculo, o Sirion corre num desfiladeiro até um paredão e some numa caverna; por cima passa a Andram, a Longa Muralha; ao pé dela o rio volta à luz por uma boca de pedra e segue para o sul. Ficha nova "Portas do Sirion", com o capítulo de O Silmarillion. O desenho do lugar é do Atlas.
+- Script: `relevo/beleriand/perto_portas_sirion.py`.
+
 ## 12.106 — Limite de peso do arquivo principal em 14 MB
 - Projeto: o teste de peso aceita o arquivo principal do app até 14 MB (era 13 MB), para dar espaço aos lugares de perto de Beleriand que vêm a seguir. A redução do peso (carregar os desenhos 3D só quando o leitor chega perto) ficou anotada no AGENTS.md como pendente.
 
