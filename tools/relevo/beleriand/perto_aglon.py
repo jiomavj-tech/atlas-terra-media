@@ -20,8 +20,8 @@ def relevo(L, xs, ys, base, w, h):
 def pinta(L, T):
     xs, ys, n1 = T['xs'], T['ys'], T['n1']
     p = paredes(xs, ys)
-    rocha = p*suave((7.0-np.abs(xs-eixo(ys)))/3.0)*(1-T['agua'])
-    T['col'] = T['col']*(1-rocha[..., None]*0.6)+C(118, 112, 104)*(1+n1*0.12)*rocha[..., None]*0.6
+    rocha = p*suave((3.5-np.abs(xs-eixo(ys)))/1.5)*(1-T['agua'])
+    T['col'] = T['col']*(1-rocha[..., None]*0.5)+C(142, 136, 126)*(1+n1*0.12)*rocha[..., None]*0.5
     T['proprio'] = rocha
 def modelos(L):
     PE, TE = '#9a948a', '#4c4a52'
