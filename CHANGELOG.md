@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.75 — Biblioteca complementar e coleção pessoal
+- 18 fichas complementares fora da cronologia de Arda; 48 fichas incluindo o índice, sem remover as anteriores. Edições, antologias e textos em comum identificados.
+- Seis trilhas para leitura, 25 referências de estudo e 12 links de fontes medievais e traduções de terceiros em acesso livre, sem divulgar PDFs comerciais de Tolkien.
+- Inventário de exemplares e filtros por acervo/progresso no aparelho. Sinopses e conexões recolhidas no modo leitura ativo (títulos e links ainda podem revelar detalhes).
+- Correções de operações concorrentes de PDF local; ninguém recebe os arquivos do leitor.
+
 ## 12.74 — Fé e Filosofia: aprofundamentos e fontes oficiais
 - 48 novos aprofundamentos autorais (67 no total), explicando distinções entre narrativa, analogia literária e tradição católica.
 - 207 fichas preservadas e classificadas; 182 com links ao Catecismo por faixa de parágrafos, além de cartas de Tolkien, Suma e documentos oficiais: 310 referências em 186 fichas.
