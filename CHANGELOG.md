@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.85 — Sem árvores gigantes ao lado dos lugares
+- Mapa 3D: quando se toca num lugar, a câmera para um pouco mais longe do que a distância em que a mata miúda da 12.83 entrava, e as árvores grandes do mapa de fora ainda apareciam gigantes ao lado das casas (Minas Tirith e Ithilien, Thranduil). Agora a mata miúda vale até essa distância, numa faixa de 45 unidades em volta dos lugares abertos.
+- Script: `mapa_limpo/arvores_perto2.py` (novo, depois do `arvores_perto.py`).
+
 ## 12.84 — Sem linha reta na borda dos lugares
 - Mapa 3D: em terreno liso, a borda dos lugares de perto aparecia como uma linha reta de claro e escuro (nos Portos Cinzentos, ao sul do golfo e no mar a oeste). O mapa de fora ganha na tela um granulado e a neve que a textura dos lugares não tinha. Agora, nas últimas 8 unidades até a borda, o lugar faz na tela a mesma conta de cor do mapa de fora, com as mesmas imagens, e passa aos poucos para ela.
 - Script: `mapa_limpo/emenda_grao.py` (novo). Teste do mapa 3D confere a emenda.
