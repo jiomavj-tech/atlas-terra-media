@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.77 — Revisão aprofundada de todas as fichas de Fé
+- 140 novos aprofundamentos: 50 estudos Tolkien, 45 cultura e 45 cinema; as 207 fichas anteriores contam agora com ensaios originais.
+- 31 novas fontes verificadas, incluindo cartas do Tolkien Estate, edição autorizada de Vinyar Tengwar 43, pesquisas acadêmicas e documentos oficiais católicos.
+- 11 fichas corrigidas; relação da lista de 45 filmes com a cultura católica explicitada sem confundir indicação cultural com aprovação dogmática, classificação etária ou intenção autoral.
+
 ## 12.76 — Fontes católicas, estudos e Contos Inacabados
 - Nova aba Fontes católicas: 18 documentos e textos clássicos, cinco grupos, indicações de leitura e links institucionais (incluindo PDFs oficiais quando disponíveis). Distingue Magistério, Escritura, teologia clássica e interpretação literária.
 - Catálogo antigo: 12 temas preservados, 13 links diretos de referência secundária e atalhos Teia/História corrigidos.
