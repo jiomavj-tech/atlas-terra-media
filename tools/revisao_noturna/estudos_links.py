@@ -17,6 +17,36 @@ if 'ids:()=>DATA.map(d=>d[0])' not in seg:
  assert seg.count(old)==1
  seg=seg.replace(old,'window.AtlasFe={ids:()=>DATA.map(d=>d[0]),open:open,',1)
  put(a,b,seg)
+# Selecione somente fichas bibliográficas públicas. A seleção inicial e a re-renderização
+# por modo leitura não devem transformar a rota genérica da biblioteca em uma ficha.
+a=S.rfind('<script',0,S.index('window.AtlasBiblioteca={'));b=S.index('</script>',a);seg=S[a:b]
+def livro_patch(old,new):
+ global seg
+ if new in seg:return
+ assert seg.count(old)==1,old[:110]
+ seg=seg.replace(old,new,1)
+livro_patch('let fichaAtual=null;', """let fichaAtual=null,livroRota='';
+function escolherRotaLivro(w){
+ const id=w&&bibliografico(w)?w.id:'';
+ if(id!==livroRota){livroRota=id;document.dispatchEvent(new CustomEvent('atlas:estudo-rota'))}
+}
+function controleLinkLivro(w){
+ if(!bibliografico(w))return;
+ const box=el('div');box.className='atlas-study-share';
+ const status=el('span');status.className='atlas-study-share-status';status.setAttribute('role','status');
+ box.append(chip('🔗 Copiar link desta ficha',()=>{
+  escolherRotaLivro(w);window.AtlasEstudosLinks?.copiarLivro(w.id,status)
+ }),status);detail.append(box)
+}
+new MutationObserver(()=>{if(document.body.dataset.view!=='obras')escolherRotaLivro(null)})
+ .observe(document.body,{attributes:true,attributeFilter:['data-view']});""")
+livro_patch('function show(w,revelar=false){fichaAtual=w;', 'function show(w,revelar=false,registrar=true){fichaAtual=w;if(registrar)escolherRotaLivro(w);')
+livro_patch("detail.append(el('h3',w.title));if(!revelar", "detail.append(el('h3',w.title));controleLinkLivro(w);if(!revelar")
+livro_patch('window.AtlasBiblioteca={buscar(t)', 'window.AtlasBiblioteca={ids:()=>catalog.filter(bibliografico).map(w=>w.id),rotaId:()=>livroRota,limparRota:()=>escolherRotaLivro(null),buscar(t)')
+livro_patch("if(sel){sel.value='obras';sel.dispatchEvent(new Event('change'))}q.value=", "if(sel&&document.body.dataset.view!=='obras'){sel.value='obras';sel.dispatchEvent(new Event('change'))}q.value=")
+livro_patch('iniciarTrilhas();render();show(catalog[0]);','iniciarTrilhas();render();show(catalog[0],false,false);')
+livro_patch('if(fichaAtual)show(fichaAtual)});','if(fichaAtual)show(fichaAtual,false,false)});')
+put(a,b,seg)
 # Insira o novo módulo depois que as duas APIs existem, imediatamente antes
 # do roteador que lidará com as novas rotas.
 mark='<script id="atlas-estudos-links-js">'
