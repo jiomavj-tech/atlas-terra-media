@@ -78,6 +78,8 @@ jobs:
         run: python tools/teste_mapa_3d_nitido.py
       - name: Beleriand em 3D
         run: python tools/teste_beleriand.py
+      - name: Linha do tempo abre o mapa
+        run: python tools/teste_historia_mapa.py
       - name: Botão de compartilhar
         run: python tools/teste_compartilhar_atlas.py
       - name: Estudos linguísticos offline (360 e 400 px)
