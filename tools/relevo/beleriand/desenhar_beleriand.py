@@ -42,7 +42,11 @@ LAKES = {'Mithrim': [(0.259, 0.138), (0.272, 0.131), (0.287, 0.139), (0.291, 0.1
  'Aelin-uial 1': [(0.443, 0.598), (0.455, 0.596), (0.458, 0.612), (0.446, 0.614)],
  'Aelin-uial 2': [(0.452, 0.618), (0.463, 0.617), (0.466, 0.632), (0.454, 0.634)]}
 lakes = np.zeros((H, W), np.float32)
-for L_ in LAKES.values(): lakes = np.maximum(lakes, warp(poly(L_, 2), 0.35))
+for L_ in LAKES.values():
+    # contorno arredondado: o polígono vira uma mancha suave, cortada no meio da borda e ondulada pelo ruído
+    m = cv2.GaussianBlur(poly(L_, 1), (0, 0), 5)
+    m = np.clip((m-0.5+noise(60, 3, 160)*0.12)*6+0.5, 0, 1)
+    lakes = np.maximum(lakes, warp(m, 0.3))
 # Tol Sirion: o rio se abre num lago estreito em volta da ilha
 lakes = np.maximum(lakes, blob(0.398, 0.29, 0.010, 1.0, 1.0, 1.6) > 0.5)
 lakes = np.where(blob(0.398, 0.29, 0.0042, 1.0, 1.0, 1.5) > 0.5, 0, lakes).astype(np.float32)
@@ -117,10 +121,10 @@ mount = np.zeros((H, W), np.float32)
 for pts, w, h in MT: mount = np.maximum(mount, rng_(pts, w, h))
 # Echoriath: o anel de montanhas em volta da planície de Tumladen; os Crissaegrim ao sul
 ang = np.arctan2((my-0.36*H), (mx-0.355*W)); rad = np.hypot(mx-0.355*W, (my-0.36*H)*1.05)/W
-anel = np.exp(-((rad-0.032)/0.011)**2)*(0.62+0.12*np.sin(ang*7)+0.08*np.sin(ang*13+1))*(0.8+0.4*ridgeN)
+anel = np.exp(-((rad-0.032)/0.010)**2)*(0.50+0.08*np.sin(ang*7)+0.05*np.sin(ang*13+1))*(0.85+0.3*ridgeN)
 anel = warp(anel.astype(np.float32), 0.25)
 mount = np.maximum(mount, anel)
-cris = blob(0.36, 0.402, 0.010, 0.82)+blob(0.385, 0.395, 0.008, 0.72)+blob(0.335, 0.398, 0.008, 0.7)
+cris = np.maximum(np.maximum(blob(0.36, 0.402, 0.008, 0.58), blob(0.385, 0.395, 0.007, 0.52)), blob(0.335, 0.398, 0.007, 0.5))
 tumladen = np.clip((0.024-rad)/0.006, 0, 1)
 HILLS = [  # (u, v, raio, altura)
  (0.672, 0.225, 0.012, 0.62),   # Himring
@@ -150,9 +154,9 @@ thang = np.maximum(thang, blob(0.48, 0.072, 0.035, 0.30))
 # Andram, a Longa Muralha: o terreno ao norte fica mais alto e cai de uma vez ao longo da linha
 AND = [(0.285, 0.645), (0.32, 0.655), (0.37, 0.662), (0.42, 0.664), (0.47, 0.665), (0.52, 0.667), (0.58, 0.666), (0.64, 0.666), (0.70, 0.668), (0.735, 0.672)]
 norte = poly([(0.27, 0.40)]+AND+[(0.76, 0.672), (0.76, 0.40)], 2.5)
-norte = warp(norte, 0.25)*np.clip((V-0.48)/0.12, 0, 1)*np.clip((U-0.27)/0.03, 0, 1)*np.clip((0.76-U)/0.03, 0, 1)
+norte = warp(norte, 0.9)*np.clip((V-0.48)/0.12, 0, 1)*np.clip((U-0.27)/0.03, 0, 1)*np.clip((0.76-U)/0.03, 0, 1)
 base = 0.05+0.035*noise(6, 4, 106)
-hgt = landB*(base+hills+dorhill+norte*0.12+mount*(0.45+0.55*ridgeN)+cris*(0.4+0.6*ridgeN))
+hgt = landB*(base+hills+dorhill+norte*0.12+mount*(0.45+0.55*ridgeN)+cris*(0.5+0.4*ridgeN))
 hgt = np.maximum(hgt, thang*landB)
 hgt = hgt*(1-tumladen)+tumladen*0.26*landB
 hgt = np.maximum(hgt, blob(0.355, 0.36, 0.0035, 0.33)*landB)   # Amon Gwareth, a colina de Gondolin
