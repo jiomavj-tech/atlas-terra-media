@@ -25,6 +25,13 @@ m = re.search(r'TREES=(\[\[.*?\]\])', seg)
 T = json.loads(m.group(1)); n0 = len(T)
 chave = {(t[0], t[1]) for t in T}
 T += [t for t in novo if (t[0], t[1]) not in chave]
+# as árvores da Floresta Dourada são mallorns: copa dourada, como as do lugar de perto
+LOR = np.array([(0.482,0.432),(0.515,0.428),(0.534,0.448),(0.538,0.478),(0.522,0.494),(0.496,0.488),(0.484,0.465)]) * [W, H]
+dentro = lambda x, y: cv2.pointPolygonTest(LOR.astype(np.float32).reshape(-1, 1, 2), (float(x), float(y)), True) > -3
+for t in T:
+    if 470 < t[0] < 535 and 370 < t[1] < 440 and dentro(t[0], t[1]):
+        h = (int(t[0] * 7919 + t[1] * 104729) % 100) / 100.0
+        t[2], t[3], t[4] = round(0.60 + 0.12 * h, 2), round(0.50 + 0.10 * h, 2), round(0.20 + 0.04 * h, 2)
 seg = seg[:m.start(1)] + json.dumps(T, separators=(',', ':')) + seg[m.end(1):]
 s = s[:a] + seg + s[b:]
 open(IDX, 'w', encoding='utf-8').write(s)
