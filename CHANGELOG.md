@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.113 — Eglarest de perto
+- Beleriand 3D: Eglarest de perto. O porto do sul das Falas, cidade de Círdan, na foz do Nenning: dois molhes de pedra com torrinhas na ponta abraçando o porto, navios, as casas brancas da cidade e a torre. O desenho é do Atlas.
+- Projeto: a base comum dos lugares de perto agora usa a cor da água do mapa de fora onde ele já tem água, para o mar não aparecer como um quadrado. Script do lugar: `relevo/beleriand/perto_eglarest.py`.
+
 ## 12.112 — Himring de perto
 - Beleriand 3D: Himring de perto. De perto a colina fica larga e de topo plano, como o livro a descreve, sem a ponta fina de longe; no alto, a fortaleza de Maedhros: muralha redonda com torres, a torre de vigia, o salão e o portão virado para o sul. O desenho é do Atlas.
 - Projeto: os lugares de perto de Beleriand agora podem usar uma base comum (`relevo/beleriand/perto_base.py`: relevo, luz, emenda, tom e cor da água iguais aos do mapa de fora). Script do lugar: `relevo/beleriand/perto_himring.py`.
