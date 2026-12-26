@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.111 — Hírilorn de perto
+- Beleriand 3D: Hírilorn de perto. Na mata de faias de Neldoreth, ao norte de Doriath, a maior das faias: três troncos lisos que saem juntos do chão e abrem para cima, cada um com a sua copa, e entre eles a casa nos galhos onde Thingol prendeu Lúthien. Ficha nova "Hírilorn", com o capítulo de Beren e Lúthien. O desenho do lugar é do Atlas.
+- Script: `relevo/beleriand/perto_hirilorn.py`.
+
 ## 12.110 — Vinyamar de perto
 - Beleriand 3D: Vinyamar de perto. Os salões de Turgon em Nevrast, num terraço ao pé do monte Taras, virados para o mar: o salão comprido com a colunata na frente, as alas dos lados, o muro baixo e a escada para o caminho da praia. De perto, o monte Taras fica mais baixo e largo, sem a ponta fina que ele tem de longe. O desenho do lugar é do Atlas.
 - Script: `relevo/beleriand/perto_vinyamar.py`.
