@@ -56,7 +56,7 @@ function openCard(k){const p=D.lugares.find(q=>q.k===k);if(!p)return;
   const caps=p.caps.map(c=>'cap. '+c+' ('+esc(D.caps[c])+')').join('; ');
   card.innerHTML=`<button type="button" class="blr-cx" aria-label="Fechar">✕</button><b>${esc(p.nome)}</b>${p.outros?'<i>'+esc(p.outros)+'</i>':''}<p>${esc(p.txt)}</p><small>O Silmarillion: ${caps}</small><button type="button" class="blr-go">Aproximar</button>`;
   card.hidden=false;card.querySelector('.blr-cx').onclick=()=>{card.hidden=true};
-  card.querySelector('.blr-go').onclick=()=>{const [x,y]=P[k];fly({x,y,z:Math.max(cam.z,zFit*(p.tipo==='reg'?2.6:5)),t:50},1100)};
+  card.querySelector('.blr-go').onclick=()=>{const [x,y]=P[k];fly({x,y,z:Math.max(cam.z,zFit*(p.tipo==='reg'?2.6:5)),t:k==='Gondolin'?22:50},1100)};
   for(const q of pins)q.e.classList.toggle('on',q.p.k===k)}
 function gestures(){const pts=new Map();let last=null,moved=false,g0=null,lastTap=null;
   const mid=()=>{const a=[...pts.values()];const x=(a[0].x+a[1].x)/2,y=(a[0].y+a[1].y)/2,d=Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y),ang=Math.atan2(a[1].y-a[0].y,a[1].x-a[0].x)*180/Math.PI;return {x,y,d,ang}};

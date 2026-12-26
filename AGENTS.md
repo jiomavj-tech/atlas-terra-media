@@ -109,7 +109,7 @@ Os textos visíveis ficam em **português do Brasil**. Os nomes seguem a traduç
 - Nomes em português seguem a edição Martins Fontes (Lenita Esteves), que é a do dono: Montanha da Perdição, Templo da Colina, Rei dos Bruxos, Torre Escura, Tûk (com circunflexo, como nas árvores genealógicas impressas; o "Túk" do texto do PDF é erro de digitalização), Tuqueburgo, Terra dos Buques. Nomes de hobbits seguem as árvores do Apêndice C (Fossador, Roliço, Covas, Justa-Correia, Pé-Soberbo, Boncorpo, Corneteiro, Texugo, Jardineiro, Lindofilho).
 - **Antes de revisar nomes, leia `tools/livros/REFERENCIA_MARTINS_FONTES.md`**: tabela de nomes, sobrenomes de hobbits, calendário e cuidados com os PDFs. Nunca coloque texto dos livros no repositório (ele é público); os PDFs ficam com o dono.
 
-## Beleriand em 3D (12.92)
+## Beleriand em 3D (12.95)
 - Segundo mapa 3D, da Primeira Era (O Silmarillion). Abre pelo botão 🌊 Beleriand do mapa e pela ficha de Beleriand no globo (`window.AtlasBeleriand.open()`), numa tela cheia própria (`#blrBox`).
 - O motor do relevo virou fábrica: `window.AtlasRelevoFab({HM,LM,TEX,MW,MH,id,details,matas,models})` monta outro mapa; `window.AtlasRelevo` continua sendo a Terra-média, igual a antes (`tools/relevo/beleriand/motor_fab.py`).
 - Exceção à regra de embutir: o relevo, a luz e a textura de Beleriand ficam em `imagens/relevo/beleriand-*` e só são baixados quando o leitor abre Beleriand, para não pesar na abertura do app. Por isso Beleriand só abre servido por http (site ou teste com servidor), não com o arquivo aberto direto do disco. O canal azul do relevo guarda a densidade das matas.

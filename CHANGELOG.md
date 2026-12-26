@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## 12.95 — Beleriand em 3D
+- Mapa 3D: Beleriand, as terras da Primeira Era que afundaram no mar, agora em 3D como a Terra-média. Abre pelo botão 🌊 Beleriand no mapa e pela ficha de Beleriand no globo de Arda.
+- Relevo próprio, desenhado pelo Atlas seguindo o mapa de O Silmarillion: as Thangorodrim, as Ered Wethrin, Hithlum, Dorthonion, o anel das Echoriath em volta de Gondolin, Doriath, Ossiriand com os sete rios, a Andram e a Baía de Balar.
+- 70 lugares com ficha curta e o capítulo de O Silmarillion; construções simples em Gondolin, Tol Sirion, Himring, os portos das Falas, Menegroth, Nargothrond e os portões de Angband.
+- O relevo de Beleriand fica fora do arquivo principal e só é baixado quando o leitor abre Beleriand, para não deixar a abertura do app mais lenta.
+- Scripts: `relevo/beleriand/` e teste `teste_beleriand.py`.
+
 ## 12.94 — Correspondência de Tolkien: consulta documental
 - 12 fichas de correspondência qualificadas: seleção autoral do espólio, excerto parcial da Carta 43 e sete cartas não disponíveis nessa seleção.
 - Edição comercial brasileira ampliada de 2023 com alternativa Apple Books Brasil nas fichas e na biblioteca; nenhuma transcrição ou PDF integral acrescentado.

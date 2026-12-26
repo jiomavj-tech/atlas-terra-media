@@ -1,4 +1,4 @@
-"""Testa Beleriand em 3D (12.92). Uso: python tools/teste_beleriand.py [pasta para fotos]
+"""Testa Beleriand em 3D (12.95). Uso: python tools/teste_beleriand.py [pasta para fotos]
 
 Nos dados: os três arquivos de Beleriand em imagens/relevo/ com a impressão digital certa no nome, os lugares com
 ficha e capítulo, o botão no mapa e o motor virado fábrica sem mudar a Terra-média. No navegador (servido por http):
