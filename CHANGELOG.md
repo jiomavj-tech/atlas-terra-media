@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.152 — Pedra mais natural nos lugares de perto
+- Beleriand 3D: nos 25 lugares de perto, a pedra cinza agora aparece só nas encostas bem íngremes e leva um pouco da cor do lugar. Antes, morros e serras inteiros ficavam acinzentados de perto (Tarn Aeluin, Aglon, Amon Ereb, Himring e outros), diferente do mapa de longe.
+
 ## 12.151 — Portões dos anões cavados na montanha
 - Beleriand 3D: os portões de Nogrod e Belegost foram refeitos cavados na montanha. Agora cada portão fica num nicho de paredes a prumo aberto num contraforte arredondado da encosta, com a porta escura numa moldura clara, duas colunas altas meio embutidas na rocha, o lintel com faixa dourada, duas estátuas de anões de guarda, o pátio lajeado e a escadaria descendo para a estrada. Não há mais bloco de pedra solto em cima do morro.
 
