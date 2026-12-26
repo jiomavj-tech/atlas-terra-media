@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.116 — Cabed-en-Aras de perto
+- Beleriand 3D: Cabed-en-Aras de perto. O desfiladeiro fundo e estreito do Teiglin, de paredes de pedra quase a prumo e o rio correndo entre pedras lá embaixo, onde Túrin matou Glaurung e onde Nienor e depois o próprio Túrin morreram. O desenho é do Atlas.
+- Script: `relevo/beleriand/perto_cabed_en_aras.py`.
+
 ## 12.115 — Amon Rûdh de perto
 - Beleriand 3D: Amon Rûdh de perto. A colina nua e solitária, de encostas de pedra e o alto largo coberto de flores vermelhas, com a porta escondida da casa de Mîm numa saliência da encosta sul, onde Túrin e o seu bando se abrigaram. De perto ela fica mais baixa e larga, sem a ponta fina de longe. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_amon_rudh.py`.
