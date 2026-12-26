@@ -125,11 +125,15 @@ function models(P,h){const {cyl,box,g,land,mark}=h;const WH=[0.92,0.90,0.86],ST=
   {const [x,y]=at('Angband'),z=g(x,y);mark();box(x,y,5,1.4,z-1,z+7,DK,0,[0.30,0.10,0.06]);box(x-6,y,1.6,1.6,z-1,z+9,DK,0);box(x+6,y,1.6,1.6,z-1,z+9,DK,0);land('Angband',9)}
   for(const k of ['Belegost','Nogrod']){const [x,y]=at(k),z=g(x,y);mark();box(x,y,3,0.8,z-0.8,z+5,ST,1.57,ST);land(k,5)}
 }
-let files=0;
+/* lugares de perto: casas e árvores sorteadas aqui, sempre iguais (semente fixa), para não pesar no index.html */
+function expande(p,base){const o={...p,name:p.nome,hm:base+p.hm,tex:base+p.tex,models:[...(p.models||[])],trees:[...(p.trees||[])]};let sd=p.seed||7;const rnd=()=>(sd=(sd*1103515245+12345)&0x7fffffff)/0x7fffffff;const [x0,y0,x1,y1]=p.rect;
+  if(p.arv){const [n,r0,r1]=p.arv,[cx,cy]=p.c;let k=0,t=0;while(k<n&&t++<n*60){const x=x0+3+rnd()*(x1-x0-6),y=y0+3+rnd()*(y1-y0-6),rr=Math.hypot(x-cx,(y-cy)*1.05);if(rr<r0||rr>r1)continue;o.trees.push([x,y,0.7+rnd()*0.5,Math.floor(rnd()*3),0.17+rnd()*0.07,0.33+rnd()*0.1,0.17]);k++}}
+  if(p.casas){const [n,R]=p.casas,[cx,cy]=p.c;let k=0,t=0;while(k<n&&t++<n*60){const a=rnd()*Math.PI*2,rr=Math.sqrt(0.04+rnd()*0.96)*R,x=cx+Math.cos(a)*rr,y=cy+Math.sin(a)*rr;if(Math.abs(x-cx)<1.3&&Math.abs(y-cy)<1.3)continue;const w=0.3+rnd()*0.25,d=0.25+rnd()*0.2,h=0.35+rnd()*0.45;o.models.push(['box',x,y,w/2,d/2,-0.1,h,a,'#e8e4da','#7f93a8']);k++}}
+  return o}
 function start(){if(R||busy)return;busy=true;msg.hidden=false;msg.textContent='Carregando Beleriand…';
   if(!window.AtlasRelevoFab||!window.AtlasRelevo||!window.AtlasRelevo.supported()){msg.textContent='Este aparelho não consegue mostrar o mapa em 3D.';busy=false;return}
   const A=D.arquivos,base='imagens/relevo/';
-  R=window.AtlasRelevoFab({HM:base+A.relevo,LM:base+A.luz,TEX:base+A.textura,MW,MH,id:'blrGl',details:()=>(D.perto||[]).map(p=>({...p,name:p.nome,hm:base+p.hm,tex:base+p.tex})),matas,models,perdido:()=>{ok=false;R=null;msg.hidden=false;msg.textContent='O mapa 3D parou. Feche e abra Beleriand de novo.'}});
+  R=window.AtlasRelevoFab({HM:base+A.relevo,LM:base+A.luz,TEX:base+A.textura,MW,MH,id:'blrGl',details:()=>(D.perto||[]).map(p=>expande(p,base)),matas,models,perdido:()=>{ok=false;R=null;msg.hidden=false;msg.textContent='O mapa 3D parou. Feche e abra Beleriand de novo.'}});
   R.init(stage).then(v=>{busy=false;if(!v){msg.textContent='Não consegui montar Beleriand neste aparelho.';R=null;return}
     try{R.setModels(P)}catch(e){console.warn('beleriand',e)}ok=true;msg.hidden=true;measure();cam.x=MW*0.5;cam.y=MH*0.52;cam.z=zFit*0.7;cam.t=30;cam.h=0;render();home()})
    .catch(e=>{busy=false;R=null;console.warn('beleriand',e);msg.textContent='Não consegui baixar o relevo de Beleriand. Ele precisa da internet na primeira vez, ou do Atlas aberto pelo site.'})}

@@ -108,13 +108,7 @@ MOD.append(['wall', [[CX+math.cos(a)*4.7, CY+math.sin(a)*4.7] for a in np.linspa
 for k in range(10):
     a = k/10*2*math.pi+0.15; x, y = CX+math.cos(a)*4.7, CY+math.sin(a)*4.7; z = gz(x, y)
     MOD.append(['cylA', round(x, 2), round(y, 2), z-0.3, z+1.7, 0.32, 0.3, 8, WH]); MOD.append(['cylA', round(x, 2), round(y, 2), z+1.7, z+2.3, 0.36, 0.0, 8, RF])
-casas = 0
-while casas < 70:
-    a = rng.uniform(0, 2*math.pi); rr = math.sqrt(rng.uniform(0.04, 1))*4.1; x, y = CX+math.cos(a)*rr, CY+math.sin(a)*rr
-    if abs(x-CX) < 1.3 and abs(y-CY) < 1.3: continue
-    if min(abs(math.atan2(y-CY, x-CX)-q) % (math.pi/2) for q in (0,)) < 0.08: continue
-    w, d, h = rng.uniform(0.3, 0.55), rng.uniform(0.25, 0.45), rng.uniform(0.35, 0.8); z = gz(x, y)
-    MOD.append(['boxA', round(x, 2), round(y, 2), round(w/2, 3), round(d/2, 3), z-0.1, z+h, round(a, 2), WH, RF]); casas += 1
+# as casas e as árvores de Tumladen são sorteadas no aparelho (casas, arv), para não pesar no index.html
 # palácio e a Torre do Rei; no pátio, as imagens das Duas Árvores (Glingal, dourada, e Belthil, prateada)
 MOD.append(['boxA', CX-0.3, CY+0.2, 0.9, 0.6, zt-0.1, zt+1.1, 0.0, WH, RF])
 MOD.append(['cylA', CX+0.55, CY-0.35, zt-0.1, zt+5.6, 0.5, 0.42, 10, WH])
@@ -122,19 +116,13 @@ MOD.append(['cylA', CX+0.55, CY-0.35, zt+5.6, zt+6.6, 0.55, 0.0, 10, GO])
 MOD.append(['treeW', CX-0.6, CY-0.7, zt, 3.0])
 MOD.append(['cylA', CX+0.2, CY-0.9, zt, zt+0.5, 0.05, 0.04, 5, '#8a6a3a']); MOD.append(['blobA', CX+0.2, CY-0.9, zt+0.4, [[0.3, 0], [0.42, 0.2], [0.34, 0.45], [0, 0.55]], 8, GO])
 TOPS.append([round(CX, 2), round(CY, 2), 2.0, 5.0])
-# árvores esparsas em Tumladen
 TREES = []
-while len(TREES) < 160:
-    x, y = rng.uniform(X0+3, X1-3), rng.uniform(Y0+3, Y1-3); rr = math.hypot(x-CX, (y-CY)*1.05)
-    if rr < 6.5 or rr > 18.5: continue
-    c = (0.20+rng.uniform(-0.03, 0.04), 0.38+rng.uniform(-0.05, 0.05), 0.17)
-    TREES.append([round(x, 2), round(y, 2), round(rng.uniform(0.7, 1.2), 2), int(rng.integers(0, 3)), round(c[0], 2), round(c[1], 2), round(c[2], 2)])
 def _c(o):
     if isinstance(o, (list, tuple, np.ndarray)): return [_c(v) for v in o]
     if isinstance(o, (np.floating, float)): return round(float(o), 3)
     if isinstance(o, np.integer): return int(o)
     return o
-d = {'nome': 'Gondolin', 'rect': [X0, Y0, X1, Y1], 'hm': f_h, 'tex': f_t, 'models': _c(MOD), 'trees': _c(TREES), 'tops': _c(TOPS)}
+d = {'nome': 'Gondolin', 'rect': [X0, Y0, X1, Y1], 'hm': f_h, 'tex': f_t, 'models': _c(MOD), 'trees': [], 'tops': _c(TOPS), 'c': [round(CX, 2), round(CY, 2)], 'seed': 23, 'casas': [70, 4.1], 'arv': [160, 6.5, 18.5]}
 json.dump(d, open(os.path.join(SRC, 'perto_gondolin.json'), 'w'), separators=(',', ':'))
 cv2.imwrite(os.path.join(SRC, 'gondolin_prev.jpg'), cv2.cvtColor((cv2.resize(out, (700, 710))*255).astype(np.uint8), cv2.COLOR_RGB2BGR))
 print(f_h, len(b1), f_t, len(b2), 'modelos', len(MOD), 'árvores', len(TREES), 'grade', GW, GH, GW*GH)
