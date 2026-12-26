@@ -5,6 +5,7 @@
 - Aman e as ilhas com detalhe fino (bosques miúdos e variação de cor), para não parecerem borrados de perto.
 - Scripts: `mapa_limpo/globo_gelo.py` (novo, roda sobre o globo da 12.71), `relevo/desenhar_arda.py`.
 - Teste da leitura por obra: espera a escolha ser gravada antes de recarregar a página (às vezes a gravação se perdia e o teste falhava sem defeito no app).
+- Teste da leitura por obra servido por http, como no GitHub Pages: em file:// o localStorage às vezes voltava vazio depois de recarregar (a espera acima não bastou).
 
 ## 12.71 — Globo de Arda sem a mancha no polo, e a foz do Lhûn
 - Globo de Arda: o gelo do polo era uma mancha branca borrada, com riscos em volta, que tomava a tela de perto (observação do usuário, com fotos). A cor agora é calculada em cada ponto do globo, e não nos cantos dos triângulos que se espremem no polo; o gelo dos polos é desenhado pelo próprio globo, com borda recortada, sem esticar a imagem; e a emenda do mapa fica por dentro dele, sem os riscos em leque.
