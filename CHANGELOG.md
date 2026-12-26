@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.131 — Portos de Balar de perto
+- Beleriand 3D: novo lugar de perto, os portos de Círdan na Ilha de Balar, feitos depois da queda de Eglarest e Brithombar, com molhes, navios, casas e a torre.
+
 ## 12.130 — Aglon de perto
 - Beleriand 3D: novo lugar de perto, o Desfiladeiro de Aglon, a passagem estreita entre o paredão de Dorthonion e um espigão de Himring, fechada por uma muralha com portão e torres de Celegorm e Curufin. O nome no mapa foi para a passagem.
 
