@@ -1,0 +1,854 @@
+[
+  {
+    "id": "teo-niggle",
+    "area": "Escatologia",
+    "title": "Folha de Cisco (Leaf by Niggle): arte, caridade e purificação",
+    "people": "Niggle; Parish",
+    "work": "Leaf, by Niggle / Folha de Cisco (1945); Tree and Leaf / Árvore e Folha (1964)",
+    "context": "O conto põe um artista diante da tensão entre sua obra incompleta, o próximo e uma viagem inevitável. Priscilla Tolkien, filha do autor, interpreta o texto como exposição imaginativa da purificação e informa seu contexto autobiográfico.",
+    "interpretation": "É uma ligação católica especialmente documentada, distinta de uma hipótese isolada de leitores de O Senhor dos Anéis. A viagem do artista e sua transformação podem ser estudadas em relação ao purgatório; as imagens do conto não definem a realidade do além.",
+    "basis": "CIC 1030–1032; 1822–1829; 2500–2503; Folha de Niggle",
+    "question": "Como o artista pode dedicar-se à beleza sem abandonar os deveres concretos da caridade?",
+    "classification": "Interpretação religiosa documentada pela filha de Tolkien; analogia poética, não descrição dogmática.",
+    "sources": [
+      [
+        "Priscilla Tolkien — estudo de Leaf, by Niggle, Tolkien Estate",
+        "https://www.tolkienestate.com/writing/priscilla-tolkien-leaf-by-niggle/"
+      ],
+      [
+        "São João Paulo II — Carta aos Artistas",
+        "https://www.vatican.va/content/john-paul-ii/pt/letters/1999/documents/hf_jp-ii_let_23041999_artists.html"
+      ],
+      [
+        "HarperCollins Brasil — Árvore e Folha (edição brasileira comercial)",
+        "https://harpercollins.com.br/products/arvore-e-folha-jrr-tolkien"
+      ]
+    ],
+    "essay": [
+      [
+        "A obra que não o dispensa do próximo",
+        "O interesse genuíno do artista pela própria criação convive com exigências que interrompem seus planos. A tensão não faz da arte um obstáculo necessário à vida moral; pergunta se o talento pode ser vivido em relação à responsabilidade por outra pessoa."
+      ],
+      [
+        "A purificação e o acabamento",
+        "A narrativa apresenta uma transformação cuja finalidade ultrapassa resolver problemas de técnica artística. A imaginação de Tolkien aproxima a perfeição da obra da maturidade de quem a cria. A leitura católica encontra um paralelo na purificação e na cooperação com a graça, mas não permite deduzir mecanismos ou duração do purgatório."
+      ],
+      [
+        "Guia de leitura",
+        "Compare as responsabilidades de Niggle antes e depois da viagem; examine a diferença entre a obra possuir valor e o artista possuir direito absoluto sobre o tempo dos demais. Use o estudo de Priscilla como contexto e o CIC como fonte doutrinal."
+      ]
+    ]
+  },
+  {
+    "id": "teo-mythopoeia",
+    "area": "Poética",
+    "title": "Mitopeia (Mythopoeia): mito, imaginação e verdade",
+    "people": "J. R. R. Tolkien; C. S. Lewis",
+    "work": "Mythopoeia / Mitopeia, publicado em Árvore e Folha (edição de 1988); On Fairy-Stories",
+    "context": "O poema relaciona-se à discussão sobre o valor dos mitos que Tolkien manteve com Lewis. Sua publicação em Tree and Leaf aproxima a poesia das reflexões autorais sobre contos de fadas e subcriação.",
+    "interpretation": "A imaginação pode reconhecer ou comunicar aspectos da realidade humana por uma forma inventada. Essa possibilidade não identifica qualquer mito com história real nem dispensa o exame racional da verdade religiosa.",
+    "basis": "CIC 2500–2503; Fides et ratio; On Fairy-Stories",
+    "question": "Em que sentido uma narrativa ficcional pode conter verdade sem pretender ser um relato histórico?",
+    "classification": "Poética autoral documentada; comparação filosófica.",
+    "sources": [
+      [
+        "Daniel Lauzon — poesia de Tolkien e Mythopoeia, Tolkien Estate",
+        "https://www.tolkienestate.com/writing/the-adventures-of-tom-bombadil-and-other-poetry/"
+      ],
+      [
+        "Diego Klautau — Medieval Realism and Mythopoeia (2021), Journal of Tolkien Research",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol13/iss2/8/"
+      ],
+      [
+        "São João Paulo II — Fides et ratio",
+        "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html"
+      ],
+      [
+        "HarperCollins Brasil — Árvore e Folha (inclui Mitopeia; edição brasileira comercial)",
+        "https://harpercollins.com.br/products/arvore-e-folha-jrr-tolkien"
+      ]
+    ],
+    "essay": [
+      [
+        "O mundo imaginado e a finalidade da verdade",
+        "Uma ficção pode construir acontecimentos imaginários para que o leitor examine uma possibilidade moral ou experimente o significado de um bem. Essa função não requer que os personagens tenham existido na história."
+      ],
+      [
+        "O valor das distinções",
+        "Lewis e Tolkien oferecem aproximações à fé pela imaginação; o cristianismo também afirma verdades sobre acontecimentos históricos concretos. Uma leitura rigorosa distingue o modo como um mito comunica sentido de uma afirmação sobre o que ocorreu realmente."
+      ],
+      [
+        "Exercício",
+        "Compare uma imagem de Mythopoeia com uma passagem de On Fairy-Stories. Indique em qual gênero cada texto argumenta e quais conclusões podem ser sustentadas sem transformar poesia em tratado metafísico."
+      ]
+    ]
+  },
+  {
+    "id": "teo-beowulf",
+    "area": "Poética",
+    "title": "Beowulf: coragem antiga e horizonte cristão",
+    "people": "Beowulf; J. R. R. Tolkien",
+    "work": "Beowulf: The Monsters and the Critics (conferência de 1936); Beowulf: A Translation and Commentary (2014)",
+    "context": "Tolkien foi um estudioso decisivo do poema anglo-saxão Beowulf. A análise moderna do Tolkien Estate destaca a diferença entre o mundo pré-cristão dos heróis e a perspectiva cristã do poeta que os narra.",
+    "interpretation": "O valor do combate diante de perdas e da morte não se identifica automaticamente à virtude cristã. Tolkien examina a interação entre tradições heroicas antigas e o horizonte de um escritor cristão.",
+    "basis": "CIC 1808; 1817–1821; 2091",
+    "question": "O que distingue coragem orientada ao bem de busca da fama ou desespero diante do destino?",
+    "classification": "Estudo filológico e literário documentado; aplicação cristã comparativa.",
+    "sources": [
+      [
+        "Leo Carruthers — Understanding Beowulf, Tolkien Estate",
+        "https://www.tolkienestate.com/scholarship/leo-carruthers-understanding-beowulf/"
+      ],
+      [
+        "Tom Shippey — The Monsters and the Critics, Tolkien Estate",
+        "https://www.tolkienestate.com/scholarship/tom-shippey-the-monsters-and-the-critics-and-other-essays/"
+      ],
+      [
+        "Tolkien Estate — textos medievais e edições consultáveis",
+        "https://www.tolkienestate.com/scholarship/links-to-medieval-texts/"
+      ]
+    ],
+    "essay": [
+      [
+        "O narrador e o mundo narrado",
+        "O poema situa seus personagens numa sociedade anterior à conversão cristã inglesa. O poeta, porém, não precisa partilhar todas as crenças dos personagens para construir seu drama. Essa diferenciação também é útil ao estudar a religião em Arda."
+      ],
+      [
+        "Coragem sem culto da derrota",
+        "Aceitar que exista risco de morte não significa desejar a derrota ou considerar o destino cego como última instância. A esperança cristã dá outra finalidade à fortaleza, permitindo dialogar com a coragem antiga sem torná-la idêntica."
+      ],
+      [
+        "Guia de estudo",
+        "Leia um episódio heroico do poema e compare o modo como seu narrador avalia o ato. Depois contraste a atitude do herói com as escolhas de Tolkien em sua própria ficção."
+      ]
+    ]
+  },
+  {
+    "id": "teo-beorhtnoth",
+    "area": "Virtudes",
+    "title": "Beorhtnoth e ofermod: quando a coragem se torna soberba",
+    "people": "Beorhtnoth; Tída; Totta",
+    "work": "The Homecoming of Beorhtnoth Beorhthelm’s Son (1953); The Battle of Maldon",
+    "context": "O diálogo dramático de Tolkien, inspirado em A Batalha de Maldon, interroga o sentido do heroísmo. Segundo Thomas Honegger, o tratamento de ofermod (orgulho excessivo) critica uma forma de liderança que põe as responsabilidades comunitárias abaixo da fama.",
+    "interpretation": "A fortaleza orientada à justiça difere da ousadia que arrisca terceiros para demonstrar grandeza. A crítica ao heroísmo antigo permite iluminar as decisões de reis e capitães de Arda.",
+    "basis": "CIC 1806–1808; 1866; 1905–1912; Suma Teológica II-II, q. 47",
+    "question": "Um líder pode expor os subordinados a perigos evitáveis apenas para preservar sua reputação?",
+    "classification": "Interpretação crítica documentada no Tolkien Estate; comparação com virtudes.",
+    "sources": [
+      [
+        "Thomas Honegger — The Homecoming of Beorhtnoth, Tolkien Estate",
+        "https://www.tolkienestate.com/scholarship/thomas-honegger-the-homecoming-of-beorhtnoth-beorhthelms-son/"
+      ],
+      [
+        "Suma Teológica II-II, q.47 — Prudência",
+        "https://www.newadvent.org/summa/3047.htm"
+      ],
+      [
+        "HarperCollins Brasil — A batalha de Maldon e o regresso de Beorhtnoth (edição brasileira comercial)",
+        "https://harpercollins.com.br/products/a-batalha-de-maldon-e-o-regresso-de-beorhtnoth-jrr-tolkien"
+      ]
+    ],
+    "essay": [
+      [
+        "A responsabilidade anterior à fama",
+        "A posição de autoridade confere deveres concretos com aqueles cuja vida está sob responsabilidade do governante. A disposição para enfrentar riscos pessoais pode ser admirável; transferir riscos desnecessários aos outros para obter reconhecimento é outra decisão moral."
+      ],
+      [
+        "A literatura medieval relida",
+        "A obra de Tolkien volta ao poema antigo para interrogar seu vocabulário de coragem e orgulho. Sua leitura do heroísmo não depende de desprezar toda tradição militar anterior, mas de distinguir a fidelidade a um dever da competição por honra."
+      ],
+      [
+        "Compare com o legendário",
+        "Considere a decisão de um líder de Arda e pergunte quem assume o custo de sua decisão. A resposta ajuda a aplicar conjuntamente prudência, justiça e fortaleza, evitando uma avaliação baseada só no resultado militar."
+      ]
+    ]
+  },
+  {
+    "id": "teo-gawain",
+    "area": "Moral",
+    "title": "Sir Gawain e o Cavaleiro Verde: fidelidade, cortesia e consciência",
+    "people": "Sir Gawain; J. R. R. Tolkien",
+    "work": "Sir Gawain and the Green Knight (edição crítica Tolkien e E. V. Gordon, 1925; tradução de Tolkien publicada em 1975)",
+    "context": "O poema medieval reúne tradições de cavalaria, elementos sobrenaturais e religiosidade cristã. Tolkien editou o texto com E. V. Gordon e preparou sua própria tradução, publicada postumamente.",
+    "interpretation": "A cortesia e a reputação de um cavaleiro não garantem fidelidade moral em todas as circunstâncias. O conjunto de promessas, tentações e julgamento de Gawain permite discutir deveres e limitações humanas.",
+    "basis": "CIC 1776–1794; 2150–2155; 1806–1809",
+    "question": "Em que casos o medo ou a cortesia podem entrar em conflito com um compromisso verdadeiro?",
+    "classification": "Texto medieval estudado e traduzido por Tolkien; aplicação moral comparativa.",
+    "sources": [
+      [
+        "Tom Shippey — traduções e edições medievais de Tolkien",
+        "https://www.tolkienestate.com/scholarship/tom-shippey-translations-and-scholarly-editions-of-medieval-texts/"
+      ],
+      [
+        "Tolkien Estate — The Monsters and the Critics e palestra sobre Gawain",
+        "https://www.tolkienestate.com/scholarship/tom-shippey-the-monsters-and-the-critics-and-other-essays/"
+      ]
+    ],
+    "essay": [
+      [
+        "Virtude como prática sob pressão",
+        "Um personagem pode conhecer a honra e estar comprometido com uma regra, mas ainda assim experimentar medo intenso e conflito entre expectativas. O valor moral de suas ações precisa ser examinado em circunstâncias concretas."
+      ],
+      [
+        "Cavalaria e cristianismo",
+        "A cortesia pertence ao ideal cultural da narrativa medieval; a virtude cristã não pode ser reduzida às etiquetas sociais dos cavaleiros. Compare o papel dos compromissos, da consciência e do reconhecimento da fraqueza."
+      ],
+      [
+        "Método de leitura",
+        "Diferencie o texto medieval anônimo, o trabalho filológico de Tolkien e as conclusões atuais. Uma tradução de Tolkien não transforma Sir Gawain em personagem de Arda."
+      ]
+    ]
+  },
+  {
+    "id": "teo-pearl",
+    "area": "Escatologia",
+    "title": "Pearl: luto, esperança e beleza",
+    "people": "Narrador de Pearl; J. R. R. Tolkien",
+    "work": "Pearl, poema medieval; tradução de Tolkien publicada em 1975",
+    "context": "Pearl é um poema visionário em inglês médio tradicionalmente lido como elegia por uma criança falecida. Tolkien estudou a obra e a traduziu. Tom Shippey examina sua forma poética e aproxima algumas imagens do jardim visionário de passagens de Lothlórien.",
+    "interpretation": "A imaginação poética pode dar voz ao luto sem pretender resolver a dor pela simples explicação de um mistério. A esperança da vida eterna deve ser distinguida da necessidade imediata de compreender toda perda.",
+    "basis": "CIC 1817–1821; 1023–1029; 1042–1050",
+    "question": "Como a esperança pode coexistir com a dor de uma perda sem negar sua realidade?",
+    "classification": "Texto visionário medieval estudado por Tolkien; semelhança literária indicada pela crítica.",
+    "sources": [
+      [
+        "Tom Shippey — Pearl e outras traduções medievais, Tolkien Estate",
+        "https://www.tolkienestate.com/scholarship/tom-shippey-translations-and-scholarly-editions-of-medieval-texts/"
+      ],
+      [
+        "Jane Beal — Eucatastrophe and the Re-Creation of Medieval Legend (2017)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol4/iss1/8/"
+      ]
+    ],
+    "essay": [
+      [
+        "A beleza numa experiência de perda",
+        "O poema fornece linguagem figurada para uma experiência de separação. A luz e os elementos de paisagem convidam a perceber que a realidade humana não se reduz àquilo que podemos reter materialmente."
+      ],
+      [
+        "Esperança não é obrigação de esquecer",
+        "Na visão cristã, esperar a comunhão definitiva com Deus não impede o luto. Uma visão poética não substitui a fé na ressurreição, assim como a beleza de Lothlórien não constitui uma prova de que represente literalmente o céu."
+      ],
+      [
+        "Leitura comparada",
+        "Observe como uma paisagem pode expressar anseio por um bem mais pleno. Compare as escolhas de imagens do poeta com as de Tolkien, sem confundir a hipótese de influência com uma identidade entre seus mundos."
+      ]
+    ]
+  },
+  {
+    "id": "teo-orfeo",
+    "area": "Poética",
+    "title": "Sir Orfeo: amor e recuperação do que se perdeu",
+    "people": "Sir Orfeo; Heurodis; Beren; Lúthien",
+    "work": "Sir Orfeo, romance medieval; tradução de Tolkien publicada em 1975",
+    "context": "O romance medieval reelabora o mito de Orfeu, apresentado num mundo de maravilha em que o protagonista procura recuperar sua esposa. A tradução de Tolkien integra o volume de romances e poemas medievais publicado em 1975.",
+    "interpretation": "As escolhas imaginativas de transformar uma tragédia antiga em narrativa de recuperação podem ser comparadas ao interesse de Tolkien por viradas esperançosas. Isso não equivale à identificação do resgate ficcional com a redenção em Cristo.",
+    "basis": "CIC 1817–1821; 1822–1829; On Fairy-Stories",
+    "question": "Que mudanças de significado surgem quando uma tradição trágica recebe um desfecho de esperança?",
+    "classification": "Comparação literária com tradição medieval; reflexão cristã não equivalência.",
+    "sources": [
+      [
+        "Tom Shippey — Sir Orfeo, Tolkien Estate",
+        "https://www.tolkienestate.com/scholarship/tom-shippey-translations-and-scholarly-editions-of-medieval-texts/"
+      ],
+      [
+        "Jane Beal — Orphic Powers in the Legend of Beren and Lúthien (2014)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol1/iss1/1/"
+      ]
+    ],
+    "essay": [
+      [
+        "Transformar uma tradição",
+        "O romance inglês não reproduz simplesmente a narrativa clássica de Orfeu. Sua elaboração oferece um exemplo de como um autor pode preservar motivos de uma história e alterar o sentido de seu conjunto."
+      ],
+      [
+        "Amor e esperança literária",
+        "A procura pela pessoa amada ajuda a examinar fidelidade e perseverança. Nem toda recuperação de um bem perdido constitui uma representação da ressurreição; a distinção preserva a singularidade dos eventos da fé cristã."
+      ],
+      [
+        "Um exercício de comparação",
+        "Identifique um motivo comum entre o mito clássico, Sir Orfeo e Beren e Lúthien, e explique separadamente o que muda. A influência estudada por Beal é uma interpretação acadêmica, não declaração autoral para cada semelhança."
+      ]
+    ]
+  },
+  {
+    "id": "teo-ancrene",
+    "area": "Filologia",
+    "title": "Ancrene Wisse: tradição medieval e disciplina espiritual",
+    "people": "J. R. R. Tolkien",
+    "work": "Ancrene Wisse, texto espiritual inglês do século XIII; edição de Tolkien de um manuscrito",
+    "context": "Além dos poemas medievais, Tolkien investigou a língua e as versões de Ancrene Wisse, um texto dirigido a mulheres que abraçavam uma vida de reclusão religiosa. Seu trabalho é documentado por estudos filológicos no Tolkien Estate.",
+    "interpretation": "O documento histórico permite compreender a cultura religiosa medieval de que Tolkien era estudioso. Seu interesse filológico não demonstra adoção pessoal de toda prescrição antiga, nem sua transposição direta a Arda.",
+    "basis": "CIC 2697–2758; história da espiritualidade medieval",
+    "question": "Como a conservação filológica de uma regra espiritual se distingue da obrigação moral de praticá-la hoje?",
+    "classification": "Atividade acadêmica documentada; contexto religioso histórico.",
+    "sources": [
+      [
+        "Tom Shippey — Ancrene Wisse e edições medievais de Tolkien",
+        "https://www.tolkienestate.com/scholarship/tom-shippey-translations-and-scholarly-editions-of-medieval-texts/"
+      ],
+      [
+        "Tolkien Estate — bibliografia de textos medievais",
+        "https://www.tolkienestate.com/scholarship/links-to-medieval-texts/"
+      ]
+    ],
+    "essay": [
+      [
+        "Uma regra dentro de seu contexto",
+        "Uma obra espiritual medieval organiza orientações para uma forma histórica de vida religiosa. O leitor precisa conhecer destinatários, circunstâncias e tradições para interpretar suas exigências."
+      ],
+      [
+        "O estudo da língua como preservação",
+        "A edição de Tolkien integra um trabalho de conservar e compreender textos antigos. O interesse de um filólogo pela língua de uma regra religiosa é um fato biográfico e cultural; não torna todas suas orientações regras universais para leitores modernos."
+      ],
+      [
+        "Guia de estudo",
+        "Compare o trabalho de edição textual com o ensino contemporâneo sobre oração. Diferencie a autoridade de uma regra histórica, de uma interpretação acadêmica e do Catecismo."
+      ]
+    ]
+  },
+  {
+    "id": "teo-farmer-giles",
+    "area": "Virtudes",
+    "title": "Mestre Giles d’Aldeia: humor, heroísmo e vaidade",
+    "people": "Farmer Giles; Chrysophylax",
+    "work": "Farmer Giles of Ham / Mestre Giles d’Aldeia (1949)",
+    "context": "O conto cômico acompanha um fazendeiro envolvido em uma aventura com dragão e autoridades do reino. Os estudos de Hammond e Scull contextualizam sua origem familiar e seu gênero humorístico.",
+    "interpretation": "A sátira ajuda a distinguir a pose heroica de uma ação concretamente capaz de beneficiar a comunidade. A leitura não exige transformar o conto em alegoria cristã.",
+    "basis": "CIC 1806–1808; 1866",
+    "question": "Uma pessoa pode agir com competência e coragem sem desejar ser vista como grande herói?",
+    "classification": "Conto independente de Tolkien; aplicação moral comparativa.",
+    "sources": [
+      [
+        "Wayne G. Hammond e Christina Scull — Farmer Giles of Ham, Tolkien Estate",
+        "https://www.tolkienestate.com/writing/farmer-giles-of-ham/"
+      ],
+      [
+        "HarperCollins Brasil — Mestre Giles d’Aldeia (edição brasileira comercial)",
+        "https://harpercollins.com.br/collections/infantojuvenil/products/mestre-giles-daldeia-jrr-tolkien"
+      ]
+    ],
+    "essay": [
+      [
+        "Um herói fora do ideal solene",
+        "O registro cômico permite inverter convenções de nobreza e aventura, expondo a distância entre posição social e competência efetiva. A crítica a determinados personagens não constitui por si só uma tese contra toda forma de autoridade."
+      ],
+      [
+        "A virtude não depende de ornamento",
+        "O pensamento clássico distingue bons hábitos e atos orientados à justiça de simples reputação. O humor pode pôr essa distinção em evidência onde a épica solene a ocultaria."
+      ],
+      [
+        "Leitura do gênero",
+        "Analise como o conto produz contraste entre pretensão e capacidade. Considere por que uma sátira pode oferecer reflexão moral sem apresentar um modelo perfeito de todas as virtudes."
+      ]
+    ]
+  },
+  {
+    "id": "teo-smith",
+    "area": "Poética",
+    "title": "Ferreiro do Bosque Maior: o dom, a beleza e a renúncia",
+    "people": "Smith",
+    "work": "Smith of Wootton Major / Ferreiro do Bosque Maior (1967)",
+    "context": "O conto apresenta a experiência de um ferreiro em contato com o reino imaginativo de Faërie. Verlyn Flieger, editora de uma edição ampliada, examina o dom artístico e a relação da obra com o tema da perda.",
+    "interpretation": "Um talento recebido pode elevar um ofício sem ser propriedade absoluta do artista. A imagem permite estudar beleza e gratuidade, sem identificar a estrela ficcional com um sacramento ou carisma cristão específico.",
+    "basis": "CIC 1809; 2500–2503; Carta aos Artistas",
+    "question": "Como reconhecer um dom recebido e abrir mão de seu controle quando chega o momento?",
+    "classification": "Conto independente e interpretação literária especializada; analogia de gratuidade.",
+    "sources": [
+      [
+        "Verlyn Flieger — Smith of Wootton Major, Tolkien Estate",
+        "https://www.tolkienestate.com/writing/smith-of-wootton-major/"
+      ],
+      [
+        "São João Paulo II — Carta aos Artistas",
+        "https://www.vatican.va/content/john-paul-ii/pt/letters/1999/documents/hf_jp-ii_let_23041999_artists.html"
+      ],
+      [
+        "HarperCollins Brasil — Ferreiro do Bosque Maior (edição brasileira comercial)",
+        "https://harpercollins.com.br/products/ferreiro-do-bosque-maior-jrr-tolkien"
+      ]
+    ],
+    "essay": [
+      [
+        "Ofício e imaginação",
+        "A narrativa distingue o trabalho útil e sua possibilidade de adquirir uma dimensão estética. A criatividade não é necessariamente privilégio de artistas profissionais: pode entrar no modo de exercer uma atividade cotidiana."
+      ],
+      [
+        "A liberdade de deixar partir",
+        "O tema da perda exige considerar se um bem recebido é idêntico a um direito ilimitado sobre ele. A renúncia pode preservar a gratidão e a abertura ao próximo, sem negar que uma separação seja dolorosa."
+      ],
+      [
+        "Leitura orientada",
+        "Compare a imagem do dom com o conceito tolkieniano de subcriação e o ensino cristão sobre artes. A estrela não é uma fórmula dogmática: reconheça primeiro sua função no conto."
+      ]
+    ]
+  },
+  {
+    "id": "teo-old-hope",
+    "area": "Escatologia",
+    "title": "A Antiga Esperança na Athrabeth: Eru e a cura de Arda",
+    "people": "Finrod; Andreth; Eru Ilúvatar",
+    "work": "Morgoth’s Ring — Athrabeth Finrod ah Andreth (texto e comentário)",
+    "context": "No diálogo tardio, Andreth menciona uma esperança preservada por alguns Homens: a possibilidade de o próprio Eru entrar em sua criação e curar a corrupção. O texto final, as versões anteriores e o comentário não possuem exatamente a mesma formulação.",
+    "interpretation": "A ideia permite uma aproximação importante com a Encarnação e a restauração cristãs. Ela é uma esperança discutida por personagens e elaborada em textos postumamente publicados, e não relato explícito do nascimento de Jesus em Arda.",
+    "basis": "CIC 456–460; 1042–1050; Athrabeth Finrod ah Andreth",
+    "question": "Em que sentido a entrada do princípio criador em sua criação pode ser pensada sem reduzir o mistério da Encarnação a uma solução narrativa?",
+    "classification": "Tradição interna ficcional; comparação cristológica especulativa, sem identidade dogmática.",
+    "sources": [
+      [
+        "Philip Irving Mitchell — guia de ensaios e cartas sobre mortalidade, Dallas Baptist University",
+        "https://www.dbu.edu/Mitchell/tolkien-medieval-tradition-resources/tolkiendeath.html"
+      ],
+      [
+        "Sara Brown — Athrabeth as Core Text (2024), Journal of Tolkien Research",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol20/iss1/3/"
+      ],
+      [
+        "Jyrki Korpua — tese de doutorado, Universidade de Oulu (2015)",
+        "https://oulurepo.oulu.fi/handle/10024/35891"
+      ]
+    ],
+    "essay": [
+      [
+        "Uma esperança recebida sob forma de tradição",
+        "O diálogo é interessante porque não apresenta todos os seus enunciados como conhecimento igualmente seguro. A perspectiva dos Homens e a reflexão de Finrod colocam uma questão cuja solução ultrapassa as criaturas que a discutem."
+      ],
+      [
+        "As diferenças que protegem a comparação",
+        "Na fé católica, a Encarnação do Filho de Deus é um acontecimento central e singular, não uma mudança pela qual o Criador deixa de transcender a criação. A Athrabeth não narra esse acontecimento cristão; seus interlocutores pensam uma realidade possível segundo os limites do próprio mito."
+      ],
+      [
+        "Como estudar textos tardios",
+        "Leia a edição de Morgoth’s Ring distinguindo diálogo principal, notas de Tolkien e intervenções editoriais de Christopher. Consulte os estudos modernos para examinar variantes, não para apagar as diferenças entre versões."
+      ]
+    ]
+  },
+  {
+    "id": "teo-adanel",
+    "area": "Antropologia",
+    "title": "O conto de Adanel: queda humana e tradições variantes",
+    "people": "Adanel; Andreth; Finrod",
+    "work": "Morgoth’s Ring — Tale of Adanel; notas e apêndices da Athrabeth",
+    "context": "A tradição atribuída a Adanel põe em discussão a condição original e o afastamento dos Homens de Eru. A pesquisa de Sara Brown e Kristine Larsen examina sua relação com a Athrabeth e a questão da mortalidade.",
+    "interpretation": "A comparação com a queda humana cristã permite reconhecer perguntas comuns sobre rebelião, responsabilidade e sofrimento. A doutrina católica do pecado original não se deduz da tradição de Adanel, cuja relação com outros textos do legendário exige exame.",
+    "basis": "CIC 385–421; 1730–1735; Carta 212",
+    "question": "Por que o ponto de vista de um narrador interno é importante ao interpretar um relato de queda e mortalidade?",
+    "classification": "Tradição ficcional em texto tardio; concepções narrativas variantes e comparação doutrinal.",
+    "sources": [
+      [
+        "Sara Brown — Athrabeth as Core Text (2024)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol20/iss1/3/"
+      ],
+      [
+        "Kristine Larsen — It’s So Meta: notas e Tale of Adanel (2024)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol20/iss1/2/"
+      ],
+      [
+        "Tolkien Estate — Carta 212",
+        "https://www.tolkienestate.com/letters/letter-to-a-reader-rhona-beare-oct-1958/"
+      ]
+    ],
+    "essay": [
+      [
+        "Um problema narrativo em aberto",
+        "As formulações sobre o destino dos Homens não permanecem uniformes em todos os escritos de Tolkien. A tradição de Adanel levanta perguntas sobre a condição humana anterior à queda e o modo como os povos entendem a mortalidade."
+      ],
+      [
+        "Pecado original não é reprodução de uma cena literária",
+        "A doutrina católica afirma a origem da desordem humana e a necessidade da salvação em Cristo. Isso não torna as circunstâncias particulares de um relato ficcional uma descrição da história da salvação."
+      ],
+      [
+        "Uma leitura com níveis de evidência",
+        "Compare o testemunho interno de Adanel, a perspectiva élfica explicada na Carta 212 e o comentário editorial. Indique onde há afirmação, onde há hipótese e onde os textos diferem."
+      ]
+    ]
+  },
+  {
+    "id": "teo-bilbo-boecio",
+    "area": "Metafísica",
+    "title": "Bilbo, Boécio e o sentido da fortuna",
+    "people": "Bilbo Bolseiro",
+    "work": "O Hobbit; Boécio — A Consolação da Filosofia",
+    "context": "Wendy Marie Hoofnagle publicou em 2025 uma interpretação do heroísmo de Bilbo a partir das relações entre fortuna, destino e providência na obra filosófica de Boécio.",
+    "interpretation": "A aproximação ajuda a perguntar como um acaso aparente pode vincular-se a uma ordem mais ampla e, ainda assim, deixar espaço à ação do personagem. É uma tese crítica, não evidência de que Tolkien tenha composto todo episódio para ilustrar Boécio.",
+    "basis": "CIC 302–308; A Consolação da Filosofia, livros IV–V",
+    "question": "Em que casos um acontecimento aparentemente fortuito oferece ocasião de uma escolha responsável?",
+    "classification": "Interpretação acadêmica recente; influência filosófica proposta, não certeza autoral.",
+    "sources": [
+      [
+        "Wendy Marie Hoofnagle — Bilbo’s Boethian Heroism (2025)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol22/iss1/2/"
+      ],
+      [
+        "Boécio — Consolation of Philosophy, tradução histórica H. R. James (1897), Project Gutenberg",
+        "https://www.gutenberg.org/ebooks/14328"
+      ],
+      [
+        "Cambridge — referências das edições de Boécio",
+        "https://boethius.mus.cam.ac.uk/resources/text-editions"
+      ]
+    ],
+    "essay": [
+      [
+        "O que o personagem não controla",
+        "O Hobbit coloca Bilbo repetidamente em situações cuja ocorrência ele não consegue planejar. Sua identidade moral se forma também pela atividade que realiza diante do inesperado, não pela segurança de prever a sequência dos fatos."
+      ],
+      [
+        "Fortuna, destino e providência",
+        "Boécio trabalha a diferença entre mudança dos bens externos e a investigação de uma ordem mais profunda. O estudo crítico de Hoofnagle permite examinar essa tradição junto do romance, mas não elimina a possibilidade de outras leituras ou a liberdade do personagem."
+      ],
+      [
+        "Estudo orientado",
+        "Escolha um encontro ou bem recebido inesperadamente por Bilbo. Identifique o acontecimento, as opções do personagem e o juízo moral sobre sua resposta. Depois leia os livros IV e V de Boécio antes de propor uma tese de influência."
+      ]
+    ]
+  },
+  {
+    "id": "teo-tomas-esperanca",
+    "area": "Virtudes",
+    "title": "Da Suma ao Condado: esperança, coragem e desespero",
+    "people": "Samwise Gamgee; Denethor; Aragorn",
+    "work": "O Senhor dos Anéis; Suma Teológica; Adam W. Day (2026)",
+    "context": "Adam W. Day examinou em 2026 semelhanças entre as concepções de esperança, coragem e desespero em Santo Tomás de Aquino e situações narradas por Tolkien. Martina Juričková abordou em 2021 as virtudes teologais e a função narrativa do desespero.",
+    "interpretation": "Paixões e virtudes não são categorias idênticas: uma expectativa de um bem difícil pode ser sentimento ou disposição moral. A esperança teologal possui outro fundamento. A pesquisa comparativa não prova que Tolkien tenha adotado conscientemente cada formulação da Suma.",
+    "basis": "CIC 1808; 1817–1821; 2091; Suma Teológica I-II e II-II",
+    "question": "Que diferença existe entre sentir esperança de vencer uma situação e viver a virtude teologal da esperança?",
+    "classification": "Estudos acadêmicos comparativos (2021 e 2026); influência tomista possível, não comprovada por cada episódio.",
+    "sources": [
+      [
+        "Adam W. Day — From the Summa to the Shire (2026)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol24/iss3/14/"
+      ],
+      [
+        "Martina Juričková — Faith, Hope, and Despair in Tolkien’s Works (2021)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol12/iss1/1/"
+      ],
+      [
+        "Suma Teológica — Prima Secundae, índice",
+        "https://www.newadvent.org/summa/2.htm"
+      ],
+      [
+        "Suma Teológica — Secunda Secundae, índice",
+        "https://www.newadvent.org/summa/3.htm"
+      ]
+    ],
+    "essay": [
+      [
+        "Um termo, diferentes sentidos",
+        "Esperança pode designar a expectativa de um bem futuro, a capacidade de agir diante de uma dificuldade ou, em sentido cristão, a virtude relacionada ao destino eterno da pessoa. Uma reflexão rigorosa identifica de qual sentido está tratando."
+      ],
+      [
+        "Personagens sob circunstâncias diferentes",
+        "Sam e Denethor não possuem as mesmas informações, deveres, história nem liberdade. Compará-los pode esclarecer o papel da esperança no agir, mas não permite avaliar automaticamente o estado espiritual de qualquer personagem."
+      ],
+      [
+        "Pesquisa comparativa",
+        "Leia os artigos de Day e Juričková e registre quais exemplos eles escolhem e como definem os conceitos. Compare as definições com a fonte teológica, distinguindo hipótese de influência e semelhança interpretativa."
+      ]
+    ]
+  },
+  {
+    "id": "teo-graca-vocacao",
+    "area": "Moral",
+    "title": "Vocação, graça e liberdade: Frodo, Gollum e Gríma",
+    "people": "Frodo Bolseiro; Gollum; Gríma; Saruman",
+    "work": "O Senhor dos Anéis; Yoshie Shimai (2026); Suma Teológica I-II, questões 109–114",
+    "context": "Yoshie Shimai propôs em 2026 uma leitura da missão de Frodo pela relação tomista entre graça e livre-arbítrio, examinando também Gollum e Gríma. O artigo não sustenta que o romancista tenha necessariamente adotado conscientemente essa construção.",
+    "interpretation": "A conclusão de uma missão pode envolver circunstâncias e ações que seu agente não controla. Isso não torna as ações injustas dos outros moralmente boas nem transforma os personagens em mediadores sacramentais.",
+    "basis": "CIC 1735; 1996–2002; Suma Teológica I-II, q.109; Carta 246",
+    "question": "Como distinguir o mérito da escolha responsável dos acontecimentos que não dependem da vontade do personagem?",
+    "classification": "Interpretação acadêmica de 2026; analogia tomista, não intenção autoral demonstrada.",
+    "sources": [
+      [
+        "Yoshie Shimai — Vocation, Grace, and Redemption (2026)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol24/iss3/8/"
+      ],
+      [
+        "Santo Tomás — necessidade da graça, Suma I-II, q.109",
+        "https://www.newadvent.org/summa/2109.htm"
+      ],
+      [
+        "Tolkien Estate — Carta 246",
+        "https://www.tolkienestate.com/letters/letter-to-eileen-elgar-september-1963/"
+      ]
+    ],
+    "essay": [
+      [
+        "A missão recebida e a ação humana",
+        "Frodo não pode controlar plenamente os acontecimentos ao assumir sua missão. O desenvolvimento da narrativa oferece ocasião para distinguir aquilo que depende da escolha do agente e aquilo que lhe sucede, inclusive por atos outros."
+      ],
+      [
+        "O bem não legitima o ato injusto",
+        "No pensamento cristão, a providência pode fazer surgir um bem de consequências do mal sem que a injustiça se torne legítima. O artigo acadêmico usa a graça como chave comparativa, mas as diferenças entre agentes, culpa e auxílio devem ser preservadas."
+      ],
+      [
+        "Leitura das três fontes",
+        "Examine separadamente a carta autoral, a questão da Suma e a análise de Shimai. Identifique o que cada fonte efetivamente afirma: o relato do personagem, um conceito teológico ou uma proposta de interpretação."
+      ]
+    ]
+  },
+  {
+    "id": "teo-galadriel-versoes",
+    "area": "Simbolismo",
+    "title": "Galadriel em evolução: penitência e imaginação hagiográfica",
+    "people": "Galadriel",
+    "work": "O Senhor dos Anéis; Contos Inacabados; Cartas 320 e 353; Jane Beal (2020)",
+    "context": "Os escritos de Tolkien sobre o passado de Galadriel variam. Jane Beal estuda sua aproximação hagiográfica e a mudança de concepção nos textos tardios, em que algumas formulações dão menos centralidade à culpa anterior.",
+    "interpretation": "A influência mariana pode permanecer relevante mesmo quando versões do passado da personagem diferem. Não é necessário harmonizar artificialmente todas as redações. Maria e Galadriel continuam distintas na doutrina e no relato.",
+    "basis": "CIC 490–493; 967–971; Cartas 320 e 353",
+    "question": "Como a diferença entre versões muda o significado de penitência e resistência ao poder na história de Galadriel?",
+    "classification": "Análise de versões e interpretação acadêmica; influência mariana documentada, não identidade.",
+    "sources": [
+      [
+        "Jane Beal — Saint Galadriel (2020), Journal of Tolkien Research",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol10/iss2/2/"
+      ],
+      [
+        "Richard Z. Gallant — Galadriel and Wyrd (2020)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol10/iss2/5/"
+      ]
+    ],
+    "essay": [
+      [
+        "Variantes não são contradições a apagar",
+        "A história escrita e reescrita de Galadriel apresenta tensões que devem ser estudadas segundo sua cronologia editorial. A escolha de qual versão comparar à doutrina depende da fonte utilizada."
+      ],
+      [
+        "Uma imagem de santidade não é uma canonização",
+        "A linguagem hagiográfica pode iluminar atributos artísticos de uma figura imaginária; não constitui reconhecimento eclesiástico da santidade de um personagem. A relação com Maria deve preservar a singularidade da Imaculada Conceição."
+      ],
+      [
+        "Guia de estudo",
+        "Compare as Cartas 320 e 353, os textos sobre Galadriel e os dois artigos. Faça uma tabela de qual concepção do passado está sendo analisada, evitando sumir com diferenças por conveniência interpretativa."
+      ]
+    ]
+  },
+  {
+    "id": "teo-orcs-bem",
+    "area": "Metafísica",
+    "title": "A origem dos Orcs: corrupção, natureza e responsabilidade",
+    "people": "Melkor; Orcs",
+    "work": "O Silmarillion; Cartas 153, 269 e 212; Morgoth’s Ring — Myths Transformed",
+    "context": "A origem dos Orcs foi objeto de hipóteses diferentes de Tolkien. A edição publicada do Silmarillion apresenta uma tradição de corrupção anterior; o autor voltou à questão em textos e cartas tardios. A literatura crítica assinala os problemas de liberdade moral e origem do mal que essas hipóteses levantam.",
+    "interpretation": "O conceito cristão de que o mal não é princípio criador independente torna pertinente a pergunta. É necessário distinguir a origem ficcional, a capacidade de escolha dos personagens e a condição humana real, sem aplicar a pessoas ou povos a ideia de maldade por nascimento.",
+    "basis": "CIC 309–314; 1730–1735; Suma Teológica I, q.48; Carta 212",
+    "question": "Se o mal consiste em corromper um bem, como pode a narrativa representar criaturas submetidas a um projeto de domínio sem supor um segundo Criador?",
+    "classification": "Hipóteses autorais variantes; reflexão moral e metafísica; sem origem única definitivamente estabelecida.",
+    "sources": [
+      [
+        "Tolkien Estate — Carta 212, criação e corrupção",
+        "https://www.tolkienestate.com/letters/letter-to-a-reader-rhona-beare-oct-1958/"
+      ],
+      [
+        "Demonizing the Enemy, Literally: Tolkien, Orcs, and the Sense of the World Wars (2019)",
+        "https://www.mdpi.com/2076-0787/8/1/54"
+      ],
+      [
+        "Suma Teológica I, q.48 — mal",
+        "https://www.newadvent.org/summa/1048.htm"
+      ]
+    ],
+    "essay": [
+      [
+        "O problema da existência",
+        "Se Melkor não pode produzir por si só seres racionais independentes da fonte criadora, a existência dos Orcs exige explicações dentro da cosmologia ficcional. As diferentes hipóteses tardias de Tolkien mostram que ele tratava essa questão como problema real de coerência."
+      ],
+      [
+        "Natureza e atos",
+        "A tradição católica não admite que um grupo humano seja mau por natureza ou que a dignidade dependa de pertencer a um povo. O estudo da linguagem de corrupção em Arda deve evitar analogias desumanizadoras com comunidades reais."
+      ],
+      [
+        "Leitura de variantes",
+        "Compare o Silmarillion publicado com os textos de Myths Transformed e as cartas disponíveis legalmente. Assinale o que a fonte apresenta como perspectiva histórica ou hipótese de origem; não complete lacunas por imaginação."
+      ]
+    ]
+  },
+  {
+    "id": "teo-faerie-realismo",
+    "area": "Poética",
+    "title": "Faërie, imaginação e realismo medieval",
+    "people": "J. R. R. Tolkien",
+    "work": "On Fairy-Stories; Diego Klautau (2021 e 2024)",
+    "context": "O pesquisador brasileiro Diego Klautau examina a teoria literária de Tolkien em diálogo com Platão, Aristóteles, Santo Agostinho e Santo Tomás de Aquino. Seus artigos formulam interpretações filosóficas de Faërie e da imaginação.",
+    "interpretation": "A ficção pode elaborar elementos conhecidos pelos sentidos sem depender de uma concepção de que a realidade inteira seja invenção mental. A correspondência com uma tradição filosófica não equivale a afirmar que a Faërie seja uma entidade metafísica real.",
+    "basis": "CIC 2500–2503; Fides et ratio; On Fairy-Stories",
+    "question": "Como a imaginação apresenta formas possíveis de experiência sem confundir invenção com mentira?",
+    "classification": "Interpretação filosófica acadêmica identificada; relação conceitual, não sistema metafísico ficcional dogmatizado.",
+    "sources": [
+      [
+        "Diego Klautau — Medieval Realism and Mythopoeia (2021)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol13/iss2/8/"
+      ],
+      [
+        "Diego Klautau — The Land of Fairies of J. R. R. Tolkien (2024)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol20/iss1/4/"
+      ],
+      [
+        "São João Paulo II — Fides et ratio",
+        "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html"
+      ]
+    ],
+    "essay": [
+      [
+        "A imaginação trabalha com o recebido",
+        "A experiência fornece materiais que o artista pode reorganizar para construir um mundo secundário. A autonomia da construção literária não exige independência absoluta de tudo aquilo que o autor aprendeu ou percebeu."
+      ],
+      [
+        "Realismo e poesia",
+        "Uma filosofia realista afirma que o conhecimento procura realidades que não dependem apenas de nosso desejo. A invenção literária pode ter verdade em seu próprio gênero ao iluminar aspectos da experiência, sem afirmar que suas figuras existem historicamente."
+      ],
+      [
+        "A perspectiva dos artigos",
+        "Compare as hipóteses de Klautau com o ensaio de Tolkien. Distinga a presença verificável de uma ideia no texto e a explicação comparativa elaborada pelo filósofo contemporâneo."
+      ]
+    ]
+  },
+  {
+    "id": "teo-conhecimento-divino",
+    "area": "Metafísica",
+    "title": "O conhecimento divino e a Música dos Ainur: onde a analogia encontra limites",
+    "people": "Eru Ilúvatar; Ainur",
+    "work": "O Silmarillion — Ainulindalë; The Nature of Middle-earth; John Wm. Houghton (2022)",
+    "context": "John Wm. Houghton discute a maneira como a música e o conhecimento de Eru são narrados e as dificuldades de os alinhar a concepções filosóficas da onisciência divina. Os textos de The Nature of Middle-earth acrescentam contexto sobre a forma mítica da exposição.",
+    "interpretation": "O relato em termos de escuta, sucessão e resposta não precisa ser lido como descrição ad litteram de um Deus que passa da ignorância ao conhecimento. A filosofia tomista examina o conhecimento de Deus de modo distinto; o artigo propõe estudar a tensão em vez de negá-la.",
+    "basis": "CIC 198–202; 268–278; Suma Teológica I, q.14; Ainulindalë",
+    "question": "Que diferença existe entre representar temporalmente o agir de Deus num mito e afirmar filosoficamente que Deus aprende algo novo?",
+    "classification": "Problema filosófico identificado em pesquisa acadêmica; não solução dogmática definitiva da narrativa.",
+    "sources": [
+      [
+        "John Wm. Houghton — Can Tolkien’s Ainulindalë Accommodate Divine Knowledge? (2022)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol14/iss1/9/"
+      ],
+      [
+        "Santo Tomás — Suma Teológica I, q.14, conhecimento divino",
+        "https://www.newadvent.org/summa/1014.htm"
+      ]
+    ],
+    "essay": [
+      [
+        "A linguagem de uma criatura narradora",
+        "Todo relato usa palavras e imagens compartilhadas por leitores. A sequência temporal de uma música é uma maneira de representar ordem, colaboração e dissonância. Isso não decide automaticamente o modo de existência da fonte dessa ordem."
+      ],
+      [
+        "Uma questão filosófica real",
+        "A metafísica sobre Deus rejeita atribuir-lhe a aquisição de conhecimento por ignorância anterior. Se uma narrativa parece sugerir essa aquisição, a interpretação precisa verificar o gênero e a intenção do texto, em vez de ajustar à força a narrativa a uma tese."
+      ],
+      [
+        "Confronto de fontes",
+        "Leia a passagem da Ainulindalë, o problema formulado por Houghton e a questão 14 da Suma. Faça distinção entre o que é dito pelo relato, uma possibilidade de reconciliá-lo e o ensinamento filosófico que o leitor pretende defender."
+      ]
+    ]
+  },
+  {
+    "id": "teo-testi-kreeger",
+    "area": "Metafísica",
+    "title": "Criação e Providência: debate acadêmico entre Testi e Kreeger",
+    "people": "Eru Ilúvatar; Ainur",
+    "work": "Ainulindalë; Suma Teológica I; Journal of Tolkien Research 2024",
+    "context": "Claudio Antonio Testi publicou objeções à leitura de Seth Kreeger sobre criação e providência em Eä, e Kreeger respondeu no mesmo periódico durante 2024. O debate documenta divergências de interpretação entre pesquisadores.",
+    "interpretation": "O leitor pode examinar semelhanças entre a cosmologia de Tolkien e a metafísica tomista sem tratar todos os aspectos como equivalentes. A existência de divergência acadêmica recomenda cautela na atribuição de um sistema filosófico completo ao escritor.",
+    "basis": "CIC 290–314; Suma Teológica I, q.22",
+    "question": "Quais premissas precisam ser demonstradas para concluir que uma concepção literária de providência corresponde a uma tese tomista?",
+    "classification": "Debate acadêmico documentado; nenhuma posição é apresentada como intenção autoral ou Magistério.",
+    "sources": [
+      [
+        "Claudio A. Testi — Some notes on Seth Kreeger (2024)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol20/iss1/1/"
+      ],
+      [
+        "Seth Kreeger — A Response to Claudio Testi (2024)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol20/iss2/5/"
+      ],
+      [
+        "Suma Teológica I, q.22 — providência",
+        "https://www.newadvent.org/summa/1022.htm"
+      ]
+    ],
+    "essay": [
+      [
+        "A vantagem do desacordo documentado",
+        "A comparação de uma obra ficcional com um sistema filosófico não se resolve apenas pelo reconhecimento de vocabulário comum. Os pesquisadores podem divergir sobre a natureza de uma causa, de uma criatura ou da ordem do universo."
+      ],
+      [
+        "Compatibilidade não implica identidade",
+        "Uma passagem literária que admite uma leitura coerente com certa tese da Suma não demonstra necessariamente dependência histórica daquela tese. Compare argumentos, não apenas a fé pessoal ou formação cultural do autor."
+      ],
+      [
+        "Exercício de disputatio",
+        "Leia uma objeção de Testi e a resposta correspondente de Kreeger. Identifique a premissa comum e o ponto de divergência; depois consulte a questão 22 da Suma. Registre onde sua conclusão permanece provisória."
+      ]
+    ]
+  },
+  {
+    "id": "teo-mito-evangelho",
+    "area": "Poética",
+    "title": "O Evangelho e os contos de fadas: história, mito e verdade",
+    "people": "J. R. R. Tolkien; C. S. Lewis",
+    "work": "On Fairy-Stories, epílogo; John Wm. Houghton (2017)",
+    "context": "Houghton discute o significado da aproximação de Tolkien entre Evangelho e conto de fadas em contraste com correntes modernas de interpretação bíblica. A reflexão está ligada à distinção entre mundo secundário e história real.",
+    "interpretation": "Tolkien reconhece uma relação singular entre o Evangelho e as aspirações humanas da imaginação. Uma leitura católica preserva a afirmação de que a fé cristã diz respeito também a acontecimentos históricos, não apenas a experiências poéticas.",
+    "basis": "CIC 125–127; 142–165; 638–655; Fides et ratio",
+    "question": "Por que dizer que uma história ilumina a experiência humana é diferente de afirmar que um acontecimento da salvação ocorreu historicamente?",
+    "classification": "Poética autoral e interpretação acadêmica; distinção entre ficção e afirmação histórica de fé.",
+    "sources": [
+      [
+        "John Wm. Houghton — Tolkien, Fairy Stories, and the Gospel (2017)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol4/iss1/9/"
+      ],
+      [
+        "Verlyn Flieger — On Fairy Stories, Tolkien Estate",
+        "https://www.tolkienestate.com/scholarship/verlyn-flieger-on-fairy-stories/"
+      ],
+      [
+        "São João Paulo II — Fides et ratio",
+        "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html"
+      ]
+    ],
+    "essay": [
+      [
+        "Gêneros e modos de verdade",
+        "Uma fábula pode provocar conhecimento de uma disposição moral sem pretender que seus personagens existiram. Uma profissão de fé sobre acontecimentos históricos não afirma simplesmente o valor imaginativo de um símbolo."
+      ],
+      [
+        "O lugar da razão",
+        "O cristianismo não elimina a importância da imaginação, mas suas afirmações sobre revelação e história não dependem de considerar cada conto religioso factualmente verdadeiro. A reflexão filosófica pode auxiliar a discernir o modo de conhecimento em questão."
+      ],
+      [
+        "Leitura comparativa",
+        "Leia o epílogo de On Fairy-Stories e o artigo de Houghton. Compare suas perguntas com os parágrafos do Catecismo sobre os Evangelhos e a Ressurreição. Distinga poética, interpretação crítica e ensinamento da Igreja."
+      ]
+    ]
+  },
+  {
+    "id": "teo-carta1971",
+    "area": "Correspondência",
+    "title": "Carta a Carole Batten-Phelps (1971): fé percebida sem fonte visível",
+    "people": "J. R. R. Tolkien; Carole Batten-Phelps",
+    "work": "Carta de Tolkien a Carole Batten-Phelps, outono de 1971",
+    "context": "Tolkien comenta a recepção de O Senhor dos Anéis e relata a percepção de outro leitor sobre a presença de uma forma de fé em seu mundo narrativo. A carta é disponibilizada pelo Tolkien Estate.",
+    "interpretation": "O texto oferece evidência direta de como o autor refletia sobre a recepção de sua obra. Relatar a observação de um leitor não equivale a confirmar todas as associações religiosas específicas feitas por terceiros.",
+    "basis": "Carta a Carole Batten-Phelps (1971); Carta 142",
+    "question": "Que elementos narrativos permitem a leitores perceber uma orientação religiosa mesmo quando o relato não explicita doutrina?",
+    "classification": "Documento autoral direto sobre recepção; alcance interpretativo limitado.",
+    "sources": [
+      [
+        "Tolkien Estate — carta a Carole Batten-Phelps, outono de 1971",
+        "https://www.tolkienestate.com/letters/letter-to-carole-batten-phelps-a-reader-autumn-1971/"
+      ]
+    ],
+    "essay": [
+      [
+        "Uma observação registrada pelo autor",
+        "O documento posterior à publicação do romance permite investigar recepções de leitores que reconheciam uma dimensão religiosa no conjunto da história. O fato de Tolkien mencionar a observação é documentalmente mais sólido que uma suposição sem origem."
+      ],
+      [
+        "Diferentes níveis de testemunho",
+        "A frase pertence ao leitor citado numa carta de Tolkien: sua origem deve permanecer identificada. A Carta 142 fornece outro tipo de evidência, pois nela o autor caracteriza diretamente sua própria obra."
+      ],
+      [
+        "Aplicação",
+        "Compare duas cenas em que uma decisão moral parece orientada por algo além do interesse imediato. Pergunte se a associação religiosa está explicitamente narrada, sugerida pela poética ou construída pelo leitor."
+      ]
+    ]
+  }
+]

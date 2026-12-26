@@ -31,6 +31,21 @@ jobs:
         run: python tools/teste_busca.py
       - name: Favoritos e continuar
         run: python tools/teste_favoritos.py
+      - name: Fontes católicas e literárias, Contos e busca dos roteiros
+        run: |
+          python tools/revisao_noturna/teste_fontes_catolicas.py
+          python tools/revisao_noturna/teste_estudos_fontes.py
+          python tools/revisao_noturna/teste_estudos_contos.py
+          python tools/revisao_noturna/teste_estudos_busca.py
+      - name: Laboratório literário (offline 360 e 400 px)
+        run: python tools/revisao_noturna/teste_estudos.py
+      - name: Estudos de Fé e fontes oficiais
+        run: |
+          python tools/teste_fe_teologia.py
+          python tools/teste_fe_teologia_2.py
+          python tools/teste_fe_teologia_3.py
+          python tools/teste_fe_teologia_4.py
+          python tools/revisao_noturna/teste_fe_progresso.py
       - name: Fé ligada às fichas
         run: python tools/teste_fe_ligada.py
       - name: Teia com todos os personagens
@@ -39,6 +54,10 @@ jobs:
         run: python tools/teste_sem_spoiler.py
       - name: Modo leitura por obra (offline)
         run: python tools/teste_sem_spoiler_v2.py
+      - name: Bibliografia acadêmica/artística e estudos de terceiros
+        run: python tools/revisao_noturna/biblioteca_academica_teste.py
+      - name: Biblioteca complementar e acervo (offline 360/400 px)
+        run: python tools/revisao_noturna/biblioteca_teste.py
       - name: Biblioteca e PDF particular (offline)
         run: python tools/teste_biblioteca_v2.py
       - name: Lugares novos do mapa

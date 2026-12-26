@@ -37,7 +37,7 @@ with sync_playwright() as p:
             f"tocar no nome fecha a Fé e abre a ficha ({pg.evaluate('location.hash')})")
     total = pg.evaluate("(window.atlasP1People||[]).filter(p=>AtlasFe.estudosDe(p.name).length).length")
     print(f"      personagens com pelo menos um estudo ligado: {total}")
-    confere(pg.evaluate("AtlasFe.studyCount") == 207, "a Fé continua com 207 estudos")
+    confere(pg.evaluate("AtlasFe.studyCount") == 229, "a Fé mantém 229 estudos")
     confere(not erros, f"sem erros de JavaScript {erros[:3]}")
     nav.close()
 print("Resultado:", "TUDO OK" if not falhas else f"{len(falhas)} falha(s)")

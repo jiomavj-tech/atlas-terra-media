@@ -1,5 +1,41 @@
 # Histórico de mudanças
 
+## 12.79 — Estudos teológico-literários e progresso pessoal de Fé
+- 22 novos estudos aprofundados (229 fichas/229 ensaios), incluindo Mitopeia, Folha de Cisco/Niggle, Beowulf, textos medievais, esperança e graça; links autorais e estudos acadêmicos verificados.
+- Novas referências de artigos e teses também vinculadas aos estudos existentes, sem confundir interpretação com afirmação doutrinária.
+- Marcar estudo concluído, filtrar a estudar/concluído, retomar o último e acompanhar o contador. Progresso fica no navegador e não altera leitura bibliográfica.
+
+## 12.78 — Bibliografia acadêmica, artística e estudos de Tolkien
+- 20 fichas adicionais com fontes diretas: nove publicações acadêmicas/artísticas com participação de Tolkien e onze estudos de terceiros; 68 fichas bibliográficas incluindo o índice.
+- Mantidas as 48 fichas anteriores, antologias sobrepostas identificadas, seis fontes antigas livres e galerias oficiais para consulta. Três novas trilhas de estudo e filtros de posse/leitura por categoria.
+- Busca por título, autor/editor e coleção; PDF pessoal e progresso independentes, sem publicar arquivos particulares.
+
+## 12.77 — Revisão aprofundada de todas as fichas de Fé
+- 140 novos aprofundamentos: 50 estudos Tolkien, 45 cultura e 45 cinema; as 207 fichas anteriores contam agora com ensaios originais.
+- 31 novas fontes verificadas, incluindo cartas do Tolkien Estate, edição autorizada de Vinyar Tengwar 43, pesquisas acadêmicas e documentos oficiais católicos.
+- 11 fichas corrigidas; relação da lista de 45 filmes com a cultura católica explicitada sem confundir indicação cultural com aprovação dogmática, classificação etária ou intenção autoral.
+
+## 12.76 — Fontes católicas, estudos e Contos Inacabados
+- Nova aba Fontes católicas: 18 documentos e textos clássicos, cinco grupos, indicações de leitura e links institucionais (incluindo PDFs oficiais quando disponíveis). Distingue Magistério, Escritura, teologia clássica e interpretação literária.
+- Catálogo antigo: 12 temas preservados, 13 links diretos de referência secundária e atalhos Teia/História corrigidos.
+- Contos Inacabados: 20 fichas revisadas e 14 capítulos referenciados, 20 links temáticos, 4 complementares e apresentação do editor; aba antes inacessível agora disponível.
+- Busca do Início encontra os 13 roteiros literários e abre o estudo; modo protegido preservado.
+
+## 12.75 — Biblioteca complementar e coleção pessoal
+- 18 fichas complementares fora da cronologia de Arda; 48 fichas incluindo o índice, sem remover as anteriores. Edições, antologias e textos em comum identificados.
+- Seis trilhas para leitura, 25 referências de estudo e 12 links de fontes medievais e traduções de terceiros em acesso livre, sem divulgar PDFs comerciais de Tolkien.
+- Inventário de exemplares e filtros por acervo/progresso no aparelho. Sinopses e conexões recolhidas no modo leitura ativo (títulos e links ainda podem revelar detalhes).
+- Correções de operações concorrentes de PDF local; ninguém recebe os arquivos do leitor.
+
+## 12.74 — Fé e Filosofia: aprofundamentos e fontes oficiais
+- 48 novos aprofundamentos autorais (67 no total), explicando distinções entre narrativa, analogia literária e tradição católica.
+- 207 fichas preservadas e classificadas; 182 com links ao Catecismo por faixa de parágrafos, além de cartas de Tolkien, Suma e documentos oficiais: 310 referências em 186 fichas.
+- Testes móveis e regressão de Fé, livros, busca e leitura.
+
+## 12.73 — Laboratório de estudos literários
+- Laboratório em Fontes com 13 roteiros em quatro trilhas, 20 referências diretas, exercícios, autoavaliação e progresso offline, preservando catálogo anterior.
+- Teste de navegação móvel em 360 e 400 px, armazenamento local e links de referência.
+
 ## 12.72 — Gelo do polo que se mistura ao mar
 - Globo de Arda: na 12.71 o gelo do polo ficou como um disco liso de borda firme. Agora ele afina numa faixa larga de placas soltas no mar, fica translúcido onde é fino e tem relevo leve, com sombra nas cristas.
 - Aman e as ilhas com detalhe fino (bosques miúdos e variação de cor), para não parecerem borrados de perto.

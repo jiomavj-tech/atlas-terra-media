@@ -1,0 +1,106 @@
+[
+  {
+    "id":"leitura-atenta","trilha":"1 · Leitura e linguagem","titulo":"O olhar do leitor: narrador e ponto de vista","nivel":"Iniciante","minutos":20,
+    "referencia":"O Hobbit, cap. 1; O Senhor dos Anéis, Livro I, cap. 1.",
+    "conceito":"O narrador não se confunde com o autor. Observe quem fala, quanto sabe, a quem parece dirigir-se e quando descreve uma cena a partir do olhar de uma personagem. Um comentário irônico pode dizer mais sobre a perspectiva narrativa do que sobre os fatos daquele mundo.",
+    "atividade":"Escolha uma página inicial de cada obra. Separe as frases de descrição, fala e comentário do narrador. Compare o efeito do ritmo e da familiaridade com o leitor, sem antecipar o enredo.",
+    "criterio":"Identifique uma diferença observável entre as duas aberturas e sustente-a com obra, capítulo e página da sua edição.",
+    "fontes":[{"tipo":"Estudo literário","nome":"John D. Rateliff — The Hobbit (Tolkien Estate)","url":"https://www.tolkienestate.com/writing/john-d-rateliff-the-hobbit/","nota":"Contextualiza a origem oral, o público e a formação literária da obra."}]
+  },
+  {
+    "id":"genero","trilha":"1 · Leitura e linguagem","titulo":"Do conto de fadas ao épico","nivel":"Iniciante","minutos":30,
+    "referencia":"O Hobbit, compare duas passagens que já tenha lido; ensaio On Fairy-Stories.",
+    "conceito":"Uma mudança de escala, vocabulário ou ritmo pode alterar o gênero percebido por quem lê. Em vez de classificar todo livro por uma única etiqueta, observe como humor, aventura, perigo e memória antiga convivem.",
+    "atividade":"Escolha um episódio breve e outro mais solene dentre os capítulos concluídos. Registre três diferenças de linguagem, uma semelhança e uma hipótese de efeito no leitor.",
+    "criterio":"Não confunda o tom de uma cena com o gênero da obra inteira. Justifique as duas observações com referências precisas.",
+    "fontes":[{"tipo":"Artigo acadêmico","nome":"Literartes (USP) — From the fairy tale to the epic: the change in the narrative tone in J. R. R. Tolkien's The Hobbit","url":"https://revistas.usp.br/literartes/pt_BR/article/view/168942","nota":"Artigo sobre mudança de tom no livro. Recomenda-se após a leitura completa."}]
+  },
+  {
+    "id":"mundo-secundario","trilha":"1 · Leitura e linguagem","titulo":"Mundo secundário e subcriação","nivel":"Intermediário","minutos":30,
+    "referencia":"On Fairy-Stories (Sobre estórias de fadas); O Hobbit, capítulos já lidos.",
+    "conceito":"A fantasia pode construir um mundo imaginário que convença dentro dos próprios parâmetros. A subcriação diz respeito à atividade do artista; a coerência de uma história não exige que ela seja um relato histórico nem uma alegoria fixa.",
+    "atividade":"Escolha três detalhes de uma passagem já lida — objeto, costume e regra espacial. Indique como se reforçam mutuamente e o que ficaria obscuro se um deles fosse removido.",
+    "criterio":"Diferencie o mundo secundário criado na literatura da realidade histórica; identifique a ideia como teoria literária.",
+    "fontes":[{"tipo":"Estudo de ensaio primário","nome":"Verlyn Flieger — On Fairy Stories (Tolkien Estate)","url":"https://www.tolkienestate.com/scholarship/verlyn-flieger-on-fairy-stories/","nota":"Explica a formulação estética de Tolkien; não substitui o ensaio original."}]
+  },
+  {
+    "id":"aplicabilidade","trilha":"1 · Leitura e linguagem","titulo":"Aplicabilidade não é alegoria obrigatória","nivel":"Intermediário","minutos":25,
+    "referencia":"O Senhor dos Anéis, prefácio à segunda edição (o prefácio pode mencionar aspectos gerais da obra).",
+    "conceito":"Uma leitura alegórica fixa uma correspondência entre elementos da narrativa e uma chave externa. A aplicabilidade permite ao leitor reconhecer relações com a experiência humana sem reduzir cada personagem a uma identidade única. Uma interpretação legítima ainda precisa de evidência.",
+    "atividade":"Escolha um motivo literário já conhecido. Proponha duas leituras possíveis, procure um elemento textual que apoie cada uma e indique o que não pode ser concluído.",
+    "criterio":"Formule a tese como interpretação e não atribua a Tolkien a intenção que não estiver documentada.",
+    "fontes":[{"tipo":"Fonte primária (seleção)","nome":"Cartas de Tolkien — Tolkien Estate","url":"https://www.tolkienestate.com/letters/","nota":"A seleção oficial reúne cartas que esclarecem intenção e contexto; as cartas incluem revelações da trama."}]
+  },
+  {
+    "id":"filologia","trilha":"2 · Filologia e tradução","titulo":"A palavra como vestígio de história","nivel":"Intermediário","minutos":30,
+    "referencia":"O Senhor dos Anéis, Apêndice F; ensaios de Tolkien sobre filologia.",
+    "conceito":"A filologia estuda a linguagem em seu contexto histórico e textual. Os nomes do legendário possuem camadas de criação literária, idiomas fictícios e tradições reais. Duas palavras parecidas podem não ter a mesma origem; uma etimologia deve ser documentada.",
+    "atividade":"Escolha um nome de lugar já conhecido. Consulte seu verbete em Línguas e anote grafia, idioma, fase e referência. Marque o que é atestado e o que permanece hipótese.",
+    "criterio":"Não apresente uma tradução inventada como vocabulário de Tolkien; diferencie semelhança sonora de parentesco demonstrado.",
+    "fontes":[{"tipo":"Estudo especializado","nome":"Tom Shippey — J.R.R. Tolkien and Philology (Tolkien Estate)","url":"https://www.tolkienestate.com/scholarship/tom-shippey-j-r-r-tolkien-and-philology/","nota":"Relaciona a formação filológica de Tolkien à sua criação narrativa."}]
+  },
+  {
+    "id":"variantes-dialetais","trilha":"2 · Filologia e tradução","titulo":"Dialetos na tradução brasileira","nivel":"Intermediário","minutos":35,
+    "referencia":"O Senhor dos Anéis, Apêndice F e diálogos de capítulos já lidos.",
+    "conceito":"O modo de falar pode sugerir origem regional, posição social e relação entre personagens. Ao traduzir uma variedade de língua inventada, o tradutor precisa procurar um efeito equivalente sem necessariamente manter a estrutura do inglês.",
+    "atividade":"Compare dois diálogos já lidos na edição impressa. Se tiver outra edição, compare as formas de tratamento e o nível de formalidade. Sem segunda tradução, descreva apenas os contrastes internos.",
+    "criterio":"Registre os tradutores e o ano de cada edição antes de explicar as diferenças; não transforme uma escolha estilística em erro sem análise.",
+    "fontes":[{"tipo":"Artigo acadêmico em português","nome":"Fragmentos (UFSC) — Variação dialetal, profundidade cultural e tradução em O senhor dos anéis","url":"https://periodicos.ufsc.br/index.php/fragmentos/article/view/27388","nota":"Análise crítica de duas traduções brasileiras e suas marcas linguísticas."},{"tipo":"Dissertação","nome":"Repositório da UFSC — Translating under authority","url":"https://repositorio.ufsc.br/handle/123456789/277954","nota":"Investiga as traduções brasileiras e a influência das orientações do autor."}]
+  },
+  {
+    "id":"retraducoes","trilha":"2 · Filologia e tradução","titulo":"Comparação de traduções e paratextos","nivel":"Intermediário","minutos":35,
+    "referencia":"O Hobbit; ficha catalográfica, prefácio e notas da própria edição.",
+    "conceito":"Capas, notas, glossários e prefácios orientam a interpretação tanto quanto algumas decisões lexicais da tradução. Esses elementos são chamados paratextos e podem pertencer a autores, tradutores ou editores diferentes.",
+    "atividade":"Monte uma tabela com duas edições (ou registre apenas a disponível): ano, tradutor, nome escolhido para um lugar, nota explicativa e efeito observado. Use o nome inglês como identificador quando houver discrepância.",
+    "criterio":"Evite chamar duas traduções de duas histórias diferentes. Distinguir variante de tradução e variante autoral é parte do exercício.",
+    "fontes":[{"tipo":"Dissertação em português","nome":"Repositório UFC — A retradução d’O Hobbit no Brasil: contexto, texto e paratexto","url":"https://repositorio.ufc.br/handle/riufc/75951","nota":"Pesquisa acadêmica sobre as retraduções brasileiras."},{"tipo":"Artigo acadêmico em português","nome":"Linguagem em Foco (UECE) — Linguística de Corpus como abordagem para análise de traduções","url":"https://revistas.uece.br/index.php/linguagememfoco/article/view/13502","nota":"Mostra critérios linguísticos de comparação de traduções de A Sociedade do Anel."}]
+  },
+  {
+    "id":"medievo","trilha":"2 · Filologia e tradução","titulo":"As tradições medievais por trás da fantasia","nivel":"Avançado","minutos":40,
+    "referencia":"The Monsters and the Critics and Other Essays; Beowulf; capítulos já lidos de O Hobbit.",
+    "conceito":"Tolkien trabalhou profissionalmente com textos medievais. Motivos heroicos e fórmulas poéticas de diferentes línguas foram reelaborados em sua literatura; influência não significa simples cópia nem uma chave universal de decifração.",
+    "atividade":"Escolha um motivo recorrente (viagem, abrigo, enigma, juramento). Observe dois usos literários e investigue a diferença de função. Registre separadamente semelhança formal e relação histórica documentada.",
+    "criterio":"Ao afirmar influência direta, apresente uma fonte que a sustente; se houver apenas paralelo temático, diga isso.",
+    "fontes":[{"tipo":"Estudo de ensaios","nome":"Tom Shippey — The Monsters and the Critics and other essays (Tolkien Estate)","url":"https://www.tolkienestate.com/scholarship/tom-shippey-the-monsters-and-the-critics-and-other-essays/","nota":"Panorama dos ensaios acadêmicos do autor."},{"tipo":"Índice documental","nome":"Tolkien Estate — Links to medieval texts","url":"https://www.tolkienestate.com/scholarship/links-to-medieval-texts/","nota":"Acesso a recursos externos sobre manuscritos e tradições linguísticas."}]
+  },
+  {
+    "id":"mapa-critico","trilha":"3 · História textual e representação","titulo":"Mapas: documento, desenho e interpretação","nivel":"Intermediário","minutos":30,
+    "referencia":"Mapa impresso da edição de O Senhor dos Anéis e representação do Atlas.",
+    "conceito":"Um mapa literário ajuda a construir a experiência do lugar. O desenho de Tolkien, a apresentação editorial do mapa e a reconstituição digital feita por leitores são diferentes documentos, cada um com seleção, escala e limites próprios.",
+    "atividade":"Escolha uma região já encontrada na leitura. Compare-a no mapa impresso e no Atlas. Separe elementos com posição claramente indicada de reconstruções aproximadas; evite calcular distância sem escala.",
+    "criterio":"Descreva o que as duas imagens mostram e o que não permite concluir. Não trate a modelagem 3D como fotografia do cânone.",
+    "fontes":[{"tipo":"Material documental","nome":"Tolkien Estate — Maps","url":"https://www.tolkienestate.com/painting/maps/","nota":"Apresenta desenhos e mapas do processo criativo."},{"tipo":"Artigo acadêmico","nome":"Stentor Danielson — Re-reading the Map of Middle-earth","url":"https://scholar.valpo.edu/journaloftolkienresearch/vol6/iss1/4/","nota":"Discute os limites de tratar cartografia de fãs como registro objetivo."}]
+  },
+  {
+    "id":"editor","trilha":"3 · História textual e representação","titulo":"Autor, editor e variante de manuscrito","nivel":"Avançado","minutos":35,
+    "referencia":"Contos Inacabados, introdução de Christopher Tolkien; História da Terra-média, introdução do volume escolhido.",
+    "conceito":"Quando manuscritos não foram finalizados, o editor pode contextualizar lacunas e versões incompatíveis. Uma nota de Christopher Tolkien explica o estado dos textos, mas não deve ser confundida com um novo capítulo narrado pelo pai.",
+    "atividade":"Ao ler uma nota editorial, marque fragmento de J.R.R. Tolkien, comentário de Christopher, data ou fase estimada e questão não resolvida. Compare somente trechos cuja leitura já concluiu.",
+    "criterio":"Apresente a variante com identificação de sua fonte e data quando disponível; mantenha alternativa em aberto se não houver decisão autoral definitiva.",
+    "fontes":[{"tipo":"Fonte editorial primária","nome":"Christopher Tolkien — Unfinished Tales of Númenor and Middle-earth","url":"https://www.tolkienestate.com/writing/christopher-tolkien-unfinished-tales-of-numenor-and-middle-earth/","nota":"Apresentação do editor na ocasião do lançamento; contém referências à trama."},{"tipo":"Estudo bibliográfico","nome":"David Bratman — The History of Middle-earth (Tolkien Estate)","url":"https://www.tolkienestate.com/writing/david-bratman-the-history-of-middle-earth/","nota":"Apresenta a cronologia de composição e o conjunto editorial."}]
+  },
+  {
+    "id":"cronologia","trilha":"3 · História textual e representação","titulo":"Cronologia interna versus cronologia de composição","nivel":"Intermediário","minutos":25,
+    "referencia":"O Senhor dos Anéis, Apêndice B; História da Terra-média, vol. VI em diante.",
+    "conceito":"Uma data do legendário ordena eventos dentro da narrativa; o ano de um manuscrito indica a evolução histórica da escrita. A data de publicação é ainda uma terceira informação. Não é correto converter automaticamente um rascunho anterior em acontecimento anterior do mundo fictício.",
+    "atividade":"Selecione três referências já estudadas. Crie colunas para data fictícia, composição (se conhecida), primeira publicação e fonte. Marque lacunas sem preencher por adivinhação.",
+    "criterio":"Uma tabela com data desconhecida é preferível a uma cronologia artificial. Confira a referência antes de concluir.",
+    "fontes":[{"tipo":"Cronologia documental","nome":"Tolkien Estate — Timeline (1892–1949)","url":"https://www.tolkienestate.com/life/timeline-1892-1949/","nota":"Cronologia biográfica e literária, não calendário de Arda."},{"tipo":"Cronologia documental","nome":"Tolkien Estate — Timeline (1950–2018)","url":"https://www.tolkienestate.com/life/timeline-1950-2018/","nota":"Marcos de edição e publicação posteriores."}]
+  },
+  {
+    "id":"cartas","trilha":"4 · Pesquisa e argumentação","titulo":"Ler cartas sem arrancá-las do contexto","nivel":"Intermediário","minutos":25,
+    "referencia":"As Cartas de J. R. R. Tolkien; preste atenção à data e à identificação da carta.",
+    "conceito":"Uma carta responde a alguém, em determinada ocasião. Pode esclarecer intenções e escolhas, mas sua finalidade, data e destinatário fazem diferença. A carta posterior pode refletir desenvolvimento de uma concepção, sem simplesmente substituir tudo o que veio antes.",
+    "atividade":"Escolha uma carta relacionada a trecho que já tenha lido. Faça uma ficha com data, destinatário, pergunta implícita, resposta resumida em palavras próprias e limite de interpretação.",
+    "criterio":"Atribua a ideia à carta específica. Não use frase destacada de contexto para justificar uma tese geral.",
+    "fontes":[{"tipo":"Fonte primária (seleção)","nome":"Cartas de Tolkien — Tolkien Estate","url":"https://www.tolkienestate.com/letters/","nota":"Acesso oficial a uma seleção comentada; não é uma edição completa."}]
+  },
+  {
+    "id":"pesquisa","trilha":"4 · Pesquisa e argumentação","titulo":"Da hipótese à ficha de estudo verificável","nivel":"Todos","minutos":25,
+    "referencia":"Qualquer obra do catálogo e um artigo relacionado entre as referências deste laboratório.",
+    "conceito":"Uma boa ficha distingue evidência literária, variante de manuscrito, documento do autor, estudo acadêmico e interpretação pessoal. A análise ganha força quando a fonte pode ser localizada por outra pessoa, e quando informa o grau de certeza.",
+    "atividade":"Escreva uma tese de duas linhas, indique obra e capítulo, elabore um argumento, formule uma objeção e conclua com o que permanece incerto. Use suas palavras; não copie páginas dos livros.",
+    "criterio":"Outra pessoa deve conseguir verificar a referência, contestar a hipótese e reconhecer o limite entre fato narrativo e interpretação.",
+    "fontes":[{"tipo":"Bibliografia institucional","nome":"Tolkien Estate — Selected further reading","url":"https://www.tolkienestate.com/selected-further-reading/","nota":"Guia editorial para distinguir conjuntos publicados."},{"tipo":"Diretório de pesquisa","nome":"Tolkien Estate — Links","url":"https://www.tolkienestate.com/links/","nota":"Indica periódicos, instituições e locais de pesquisa."}]
+  }
+]
