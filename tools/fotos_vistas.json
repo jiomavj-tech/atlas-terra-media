@@ -1,8 +1,8 @@
 [
-{"n": "e1-erech-geral", "x": 507, "y": 584, "z": 22, "t": 55, "nomes": false},
-{"n": "e2-erech-nomes", "x": 507, "y": 584, "z": 22, "t": 55, "nomes": true},
-{"n": "e3-pedra", "x": 503, "y": 584.5, "z": 90, "t": 50, "nomes": false},
-{"n": "e4-colina", "x": 503, "y": 586, "z": 45, "t": 62, "nomes": false},
-{"n": "e5-saida-sendas", "x": 514, "y": 574, "z": 50, "t": 55, "nomes": false},
-{"n": "e6-calembel", "x": 516, "y": 592, "z": 55, "t": 55, "nomes": false}
+{"n": "f1-erech-geral", "x": 507, "y": 584, "z": 22, "t": 55, "nomes": false},
+{"n": "f2-erech-nomes", "x": 507, "y": 584, "z": 22, "t": 55, "nomes": true},
+{"n": "f3-pedra", "x": 503, "y": 584.5, "z": 90, "t": 50, "nomes": false},
+{"n": "f4-colina", "x": 503, "y": 586, "z": 45, "t": 62, "nomes": false},
+{"n": "f5-saida-sendas", "x": 514, "y": 574, "z": 50, "t": 55, "nomes": false},
+{"n": "f6-calembel", "x": 516, "y": 592, "z": 55, "t": 55, "nomes": false}
 ]
