@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.72 — Gelo do polo que se mistura ao mar
+- Globo de Arda: na 12.71 o gelo do polo ficou como um disco liso de borda firme. Agora ele afina numa faixa larga de placas soltas no mar, fica translúcido onde é fino e tem relevo leve, com sombra nas cristas.
+- Aman e as ilhas com detalhe fino (bosques miúdos e variação de cor), para não parecerem borrados de perto.
+- Scripts: `mapa_limpo/globo_gelo.py` (novo, roda sobre o globo da 12.71), `relevo/desenhar_arda.py`.
+
 ## 12.71 — Globo de Arda sem a mancha no polo, e a foz do Lhûn
 - Globo de Arda: o gelo do polo era uma mancha branca borrada, com riscos em volta, que tomava a tela de perto (observação do usuário, com fotos). A cor agora é calculada em cada ponto do globo, e não nos cantos dos triângulos que se espremem no polo; o gelo dos polos é desenhado pelo próprio globo, com borda recortada, sem esticar a imagem; e a emenda do mapa fica por dentro dele, sem os riscos em leque.
 - Globo mais nítido de perto: o desenho de Arda tem o dobro de resolução, a imagem cobre só a faixa onde há mapa (com o dobro de pontos por grau), as contas da cor usam precisão alta quando o aparelho tem, e a tela vai até 2x. O Taniquetil tem neve só no alto, em vez de uma bola branca.
