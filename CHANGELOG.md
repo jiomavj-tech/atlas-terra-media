@@ -1,8 +1,18 @@
 # Histórico de mudanças
 
-## 12.78 — Gelo do polo preso à costa, sem disco
+## 12.79 — Gelo do polo preso à costa, sem disco
 - Globo de Arda: o gelo do norte ainda parecia um disco alto com um arco branco em volta (o arco vinha do desenho de Arda, que também pintava gelo perto do topo). Agora só o globo desenha o gelo: a borda tem recortes grandes, desce mais onde há terra perto (gelo preso à costa), atravessa o Helcaraxë entre Araman e a Terra-média e, em cima da terra, vira só uma neve leve que deixa ver o desenho. O mesmo vale para o polo sul.
 - Scripts: `mapa_limpo/globo_gelo.py` (pode rodar de novo sobre si mesmo), `relevo/desenhar_arda.py`.
+
+## 12.78 — Bibliografia acadêmica, artística e estudos de Tolkien
+- 20 fichas adicionais com fontes diretas: nove publicações acadêmicas/artísticas com participação de Tolkien e onze estudos de terceiros; 68 fichas bibliográficas incluindo o índice.
+- Mantidas as 48 fichas anteriores, antologias sobrepostas identificadas, seis fontes antigas livres e galerias oficiais para consulta. Três novas trilhas de estudo e filtros de posse/leitura por categoria.
+- Busca por título, autor/editor e coleção; PDF pessoal e progresso independentes, sem publicar arquivos particulares.
+
+## 12.77 — Revisão aprofundada de todas as fichas de Fé
+- 140 novos aprofundamentos: 50 estudos Tolkien, 45 cultura e 45 cinema; as 207 fichas anteriores contam agora com ensaios originais.
+- 31 novas fontes verificadas, incluindo cartas do Tolkien Estate, edição autorizada de Vinyar Tengwar 43, pesquisas acadêmicas e documentos oficiais católicos.
+- 11 fichas corrigidas; relação da lista de 45 filmes com a cultura católica explicitada sem confundir indicação cultural com aprovação dogmática, classificação etária ou intenção autoral.
 
 ## 12.76 — Fontes católicas, estudos e Contos Inacabados
 - Nova aba Fontes católicas: 18 documentos e textos clássicos, cinco grupos, indicações de leitura e links institucionais (incluindo PDFs oficiais quando disponíveis). Distingue Magistério, Escritura, teologia clássica e interpretação literária.
