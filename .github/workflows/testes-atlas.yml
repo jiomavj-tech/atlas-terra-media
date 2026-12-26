@@ -31,6 +31,10 @@ jobs:
         run: python tools/teste_busca.py
       - name: Favoritos e continuar
         run: python tools/teste_favoritos.py
+      - name: Laboratório literário (offline 360 e 400 px)
+        run: python tools/revisao_noturna/teste_estudos.py
+      - name: Estudos de Fé e fontes oficiais
+        run: python tools/teste_fe_teologia.py
       - name: Fé ligada às fichas
         run: python tools/teste_fe_ligada.py
       - name: Teia com todos os personagens

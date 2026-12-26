@@ -1,5 +1,14 @@
 # Histórico de mudanças
 
+## 12.74 — Fé e Filosofia: aprofundamentos e fontes oficiais
+- 48 novos aprofundamentos autorais (67 no total), explicando distinções entre narrativa, analogia literária e tradição católica.
+- 207 fichas preservadas e classificadas; 182 com links ao Catecismo por faixa de parágrafos, além de cartas de Tolkien, Suma e documentos oficiais: 310 referências em 186 fichas.
+- Testes móveis e regressão de Fé, livros, busca e leitura.
+
+## 12.73 — Laboratório de estudos literários
+- Laboratório em Fontes com 13 roteiros em quatro trilhas, 20 referências diretas, exercícios, autoavaliação e progresso offline, preservando catálogo anterior.
+- Teste de navegação móvel em 360 e 400 px, armazenamento local e links de referência.
+
 ## 12.72 — Gelo do polo que se mistura ao mar
 - Globo de Arda: na 12.71 o gelo do polo ficou como um disco liso de borda firme. Agora ele afina numa faixa larga de placas soltas no mar, fica translúcido onde é fino e tem relevo leve, com sombra nas cristas.
 - Aman e as ilhas com detalhe fino (bosques miúdos e variação de cor), para não parecerem borrados de perto.
