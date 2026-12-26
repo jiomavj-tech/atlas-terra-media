@@ -44,7 +44,7 @@ function render(){if(!box||box.hidden||!ok)return;clampCam();R.draw(cam,W,H);pla
 function place(){if(!names){return}
   const lvl=cam.z<zFit*1.8?1:cam.z<zFit*4.5?2:cam.z<zFit*10?3:4,placed=[];
   const rank={reg:0,lug:1,mt:2,agua:3},order=pins.slice().sort((a,b)=>a.p.n-b.p.n||rank[a.p.tipo]-rank[b.p.tipo]);
-  for(const q of order){const p=q.p,e=q.e;let show=p.n<=lvl&&!(lvl===4&&p.n<3&&p.tipo!=='lug')&&!(lvl===4&&p.k==='Gondolin');if(show&&p.tipo==='reg'&&cam.z>zFit*7)show=false;
+  for(const q of order){const p=q.p,e=q.e;let show=p.n<=lvl&&!(lvl===4&&p.n<3&&p.tipo!=='lug')&&!(lvl===4&&p.k==='Gondolin');if(show&&p.tipo==='reg'&&p.n<4&&cam.z>zFit*7)show=false;
     if(show){const [x,y]=P[p.k];const s=R.project(x,y,cam,W,H);show=s[2]>0&&s[0]>-40&&s[0]<W+40&&s[1]>-20&&s[1]<H+40;
       if(show){if(e.style.display==='none')e.style.display='';if(!q.w){q.w=e.offsetWidth;q.h=e.offsetHeight}
         const lift=p.tipo==='lug'?q.h:q.h/2,r={l:s[0]-q.w/2,r:s[0]+q.w/2,t:s[1]-lift,b:s[1]-lift+q.h};

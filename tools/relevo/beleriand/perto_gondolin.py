@@ -36,7 +36,9 @@ def relevo(w, h, seed=1):
     # cristas mais finas nas montanhas (o desenho de fora tem só 2 pontos por unidade)
     mt = np.clip((base-0.30)/0.25, 0, 1)
     rid = (1-np.abs(ruido(w, h, 14, 4, seed)))**3
-    hh = base+mt*rid*0.03*borda
+    # picos mais baixos e largos de perto (de longe eles afinam como agulhas)
+    alto = np.clip((base-0.40)/0.10, 0, 1)
+    hh = base-(base-0.40)*0.32*alto*borda+mt*rid*0.03*borda
     # Tumladen: planície lisa, com ondulação leve; Amon Gwareth: colina de lados íngremes e topo plano
     pl = np.clip((0.30-base)/0.03, 0, 1)*np.clip((22.0-r)/3.0, 0, 1)
     hh = hh*(1-pl)+(0.262+0.004*ruido(w, h, 6, 3, seed+1))*pl
