@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.117 — Ivrin de perto
+- Beleriand 3D: Ivrin de perto. A lagoa clara ao pé das Ered Wethrin, com a cascata que desce da montanha em degraus e o Narog saindo para o sul. Túrin bebeu ali e voltou a si. O desenho é do Atlas.
+- Script: `relevo/beleriand/perto_ivrin.py`.
+
 ## 12.116 — Cabed-en-Aras de perto
 - Beleriand 3D: Cabed-en-Aras de perto. O desfiladeiro fundo e estreito do Teiglin, de paredes de pedra quase a prumo e o rio correndo entre pedras lá embaixo, onde Túrin matou Glaurung e onde Nienor e depois o próprio Túrin morreram. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_cabed_en_aras.py`.
