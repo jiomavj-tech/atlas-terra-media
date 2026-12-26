@@ -58,6 +58,7 @@ F = [
  ('Andram', 'Andram', 'a Longa Muralha', 'mt', 2, 'O degrau de terra que corta Beleriand de oeste a leste, de Nargothrond até Ramdal. O Sirion mergulha por baixo dela e volta à luz nas Portas do Sirion.', [14]),
  ('Hirilorn', 'Hírilorn', '', 'lug', 3, 'A maior faia de Neldoreth, com três troncos que saem juntos do chão. Thingol mandou fazer uma casa nos seus galhos para prender Lúthien e impedir que ela fosse atrás de Beren; ela fugiu mesmo assim. O desenho do lugar é do Atlas.', [19]),
  ('PortasSirion', 'Portas do Sirion', '', 'agua', 3, 'Ao sul dos Lagos do Crepúsculo, o Sirion some numa caverna e passa por baixo da Andram. Volta à luz ao pé da muralha, por estas bocas de pedra, e segue para o sul até o mar. O desenho do lugar é do Atlas.', [14]),
+ ('EphelBrandir', 'Ephel Brandir', '', 'lug', 3, 'A aldeia cercada dos Homens de Brethil no alto de Amon Obel, onde Brandir, o Coxo, governava. Túrin morou ali com o nome de Turambar e dali desceu para enfrentar Glaurung em Cabed-en-Aras. O desenho do lugar é do Atlas.', [21]),
  ('AmonEreb', 'Amon Ereb', '', 'mt', 3, 'A colina solitária no fim da Andram. Ali Denethor, senhor dos Elfos Verdes, morreu na primeira batalha de Beleriand.', [10, 14]),
  ('NanTathren', 'Nan-tathren', 'a Terra dos Salgueiros', 'reg', 2, 'Onde o Narog encontra o Sirion. Tuor e os que escaparam de Gondolin descansaram ali.', [14, 23]),
  ('BocasSirion', 'Bocas do Sirion', '', 'agua', 2, 'O delta do Sirion. Ali viveram Elwing e os refugiados de Doriath e de Gondolin, e de lá Eärendil partiu para o Oeste.', [23, 24]),

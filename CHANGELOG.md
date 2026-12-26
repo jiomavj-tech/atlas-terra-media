@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.135 — Ephel Brandir em Amon Obel
+- Beleriand 3D: Ephel Brandir entra no lugar de perto de Cabed-en-Aras: a aldeia dos Homens de Brethil no alto de Amon Obel, com paliçada, o salão de Brandir e casas de madeira, numa clareira da floresta. A floresta em volta ficou mais fechada, de copas redondas, e o nome Ephel Brandir aparece no mapa, com ficha.
+
 ## 12.134 — Tarn Aeluin de perto
 - Beleriand 3D: novo lugar de perto, o Tarn Aeluin, o lago de água clara no alto de Dorthonion, com urzes, pedras grandes e os abrigos de Barahir e seus companheiros junto do lago.
 
