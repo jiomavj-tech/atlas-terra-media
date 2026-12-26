@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.123 — Sarn Athrad de perto
+- Beleriand 3D: Sarn Athrad de perto. O Vau de Pedras do Gelion na estrada dos anões, com as pedras atravessando o rio e a estrada dos dois lados, onde Beren e os Elfos Verdes emboscaram os anões que voltavam do saque de Menegroth. O nome no mapa foi para o vau. O desenho é do Atlas.
+- Script: `relevo/beleriand/perto_sarn_athrad.py`.
+
 ## 12.122 — Tol Galen de perto
 - Beleriand 3D: Tol Galen de perto. A ilha verde no rio Adurant, em Ossiriand, entre os dois braços do rio, com a grama cheia de flores, árvores e a casinha de madeira de Beren e Lúthien, onde nasceu Dior. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_tol_galen.py`.
