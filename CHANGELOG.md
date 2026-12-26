@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.84 — Sem linha reta na borda dos lugares
+- Mapa 3D: em terreno liso, a borda dos lugares de perto aparecia como uma linha reta de claro e escuro (nos Portos Cinzentos, ao sul do golfo e no mar a oeste). O mapa de fora ganha na tela um granulado e a neve que a textura dos lugares não tinha. Agora, nas últimas 8 unidades até a borda, o lugar faz na tela a mesma conta de cor do mapa de fora, com as mesmas imagens, e passa aos poucos para ela.
+- Script: `mapa_limpo/emenda_grao.py` (novo). Teste do mapa 3D confere a emenda.
+
 ## 12.83 — A mata continua além da borda dos lugares
 - Mapa 3D: de perto de um lugar, as árvores grandes do mapa de fora somem, e a mata de lugares como Dol Guldur, Thranduil e Beorn aparecia como um tapete de árvores num campo liso. Agora, em volta dos lugares abertos, cada árvore do mapa de fora vira um bosque miúdo, do tamanho das árvores dos lugares, e a floresta continua além da borda.
 - As árvores grandes do mapa de fora somem um pouco mais longe (antes ficavam gigantes ao lado de Thranduil, de Beorn e dos Pântanos Mortos quando se olhava o lugar inteiro).
