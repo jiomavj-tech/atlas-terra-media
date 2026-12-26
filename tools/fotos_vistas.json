@@ -1,51 +1,8 @@
 [
-{
-"n": "z1-geral",
-"globo": true
-},
-{
-"n": "z2-polo-norte",
-"globo": true,
-"arda": [
-0,
-72,
-1.6
-]
-},
-{
-"n": "z3-polo-borda",
-"globo": true,
-"arda": [
--20,
-66,
-4.0
-]
-},
-{
-"n": "z4-polo-perto",
-"globo": true,
-"arda": [
--20,
-80,
-4.0
-]
-},
-{
-"n": "z5-valinor",
-"globo": true,
-"arda": [
--59,
-5,
-4.6
-]
-},
-{
-"n": "z6-polo-sul",
-"globo": true,
-"arda": [
-40,
--74,
-1.8
-]
-}
+{"n": "e1-erech-geral", "x": 507, "y": 584, "z": 22, "t": 55, "nomes": false},
+{"n": "e2-erech-nomes", "x": 507, "y": 584, "z": 22, "t": 55, "nomes": true},
+{"n": "e3-pedra", "x": 503, "y": 584.5, "z": 90, "t": 50, "nomes": false},
+{"n": "e4-colina", "x": 503, "y": 586, "z": 45, "t": 62, "nomes": false},
+{"n": "e5-saida-sendas", "x": 514, "y": 574, "z": 50, "t": 55, "nomes": false},
+{"n": "e6-calembel", "x": 516, "y": 592, "z": 55, "t": 55, "nomes": false}
 ]
