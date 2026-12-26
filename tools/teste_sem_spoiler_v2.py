@@ -72,6 +72,10 @@ with sync_playwright() as p:
   assert find('Durin, o Imortal').count()==0
   assert find('Durin').count()==1
   # Guardar progresso e retomar O Hobbit após recarregar.
+  # O Chromium grava o localStorage no disco em lotes; recarregar logo depois da escolha às vezes perdia a gravação
+  # (depois do reload voltava 'hobbit:5', já com a marca do teste). Esperar a escolha aparecer e dar 1,5 s para gravar.
+  pg.wait_for_function("(localStorage.getItem('atlasLeitura')||'').includes('silm')",timeout=10000)
+  pg.wait_for_timeout(1500)
   pg.reload(wait_until='load',timeout=180000)
   v=select.input_value()
   assert v=='silm:7',(v,pg.evaluate("[localStorage.getItem('atlasLeitura'),localStorage.getItem('atlasTesteIniciado')]"))
