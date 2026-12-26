@@ -25,6 +25,8 @@ PASTA_HI = os.path.join(REPO, 'imagens', 'relevo')
 # lugares criados depois da 12.58: nome do arquivo de saída -> (identificador no index.html, nome mostrado)
 NOVOS = {'pantanos': ('pantanos-mortos', 'Pântanos Mortos'), 'trolls': ('colinas-trolls', 'Colinas dos Trolls'),
          'emynmuil': ('emyn-muil', 'Emyn Muil e Sarn Gebir'), 'lis': ('campos-lis', 'Campos de Lis'), 'passo': ('passo-alto', 'Passo Alto'), 'annuminas': ('annuminas', 'Annúminas'), 'erech': ('erech', 'Erech e o vale do Morthond')}
+# lugares cujo retângulo mudou: nome do arquivo de saída -> retângulo antigo (para achar o lugar no index.html)
+MUDOU_RET = {'moria': (420, 348, 462, 384)}
 ESPECIAIS = {'desenhar_condado.py': 'shire', 'desenhar_minas_tirith.py': 'mt',
              'desenhar_valfenda.py': 'vf', 'desenhar_montanha_perdicao.py': 'md'}
 
@@ -132,6 +134,8 @@ def main():
             raise RuntimeError('Condado: casas diferentes na resolução dobrada')
         if tuple(J['rect']) in E:
             sid, d = E[tuple(J['rect'])]
+        elif n in MUDOU_RET and MUDOU_RET[n] in E:
+            sid, d = E[MUDOU_RET[n]]
         else:
             sid, nome = NOVOS[n]; d = {'name': nome}
         b64 = lambda f, t: 'data:image/' + t + ';base64,' + base64.b64encode(open(f, 'rb').read()).decode()

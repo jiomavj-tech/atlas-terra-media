@@ -1,7 +1,9 @@
 import sys;sys.path.insert(0,'/tmp/claude-0/lib')
 from reg import *
 from scipy.spatial import cKDTree
-R=Region('moria',420,348,462,384,PX=40,GR=5,seed=61,out='/tmp/claude-0/b2')
+# v12.90: o lugar sobe 12 unidades ao norte para o Caradhras ficar inteiro dentro dele (na borda, ele era o pico liso
+# e branco do mapa de fora, um dente de neve sem rocha)
+R=Region('moria',420,336,462,384,PX=40,GR=5,seed=61,out='/tmp/claude-0/b2')
 GX,GY,UX,UY=R.GX,R.GY,R.UX,R.UY
 WG=(430.6,366.0)          # Portão Oeste (Portas de Durin), voltado para o oeste
 LAKE=(428.6,366.3)
@@ -15,6 +17,10 @@ hbs=cv2.GaussianBlur(R.hb,(0,0),3)
 nz=R.noise(8,5,3,True);nzf=R.noise(30,3,33,True);rid=(1-np.abs(R.noise(14,4,9,True)))**2
 hd=hbs+0.02*nz+0.03*rid*sstep(0.35,0.45,hbs)
 hd=hd+0.05*gauss(*ZIRAK,1.8,GX,GY)
+# o Caradhras, o Chifre Vermelho: cristas fundas e um cume quebrado, em vez do cone liso do mapa de fora
+cr=np.exp(-((GX-CARAD[0])**2+(GY-CARAD[1])**2)/(2*3.2**2))
+rid2=np.clip(1-np.abs(R.noise(9,4,41,True)),0,1)**2.2
+hd=hd-0.10*cr*(1-rid2)+0.02*cr*nzf
 hd=R.soften(hd,0.6,7)
 def carve(hd,path,f0,f1,w0,w1,wall):
     P,S=dense(path);T=cKDTree(P);d,i=T.query(np.stack([GX.ravel(),GY.ravel()],1));d=d.reshape(GX.shape);t=(S[i]/S[-1]).reshape(GX.shape)
@@ -42,7 +48,10 @@ img+=(grass*0.5+R.base_tex(10)*1.1*0.5)*(1+n2*0.08)
 rk=np.clip(sstep(0.9,3.5,R.slope)+sstep(0.5,0.6,R.HT),0,1)
 strata=0.5+0.5*np.sin(R.HT*HSW*7+R.noise(30,3,44)*3)
 img=R.paint(img,rk,C(118,112,108)*(1+R.noise(80,4,8)[...,None]*0.14),0.92)
-snow=sstep(0.68,0.76,R.HT+0.03*R.noise(50,3,9));img=R.paint(img,snow,C(236,240,246))
+# a rocha do Caradhras é vermelha (o Chifre Vermelho); a neve fica no alto e nas fendas, não cobre tudo
+crT=np.exp(-((UX-CARAD[0])**2+(UY-CARAD[1])**2)/(2*3.4**2))
+img=R.paint(img,rk*crT,C(150,92,70)*(1+R.noise(70,4,45)[...,None]*0.16),0.85)
+snow=sstep(0.68,0.76,R.HT+0.03*R.noise(50,3,9))*(1-0.55*crT*sstep(1.6,3.2,R.slope));img=R.paint(img,snow,C(236,240,246))
 # lagos: o do Vigia (escuro) e o Lago Espelhado
 lake=np.clip((1.0-np.hypot((UX-LAKE[0])/1.5,(UY-LAKE[1])/1.0))*6,0,1)*(UX<WG[0]-0.15)
 img=R.paint(img,lake,C(28,40,38))
