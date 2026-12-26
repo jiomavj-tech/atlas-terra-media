@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.119 — Travessia do Teiglin de perto
+- Beleriand 3D: Travessia do Teiglin de perto. O vau raso do Teiglin na estrada do sul, com as pedras atravessando o rio e a estrada dos dois lados, e ao lado o morrinho de grama do túmulo de Finduilas, Haudh-en-Elleth, com uma pedra em pé. O nome no mapa foi para o vau. O desenho é do Atlas.
+- Script: `relevo/beleriand/perto_travessia_teiglin.py`.
+
 ## 12.118 — Barad Eithel de perto
 - Beleriand 3D: Barad Eithel de perto. A fortaleza de Fingolfin, e depois de Fingon, num terraço da encosta leste das Ered Wethrin, junto à nascente do Sirion: muralha redonda com torrinhas, a torre de vigia e o salão, e a fonte onde o rio brota entre as pedras. O desenho é do Atlas.
 - Projeto: a base comum dos lugares de perto agora pinta a borda e a água do mapa de fora do mesmo jeito que o motor (neve e água por cima da cor com luz), para o mar e os rios não aparecerem como um quadrado. Script do lugar: `relevo/beleriand/perto_barad_eithel.py`.
