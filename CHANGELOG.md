@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.103 — Introdução compacta de Fé e Filosofia
+- Mantida a primeira frase e o aviso curto de spoilers; a explicação geral fica no botão Sobre os estudos, recolhido ao abrir cada ficha. Nenhum conteúdo removido.
+
 ## 12.102 — Nome claro para a filologia
 - Fé e Filosofia: o filtro agora mostra Línguas e textos (Filologia), mantendo a classificação e os estudos existentes.
 
