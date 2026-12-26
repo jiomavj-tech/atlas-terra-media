@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.145 — Vale aberto nos Lagos do Crepúsculo
+- Beleriand 3D: nos Lagos do Crepúsculo de perto, o vale em volta das lagoas ficou bem mais aberto; a rampa anterior ainda era curta demais e de perto parecia barranco.
+
 ## 12.144 — Margens suaves nos Lagos do Crepúsculo
 - Beleriand 3D: nos Lagos do Crepúsculo de perto, as margens descem em rampa suave até a água, sem os barrancos de pé que apareciam de perto.
 
