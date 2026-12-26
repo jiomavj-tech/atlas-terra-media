@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.136 — Casa de Húrin de perto
+- Beleriand 3D: novo lugar de perto, a Casa de Húrin em Dor-lómin, onde Túrin nasceu: o salão comprido de madeira com base de pedra, dois anexos, a cerca, campos em faixas e um riacho. O nome aparece no mapa, com ficha, e o nome Dor-lómin foi um pouco para noroeste para não ficar em cima.
+
 ## 12.135 — Ephel Brandir em Amon Obel
 - Beleriand 3D: Ephel Brandir entra no lugar de perto de Cabed-en-Aras: a aldeia dos Homens de Brethil no alto de Amon Obel, com paliçada, o salão de Brandir e casas de madeira, numa clareira da floresta. A floresta em volta ficou mais fechada, de copas redondas, e o nome Ephel Brandir aparece no mapa, com ficha.
 
