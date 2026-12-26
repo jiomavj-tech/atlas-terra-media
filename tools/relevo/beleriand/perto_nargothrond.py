@@ -1,4 +1,5 @@
-"""Nargothrond de perto, em Beleriand: o vale do Narog, o paredão do Alto Faroth com as portas da fortaleza e a ponte.
+"""Nargothrond de perto, em Beleriand: o vale do Narog, o paredão do Alto Faroth com as portas da fortaleza e a ponte,
+e a leste do rio o morro de Amon Ethir.
 Parte do relevo de Beleriand (saídas do desenhar_beleriand.py) e grava o relevo e a textura do lugar em imagens/relevo/,
 com a impressão digital no nome, mais um JSON com as construções e as árvores.
 Uso: python3 perto_gondolin.py <pasta do desenhar_beleriand.py> <pasta imagens/relevo>"""
@@ -7,6 +8,7 @@ SRC, DST = sys.argv[1], sys.argv[2]
 HS, EX = 46.0, 1.35
 X0, Y0, X1, Y1 = 196, 420, 246, 470
 CX, CY = 0.276*800, 0.585*760
+AEX, AEY, AER = 232.0, 447.0, 2.6
 WAT = np.load(os.path.join(SRC, 'water.npy'))
 # o leito do Narog em cada linha: onde a água é mais forte, perto do x esperado
 def rio_x(y):
@@ -49,6 +51,10 @@ def relevo(w, h, seed=1):
     # terraço plano diante das portas
     tz = np.exp(-(((xs-(rx-2.4))/1.4)**2+((ys-CY)/2.2)**2))
     hh = hh*(1-tz)+(base+0.012)*tz
+    # Amon Ethir, o Morro dos Espiões, que Felagund mandou erguer a uma légua a leste das portas, do outro lado do Narog
+    de = np.hypot(xs-AEX, ys-AEY)
+    morro = np.clip((AER-de)/1.6, 0, 1); morro = morro*morro*(3-2*morro)
+    hh = hh+morro*0.035
     # emenda: perto da borda, o relevo desce até a altura que o motor usa no mapa de fora (400x380 pontos)
     hb = motor_base(xs, ys)
     bw = np.clip((np.minimum.reduce([xs-X0, X1-xs, ys-Y0, Y1-ys])-0.3)/6.0, 0, 1); bw = bw*bw*(3-2*bw)
