@@ -22,3 +22,7 @@ rota = route_js('A Passagem da Companhia Cinzenta', '👻', 30, [
     ["Pedra de Erech", "PedraErech", "À meia-noite chegam à Pedra. Aragorn chama os Perjuros a cumprir o juramento feito a Isildur."],
     ["Calembel", "Calembel", "9 de março. A Companhia passa por Calembel, sobre o Ciril, a caminho de Pelargir."]])
 integrate(pl, SUB, 'PedraErech', 16, route_key='erech', route_js=rota, option='A Passagem da Companhia Cinzenta')
+# a Pedra é o próprio lugar: o nome dela continua de perto (o integrate esconde o nome de base quando se chega perto)
+s = open(INDEX, encoding='utf-8').read()
+s = s.replace("(SUBK.has(k)?deep:!(deep&&(k==='PedraErech'||", "(SUBK.has(k)?deep:!(deep&&(", 1)
+open(INDEX, 'w', encoding='utf-8').write(s)
