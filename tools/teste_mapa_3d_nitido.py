@@ -78,6 +78,8 @@ confere("L1,L2=0.075,0.03" in (RAIZ / "tools/relevo/regioes/rauros.py").read_tex
 foz = alt(int(150 / 984 * 491), int(238 / 877 * 437))
 confere(foz < 0.03, f"o Lhûn chega ao golfo quase no nível do mar ({foz:.3f})")
 ardaseg = s[s.index('id="atlas-arda-script"'):]; ardaseg = ardaseg[:ardaseg.index('</script>')]
+rel = s[s.index('<script id="atlas-v86-relevo">'):]; rel = rel[:rel.index('</script>')]
+confere("NTREES" in rel and "const perto=k.dist<120" in rel, "a mata continua além da borda dos lugares de perto, com árvores do tamanho das dos lugares")
 confere("GL_FRAGMENT_PRECISION_HIGH" in ardaseg and "(lon+104.0)/208.0" in ardaseg and "float hel=" in ardaseg and "float pk=smoothstep" in ardaseg and "varying vec3 o" in ardaseg, "globo de Arda: cor calculada em cada ponto, gelo do polo desenhado pelo globo, com placas soltas na borda e o Helcaraxë")
 confere("hh[i]/(0.012*HS)" in s, "sem neblina de vale sobre o mar")
 confere("FOGFIX" in s and "a[i]-hh[i]" in s, "a neblina não enche o buraco antigo do lago Vesperturvo")
