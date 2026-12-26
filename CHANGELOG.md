@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.124 — Faias em Doriath
+- Beleriand 3D: em Menegroth e em Hírilorn de perto, as árvores de Doriath agora são de copa redonda, como faias, e não pinheiros em cone. Os lugares de perto podem escolher que tipos de árvore usam.
+
 ## 12.123 — Sarn Athrad de perto
 - Beleriand 3D: Sarn Athrad de perto. O Vau de Pedras do Gelion na estrada dos anões, com as pedras atravessando o rio e a estrada dos dois lados, onde Beren e os Elfos Verdes emboscaram os anões que voltavam do saque de Menegroth. O nome no mapa foi para o vau. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_sarn_athrad.py`.

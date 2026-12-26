@@ -127,7 +127,7 @@ function models(P,h){const {cyl,box,g,land,mark}=h;const WH=[0.92,0.90,0.86],ST=
 }
 /* lugares de perto: casas e árvores sorteadas aqui, sempre iguais (semente fixa), para não pesar no index.html */
 function expande(p,base){const o={...p,name:p.nome,hm:base+p.hm,tex:base+p.tex,models:[...(p.models||[])],trees:[...(p.trees||[])]};let sd=p.seed||7;const rnd=()=>(sd=(sd*1103515245+12345)&0x7fffffff)/0x7fffffff;const [x0,y0,x1,y1]=p.rect;
-  if(p.arv){const [n,r0,r1]=p.arv,[cx,cy]=p.c;let k=0,t=0;while(k<n&&t++<n*60){const x=x0+3+rnd()*(x1-x0-6),y=y0+3+rnd()*(y1-y0-6),rr=Math.hypot(x-cx,(y-cy)*1.05);if(rr<r0||rr>r1)continue;o.trees.push([x,y,0.7+rnd()*0.5,Math.floor(rnd()*3),0.17+rnd()*0.07,0.33+rnd()*0.1,0.17]);k++}}
+  if(p.arv){const [n,r0,r1]=p.arv,[cx,cy]=p.c;let k=0,t=0;while(k<n&&t++<n*60){const x=x0+3+rnd()*(x1-x0-6),y=y0+3+rnd()*(y1-y0-6),rr=Math.hypot(x-cx,(y-cy)*1.05);if(rr<r0||rr>r1)continue;o.trees.push([x,y,0.7+rnd()*0.5,(p.tipos?p.tipos[Math.floor(rnd()*p.tipos.length)]:Math.floor(rnd()*3)),0.17+rnd()*0.07,0.33+rnd()*0.1,0.17]);k++}}
   if(p.casas){const [n,R]=p.casas,[cx,cy]=p.c;let k=0,t=0;while(k<n&&t++<n*60){const a=rnd()*Math.PI*2,rr=Math.sqrt(0.04+rnd()*0.96)*R,x=cx+Math.cos(a)*rr,y=cy+Math.sin(a)*rr;if(Math.abs(x-cx)<1.3&&Math.abs(y-cy)<1.3)continue;const w=0.3+rnd()*0.25,d=0.25+rnd()*0.2,h=0.35+rnd()*0.45;o.models.push(['box',x,y,w/2,d/2,-0.1,h,a,'#e8e4da','#7f93a8']);k++}}
   return o}
 function start(){if(R||busy)return;busy=true;msg.hidden=false;msg.textContent='Carregando Beleriand…';
