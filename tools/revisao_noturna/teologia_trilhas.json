@@ -1,0 +1,690 @@
+[
+  {
+    "id": "introducao",
+    "title": "Tolkien e a leitura cristã",
+    "group": "Núcleo Tolkien",
+    "description": "Comece pela fé do autor, pela diferença entre alegoria e aplicabilidade e pelo papel da imaginação. A trilha é uma introdução à leitura literária, não um curso magisterial.",
+    "guide": "Separe em cada ficha texto de Tolkien, testemunho do autor, interpretação do leitor e ensino da Igreja.",
+    "ids": [
+      "carta142",
+      "alegoria",
+      "carta131",
+      "subcriacao",
+      "eucatastrofe",
+      "teo-mythopoeia",
+      "teo-mito-evangelho",
+      "teo-faerie-realismo",
+      "bombadil"
+    ],
+    "references": [
+      [
+        "Tolkien Estate — Carta 131",
+        "https://www.tolkienestate.com/letters/letter-to-milton-waldman-publisher-1951/"
+      ],
+      [
+        "Fides et ratio — São João Paulo II",
+        "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html"
+      ]
+    ]
+  },
+  {
+    "id": "criacao",
+    "title": "Criação, ser e agentes espirituais",
+    "group": "Núcleo Tolkien",
+    "description": "Investigue Eru, Ainur e a criação na cosmologia literária, comparando-a com questões da metafísica e da angelologia católicas.",
+    "guide": "Comece pelo texto da Ainulindalë e anote aquilo que pertence à ficção antes de consultar os conceitos do Catecismo.",
+    "ids": [
+      "criacao",
+      "eru",
+      "chama",
+      "aule",
+      "valar",
+      "maiar",
+      "istari",
+      "manwe",
+      "teo-conhecimento-divino"
+    ],
+    "references": [
+      [
+        "CIC §§ 198–421 — Deus, criação e queda",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html"
+      ],
+      [
+        "Suma Teológica I — índice das questões",
+        "https://www.newadvent.org/summa/1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "mal",
+    "title": "Mal, liberdade e Providência",
+    "group": "Núcleo Tolkien",
+    "description": "Acompanhe os temas da corrupção, do domínio, da liberdade e da Providência, distinguindo os níveis da narrativa e da metafísica.",
+    "guide": "Compare os limites dos personagens e do Criador. Registre as dificuldades e os pontos de debate, não apenas semelhanças.",
+    "ids": [
+      "melkor",
+      "saruman",
+      "ulmo",
+      "arda-maculada",
+      "arda-nao-maculada",
+      "teo-orcs-bem",
+      "teo-testi-kreeger",
+      "teo-bilbo-boecio"
+    ],
+    "references": [
+      [
+        "CIC §§ 302–314 — Providência e problema do mal",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html"
+      ],
+      [
+        "Suma Teológica I, q.22 — Providência",
+        "https://www.newadvent.org/summa/1022.htm"
+      ]
+    ]
+  },
+  {
+    "id": "virtudes",
+    "title": "Virtudes: agir bem em circunstâncias difíceis",
+    "group": "Núcleo Tolkien",
+    "description": "Estude as quatro virtudes cardeais e as três teologais. A aplicação a personagens é comparativa: virtude teologal não é automaticamente atribuída a eles.",
+    "guide": "Em cada episódio, identifique o bem buscado, os meios e as circunstâncias. Distinga emoção e hábito moral.",
+    "ids": [
+      "prudencia",
+      "justica",
+      "fortaleza",
+      "temperanca",
+      "fe",
+      "esperanca",
+      "caridade",
+      "teo-tomas-esperanca",
+      "theoden",
+      "beren",
+      "hurin",
+      "feanor",
+      "teo-beorhtnoth",
+      "teo-farmer-giles"
+    ],
+    "references": [
+      [
+        "CIC §§ 1803–1845 — virtudes",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap1_1699-1876_po.html"
+      ],
+      [
+        "Suma Teológica II-II — índice",
+        "https://www.newadvent.org/summa/3.htm"
+      ]
+    ]
+  },
+  {
+    "id": "vicios",
+    "title": "Vícios: quando os bens perdem sua ordem",
+    "group": "Núcleo Tolkien",
+    "description": "Estude os sete vícios capitais e a tentação de domínio. Nenhum sofrimento psíquico ou gosto legítimo é tratado automaticamente como pecado.",
+    "guide": "Diferencie a natureza de cada vício, a decisão efetiva do personagem e os limites de sua responsabilidade.",
+    "ids": [
+      "soberba",
+      "avareza",
+      "inveja",
+      "ira",
+      "luxuria",
+      "gula",
+      "acedia",
+      "anel"
+    ],
+    "references": [
+      [
+        "CIC §§ 1854–1876 — gravidade, vícios e efeitos do pecado",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap1_1699-1876_po.html"
+      ],
+      [
+        "Suma Teológica II-II — estudo das virtudes e vícios",
+        "https://www.newadvent.org/summa/3.htm"
+      ]
+    ]
+  },
+  {
+    "id": "consciencia",
+    "title": "Lei natural, consciência e decisões",
+    "group": "Núcleo Tolkien",
+    "description": "Examine o bem comum, a moralidade dos meios, o juízo em consciência e o dever do governante. Bons fins não tornam justos todos os meios.",
+    "guide": "Leia o dilema, formule duas alternativas e avalie cada uma com o Catecismo e a Suma.",
+    "ids": [
+      "lei-natural",
+      "meios-fins",
+      "consciencia",
+      "bem-comum",
+      "teo-gawain",
+      "teo-beorhtnoth",
+      "teo-bilbo-boecio"
+    ],
+    "references": [
+      [
+        "CIC §§ 1749–1794 — atos humanos e consciência",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap1_1699-1876_po.html"
+      ],
+      [
+        "CIC §§ 1949–2051 — Lei e graça",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html"
+      ]
+    ]
+  },
+  {
+    "id": "misericordia",
+    "title": "Misericórdia, graça e reparação",
+    "group": "Núcleo Tolkien",
+    "description": "Leia as quedas e escolhas de Frodo, Gollum, Boromir, Saruman e Thorin. O perdão não elimina a justiça e o bem surgido de uma ação não justifica o mal escolhido.",
+    "guide": "Separe o ato objetivo, a intenção, a liberdade possível, o perdão e a reconciliação. As conclusões não são juízo definitivo da salvação do personagem.",
+    "ids": [
+      "frodo",
+      "gollum",
+      "boromir",
+      "misericordia-frodo",
+      "saruman-perdao",
+      "thorin-perdao",
+      "carta246",
+      "teo-graca-vocacao",
+      "sam",
+      "teo-niggle"
+    ],
+    "references": [
+      [
+        "CIC §§ 1730–1756 — liberdade e responsabilidade",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap1_1699-1876_po.html"
+      ],
+      [
+        "CIC §§ 1996–2005 — Graça",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html"
+      ],
+      [
+        "Tolkien Estate — Carta 246",
+        "https://www.tolkienestate.com/letters/letter-to-eileen-elgar-september-1963/"
+      ]
+    ]
+  },
+  {
+    "id": "antropologia",
+    "title": "Corpo, alma e mortalidade",
+    "group": "Núcleo Tolkien",
+    "description": "Compreenda fëa e hröa, os destinos de Elfos e Homens e as tradições de queda. Não trate versões literárias variadas como uma doutrina uniforme.",
+    "guide": "Mantenha separados os termos de Tolkien e o vocabulário filosófico cristão; compare as narrativas e as cartas.",
+    "ids": [
+      "fea",
+      "hroa",
+      "separacao",
+      "finrod",
+      "teo-adanel",
+      "dom-homens",
+      "imortalidade-elfos",
+      "numenor",
+      "arwen",
+      "nazgul"
+    ],
+    "references": [
+      [
+        "CIC §§ 362–368 — unidade de corpo e alma",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html"
+      ],
+      [
+        "Tolkien Estate — Carta 212",
+        "https://www.tolkienestate.com/letters/letter-to-a-reader-rhona-beare-oct-1958/"
+      ]
+    ]
+  },
+  {
+    "id": "escatologia",
+    "title": "Esperança, morte e restauração de Arda",
+    "group": "Núcleo Tolkien",
+    "description": "Explore Mandos, o Oeste, retornos élficos, Arda Curada, tradições da última batalha e Antiga Esperança. Não equipare automaticamente os destinos ficcionais ao além cristão.",
+    "guide": "Identifique quando uma afirmação é crença de um povo, hipótese textual tardia ou ensinamento cristão.",
+    "ids": [
+      "mandos",
+      "miriel",
+      "reencorporacao",
+      "aman",
+      "frodo-oeste",
+      "arda-curada",
+      "segunda-musica",
+      "dagor",
+      "anoes-destino",
+      "aragorn-morte",
+      "ressurreicao",
+      "teo-old-hope",
+      "teo-pearl"
+    ],
+    "references": [
+      [
+        "CIC §§ 988–1060 — ressurreição, morte e vida eterna",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html"
+      ],
+      [
+        "Sara Brown — estudo da Athrabeth (2024)",
+        "https://scholar.valpo.edu/journaloftolkienresearch/vol20/iss1/3/"
+      ]
+    ]
+  },
+  {
+    "id": "maria",
+    "title": "Maria, sinais religiosos e Eucaristia",
+    "group": "Núcleo Tolkien",
+    "description": "Estude as referências marianas e eucarísticas que Tolkien ou seus leitores reconheceram. Varda, Galadriel, lembas e miruvor não são figuras sacramentais literais.",
+    "guide": "Em cada ficha, procure o documento autoral e compare com o ensinamento da Igreja, preservando o limite da analogia.",
+    "ids": [
+      "varda",
+      "galadriel-maria",
+      "teo-galadriel-versoes",
+      "carta213",
+      "carta320",
+      "lembas",
+      "miruvor",
+      "tolkien-ataremma"
+    ],
+    "references": [
+      [
+        "CIC §§ 963–971 — Maria e a Igreja",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html"
+      ],
+      [
+        "CIC §§ 1322–1419 — Eucaristia",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html"
+      ],
+      [
+        "Vinyar Tengwar 43 — edição autorizada com as orações de Tolkien",
+        "https://www.elvish.org/VT/sample.html"
+      ]
+    ]
+  },
+  {
+    "id": "cristologia",
+    "title": "Cristologia e símbolos de serviço",
+    "group": "Núcleo Tolkien",
+    "description": "Compare os símbolos de realeza, sacrifício, esperança, luz e cura com o mistério cristão. Nenhum personagem de Arda realiza a redenção histórica de Jesus.",
+    "guide": "Diferencie data textual, semelhança poética e intenção comprovada. Não decodifique o romance como se cada personagem fosse uma pessoa divina.",
+    "ids": [
+      "tres-oficios",
+      "cruz",
+      "aragorn-cura",
+      "gandalf-retorno",
+      "natal",
+      "anunciacao",
+      "luz-earendil",
+      "branco"
+    ],
+    "references": [
+      [
+        "CIC §§ 422–682 — Jesus Cristo, missão e mistério pascal",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html"
+      ]
+    ]
+  },
+  {
+    "id": "oracao",
+    "title": "Espiritualidade, serviço e reverência",
+    "group": "Núcleo Tolkien",
+    "description": "Reflexões sobre serviço, fidelidade, renúncia, reverência e a presença indireta da religião em Arda. Não confunda os costumes ficcionais com a liturgia católica.",
+    "guide": "Observe a vida de cada personagem e sua ação concreta; depois compare com oração, caridade e autoridade como serviço.",
+    "ids": [
+      "gandalf",
+      "galadriel",
+      "sam",
+      "religiao-arda",
+      "faramir-oeste",
+      "morgan",
+      "oratorio"
+    ],
+    "references": [
+      [
+        "CIC §§ 2558–2565 — oração cristã",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p4-intr_2558-2565_po.html"
+      ],
+      [
+        "CIC §§ 2697–2758 — vida de oração",
+        "https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html"
+      ]
+    ]
+  },
+  {
+    "id": "biografia",
+    "title": "Tolkien católico: família, formação e amizade",
+    "group": "Núcleo Tolkien",
+    "description": "Siga a biografia e o trabalho intelectual de Tolkien: sua mãe, o tutor, o casamento, as guerras, os Inklings e o diálogo com Lewis. Contexto documentado não significa causa demonstrada de todo símbolo.",
+    "guide": "Use datas e cartas para separar a biografia real da criação artística.",
+    "ids": [
+      "mabel",
+      "morgan",
+      "oratorio",
+      "edith",
+      "guerra",
+      "lewis",
+      "addisons-walk",
+      "inklings",
+      "filologo",
+      "tolkien-jonas"
+    ],
+    "references": [
+      [
+        "Tolkien Estate — biografia",
+        "https://www.tolkienestate.com/life/biography/"
+      ],
+      [
+        "Tolkien Estate — cronologia 1892–1949",
+        "https://www.tolkienestate.com/life/timeline-1892-1949/"
+      ]
+    ]
+  },
+  {
+    "id": "cartas",
+    "title": "Ler as cartas de Tolkien com contexto",
+    "group": "Núcleo Tolkien",
+    "description": "Conheça os documentos em que Tolkien explica a obra, sua fé pessoal, sua visão da morte e a recepção de seus leitores. O documento pessoal não tem autoridade magisterial.",
+    "guide": "Sempre confira autor, destinatário, data e alcance. Distinguir declaração direta e opinião relatada evita falsas atribuições.",
+    "ids": [
+      "carta43",
+      "carta131",
+      "carta142",
+      "carta144",
+      "carta156",
+      "carta186",
+      "carta212",
+      "carta213",
+      "carta246",
+      "carta250",
+      "carta320",
+      "teo-carta1971"
+    ],
+    "references": [
+      [
+        "Tolkien Estate — índice das cartas disponíveis",
+        "https://www.tolkienestate.com/letters/"
+      ]
+    ]
+  },
+  {
+    "id": "filologia",
+    "title": "Línguas, verdade e memória",
+    "group": "Núcleo Tolkien",
+    "description": "Explore o estudo das línguas e da escrita como formas de preservar histórias e tradições. Linguagem fictícia não é doutrina nem oração litúrgica aprovada.",
+    "guide": "Diferencie língua, escrita, tradução, uso e contexto. Não invente palavras, traduções ou funções não documentadas.",
+    "ids": [
+      "lingua-mito",
+      "secret-vice",
+      "quenya-lingua",
+      "sindarin-lingua",
+      "westron",
+      "rohan-lingua",
+      "khuzdul-lingua",
+      "fala-negra",
+      "nomes",
+      "tengwar-sinais",
+      "palavra-verdade",
+      "melodia-palavra",
+      "tolkien-jonas",
+      "tolkien-ataremma"
+    ],
+    "references": [
+      [
+        "Carl Hostetter — Tolkien’s Invented Languages, Tolkien Estate",
+        "https://www.tolkienestate.com/scholarship/carl-hostetter-tolkiens-invented-languages/"
+      ],
+      [
+        "Vinyar Tengwar 43 — fonte linguística autorizada",
+        "https://www.elvish.org/VT/sample.html"
+      ]
+    ]
+  },
+  {
+    "id": "literatura",
+    "title": "Literatura medieval e outras obras de Tolkien",
+    "group": "Núcleo Tolkien",
+    "description": "Explore os estudos medievais e contos independentes de Tolkien. Distingua poemas anônimos, edições filológicas, literatura própria e legendário.",
+    "guide": "Use a tradução de referência ou as fontes de comentário; textos comerciais integrais não são disponibilizados pelo Atlas.",
+    "ids": [
+      "teo-beowulf",
+      "teo-beorhtnoth",
+      "teo-gawain",
+      "teo-pearl",
+      "teo-orfeo",
+      "teo-ancrene",
+      "teo-farmer-giles",
+      "teo-smith",
+      "teo-niggle",
+      "teo-bilbo-boecio"
+    ],
+    "references": [
+      [
+        "Tom Shippey — edições e traduções medievais, Tolkien Estate",
+        "https://www.tolkienestate.com/scholarship/tom-shippey-translations-and-scholarly-editions-of-medieval-texts/"
+      ],
+      [
+        "Tolkien Estate — fontes medievais",
+        "https://www.tolkienestate.com/scholarship/links-to-medieval-texts/"
+      ]
+    ]
+  },
+  {
+    "id": "hqs",
+    "title": "Fé e cultura: quadrinhos e super-heróis",
+    "group": "Cultura e literatura",
+    "description": "Leia referências religiosas em HQs sem presumir que todo personagem ou roteirista é católico. As continuidades editoriais podem divergir.",
+    "guide": "Verifique a versão da obra, o fato documental e a interpretação. Uma semelhança visual não comprova influência autoral.",
+    "ids": [
+      "nerd-destino",
+      "nerd-teresa",
+      "nerd-superman",
+      "nerd-demolidor",
+      "nerd-noturno",
+      "nerd-justiceiro",
+      "nerd-marvel-santos",
+      "nerd-cacadora",
+      "nerd-hellboy",
+      "nerd-azrael",
+      "nerd-constantine",
+      "nerd-catolicos-hq",
+      "nerd-reino-amanha",
+      "pop-rosario-yang",
+      "pop-martires-yang",
+      "pop-tintim"
+    ],
+    "references": [
+      [
+        "Inter mirifica — discernimento dos meios de comunicação",
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_po.html"
+      ]
+    ]
+  },
+  {
+    "id": "ficcao",
+    "title": "Fé e cultura: literatura cristã e outras ficções",
+    "group": "Cultura e literatura",
+    "description": "Literatura com contextos católicos, cristãos ou não confessionais. Aproxime textos de Chesterton, Lewis e outros sem transformar toda fantasia em alegoria religiosa.",
+    "guide": "Identifique a intenção declarada, a tradição de leitura e a aplicação pessoal. Avalie cada obra com prudência.",
+    "ids": [
+      "nerd-aslan",
+      "nerd-chesterton",
+      "nerd-harry-potter",
+      "nerd-leibowitz",
+      "nerd-gene-wolfe",
+      "pop-padre-brown",
+      "pop-miseraveis",
+      "pop-dante",
+      "pop-flannery",
+      "pop-waugh"
+    ],
+    "references": [
+      [
+        "Carta aos Artistas — São João Paulo II",
+        "https://www.vatican.va/content/john-paul-ii/pt/letters/1999/documents/hf_jp-ii_let_23041999_artists.html"
+      ],
+      [
+        "Site oficial de C. S. Lewis — fé e fantasia em Tolkien e Lewis",
+        "https://www.cslewis.com/tolkien-vs-lewis-on-faith-and-fantasy/"
+      ]
+    ]
+  },
+  {
+    "id": "games",
+    "title": "Fé e cultura: jogos, mangás e animes",
+    "group": "Cultura e literatura",
+    "description": "Examine referências religiosas, inspirações artísticas e representações históricas em mídia interativa e animada. Inclui obras que recorrem a violência ou humor religioso.",
+    "guide": "Distinga conteúdo, intenção e recepção. A presença de símbolos católicos não significa aprovação integral nem recomendação a menores.",
+    "ids": [
+      "nerd-evangelion",
+      "nerd-trigun",
+      "nerd-saint-young-men",
+      "nerd-kingdom-come-game",
+      "nerd-blasphemous",
+      "nerd-nintendo-cruzes",
+      "pop-joana-games",
+      "pop-milagres-anime",
+      "pop-indiana-vaticano"
+    ],
+    "references": [
+      [
+        "Inter mirifica — discernimento e uso dos meios",
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_po.html"
+      ],
+      [
+        "Dicastério para a Doutrina da Fé — normas de discernimento de fenômenos sobrenaturais",
+        "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_po.html"
+      ]
+    ]
+  },
+  {
+    "id": "cinema-extra",
+    "title": "Fé e cultura: cinema, biografias e séries",
+    "group": "Cultura e literatura",
+    "description": "Estude referências de fé e figuras históricas em filmes e séries na tradição cristã. Alguns conteúdos têm temas intensos e não são catequese.",
+    "guide": "Diferencie dramatização e biografia, representação e doutrina, e contexto artístico. Acompanhe as fontes originais de cada ficha.",
+    "ids": [
+      "pop-fantasia",
+      "pop-charlie-brown",
+      "pop-compadecida",
+      "pop-roumie",
+      "pop-missao",
+      "pop-tomas-more",
+      "pop-oflaherty",
+      "pop-novica",
+      "pop-exorcista",
+      "pop-silencio"
+    ],
+    "references": [
+      [
+        "Communio et progressio — formação crítica",
+        "https://www.vatican.va/roman_curia/pontifical_councils/pccs/documents/rc_pc_pccs_doc_23051971_communio_po.html"
+      ]
+    ]
+  },
+  {
+    "id": "cinema-religiao",
+    "title": "Cinema 1995 — Religião",
+    "group": "Cinema — lista de 1995",
+    "description": "15 obras da categoria religiosa. Há filmes católicos e de outras tradições, com diferentes graus de fidelidade histórica. A lista não representa uma aprovação dogmática nem classificação etária.",
+    "guide": "Use as perguntas de estudo e fontes de cada ficha. Decida a adequação de uma obra para sua família a partir de seus conteúdos e idade, não apenas pela lista.",
+    "ids": [
+      "vatican-film-01",
+      "vatican-film-02",
+      "vatican-film-03",
+      "vatican-film-04",
+      "vatican-film-05",
+      "vatican-film-06",
+      "vatican-film-07",
+      "vatican-film-08",
+      "vatican-film-09",
+      "vatican-film-10",
+      "vatican-film-11",
+      "vatican-film-12",
+      "vatican-film-13",
+      "vatican-film-14",
+      "vatican-film-15"
+    ],
+    "references": [
+      [
+        "São João Paulo II — discurso sobre o centenário do cinema (1995)",
+        "https://www.vatican.va/content/john-paul-ii/en/speeches/1995/march/documents/hf_jp-ii_spe_19950317_plen-pccs.html"
+      ],
+      [
+        "VISION — lista de 45 filmes por categoria (fonte secundária)",
+        "https://vocationnetwork.org/articles/show/477"
+      ],
+      [
+        "Inter mirifica — orientações do Vaticano II sobre os meios",
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_po.html"
+      ]
+    ]
+  },
+  {
+    "id": "cinema-valores",
+    "title": "Cinema 1995 — Valores humanos",
+    "group": "Cinema — lista de 1995",
+    "description": "15 obras selecionadas por valores humanos e sociais, não necessariamente confessionais. A lista não representa uma aprovação dogmática nem classificação etária.",
+    "guide": "Use as perguntas de estudo e fontes de cada ficha. Decida a adequação de uma obra para sua família a partir de seus conteúdos e idade, não apenas pela lista.",
+    "ids": [
+      "vatican-film-16",
+      "vatican-film-17",
+      "vatican-film-18",
+      "vatican-film-19",
+      "vatican-film-20",
+      "vatican-film-21",
+      "vatican-film-22",
+      "vatican-film-23",
+      "vatican-film-24",
+      "vatican-film-25",
+      "vatican-film-26",
+      "vatican-film-27",
+      "vatican-film-28",
+      "vatican-film-29",
+      "vatican-film-30"
+    ],
+    "references": [
+      [
+        "São João Paulo II — discurso sobre o centenário do cinema (1995)",
+        "https://www.vatican.va/content/john-paul-ii/en/speeches/1995/march/documents/hf_jp-ii_spe_19950317_plen-pccs.html"
+      ],
+      [
+        "VISION — lista de 45 filmes por categoria (fonte secundária)",
+        "https://vocationnetwork.org/articles/show/477"
+      ],
+      [
+        "Inter mirifica — orientações do Vaticano II sobre os meios",
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_po.html"
+      ]
+    ]
+  },
+  {
+    "id": "cinema-arte",
+    "title": "Cinema 1995 — Arte",
+    "group": "Cinema — lista de 1995",
+    "description": "15 obras de relevância artística; incluem temas intensos e obras não cristãs. A lista não representa uma aprovação dogmática nem classificação etária.",
+    "guide": "Use as perguntas de estudo e fontes de cada ficha. Decida a adequação de uma obra para sua família a partir de seus conteúdos e idade, não apenas pela lista.",
+    "ids": [
+      "vatican-film-31",
+      "vatican-film-32",
+      "vatican-film-33",
+      "vatican-film-34",
+      "vatican-film-35",
+      "vatican-film-36",
+      "vatican-film-37",
+      "vatican-film-38",
+      "vatican-film-39",
+      "vatican-film-40",
+      "vatican-film-41",
+      "vatican-film-42",
+      "vatican-film-43",
+      "vatican-film-44",
+      "vatican-film-45"
+    ],
+    "references": [
+      [
+        "São João Paulo II — discurso sobre o centenário do cinema (1995)",
+        "https://www.vatican.va/content/john-paul-ii/en/speeches/1995/march/documents/hf_jp-ii_spe_19950317_plen-pccs.html"
+      ],
+      [
+        "VISION — lista de 45 filmes por categoria (fonte secundária)",
+        "https://vocationnetwork.org/articles/show/477"
+      ],
+      [
+        "Inter mirifica — orientações do Vaticano II sobre os meios",
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_po.html"
+      ]
+    ]
+  }
+]

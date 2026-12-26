@@ -46,6 +46,7 @@ jobs:
           python tools/teste_fe_teologia_3.py
           python tools/teste_fe_teologia_4.py
           python tools/revisao_noturna/teste_fe_progresso.py
+          python tools/teste_fe_trilhas.py
       - name: Fé ligada às fichas
         run: python tools/teste_fe_ligada.py
       - name: Teia com todos os personagens

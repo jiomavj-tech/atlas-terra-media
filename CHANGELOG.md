@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.80 — Trilhas completas de Fé e revisão de fontes culturais
+- 23 trilhas de estudo em sequência, 229 fichas únicas cobertas e 247 etapas; referências de apoio e abertura direta no leitor.
+- Conclusão por estudo aparece também na trilha, com contador de progresso; preserva os marcadores do aparelho.
+- Quatro referências diretas revisadas: editora do Cântico para Leibowitz (Utah), DC (Reino do Amanhã), Kodansha (Saint Young Men) e Diocese de Málaga (devolução da relíquia de Santa Teresa em 2024), distinguindo evidência de conjectura.
+
 ## 12.79 — Estudos teológico-literários e progresso pessoal de Fé
 - 22 novos estudos aprofundados (229 fichas/229 ensaios), incluindo Mitopeia, Folha de Cisco/Niggle, Beowulf, textos medievais, esperança e graça; links autorais e estudos acadêmicos verificados.
 - Novas referências de artigos e teses também vinculadas aos estudos existentes, sem confundir interpretação com afirmação doutrinária.
