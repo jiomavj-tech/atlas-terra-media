@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.110 — Vinyamar de perto
+- Beleriand 3D: Vinyamar de perto. Os salões de Turgon em Nevrast, num terraço ao pé do monte Taras, virados para o mar: o salão comprido com a colunata na frente, as alas dos lados, o muro baixo e a escada para o caminho da praia. De perto, o monte Taras fica mais baixo e largo, sem a ponta fina que ele tem de longe. O desenho do lugar é do Atlas.
+- Script: `relevo/beleriand/perto_vinyamar.py`.
+
 ## 12.109 — Cantos de Gondolin com a cor do mapa
 - Beleriand 3D: em Gondolin de perto, a parte de fora do anel das Echoriath agora tem a mesma cor do mapa em volta. Antes, os cantos do quadrado apareciam mais claros, e isso se via ao lado de Tol Sirion.
 

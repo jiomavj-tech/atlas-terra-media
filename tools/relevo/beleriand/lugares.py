@@ -9,7 +9,7 @@ P = {
  'Aglon': (0.648, 0.235), 'Dorthonion': (0.520, 0.245), 'Aeluin': (0.570, 0.252), 'EredGorgoroth': (0.535, 0.322),
  'NanDungortheb': (0.540, 0.352), 'Hithlum': (0.270, 0.110), 'Mithrim': (0.272, 0.150), 'DorLomin': (0.210, 0.250),
  'EredWethrin': (0.330, 0.205), 'EredLomin': (0.140, 0.110), 'Lammoth': (0.075, 0.100), 'Drengist': (0.090, 0.172),
- 'Helcaraxe': (0.030, 0.035), 'Nevrast': (0.090, 0.255), 'Vinyamar': (0.050, 0.305), 'Taras': (0.030, 0.320),
+ 'Helcaraxe': (0.030, 0.035), 'Nevrast': (0.090, 0.255), 'Vinyamar': (0.0463, 0.2987), 'Taras': (0.030, 0.320),
  'EithelSirion': (0.352, 0.250), 'TolSirion': (0.398, 0.290), 'PassoSirion': (0.385, 0.272), 'Gondolin': (0.355, 0.360),
  'Echoriath': (0.330, 0.335), 'Dimbar': (0.452, 0.375), 'Ivrin': (0.250, 0.352), 'Brethil': (0.395, 0.470),
  'TravessiaTeiglin': (0.338, 0.418), 'CabedEnAras': (0.392, 0.475), 'Doriath': (0.560, 0.430), 'Menegroth': (0.545, 0.492),
