@@ -7,6 +7,7 @@ import runpy
 from playwright.sync_api import sync_playwright
 D=runpy.run_path('tools/revisao_noturna/biblioteca_academica_dados.py')
 ROWS=D['ROWS'];ACA=D['ACA'];SEC=D['SEC'];ROUTES=D['ROUTES'];OPEN=D['OPEN']
+EXTRA=14 if 'const BIBLIO_CATOLICA_NOTURNA=' in Path('index.html').read_text(encoding='utf-8') else 0
 PDF=b'%PDF-1.4\n1 0 obj\n<< /Type /Catalog >>\nendobj\n%%EOF\n'
 class Quiet(SimpleHTTPRequestHandler):
  def log_message(self,*args):pass
@@ -29,12 +30,12 @@ try:
    ctx.route('http*://**/*',route)
    pg.goto(base+'#obras',wait_until='load',timeout=180000)
    kind=pg.locator('#worksKind');group=pg.locator('#worksGroup');q=pg.locator('#worksSearch');detail=pg.locator('#worksDetail');lst=pg.locator('#worksList');filtro=pg.locator('#worksAcervoFilter')
-   kind.select_option('all');assert lst.locator('button').count()==73
+   kind.select_option('all');assert lst.locator('button').count()==73+EXTRA
    assert '55 fichas de obras' in pg.locator('#worksAcervoResumo').inner_text()
-   assert '11 estudos de terceiros' in pg.locator('#worksAcervoResumo').inner_text()
+   assert f'{11+EXTRA} estudos de terceiros' in pg.locator('#worksAcervoResumo').inner_text()
    kind.select_option('Livro');assert lst.locator('button').count()==48
    kind.select_option(ACA);assert lst.locator('button').count()==9
-   kind.select_option(SEC);assert lst.locator('button').count()==11
+   kind.select_option(SEC);assert lst.locator('button').count()==11+EXTRA
    q.fill('Humphrey Carpenter');assert lst.locator('button').count()==2;q.fill('')
    group.select_option(D['FIL']);assert kind.input_value()==ACA and lst.locator('button').count()==5
    kind.select_option('Livro');assert group.input_value()=='all'
@@ -58,7 +59,7 @@ try:
    filtro.select_option('tenho');assert kind.input_value()==ACA and lst.locator('button').count()==1
    pg.evaluate("AtlasBiblioteca.abrir('study_fonstad')");pg.locator('#worksOwnBook').check()
    pg.locator('#worksReadStatus').select_option('lendo')
-   assert '1 de 11 fichas' in pg.locator('#worksAcervoResumo').inner_text()
+   assert f'1 de {11+EXTRA} fichas' in pg.locator('#worksAcervoResumo').inner_text()
    filtro.select_option('lendo');assert kind.input_value()==SEC and lst.locator('button').count()==1
    assert 'Fonstad' in lst.inner_text()
    pg.locator('#worksPDFFile').set_input_files({'name':'fonstad-teste.pdf','mimeType':'application/pdf','buffer':PDF})
