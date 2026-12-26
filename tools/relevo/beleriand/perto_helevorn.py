@@ -14,8 +14,8 @@ def relevo(L, xs, ys, base, w, h):
     d = dagua(L, xs, ys)
     # margens altas em volta do lago, mais altas ao norte, do lado do Monte Rerir
     norte = suave((212.0-ys)/14.0)
-    anel = suave((d-0.6)/1.5)*np.exp(-np.maximum(d-2.5, 0)/7.0)
-    return base+anel*(0.06+0.14*norte)*(base > 0.0)
+    anel = suave((d-0.4)/2.5)*np.exp(-np.maximum(d-4.0, 0)/8.0)
+    return base+anel*(0.012+0.035*norte)*(base > 0.0)
 def pinta(L, T):
     xs, ys, n1 = T['xs'], T['ys'], T['n1']
     lago = T['agua']

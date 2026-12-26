@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.132 — Helevorn e Aglon na altura certa
+- Beleriand 3D: em Helevorn e em Aglon de perto, as margens do lago e os paredões do desfiladeiro ficaram mais baixos. Na conferência eles pareciam um buraco fundo e paredes enormes, fora de proporção com o resto do mapa.
+
 ## 12.131 — Portos de Balar de perto
 - Beleriand 3D: novo lugar de perto, os portos de Círdan na Ilha de Balar, feitos depois da queda de Eglarest e Brithombar, com molhes, navios, casas e a torre.
 
