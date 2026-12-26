@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.146 — Amon Ethir
+- Beleriand 3D: Amon Ethir, o Morro dos Espiões, entra no lugar de perto de Nargothrond: o morro a leste do Narog, a uma légua das portas, com nome no mapa e ficha.
+
 ## 12.145 — Vale aberto nos Lagos do Crepúsculo
 - Beleriand 3D: nos Lagos do Crepúsculo de perto, o vale em volta das lagoas ficou bem mais aberto; a rampa anterior ainda era curta demais e de perto parecia barranco.
 
