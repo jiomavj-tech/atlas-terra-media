@@ -1,7 +1,8 @@
 """Gelo dos polos do globo de Arda (troca a conta do gelo no sombreador; pode rodar de novo sobre si mesmo).
 v12.72: borda em placas soltas no mar, translúcido onde é fino, relevo leve.
 v12.73: sem o disco redondo: a borda varia em grandes recortes, desce pelo Helcaraxë (o Gelo Atritante, entre Araman
-e a Terra-média) e não chega a Angband; o gelo é translúcido e deixa ver o mar embaixo, mais apagado; perto da
+e a Terra-média) e não chega a Angband;
+v12.91: o meio do gelo fica liso (as manchas fofas pareciam algodão), com cristas finas; o gelo é translúcido e deixa ver o mar embaixo, mais apagado; perto da
 terra ele desce mais (gelo preso à costa) e, em cima da terra, vira só neve leve sobre o desenho.
 Uso: python3 tools/mapa_limpo/globo_gelo.py"""
 import os
@@ -24,7 +25,9 @@ novo = ('float nz=vn(g*7.0)*0.5+vn(g*17.0)*0.3+vn(g*41.0)*0.2;'
         'float bh=vn(g*26.0)*0.6+vn(g*63.0)*0.4;float bx=vn(g*26.0+vec3(0.025,0.018,0.0))*0.6+vn(g*63.0+vec3(0.025,0.018,0.0))*0.4;'
         'float sh=clamp(0.92+(bh-bx)*3.5,0.75,1.08);'
         'float rg=pow(1.0-abs(2.0*vn(g*38.0)-1.0),8.0);'
-        'vec3 ic=mix(vec3(0.70,0.77,0.83),vec3(0.80,0.85,0.89),smoothstep(0.3,0.7,f))*mix(1.0,sh,0.5)+vec3(0.04)*rg;'
+        # v12.91: no meio do gelo, sem as manchas fofas (parecia algodão): liso, só com cristas finas
+        'float fl=smoothstep(0.45,1.0,ice);'
+        'vec3 ic=mix(vec3(0.76,0.82,0.87),mix(vec3(0.70,0.77,0.83),vec3(0.82,0.86,0.90),smoothstep(0.3,0.7,f)),1.0-0.75*fl)*mix(1.0,sh,0.5-0.35*fl)+vec3(0.05)*rg;'
         # no mar, placas de gelo; na terra, neve leve por cima do desenho (deixa ver o relevo e a costa)
         'vec3 sn=mix(c,vec3(0.86,0.89,0.92),0.55)*sh;'
         'c=mix(c,mix(sn,ic,sea),pk*(0.45+0.45*ice));')
