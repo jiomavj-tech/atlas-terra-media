@@ -3685,7 +3685,7 @@ function openCard(k){const p=D.lugares.find(q=>q.k===k);if(!p)return;
   const caps=p.caps.map(c=>'cap. '+c+' ('+esc(D.caps[c])+')').join('; ');
   card.innerHTML=`<button type="button" class="blr-cx" aria-label="Fechar">✕</button><b>${esc(p.nome)}</b>${p.outros?'<i>'+esc(p.outros)+'</i>':''}<p>${esc(p.txt)}</p><small>O Silmarillion: ${caps}</small><button type="button" class="blr-go">Aproximar</button>`;
   card.hidden=false;card.querySelector('.blr-cx').onclick=()=>{card.hidden=true};
-  card.querySelector('.blr-go').onclick=()=>{const [x,y]=P[k];fly({x,y,z:Math.max(cam.z,zFit*(p.tipo==='reg'?2.6:5)),t:k==='Gondolin'?22:50},1100)};
+  card.querySelector('.blr-go').onclick=()=>{const [x,y]=P[k];flyAcima(x,y,Math.max(cam.z,zFit*(p.tipo==='reg'?2.6:5)),k==='Gondolin'?22:50,1100)};
   for(const q of pins)q.e.classList.toggle('on',q.p.k===k)}
 /* rotas: a linha segue o chão (cada trecho é dividido em pontos projetados no relevo) */
 const UV=k=>{const p=D.lugares.find(q=>q.k===k);return [p.u,p.v]};
@@ -3705,7 +3705,9 @@ function mostraPasso(){const r=rota,s=r.passos[passo],p=D.lugares.find(q=>q.k===
   card.hidden=false;card.querySelector('.blr-cx').onclick=()=>{card.hidden=true};
   card.querySelector('.blr-ant').onclick=()=>{if(passo>0){passo--;mostraPasso()}};card.querySelector('.blr-prox').onclick=()=>{if(passo<r.passos.length-1){passo++;mostraPasso()}};
   for(const q of pins)q.e.classList.toggle('on',q.p.k===s.k);
-  const [x,y]=P[s.k];fly({x,y,z:Math.max(zFit*2.4,Math.min(cam.z,zFit*3.5)),t:46},1000)}
+  const [x,y]=P[s.k],z=Math.max(zFit*2.4,Math.min(cam.z,zFit*3.5));flyAcima(x,y,z,46,1000)}
+/* com a ficha aberta embaixo, o lugar fica no alto da tela, acima dela */
+function flyAcima(x,y,z,t,ms){const d=0.2*H/z/Math.max(.45,Math.cos(t*Math.PI/180)),hr=cam.h*Math.PI/180;fly({x:x+Math.sin(hr)*d,y:y+Math.cos(hr)*d,z,t},ms)}
 function gestures(){const pts=new Map();let last=null,moved=false,g0=null,lastTap=null;
   const mid=()=>{const a=[...pts.values()];const x=(a[0].x+a[1].x)/2,y=(a[0].y+a[1].y)/2,d=Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y),ang=Math.atan2(a[1].y-a[0].y,a[1].x-a[0].x)*180/Math.PI;return {x,y,d,ang}};
   const panBy=(dx,dy)=>{const hr=cam.h*Math.PI/180,c=Math.cos(hr),s=Math.sin(hr),dyg=dy/Math.max(.35,Math.cos(cam.t*Math.PI/180));cam.x-=(dx*c+dyg*s)/cam.z;cam.y-=(-dx*s+dyg*c)/cam.z};
