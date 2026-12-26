@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.81 — Gelo do polo preso à costa, sem disco
+- Globo de Arda: o gelo do norte ainda parecia um disco alto com um arco branco em volta (o arco vinha do desenho de Arda, que também pintava gelo perto do topo). Agora só o globo desenha o gelo: a borda tem recortes grandes, desce mais onde há terra perto (gelo preso à costa), atravessa o Helcaraxë entre Araman e a Terra-média e, em cima da terra, vira só uma neve leve que deixa ver o desenho. O mesmo vale para o polo sul.
+- Scripts: `mapa_limpo/globo_gelo.py` (pode rodar de novo sobre si mesmo), `relevo/desenhar_arda.py`.
+
 ## 12.80 — Trilhas completas de Fé e revisão de fontes culturais
 - 23 trilhas de estudo em sequência, 229 fichas únicas cobertas e 247 etapas; referências de apoio e abertura direta no leitor.
 - Conclusão por estudo aparece também na trilha, com contador de progresso; preserva os marcadores do aparelho.
