@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.89 — Lothlórien fechada e maior
+- Mapa 3D, Lothlórien: a Floresta Dourada era rala (bolas amarelas espalhadas num campo) e ficava como uma ilha, porque no mapa de fundo a floresta era um quadrado pequeno dentro do lugar. Agora a floresta do lugar é fechada, o dourado varia entre ouro e verde-ouro, e no mapa de fundo Lórien vai do sopé das montanhas ao Anduin, com árvores douradas e de copa redonda em volta do lugar.
+- Scripts: `relevo/regioes/lothlorien.py`, `relevo/desenhar_terra_media.py` (Lórien maior), `relevo/arvores_novas_florestas.py` (novo: acrescenta árvores só onde a floresta cresceu, sem mudar as outras). Teste do mapa 3D confere a floresta.
+
 ## 12.88 — Compartilhar estudos de Fé e roteiros literários
 - Endereços públicos estáveis e opacos para 229 fichas de Fé e 13 roteiros literários, com botão de cópia individual e restauração ao abrir ou recarregar.
 - Links não carregam marcas de leitura, páginas, PDFs ou nomes de arquivos particulares. Navegação Voltar/Avançar e compartilhamento do Atlas preservados; no modo leitura protegido, confirmação antes de abrir link com possível spoiler.
