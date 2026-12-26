@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.97 — Gelo do polo como gelo de mar
+- Globo de Arda: o gelo do polo parecia uma tampa branca e fofa, com a borda cortada. Agora é menor e cinza-azulado, com fendas escuras de água no meio e uma faixa larga de placas soltas que vão ficando raras até o mar aberto.
+- Script: `mapa_limpo/globo_gelo.py`.
+
 ## 12.96 — Rotas da Primeira Era em Beleriand
 - Beleriand em 3D: botão 🥾 com quatro rotas da Primeira Era para seguir passo a passo no mapa: a volta dos Noldor (Losgar e o Helcaraxë), Beren e Lúthien, Túrin Turambar e Tuor e a queda de Gondolin.
 - Cada passo tem um texto curto com o capítulo de O Silmarillion; a linha segue o relevo, cheia no caminho já feito e tracejada no que falta.

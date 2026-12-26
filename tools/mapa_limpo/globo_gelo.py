@@ -17,21 +17,23 @@ novo = ('float nz=vn(g*7.0)*0.5+vn(g*17.0)*0.3+vn(g*41.0)*0.2;'
         'for(int k=0;k<8;k++){float an=float(k)*0.7854;vec2 q=tu+vec2(cos(an)*0.018,sin(an)*0.025);'
         'vec3 t2=texture2D(tex,clamp(q,0.0,1.0)).rgb;float in2=step(0.0,q.x)*step(q.x,1.0)*step(0.0,q.y)*step(q.y,1.0);'
         'nl+=in2*smoothstep(0.02,0.10,t2.r-t2.b+0.08);}nl/=8.0;'
-        'float thr=67.0+(lw-0.5)*15.0-6.0*hel-5.0*nl;'
-        'float ice=clamp((abs(lat)-thr)/4.0+(nz-0.5)*0.9,0.0,1.0);'
-        'float fn=vn(g*70.0)*0.55+vn(g*170.0)*0.3+vn(g*420.0)*0.15;'
-        'float pk=smoothstep(0.47,0.53,fn+(ice-0.5)*1.8);'
-        'float f=vn(g*12.0)*0.45+vn(g*29.0)*0.3+vn(g*71.0)*0.15+vn(g*160.0)*0.1;'
-        'float bh=vn(g*26.0)*0.6+vn(g*63.0)*0.4;float bx=vn(g*26.0+vec3(0.025,0.018,0.0))*0.6+vn(g*63.0+vec3(0.025,0.018,0.0))*0.4;'
-        'float sh=clamp(0.92+(bh-bx)*3.5,0.75,1.08);'
-        'float rg=pow(1.0-abs(2.0*vn(g*38.0)-1.0),14.0);'
-        # v12.91: no meio do gelo, sem as manchas fofas (parecia algodão): liso, só com cristas finas
-        'float fl=smoothstep(0.45,1.0,ice);'
-        'vec3 ic=mix(vec3(0.76,0.82,0.87),mix(vec3(0.70,0.77,0.83),vec3(0.82,0.86,0.90),smoothstep(0.3,0.7,f)),1.0-0.75*fl)*mix(1.0,sh,0.5-0.35*fl)+vec3(0.03)*rg*(1.0-0.5*fl);'
-        # no mar, placas de gelo; na terra, neve leve por cima do desenho (deixa ver o relevo e a costa)
-        'vec3 sn=mix(c,vec3(0.86,0.89,0.92),0.55)*sh;'
-        'c=mix(c,mix(sn,ic,sea),pk*(0.45+0.45*ice));')
+        # v12.96: gelo de mar visto do alto, e não uma tampa branca: menor, cinza-azulado, com fendas escuras (canais de água)
+        # e uma faixa larga de placas soltas na borda, cada vez mais raras até o mar aberto
+        'float thr=71.0+(lw-0.5)*20.0+(vn(g*2.0)-0.5)*8.0-7.0*hel-5.0*nl;'
+        'float ice=clamp((abs(lat)-thr)/12.0+0.35+(nz-0.5)*0.5,0.0,1.0);'
+        'float fn=vn(g*90.0)*0.5+vn(g*210.0)*0.3+vn(g*480.0)*0.2;'
+        'float pk=smoothstep(fn-0.025,fn+0.025,ice*1.25-0.12);'
+        'float big=vn(g*6.0)*0.6+vn(g*13.0)*0.4;'
+        'float l1=1.0-abs(2.0*vn(g*22.0)-1.0),l2=1.0-abs(2.0*vn(g*57.0+vec3(3.1))-1.0);'
+        'float lead=max(smoothstep(0.975,0.995,l1),0.6*smoothstep(0.982,0.997,l2))*smoothstep(0.55,0.85,ice);'
+        'float rg=pow(1.0-abs(2.0*vn(g*38.0)-1.0),16.0);'
+        'vec3 ic=mix(vec3(0.66,0.74,0.81),vec3(0.82,0.86,0.90),smoothstep(0.35,0.75,big))+vec3(0.025)*rg;'
+        'ic=mix(ic,vec3(0.14,0.26,0.38),lead*0.45);'
+        'ic=mix(mix(c,vec3(0.62,0.72,0.80),0.6),ic,smoothstep(0.3,0.75,ice));'
+        # na terra: neve leve por cima do desenho (deixa ver o relevo e a costa)
+        'vec3 sn=mix(c,vec3(0.84,0.87,0.90),0.5);'
+        'c=mix(c,mix(sn,ic,sea),pk*(0.45+0.5*ice));')
 seg = seg[:i] + novo + seg[j:]
 s = s[:a] + seg + s[b:]
 open(IDX, 'w', encoding='utf-8').write(s)
-print('gelo do globo: borda em placas, presa à costa')
+print('gelo do globo: gelo de mar com fendas e placas soltas')
