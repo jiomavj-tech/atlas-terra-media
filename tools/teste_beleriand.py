@@ -1,4 +1,4 @@
-"""Testa Beleriand em 3D (12.92). Uso: python tools/teste_beleriand.py [pasta para fotos]
+"""Testa Beleriand em 3D (12.95). Uso: python tools/teste_beleriand.py [pasta para fotos]
 
 Nos dados: os três arquivos de Beleriand em imagens/relevo/ com a impressão digital certa no nome, os lugares com
 ficha e capítulo, o botão no mapa e o motor virado fábrica sem mudar a Terra-média. No navegador (servido por http):
@@ -77,6 +77,12 @@ with sync_playwright() as p:
                         ("hithlum", {"x": 220, "y": 160, "z": zf * 2.4, "t": 50, "h": -25}), ("ossiriand", {"x": 680, "y": 470, "z": zf * 2.4, "t": 50, "h": 0})]:
             pg.evaluate("c=>AtlasBeleriand.setCam(c)", c); pg.wait_for_timeout(700); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c)
             if FOTOS: pg.screenshot(path=str(FOTOS / f"beleriand-{nome}.png"))
+        pg.evaluate("AtlasBeleriand.rota('beren')"); pg.wait_for_timeout(1300); pg.evaluate("AtlasBeleriand.passo(6)"); pg.wait_for_timeout(1300)
+        txt = pg.evaluate("document.getElementById('blrCard').innerText"); d = pg.evaluate("(document.querySelector('#blrSvg .blr-rota-feita')||{getAttribute:()=>''}).getAttribute('d')")
+        confere("Beren e Lúthien" in txt and "7 de 9" in txt and d.count("L") > 20, "a rota de Beren e Lúthien aparece no mapa, passo a passo")
+        if FOTOS: pg.screenshot(path=str(FOTOS / "beleriand-rota-beren.png"))
+        pg.evaluate("AtlasBeleriand.rota('tuor')"); pg.wait_for_timeout(1300); pg.evaluate("AtlasBeleriand.passo(4)"); pg.wait_for_timeout(1300)
+        if FOTOS: pg.screenshot(path=str(FOTOS / "beleriand-rota-tuor.png"))
         pg.evaluate("document.getElementById('blrClose').click()"); pg.wait_for_timeout(500)
         confere(pg.evaluate("document.getElementById('blrBox').hidden"), "Beleriand fecha e volta à Terra-média")
         pg.evaluate("AtlasMapa3D.render()")
