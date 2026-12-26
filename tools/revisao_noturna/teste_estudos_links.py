@@ -107,7 +107,7 @@ with sync_playwright() as p:
   pg.locator('#atlasShareTop').click()
   assert pg.evaluate('sharedStudies.at(-1).url')==PUBLIC+livrohash
   pg.evaluate("AtlasBiblioteca.abrir('unfinished')")
-  pg.wait_for_function("location.hash!=="+repr(livrohash))
+  pg.wait_for_function("location.hash==='#'+AtlasEstudosLinks.chave('livro','unfinished')")
   pg.go_back();expect(det.get_by_role('heading',name='As Aventuras de Tom Bombadil',exact=True)).to_be_visible()
   pg.locator('#worksPDFOpen').wait_for()
   expect(pg.locator('#worksReadPage')).to_have_value('42')

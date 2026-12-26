@@ -43,6 +43,7 @@ new MutationObserver(()=>{if(document.body.dataset.view!=='obras')escolherRotaLi
 livro_patch('function show(w,revelar=false){fichaAtual=w;', 'function show(w,revelar=false,registrar=true){fichaAtual=w;if(registrar)escolherRotaLivro(w);')
 livro_patch("detail.append(el('h3',w.title));if(!revelar", "detail.append(el('h3',w.title));controleLinkLivro(w);if(!revelar")
 livro_patch('window.AtlasBiblioteca={buscar(t)', 'window.AtlasBiblioteca={ids:()=>catalog.filter(bibliografico).map(w=>w.id),rotaId:()=>livroRota,limparRota:()=>escolherRotaLivro(null),buscar(t)')
+livro_patch("if(sel){sel.value='obras';sel.dispatchEvent(new Event('change'))}q.value=", "if(sel&&document.body.dataset.view!=='obras'){sel.value='obras';sel.dispatchEvent(new Event('change'))}q.value=")
 livro_patch('iniciarTrilhas();render();show(catalog[0]);','iniciarTrilhas();render();show(catalog[0],false,false);')
 livro_patch('if(fichaAtual)show(fichaAtual)});','if(fichaAtual)show(fichaAtual,false,false)});')
 put(a,b,seg)
