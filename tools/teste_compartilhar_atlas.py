@@ -50,7 +50,7 @@ with sync_playwright() as p:
         pg.evaluate("()=>{Object.defineProperty(navigator,'share',{configurable:true,value:async data=>window.shareCalls.push(data)})}")
         top.click()
         assert pg.evaluate("shareCalls.at(-1).url") == URL + "#atlas-portraits"  # v12.55: manda a tela aberta
-        assert pg.evaluate("AtlasFe.studyCount") == 207
+        assert pg.evaluate("AtlasFe.studyCount") == 229
         assert not errors, errors
         print(f"OK — {width}px: botão, compartilhar, cancelar, copiar, fallback e navegação.")
         pg.close()
