@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.134 — Tarn Aeluin de perto
+- Beleriand 3D: novo lugar de perto, o Tarn Aeluin, o lago de água clara no alto de Dorthonion, com urzes, pedras grandes e os abrigos de Barahir e seus companheiros junto do lago.
+
 ## 12.133 — Encosta de Aglon mais clara
 - Beleriand 3D: em Aglon de perto, a pedra cinza fica só nos paredões junto da passagem; o resto da encosta volta a ter a cor do mapa, que antes ficava toda escura.
 

@@ -1,0 +1,47 @@
+"""Tarn Aeluin de perto, em Beleriand: o lago no alto de Dorthonion, de água clara, que Melian tinha abençoado.
+Ali Barahir e os seus doze companheiros se esconderam, entre pedras e urzes, até serem traídos. Desenho do Atlas.
+Uso: python3 perto_aeluin.py <pasta do desenhar_beleriand.py> <pasta imagens/relevo>"""
+import sys, os, numpy as np, cv2
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from perto_base import Lugar, ruido, suave, C
+RECT = (432, 168, 480, 216)
+_D = {}
+def dagua(L, xs, ys):
+    if 'd' not in _D:
+        _D['d'] = cv2.distanceTransform((L.WAT < 0.5).astype(np.uint8), cv2.DIST_L2, 5).astype(np.float32)/2.0
+    return L.amostra(_D['d'], xs, ys)
+PEDRAS = [(451.0, 187.5, 0.9), (462.2, 190.0, 0.7), (461.0, 197.5, 1.0), (450.0, 196.0, 0.6), (455.5, 200.0, 0.8), (447.5, 191.5, 0.7)]
+def pedras(xs, ys):
+    m = np.zeros_like(xs)
+    for x, y, r in PEDRAS: m = np.maximum(m, suave((r-np.hypot(xs-x, ys-y))/0.6))
+    return m
+def relevo(L, xs, ys, base, w, h):
+    return base+0.025*pedras(xs, ys)
+def pinta(L, T):
+    xs, ys, n1, n2 = T['xs'], T['ys'], T['n1'], T['n2']
+    lago = T['agua']
+    # a água clara e azul do lago abençoado
+    T['col'] = T['col']*(1-lago[..., None]*0.7)+C(70, 128, 176)*lago[..., None]*0.7
+    T['agua_propria'] = lago
+    # urzes roxas em manchas pela charneca, e as pedras cinzentas
+    urze = suave((ruido(L.TW, L.TH, 60, 3, 7)-0.1)/0.2)*(1-lago)
+    T['col'] = T['col']*(1-urze[..., None]*0.35)+C(120, 84, 112)*(1+n2*0.1)*urze[..., None]*0.35
+    p = pedras(xs, ys)
+    T['col'] = T['col']*(1-p[..., None]*0.8)+C(128, 126, 120)*(1+n1*0.12)*p[..., None]*0.8
+    T['proprio'] = np.maximum(np.maximum(lago, urze), p)
+def modelos(L):
+    MOD = []; TOPS = []
+    # o abrigo dos proscritos: três abrigos de galhos junto das pedras a nordeste do lago
+    for x, y, a in ((460.6, 188.2, 0.4), (461.8, 189.6, 1.2), (459.6, 189.8, 2.2)):
+        z = L.gz(x, y)
+        MOD.append(['boxA', x, y, 0.32, 0.22, z-0.05, z+0.32, a, '#6a5a42', '#4a5a34'])
+    # pedras grandes, como blocos soltos
+    rng = np.random.default_rng(61)
+    for x, y, r in PEDRAS:
+        z = L.gz(x, y)
+        MOD.append(['blobA', x, y, z-0.05, [[r*0.5, 0], [r*0.45, 0.25], [r*0.25, 0.45], [0, 0.5]], 7, '#8a8780'])
+    TOPS.append([456.0, 193.0, 0.3, 0.4])
+    return MOD, TOPS, [456.0, 193.0]
+if __name__ == '__main__':
+    L = Lugar(sys.argv[1], sys.argv[2], 'aeluin', 'Tarn Aeluin', RECT)
+    L.fazer(relevo, pinta, modelos, {'seed': 67, 'arv': [90, 7.0, 22.0], 'tipos': [0]})
