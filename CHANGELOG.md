@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.125 — Mithrim de perto
+- Beleriand 3D: novo lugar de perto, o Lago de Mithrim. O lago tem uma praia de seixos em volta e os dois acampamentos dos Noldor: o de Fingolfin na margem norte, com estandartes azuis, e o dos filhos de Fëanor na margem sul, com estandartes vermelhos, com o lago entre os dois povos, como no Silmarillion.
+
 ## 12.124 — Faias em Doriath
 - Beleriand 3D: em Menegroth e em Hírilorn de perto, as árvores de Doriath agora são de copa redonda, como faias, e não pinheiros em cone. Os lugares de perto podem escolher que tipos de árvore usam.
 
