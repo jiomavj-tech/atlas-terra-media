@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.100 — Nargothrond de perto
+- Beleriand em 3D: Nargothrond de perto. O vale do Narog com o paredão do Alto Faroth na margem oeste, o terraço e as portas da fortaleza, e a ponte que Túrin mandou fazer sobre o rio; matas nas terras altas do Faroth. Novo nome de perto: Portas de Nargothrond, com ficha.
+- Thangorodrim de perto: a borda do lugar de perto passa mais devagar para o desenho de fora.
+- Scripts: `relevo/beleriand/perto_nargothrond.py` e `perto_thangorodrim.py`.
+
 ## 12.99 — As Thangorodrim de perto
 - Beleriand em 3D: as Thangorodrim de perto. As três torres de escória sobem sobre um monte de cinza, com fendas de fogo, e embaixo ficam os portões de Angband, com duas torres e a boca de fogo.
 - Gondolin e as Thangorodrim: a borda do lugar de perto agora usa a mesma luz do mapa de fora, e não aparece mais como um quadrado mais claro.
