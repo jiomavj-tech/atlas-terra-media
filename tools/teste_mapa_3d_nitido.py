@@ -50,6 +50,11 @@ for sid in re.findall(r'<script id="atlas-detail-([^"]+)"', s):
 confere(len(dets) == 35, f"35 lugares de perto, com o Passo Alto, Annúminas e Erech ({len(dets)})")
 an = [d for d in dets if d["sid"] == "annuminas"]
 confere(bool(an) and an[0]["rect"] == [214, 134, 249, 174], "Annúminas e o lago em 3D, sem encostar em Fornost")
+er = [d for d in dets if d["sid"] == "erech"]
+toca = [d["sid"] for d in dets if er and d["sid"] != "erech" and not (d["rect"][2] < er[0]["rect"][0] or d["rect"][0] > er[0]["rect"][2] or d["rect"][3] < er[0]["rect"][1] or d["rect"][1] > er[0]["rect"][3])]
+pedra = er and any(m[0] == "blobA" and abs(m[1] - 503) < 0.5 and abs(m[2] - 584) < 0.5 for m in er[0]["models"])
+confere(bool(er) and not toca and pedra and "ColinaErech:[" in s and "SaidaSendas:[" in s and "erech:{title:'A Passagem da Companhia Cinzenta'" in s,
+        f"Erech em 3D com a Pedra, sem encostar em outro lugar, e a rota da Companhia Cinzenta {toca}")
 confere("// lugares que eram só nome" in s and all(("P." + k) in s for k in ["PedraErech", "Tharbad", "Rhosgobel", "Linhir", "Calembel"]), "construções nos lugares que eram só nome")
 th = [d for d in dets if d["sid"] == "thranduil"]
 confere(bool(th) and not any(m[0] == "boxA" and m[3] == 0.3 and m[4] == 0.05 for m in th[0]["models"]) and not any(m[0] == "tree_big" for m in th[0]["models"]), "Thranduil sem o bloco solto do portão e sem as árvores gigantes")

@@ -3,7 +3,10 @@ Companhia Cinzenta (da saída das Sendas dos Mortos a Calembel).
 Rodar depois de tools/relevo/refazer_regioes.py. Uma vez só (confere se já existe)."""
 import sys, json, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from reg import integrate, route_js, INDEX
+import reg
+from reg import integrate, route_js
+# o index.html deste repositório (o reg.py aponta para um caminho fixo)
+INDEX = reg.INDEX = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), 'index.html')
 
 SAIDA = '/tmp/claude-0/refazer/x1/'
 pl = json.load(open(os.path.join(SAIDA, 'erech', 'erech.json')))['places']
