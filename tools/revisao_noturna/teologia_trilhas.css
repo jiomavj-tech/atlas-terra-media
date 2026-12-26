@@ -1,0 +1,18 @@
+#atlasFeTrailPanel{margin:0 0 12px;border:1px solid #8b7750;border-radius:12px;background:#182f24;min-width:0}
+#atlasFeTrailPanel>summary{padding:12px;min-height:44px;cursor:pointer;color:#f2ddb0;box-sizing:border-box}
+#atlasFeTrailOverview{display:block;font-size:.82rem;color:#c9d4bd;font-weight:400;margin:4px 0 0 20px}
+#atlasFeTrailPanel[open]>summary{border-bottom:1px solid #6d6346}
+#atlasFeTrailPanel .af-trilha-conteudo{padding:12px;min-width:0}
+#atlasFeTrailPanel p{overflow-wrap:anywhere;font-size:.93rem;line-height:1.45;margin:6px 0 10px}
+#atlasFeTrailPanel select{display:block;width:100%;max-width:100%;min-width:0;min-height:44px;font-size:16px;box-sizing:border-box}
+#atlasFeTrailDescription{margin:10px 0}
+#atlasFeTrailDescription h3{font-size:1.05rem;margin:0;color:#f2ddb0;overflow-wrap:anywhere}
+#atlasFeTrailCount {font-weight:bold;color:#ead5a6}
+#atlasFeTrailSteps{padding:0 0 0 1.55rem;margin:0 0 8px;min-width:0}
+#atlasFeTrailSteps li{margin:4px 0;min-width:0;color:#e8c783}
+#atlasFeTrailSteps button{width:100%;max-width:100%;min-width:0;box-sizing:border-box;margin:0;min-height:44px;text-align:left;border:1px solid #728b70;border-radius:9px;padding:9px 10px;color:#f1e2bb;background:#203a2c;font-size:.94rem;white-space:normal;overflow-wrap:anywhere}
+#atlasFeTrailSteps button small{display:block;color:#bacab8;font-size:.77rem;margin:3px 0 0}
+#atlasFeTrailReferences a{display:inline-block;min-height:44px;padding:8px 0;box-sizing:border-box;overflow-wrap:anywhere;font-size:.88rem}
+#atlasFeTrailReferences h4{font-size:.92rem;margin:8px 0 0;color:#ead5a6}
+#atlasFeTrailPanel .af-trilha-nota{color:#c9d4bd;font-size:.84rem}
+
