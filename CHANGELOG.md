@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.133 — Encosta de Aglon mais clara
+- Beleriand 3D: em Aglon de perto, a pedra cinza fica só nos paredões junto da passagem; o resto da encosta volta a ter a cor do mapa, que antes ficava toda escura.
+
 ## 12.132 — Helevorn e Aglon na altura certa
 - Beleriand 3D: em Helevorn e em Aglon de perto, as margens do lago e os paredões do desfiladeiro ficaram mais baixos. Na conferência eles pareciam um buraco fundo e paredes enormes, fora de proporção com o resto do mapa.
 
