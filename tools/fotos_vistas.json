@@ -1,8 +1,8 @@
 [
-{"n": "j1-portos", "x": 160, "y": 273, "z": 30, "t": 50, "nomes": false},
-{"n": "j2-portos-oeste", "x": 145, "y": 268, "z": 40, "t": 50, "nomes": false},
-{"n": "j3-portos-sul", "x": 160, "y": 285, "z": 40, "t": 60, "nomes": false},
-{"n": "j4-moria-pico", "x": 442, "y": 352, "z": 40, "t": 55, "nomes": false},
-{"n": "j5-erebor", "x": 660, "y": 150, "z": 26, "t": 55, "nomes": false},
-{"n": "j6-edoras", "x": 475, "y": 520, "z": 30, "t": 55, "nomes": false}
+{"n": "a1-minas-tirith", "x": 574, "y": 576, "z": 16, "t": 55, "nomes": false},
+{"n": "a2-thranduil", "x": 626, "y": 129, "z": 12, "t": 55, "nomes": false},
+{"n": "a3-dol-guldur", "x": 556, "y": 377, "z": 14, "t": 55, "nomes": false},
+{"n": "a4-lothlorien", "x": 491, "y": 396, "z": 14, "t": 55, "nomes": false},
+{"n": "a5-beorn", "x": 517, "y": 178, "z": 14, "t": 55, "nomes": false},
+{"n": "a6-erech", "x": 507, "y": 584, "z": 16, "t": 55, "nomes": false}
 ]
