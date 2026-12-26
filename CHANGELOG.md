@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.138 — Ajustes em Aeluin e Amon Ereb
+- Beleriand 3D: ajustes depois da conferência. No Tarn Aeluin, as urzes ficaram mais leves e voltaram mais árvores, porque a charneca estava cinza-arroxeada demais. Em Amon Ereb, a colina volta à cor do mapa e o monte e o círculo de pedras ficaram maiores, porque quase não apareciam.
+
 ## 12.137 — Amon Ereb de perto
 - Beleriand 3D: novo lugar de perto, Amon Ereb, a colina solitária onde Denethor, senhor dos Elfos Verdes, morreu na primeira batalha de Beleriand, com um monte de pedras no alto e um círculo de pedras em pé em memória dele (desenho do Atlas).
 

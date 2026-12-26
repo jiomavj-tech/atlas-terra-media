@@ -25,7 +25,7 @@ def pinta(L, T):
     T['agua_propria'] = lago
     # urzes roxas em manchas pela charneca, e as pedras cinzentas
     urze = suave((ruido(L.TW, L.TH, 60, 3, 7)-0.1)/0.2)*(1-lago)
-    T['col'] = T['col']*(1-urze[..., None]*0.35)+C(120, 84, 112)*(1+n2*0.1)*urze[..., None]*0.35
+    T['col'] = T['col']*(1-urze[..., None]*0.18)+C(120, 84, 112)*(1+n2*0.1)*urze[..., None]*0.18
     p = pedras(xs, ys)
     T['col'] = T['col']*(1-p[..., None]*0.8)+C(128, 126, 120)*(1+n1*0.12)*p[..., None]*0.8
     T['proprio'] = np.maximum(np.maximum(lago, urze), p)
@@ -44,4 +44,4 @@ def modelos(L):
     return MOD, TOPS, [456.0, 193.0]
 if __name__ == '__main__':
     L = Lugar(sys.argv[1], sys.argv[2], 'aeluin', 'Tarn Aeluin', RECT)
-    L.fazer(relevo, pinta, modelos, {'seed': 67, 'arv': [90, 7.0, 22.0], 'tipos': [0]})
+    L.fazer(relevo, pinta, modelos, {'seed': 67, 'arv': [200, 6.0, 24.0], 'tipos': [0]})
