@@ -20,7 +20,7 @@ P = {
  'BocasSirion': (0.4175, 0.867), 'Balar': (0.282, 0.920), 'BaiaBalar': (0.300, 0.820), 'TaurImDuinath': (0.610, 0.790),
  'Ossiriand': (0.860, 0.600), 'SarnAthrad': (0.7898, 0.4737), 'TolGalen': (0.8789, 0.7829), 'Thargelion': (0.850, 0.320),
  'Helevorn': (0.8825, 0.2789), 'Rerir': (0.885, 0.205), 'EredLuin': (0.945, 0.560), 'Belegost': (0.945, 0.360),
- 'Nogrod': (0.955, 0.475), 'Dolmed': (0.940, 0.415), 'Arvernien': (0.345, 0.835),
+ 'Nogrod': (0.9675, 0.475), 'Dolmed': (0.940, 0.415), 'Arvernien': (0.345, 0.835),
  # Gondolin de perto
  'PonteMenegroth': (0.5404, 0.492), 'PortasSirion': (0.4562, 0.6704), 'Hirilorn': (0.4888, 0.4079), 'PortasNargothrond': (0.2741, 0.5838), 'Tumladen': (0.3413, 0.3692), 'AmonGwareth': (0.355, 0.3674), 'TorreRei': (0.3557, 0.3595), 'CasaHurin': (0.21, 0.2526), 'EphelBrandir': (0.395, 0.4592),
 }
