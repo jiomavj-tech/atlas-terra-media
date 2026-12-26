@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14271f"><title>Atlas da Terra-média — v12.6</title><script>window.ATLAS_VERSAO='12.91';document.addEventListener('DOMContentLoaded',function(){try{var v=window.ATLAS_VERSAO;document.title='Atlas da Terra-média — v'+v;var e=document.getElementById('atlasVersaoTxt');if(e)e.textContent='Versão '+v}catch(x){}})</script><style>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14271f"><title>Atlas da Terra-média — v12.6</title><script>window.ATLAS_VERSAO='12.92';document.addEventListener('DOMContentLoaded',function(){try{var v=window.ATLAS_VERSAO;document.title='Atlas da Terra-média — v'+v;var e=document.getElementById('atlasVersaoTxt');if(e)e.textContent='Versão '+v}catch(x){}})</script><style>
 :root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f4ecd5;background:#0e1b17}*{box-sizing:border-box}body{margin:0}header{padding:19px 22px;background:#152a22;border-bottom:1px solid #5c704a}h1{font-family:Georgia,serif;margin:0;color:#e9c77d;font-size:28px}header p{margin:5px 0;color:#bac9b6}.layout{display:grid;grid-template-columns:300px minmax(0,1fr) 340px;height:calc(100dvh - 91px)}aside{padding:18px;overflow:auto;background:#14251f}aside:first-child{border-right:1px solid #34483d}aside:last-child{border-left:1px solid #34483d}input,select,button{font:inherit}input,select{width:100%;padding:11px;margin:7px 0;background:#21382e;color:#fff;border:1px solid #526e59;border-radius:8px}button{cursor:pointer;background:#2c4838;color:#f8edce;border:1px solid #728263;border-radius:8px;padding:9px 11px}button:hover,.active{background:#5a6640!important}.filters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.filters button{font-size:12px;padding:7px}.list{display:grid;gap:5px}.list button{text-align:left}.list small{display:block;color:#c3cbbd}main{position:relative;overflow:hidden;background:radial-gradient(circle,#243c30 0%,#0d1916 75%)}svg{width:100%;height:100%;touch-action:none}line{stroke:#8f9d7c;stroke-opacity:.4;stroke-width:1.5}.edge-active{stroke:#f5cc75;stroke-opacity:.9;stroke-width:2.6}.node{cursor:pointer}.node circle{stroke:#e7d19a;stroke-width:1.4}.node text{fill:#fff7e5;font-size:12px;paint-order:stroke;stroke:#10211b;stroke-width:4px;stroke-linejoin:round;pointer-events:none}.node.selected circle{stroke:#fff;stroke-width:3}.node.dim{opacity:.17}.legend{position:absolute;bottom:12px;left:12px;background:#13261edc;border:1px solid #526e59;padding:9px;border-radius:8px;font-size:12px}.tools{position:absolute;top:12px;right:12px;display:flex;gap:5px}h2{font-family:Georgia,serif;color:#e8c77f;margin-top:0}p{line-height:1.5}.tag{display:inline-block;font-size:12px;background:#344b37;border-radius:5px;padding:5px 8px;margin:3px}.connections{display:grid;gap:7px}.connections button{text-align:left}.connections small{display:block;color:#d4d9c8;margin-top:4px}.muted{color:#bac6b7;font-size:13px}.mobile-tabs{display:none}@media(max-width:900px){header{padding:13px}h1{font-size:22px}.layout{display:flex;flex-direction:column;height:auto}main{height:55dvh;min-height:360px;order:1}aside{order:2;max-height:none;border:0!important}.legend{font-size:10px}.mobile-tabs{display:block}aside:last-child{order:3}} </style><style id="atlas-ux-v4">
 html{scroll-behavior:smooth}body.atlas-ux{padding-bottom:78px}body.atlas-ux>header{padding:12px 16px!important}body.atlas-ux>header h1{font-size:clamp(19px,5vw,29px);margin:0 0 3px}body.atlas-ux>header p{margin:2px 0;font-size:12px}
 body.atlas-ux>.layout{display:none!important}body.atlas-ux>section{display:none!important}body.atlas-ux[data-view="grafo"]>.layout{display:grid!important}body.atlas-ux>section.atlas-current{display:block!important;min-height:60vh;max-width:100vw;box-sizing:border-box;margin-top:8px!important}body.atlas-ux section{scroll-margin-top:72px}body.atlas-ux .layout{min-height:65vh}body.atlas-ux .layout aside{max-height:calc(100vh - 190px);overflow:auto}
@@ -1033,7 +1033,7 @@ const list=document.getElementById('worksList'),detail=document.getElementById('
 for(const g of [...new Set(catalog.filter(w=>bibliografico(w)&&w.group).map(w=>w.group))]){const o=document.createElement('option');o.value=g;o.textContent=g;group.append(o)}
 function el(tag,value){const x=document.createElement(tag);if(value!==undefined)x.textContent=value;return x}
 function chip(label,fn){const b=el('button',label);b.type='button';b.onclick=fn;return b}
-function show(w,revelar=false){fichaAtual=w;liberarPDF();detail.replaceChildren();detail.append(el('h3',w.title));if(!revelar&&leituraAtivaBiblioteca()){mostrarFichaProtegida(w);return}detail.append(el('p',w.type+' • '+w.era),el('h4','Referência / identificação'),el('p',w.source),el('h4','Sobre a obra'),el('p',w.note));const related=w.topics.map(id=>N.find(n=>n.id===id)).filter(Boolean);detail.append(el('h4','Conexões no Atlas ('+related.length+')'));const chips=el('div');chips.className='works-chips';related.forEach(n=>chips.append(chip(n.name+' ↗',()=>{select(n.id);document.querySelector('main').scrollIntoView({behavior:'smooth'})})));detail.append(chips);if(bibliografico(w)){fontesLivro(w);bibliotecaPessoal(w)}const neighbors=catalog.filter(o=>o.id!==w.id&&o.topics.some(t=>w.topics.includes(t))).slice(0,7);detail.append(el('h4','Outras obras relacionadas'));const others=el('div');others.className='works-chips';neighbors.forEach(o=>others.append(chip(o.title,()=>show(o))));detail.append(others);}
+function show(w,revelar=false,registrar=true){fichaAtual=w;if(registrar)escolherRotaLivro(w);liberarPDF();detail.replaceChildren();detail.append(el('h3',w.title));controleLinkLivro(w);if(!revelar&&leituraAtivaBiblioteca()){mostrarFichaProtegida(w);return}detail.append(el('p',w.type+' • '+w.era),el('h4','Referência / identificação'),el('p',w.source),el('h4','Sobre a obra'),el('p',w.note));const related=w.topics.map(id=>N.find(n=>n.id===id)).filter(Boolean);detail.append(el('h4','Conexões no Atlas ('+related.length+')'));const chips=el('div');chips.className='works-chips';related.forEach(n=>chips.append(chip(n.name+' ↗',()=>{select(n.id);document.querySelector('main').scrollIntoView({behavior:'smooth'})})));detail.append(chips);if(bibliografico(w)){fontesLivro(w);bibliotecaPessoal(w)}const neighbors=catalog.filter(o=>o.id!==w.id&&o.topics.some(t=>w.topics.includes(t))).slice(0,7);detail.append(el('h4','Outras obras relacionadas'));const others=el('div');others.className='works-chips';neighbors.forEach(o=>others.append(chip(o.title,()=>show(o))));detail.append(others);}
 function render(){atualizarResumoAcervo();const text=normLivro(q.value),ad=acervoDados(),pr=leituraDados(),protegida=leituraAtivaBiblioteca();const found=catalog.filter(w=>(kind.value==='all'||w.type===kind.value)&&(group.value==='all'||w.group===group.value)&&acervoAceita(w,ad,pr)&&normLivro([w.title,w.original,w.editor,w.kind,w.group,...(protegida?[]:[w.era,w.note])].filter(Boolean).join(' ')).includes(text));list.replaceChildren();document.getElementById('worksCount').textContent=found.length+' obras encontradas';found.forEach(w=>{const b=chip(w.title,()=>show(w));b.append(el('small',w.type+' · '+(protegida?(w.group||''):w.era)));list.append(b)});if(!found.length)list.append(el('p','Nenhuma obra encontrada.'))}
 /* Biblioteca pessoal: nada é enviado ao servidor; o PDF fica no IndexedDB. */
 const normLivro=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('pt-BR');
@@ -1189,7 +1189,21 @@ function leituraAtivaBiblioteca(){
  if(window.AtlasLeitura?.ativo)return window.AtlasLeitura.ativo();
  try{const l=JSON.parse(localStorage.getItem('atlasLeitura')||'null');return !!l&&typeof l==='object'&&typeof l.livro==='string'}catch(e){return false}
 }
-let fichaAtual=null;
+let fichaAtual=null,livroRota='';
+function escolherRotaLivro(w){
+ const id=w&&bibliografico(w)?w.id:'';
+ if(id!==livroRota){livroRota=id;document.dispatchEvent(new CustomEvent('atlas:estudo-rota'))}
+}
+function controleLinkLivro(w){
+ if(!bibliografico(w))return;
+ const box=el('div');box.className='atlas-study-share';
+ const status=el('span');status.className='atlas-study-share-status';status.setAttribute('role','status');
+ box.append(chip('🔗 Copiar link desta ficha',()=>{
+  escolherRotaLivro(w);window.AtlasEstudosLinks?.copiarLivro(w.id,status)
+ }),status);detail.append(box)
+}
+new MutationObserver(()=>{if(document.body.dataset.view!=='obras')escolherRotaLivro(null)})
+ .observe(document.body,{attributes:true,attributeFilter:['data-view']});
 function mostrarFichaProtegida(w){
  detail.append(el('h4','🔒 Detalhes narrativos ocultos'),el('p','Modo leitura ativo. Sinopses e conexões foram recolhidas nesta ficha. Os próprios títulos, edições e links externos ainda podem conter spoilers.'));
  detail.append(chip('Mostrar detalhes e conexões mesmo assim',()=>show(w,true)));
@@ -1202,10 +1216,10 @@ function mostrarFichaProtegida(w){
 q.addEventListener('input',render);
 kind.addEventListener('change',()=>{if(!tipoBibliografico(kind.value)&&kind.value!=='all'){group.value='all';filtroAcervo.value='all'}else if(group.value!=='all'&&kind.value!=='all'&&!catalog.some(w=>w.type===kind.value&&w.group===group.value))group.value='all';render()});
 group.addEventListener('change',()=>{if(group.value!=='all'){const w=catalog.find(x=>x.group===group.value&&bibliografico(x));if(w)kind.value=w.type}render()});
-window.AtlasBiblioteca={buscar(t){const term=normLivro(t);return catalog.filter(w=>bibliografico(w)&&normLivro([w.title,w.original,w.editor].filter(Boolean).join(' ')).includes(term)).map(w=>({id:w.id,title:w.title,group:w.group||'Livros'}))},
- abrir(id){const w=byKey.get(id);if(!w)return;const sel=document.getElementById('atlasUxSelect');if(sel){sel.value='obras';sel.dispatchEvent(new Event('change'))}q.value='';kind.value=w.type;group.value='all';filtroAcervo.value='all';render();show(w);detail.scrollIntoView({block:'start'})}};
-iniciarTrilhas();render();show(catalog[0]);
-document.addEventListener('atlas:leitura',()=>{render();if(fichaAtual)show(fichaAtual)});
+window.AtlasBiblioteca={ids:()=>catalog.filter(bibliografico).map(w=>w.id),rotaId:()=>livroRota,limparRota:()=>escolherRotaLivro(null),buscar(t){const term=normLivro(t);return catalog.filter(w=>bibliografico(w)&&normLivro([w.title,w.original,w.editor].filter(Boolean).join(' ')).includes(term)).map(w=>({id:w.id,title:w.title,group:w.group||'Livros'}))},
+ abrir(id){const w=byKey.get(id);if(!w)return;const sel=document.getElementById('atlasUxSelect');if(sel&&document.body.dataset.view!=='obras'){sel.value='obras';sel.dispatchEvent(new Event('change'))}q.value='';kind.value=w.type;group.value='all';filtroAcervo.value='all';render();show(w);detail.scrollIntoView({block:'start'})}};
+iniciarTrilhas();render();show(catalog[0],false,false);
+document.addEventListener('atlas:leitura',()=>{render();if(fichaAtual)show(fichaAtual,false,false)});
 })();
 </script>
 
@@ -5189,10 +5203,10 @@ async function compartilhar(){
 (()=>{
 'use strict';
 const PUBLICO='https://jiomavj-tech.github.io/atlas-terra-media/';
-const fe=window.AtlasFe,literatura=window.AtlasEstudosLiterarios;
+const fe=window.AtlasFe,literatura=window.AtlasEstudosLiterarios,biblioteca=window.AtlasBiblioteca;
 const dialog=document.getElementById('atlasFeDialog'),reader=document.getElementById('afReader'),text=document.getElementById('afReaderText');
 const root=document.getElementById('atlasEstudosLiterarios');
-if(!fe||!literatura||!dialog||!reader||!text||!root)return;
+if(!fe||!literatura||!biblioteca||!dialog||!reader||!text||!root)return;
 // IDs públicos opacos e estáveis, independentes da ordem e do título da ficha.
 // O URL não leva consultas, marcações, nomes de arquivos ou páginas lidas.
 function codigo(tipo,id){
@@ -5203,7 +5217,7 @@ function codigo(tipo,id){
 const cards=[...root.querySelectorAll('.ael-estudo[id^="ael-"]')];
 const litIds=cards.map(c=>c.id.slice(4));
 const mapa=new Map();
-for(const [tipo,ids] of [['fe',fe.ids()],['estudo',litIds]]){
+for(const [tipo,ids] of [['fe',fe.ids()],['estudo',litIds],['livro',biblioteca.ids()]]){
  for(const id of ids){const key=tipo+'/'+codigo(tipo,id);if(mapa.has(key))throw new Error('Identificador público de estudo repetido');mapa.set(key,{tipo,id})}
 }
 const reconhece=r=>mapa.has(r);
@@ -5239,18 +5253,21 @@ for(const [node,attr] of [[dialog,'open'],[reader,'hidden'],[text,'data-study']]
 }
 function rota(){
  if(dialog.open&&!reader.hidden&&text.dataset.study){const r=chave('fe',text.dataset.study);if(r)return r}
+ if(document.body.dataset.view==='obras'&&biblioteca.rotaId())return chave('livro',biblioteca.rotaId());
  if(document.body.dataset.view==='fontes-tolkien'&&ativo){const c=document.getElementById('ael-'+ativo);if(c?.open&&c.parentElement.open)return chave('estudo',ativo)}
  return ''
 }
 function sair(r){
  if(!r.startsWith('fe/')&&dialog.open)dialog.close();
- if(r==='fontes-tolkien')limparLiteratura()
+ if(r==='fontes-tolkien')limparLiteratura();
+ if(!r.startsWith('livro/'))biblioteca.limparRota()
 }
 function abrir(r,proteger=true){
  const target=mapa.get(r);if(!target)return false;
  if(rota()===r)return true;
  // Um link que chega de outro leitor não revela enredo automaticamente
  // a quem está no modo sem spoilers. A leitura só é aberta após autorização.
+ if(target.tipo==='livro'){if(dialog.open)dialog.close();biblioteca.abrir(target.id);return true}
  if(proteger&&window.AtlasLeitura?.ativo()&&!window.confirm('Este conteúdo pode revelar acontecimentos ainda não lidos. Abrir mesmo assim?'))return false;
  if(target.tipo==='fe'){fe.abrirEstudo(target.id);return true}
  if(dialog.open)dialog.close();
@@ -5259,10 +5276,11 @@ function abrir(r,proteger=true){
 async function copiar(tipo,id,status){
  const r=chave(tipo,id);if(!r)return false;
  const url=PUBLICO+'#'+r;
+ const descricao=tipo==='livro'?'desta ficha':'deste estudo';
  if(navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
-  try{await navigator.clipboard.writeText(url);status.textContent='Link deste estudo copiado.';return true}catch(e){}
+  try{await navigator.clipboard.writeText(url);status.textContent='Link '+descricao+' copiado.';return true}catch(e){}
  }
- window.prompt('Copie o endereço do estudo:',url);
+ window.prompt('Copie o endereço '+descricao+':',url);
  status.textContent='Endereço disponível para copiar.';return true
 }
 function controles(tipo,idFn,container,antes){
@@ -5274,7 +5292,7 @@ function controles(tipo,idFn,container,antes){
 }
 controles('fe',()=>text.dataset.study,reader,text);
 for(const c of cards){const body=c.querySelector('.ael-corpo');if(body)controles('estudo',()=>c.id.slice(4),body,body.querySelector('label'))}
-window.AtlasEstudosLinks={rota,reconhece,abrir,sair,chave};
+window.AtlasEstudosLinks={rota,reconhece,abrir,sair,chave,copiarLivro:(id,status)=>copiar('livro',id,status)};
 })();
 </script>
 <script id="atlas-rotas-script">
