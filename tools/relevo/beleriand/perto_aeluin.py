@@ -28,7 +28,7 @@ def pinta(L, T):
     T['col'] = T['col']*(1-urze[..., None]*0.18)+C(120, 84, 112)*(1+n2*0.1)*urze[..., None]*0.18
     p = pedras(xs, ys)
     T['col'] = T['col']*(1-p[..., None]*0.8)+C(128, 126, 120)*(1+n1*0.12)*p[..., None]*0.8
-    T['proprio'] = np.maximum(np.maximum(lago, urze), p)
+    T['proprio'] = np.maximum(lago, p)
 def modelos(L):
     MOD = []; TOPS = []
     # o abrigo dos proscritos: três abrigos de galhos junto das pedras a nordeste do lago
