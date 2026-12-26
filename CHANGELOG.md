@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.115 — Amon Rûdh de perto
+- Beleriand 3D: Amon Rûdh de perto. A colina nua e solitária, de encostas de pedra e o alto largo coberto de flores vermelhas, com a porta escondida da casa de Mîm numa saliência da encosta sul, onde Túrin e o seu bando se abrigaram. De perto ela fica mais baixa e larga, sem a ponta fina de longe. O desenho é do Atlas.
+- Script: `relevo/beleriand/perto_amon_rudh.py`.
+
 ## 12.114 — Brithombar de perto
 - Beleriand 3D: Brithombar de perto. O porto do norte das Falas, na foz do Brithon, com o mesmo desenho de Eglarest: molhes de pedra, navios, as casas brancas e a torre. O nome no mapa foi para a cidade, que antes ficava sobre a água. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_brithombar.py`.
