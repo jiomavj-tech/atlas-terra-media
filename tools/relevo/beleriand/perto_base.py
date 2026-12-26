@@ -72,7 +72,15 @@ class Lugar:
         bt = cv2.resize(tex[Y0*2:Y1*2, X0*2:X1*2], (TW, TH), interpolation=cv2.INTER_CUBIC)
         lm = cv2.cvtColor(cv2.imread(os.path.join(self.src, 'blr_lm.png')), cv2.COLOR_BGR2RGB).astype(np.float32)/255
         bl = cv2.resize(lm[Y0:Y1, X0:X1], (TW, TH), interpolation=cv2.INTER_CUBIC); Lb = bl[..., 0]*1.3; mb = np.clip(Lb, 0, 1.2)[..., None]/1.2
+        bt0 = bt.copy()
         bt = bt*(cool*(1-mb)+warm*mb)*Lb[..., None]
+        # como o motor pinta o mapa de fora: neve (canal verde da luz) e água (canal azul) por cima da cor com luz
+        neve = bl[..., 1][..., None]; aguaL = bl[..., 2][..., None]
+        bt = bt*(1-neve*0.75)+np.array([0.94, 0.96, 1.0])*(0.55+0.5*Lb[..., None])*neve*0.75
+        sky = np.array([0.62, 0.70, 0.76])
+        _s = np.clip((Lb[..., None]-0.75)/0.35, 0, 1)
+        wc = bt0*0.55*(1-0.45)+sky*0.85*0.45+np.array([0.10, 0.12, 0.12])*_s*_s*(3-2*_s)
+        bt = bt*(1-aguaL*0.8)+wc*aguaL*0.8
         # o tom geral acompanha o mapa de fora (razão das cores médias, longe da água, da pedra e do que o lugar marcou como próprio)
         proprio = T.get('proprio', np.zeros_like(agua))
         _wm = ((1-np.clip(agua, 0, 1))*(1-np.clip(pedra, 0, 1))*(1-np.clip(proprio, 0, 1)))[..., None]+1e-3
