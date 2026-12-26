@@ -1,8 +1,13 @@
 # Histórico de mudanças
 
-## 12.79 — Gelo do polo preso à costa, sem disco
+## 12.80 — Gelo do polo preso à costa, sem disco
 - Globo de Arda: o gelo do norte ainda parecia um disco alto com um arco branco em volta (o arco vinha do desenho de Arda, que também pintava gelo perto do topo). Agora só o globo desenha o gelo: a borda tem recortes grandes, desce mais onde há terra perto (gelo preso à costa), atravessa o Helcaraxë entre Araman e a Terra-média e, em cima da terra, vira só uma neve leve que deixa ver o desenho. O mesmo vale para o polo sul.
 - Scripts: `mapa_limpo/globo_gelo.py` (pode rodar de novo sobre si mesmo), `relevo/desenhar_arda.py`.
+
+## 12.79 — Estudos teológico-literários e progresso pessoal de Fé
+- 22 novos estudos aprofundados (229 fichas/229 ensaios), incluindo Mitopeia, Folha de Cisco/Niggle, Beowulf, textos medievais, esperança e graça; links autorais e estudos acadêmicos verificados.
+- Novas referências de artigos e teses também vinculadas aos estudos existentes, sem confundir interpretação com afirmação doutrinária.
+- Marcar estudo concluído, filtrar a estudar/concluído, retomar o último e acompanhar o contador. Progresso fica no navegador e não altera leitura bibliográfica.
 
 ## 12.78 — Bibliografia acadêmica, artística e estudos de Tolkien
 - 20 fichas adicionais com fontes diretas: nove publicações acadêmicas/artísticas com participação de Tolkien e onze estudos de terceiros; 68 fichas bibliográficas incluindo o índice.
