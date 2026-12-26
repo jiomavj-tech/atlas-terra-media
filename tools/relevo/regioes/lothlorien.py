@@ -92,9 +92,11 @@ for _ in range(30000):
     if R.at(water,x,y)>0.05: continue
     if math.hypot(x-CG[0],y-CG[1])<1.45 or math.hypot(x-CA[0],y-CA[1])<1.0: continue
     w=R.at(wood,x,y)
-    if R.rng.random()<0.06*w:
-        if R.rng.random()<0.75: R.tree(x,y,R.rng.uniform(0.9,1.35),1,C(214,178,64)*R.rng.uniform(0.85,1.1))
-        else: R.tree(x,y,R.rng.uniform(0.6,0.9),1,C(110,140,60)*R.rng.uniform(0.85,1.1))
+    # v12.86: a Floresta Dourada é fechada (eram só 0,65 árvores por unidade, e de perto parecia um campo com
+    # bolas amarelas); o dourado fica um pouco mais apagado e varia entre ouro e verde-ouro
+    if R.rng.random()<0.2*w:
+        if R.rng.random()<0.7: R.tree(x,y,R.rng.uniform(0.9,1.35),1,(C(200,168,70)*(1-(k_:=R.rng.random())*0.35)+C(150,150,70)*k_*0.35)*R.rng.uniform(0.85,1.08))
+        else: R.tree(x,y,R.rng.uniform(0.6,0.9),1,C(104,132,62)*R.rng.uniform(0.85,1.1))
 R.TOPS=[[CG[0],CG[1],2.0,0.3],[CA[0],CA[1],1.5,0.3]]
 R.PL={'CarasGaladhon':CG,'EspelhoGaladriel':MIR,'CerinAmroth':CA,'Nimrodel':NIM[2],'TalanHaldir':HAL,'Margem':HITHE,'MuralhaVerde':(CG[0]-1.25,CG[1]),'Naith':(500.0,400.6)}
 R.save_json()
