@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.114 — Brithombar de perto
+- Beleriand 3D: Brithombar de perto. O porto do norte das Falas, na foz do Brithon, com o mesmo desenho de Eglarest: molhes de pedra, navios, as casas brancas e a torre. O nome no mapa foi para a cidade, que antes ficava sobre a água. O desenho é do Atlas.
+- Script: `relevo/beleriand/perto_brithombar.py`.
+
 ## 12.113 — Eglarest de perto
 - Beleriand 3D: Eglarest de perto. O porto do sul das Falas, cidade de Círdan, na foz do Nenning: dois molhes de pedra com torrinhas na ponta abraçando o porto, navios, as casas brancas da cidade e a torre. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_eglarest.py`.
