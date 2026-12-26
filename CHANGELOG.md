@@ -1,8 +1,11 @@
 # Histórico de mudanças
 
-## 12.103 — Linha do tempo abre o mapa
+## 12.104 — Linha do tempo abre o mapa
 - Aba História (linha do tempo): os botões "Explorar … no mapa" não faziam nada. Agora abrem o mapa no lugar do acontecimento: a Primeira Era em Beleriand (rotas de Beren e Lúthien, dos Noldor e de Tuor, ou Angband), os Dias Antigos e Númenor no globo de Arda, e a Segunda, a Terceira e a Quarta Era no mapa da Terra-média (Azevim, Dagorlad, Campos de Lis, Erebor, Valfenda, Pelennor, Montanha da Perdição, Portos Cinzentos, Minas Tirith e Rath Dínen).
 - Scripts: `historia/historia_mapa.py` e teste `teste_historia_mapa.py`.
+
+## 12.103 — Introdução compacta de Fé e Filosofia
+- Mantida a primeira frase e o aviso curto de spoilers; a explicação geral fica no botão Sobre os estudos, recolhido ao abrir cada ficha. Nenhum conteúdo removido.
 
 ## 12.102 — Nome claro para a filologia
 - Fé e Filosofia: o filtro agora mostra Línguas e textos (Filologia), mantendo a classificação e os estudos existentes.

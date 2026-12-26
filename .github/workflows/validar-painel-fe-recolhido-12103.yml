@@ -1,0 +1,52 @@
+name: Validar introdução recolhida de Fé
+on:
+  push:
+    branches: [painel-fe-recolhido-12103]
+    paths: ['tools/**','.github/workflows/validar-painel-fe-recolhido-12103.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Aplicar introdução e versão
+        run: |
+          python tools/revisao_noturna/painel_fe_recolhido.py
+          cp index.html /tmp/atlas-fe.html
+          python tools/revisao_noturna/painel_fe_recolhido.py
+          cmp /tmp/atlas-fe.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.102'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.102'",b"window.ATLAS_VERSAO='12.103'",1))
+          Path('versao.json').write_text('{"versao":"12.103"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          assert s.startswith('# Histórico de mudanças\n\n')
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.103 — Introdução compacta de Fé e Filosofia\n- Mantida a primeira frase e o aviso curto de spoilers; a explicação geral fica no botão Sobre os estudos, recolhido ao abrir cada ficha. Nenhum conteúdo removido.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar navegador
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Verificar painel e regressões
+        run: |
+          python tools/revisao_noturna/teste_painel_fe_recolhido.py
+          python tools/revisao_noturna/teste_rotulo_filologia.py
+          python tools/revisao_noturna/teste_fe_progresso.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/teste_fe_trilhas.py
+          python tools/teste_fumaca.py
+      - name: Gravar versão testada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md
+          git diff --cached --quiet || git commit -m 'Recolher apresentação de Fé e Filosofia no Atlas 12.103'
+          git push origin HEAD:painel-fe-recolhido-12103
