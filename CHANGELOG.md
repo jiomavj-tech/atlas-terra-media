@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.88 — Compartilhar estudos de Fé e roteiros literários
+- Endereços públicos estáveis e opacos para 229 fichas de Fé e 13 roteiros literários, com botão de cópia individual e restauração ao abrir ou recarregar.
+- Links não carregam marcas de leitura, páginas, PDFs ou nomes de arquivos particulares. Navegação Voltar/Avançar e compartilhamento do Atlas preservados; no modo leitura protegido, confirmação antes de abrir link com possível spoiler.
+
 ## 12.87 — Biblioteca de estudos cristãos e católicos de Tolkien
 - 14 estudos de terceiros: 11 de fé católica/contexto, três comparativos identificados; total 82 fichas bibliográficas incluindo índice e 25 estudos de terceiros na categoria própria.
 - Obras de Holly Ordway, Joseph Pearce, Caldecott, Birzer, Kreeft e outros; referências editoriais verificadas, duas amostras parciais autorizadas, três trilhas adicionais.

@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14271f"><title>Atlas da Terra-média — v12.6</title><script>window.ATLAS_VERSAO='12.87';document.addEventListener('DOMContentLoaded',function(){try{var v=window.ATLAS_VERSAO;document.title='Atlas da Terra-média — v'+v;var e=document.getElementById('atlasVersaoTxt');if(e)e.textContent='Versão '+v}catch(x){}})</script><style>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14271f"><title>Atlas da Terra-média — v12.6</title><script>window.ATLAS_VERSAO='12.88';document.addEventListener('DOMContentLoaded',function(){try{var v=window.ATLAS_VERSAO;document.title='Atlas da Terra-média — v'+v;var e=document.getElementById('atlasVersaoTxt');if(e)e.textContent='Versão '+v}catch(x){}})</script><style>
 :root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f4ecd5;background:#0e1b17}*{box-sizing:border-box}body{margin:0}header{padding:19px 22px;background:#152a22;border-bottom:1px solid #5c704a}h1{font-family:Georgia,serif;margin:0;color:#e9c77d;font-size:28px}header p{margin:5px 0;color:#bac9b6}.layout{display:grid;grid-template-columns:300px minmax(0,1fr) 340px;height:calc(100dvh - 91px)}aside{padding:18px;overflow:auto;background:#14251f}aside:first-child{border-right:1px solid #34483d}aside:last-child{border-left:1px solid #34483d}input,select,button{font:inherit}input,select{width:100%;padding:11px;margin:7px 0;background:#21382e;color:#fff;border:1px solid #526e59;border-radius:8px}button{cursor:pointer;background:#2c4838;color:#f8edce;border:1px solid #728263;border-radius:8px;padding:9px 11px}button:hover,.active{background:#5a6640!important}.filters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.filters button{font-size:12px;padding:7px}.list{display:grid;gap:5px}.list button{text-align:left}.list small{display:block;color:#c3cbbd}main{position:relative;overflow:hidden;background:radial-gradient(circle,#243c30 0%,#0d1916 75%)}svg{width:100%;height:100%;touch-action:none}line{stroke:#8f9d7c;stroke-opacity:.4;stroke-width:1.5}.edge-active{stroke:#f5cc75;stroke-opacity:.9;stroke-width:2.6}.node{cursor:pointer}.node circle{stroke:#e7d19a;stroke-width:1.4}.node text{fill:#fff7e5;font-size:12px;paint-order:stroke;stroke:#10211b;stroke-width:4px;stroke-linejoin:round;pointer-events:none}.node.selected circle{stroke:#fff;stroke-width:3}.node.dim{opacity:.17}.legend{position:absolute;bottom:12px;left:12px;background:#13261edc;border:1px solid #526e59;padding:9px;border-radius:8px;font-size:12px}.tools{position:absolute;top:12px;right:12px;display:flex;gap:5px}h2{font-family:Georgia,serif;color:#e8c77f;margin-top:0}p{line-height:1.5}.tag{display:inline-block;font-size:12px;background:#344b37;border-radius:5px;padding:5px 8px;margin:3px}.connections{display:grid;gap:7px}.connections button{text-align:left}.connections small{display:block;color:#d4d9c8;margin-top:4px}.muted{color:#bac6b7;font-size:13px}.mobile-tabs{display:none}@media(max-width:900px){header{padding:13px}h1{font-size:22px}.layout{display:flex;flex-direction:column;height:auto}main{height:55dvh;min-height:360px;order:1}aside{order:2;max-height:none;border:0!important}.legend{font-size:10px}.mobile-tabs{display:block}aside:last-child{order:3}} </style><style id="atlas-ux-v4">
 html{scroll-behavior:smooth}body.atlas-ux{padding-bottom:78px}body.atlas-ux>header{padding:12px 16px!important}body.atlas-ux>header h1{font-size:clamp(19px,5vw,29px);margin:0 0 3px}body.atlas-ux>header p{margin:2px 0;font-size:12px}
 body.atlas-ux>.layout{display:none!important}body.atlas-ux>section{display:none!important}body.atlas-ux[data-view="grafo"]>.layout{display:grid!important}body.atlas-ux>section.atlas-current{display:block!important;min-height:60vh;max-width:100vw;box-sizing:border-box;margin-top:8px!important}body.atlas-ux section{scroll-margin-top:72px}body.atlas-ux .layout{min-height:65vh}body.atlas-ux .layout aside{max-height:calc(100vh - 190px);overflow:auto}
@@ -5100,7 +5100,7 @@ function casaNome(token,nome){const t=norm(token.trim()),n=norm(nome.trim());if(
 function estudosDe(nome){return DATA.filter(d=>String(d[3]||'').split(/[;]/).some(x=>casaNome(x,nome))).map(d=>({id:d[0],area:d[1],titulo:d[2]}))}
 function abrirEstudo(id){open('');render();const i=found.findIndex(d=>d[0]===id);if(i>=0)showStudy(i)}
 function estudo(id){const d=DATA.find(x=>x[0]===id);return d?{id:d[0],area:d[1],titulo:d[2],personagens:String(d[3]||'').split(';').map(x=>x.trim()).filter(Boolean)}:null}
-window.AtlasFe={open:open,estudosDe:estudosDe,abrirEstudo:abrirEstudo,estudo:estudo,casaNome:casaNome,concluido:id=>afMarcados.has(id),studyCount:DATA.length,expandedCount:Object.keys(ESSAYS).length,libraryCount:LIBRARY.length,academicCount:ACADEMIC?1:0,fullQuestionCount:FULLBOOK?FULLBOOK.questions.length:0};
+window.AtlasFe={ids:()=>DATA.map(d=>d[0]),open:open,estudosDe:estudosDe,abrirEstudo:abrirEstudo,estudo:estudo,casaNome:casaNome,concluido:id=>afMarcados.has(id),studyCount:DATA.length,expandedCount:Object.keys(ESSAYS).length,libraryCount:LIBRARY.length,academicCount:ACADEMIC?1:0,fullQuestionCount:FULLBOOK?FULLBOOK.questions.length:0};
 afFiltro.onchange=()=>{page=0;render()};by('afRetomarEstudo').onclick=()=>{if(afUltimo)abrirEstudo(afUltimo)};by('atlasFeClose').onclick=()=>dlg.close();q.addEventListener('input',()=>{page=0;render()});f.addEventListener('change',()=>{page=0;render()});by('afPrevPage').onclick=()=>{page--;render();dlg.scrollTop=0};by('afNextPage').onclick=()=>{page++;render();dlg.scrollTop=0};by('afBack').onclick=()=>{page=Math.floor(selected/SIZE);tab('studies');const btn=out.querySelector('[data-study="'+found[selected]?.[0]+'"]');if(btn)btn.focus({preventScroll:true})};by('afPrevStudy').onclick=()=>showStudy(selected-1);by('afNextStudy').onclick=()=>showStudy(selected+1);by('afTabStudies').onclick=()=>tab('studies');by('afTabLibrary').onclick=()=>tab('library');by('afTabGlossary').onclick=()=>tab('glossary');by('afLibSearch').oninput=renderLib;
 Object.keys(SOURCES).forEach(key=>link(el('p',undefined,by('atlasFeSources')),key));
 const TERMS=[["Ato e potência","Ato é a realização de uma capacidade; potência é a capacidade real de receber uma determinação. Suma Teológica I, q. 3, a. 1–2."],["Essência e existência","Essência responde ao que algo é; existência, ao fato de que é. Suma Teológica I, q. 3, a. 4."],["Causa primeira","Princípio do qual depende o ser e a atividade das criaturas. Suma Teológica I, q. 2, a. 3; q. 44."],["Causa secundária","Criatura que possui atividade própria recebida do Criador. CIC 306–308."],["Providência","Governo divino que conduz a criação ao fim sem eliminar as causas criadas. CIC 302–314."],["Privação do bem","Ausência de uma perfeição devida, e não mero limite natural. Suma Teológica I, q. 48."],["Livre-arbítrio","Capacidade de escolher mediante razão e vontade. CIC 1730–1734."],["Graça","Dom gratuito de Deus para participação em sua vida. CIC 1996–2002."],["Virtude","Disposição habitual e firme para praticar o bem. CIC 1803."],["Prudência","Virtude que discerne o bem concreto e os meios adequados. CIC 1806."],["Fortaleza","Firmeza no bem diante das dificuldades. CIC 1808."],["Temperança","Ordenação dos apetites e prazeres pela razão. CIC 1809."],["Hilemorfismo","Compreensão dos seres materiais como compostos de matéria e forma; a alma racional é forma do corpo humano. CIC 365."],["Subcriação","Conceito poético de Tolkien sobre a atividade criativa derivada do autor de fantasia. Sobre Histórias de Fadas."],["Eucatástrofe","Virada súbita e feliz característica do conto de fadas, segundo Tolkien. Sobre Histórias de Fadas."],["Aplicabilidade","Possibilidade de o leitor relacionar uma narrativa à experiência e a diferentes contextos, sem impor alegoria única. Prefácio à segunda edição de O Senhor dos Anéis."],["Justiça","Disposição estável de respeitar o que é devido a Deus e ao próximo. CIC 1807."],["Fé","Virtude teologal pela qual se crê em Deus e naquilo que revelou. CIC 1814."],["Esperança","Virtude teologal orientada à vida eterna, apoiada no auxílio divino. CIC 1817."],["Caridade","Virtude teologal de amor a Deus e ao próximo por amor de Deus. CIC 1822."],["Vício capital","Vício capaz de originar outras faltas; a tradição enumera sete. CIC 1866."],["Soberba","Desejo desordenado da própria excelência. Suma Teológica II-II, q. 162."],["Avareza","Apego desordenado à aquisição ou conservação de bens. Suma Teológica II-II, q. 118."],["Inveja","Tristeza diante do bem alheio considerado como ameaça ao próprio bem. CIC 2539."],["Ira","Paixão que pode ser ordenada pela razão ou tornar-se desejo injusto de vingança. CIC 2302."],["Luxúria","Desejo ou uso desordenado do prazer sexual. CIC 2351."],["Gula","Excesso desordenado no comer e beber. Suma Teológica II-II, q. 148."],["Acédia","Tristeza ou aversão diante do bem espiritual; não equivale a depressão ou fadiga. Suma Teológica II-II, q. 35; CIC 2094."],["Lei natural","Participação racional na lei eterna, pela qual se discernem princípios do agir moral. CIC 1954–1960."],["Consciência moral","Juízo da razão sobre a qualidade moral de um ato concreto. CIC 1778."],["Bem comum","Condições sociais que favorecem a realização das pessoas e comunidades. CIC 1906."],["Objeto moral","Aquilo que a vontade escolhe no ato; distinto da intenção e das circunstâncias. CIC 1751–1754."],["Simbolismo","Uso de imagens, ações e objetos que evocam sentidos além de sua função imediata."],["Alegoria","Representação organizada de um sentido por elementos narrativos; Tolkien distingue-a da aplicabilidade no prefácio à segunda edição."],["Cristologia","Estudo teológico da pessoa e da obra de Jesus Cristo. CIC 422–682."],["Mariologia","Estudo teológico da pessoa e missão de Maria em relação a Cristo e à Igreja. CIC 484–511; 963–975."],["Intercessão","Oração em favor de outra pessoa. CIC 2634–2636."],["Veneração","Honra tributada aos santos, distinta da adoração devida somente a Deus. CIC 971; 2096."],["Viático","Eucaristia recebida por quem se encontra próximo da passagem desta vida. CIC 1524–1525."],["Redenção","Obra salvífica de Cristo que liberta do pecado e de suas consequências. CIC 599–618."],["Penitência","Conversão interior e atos que exprimem arrependimento. CIC 1430–1439."],["Reconciliação","Restauração da comunhão rompida; no sacramento, reconciliação com Deus e a Igreja. CIC 1468–1469."],["Contemplação","Na tradição cristã, atenção amorosa a Deus; na literatura, atitude de atenção não dominadora. CIC 2709–2719."],["Tipologia","Leitura da unidade das Escrituras que reconhece prefigurações do cumprimento em Cristo. CIC 128–130; não se confunde com analogia literária."],["Escatologia","Estudo das realidades últimas: morte, juízo, destino eterno e consumação da criação. CIC 1020–1060."],["Imortalidade","No contexto humano cristão, subsistência da alma espiritual após a morte; a esperança definitiva inclui ressurreição. CIC 366; 990."],["Longevidade élfica","Duração de vida ligada à existência de Arda; não é eternidade absoluta. Carta 212."],["Fëa","Termo quenya para o espírito de um Encarnado no legendário."],["Hröa","Termo quenya para o corpo de um Encarnado no legendário."],["Morte corporal","Separação da alma e do corpo no ser humano, segundo a doutrina cristã. CIC 997."],["Ressurreição","Retorno à vida corporal pela ação de Deus; no fim dos tempos, ressurreição dos mortos. CIC 988–1004."],["Juízo particular","Juízo de cada pessoa imediatamente após a morte. CIC 1021–1022."],["Juízo final","Manifestação definitiva da verdade da relação de cada pessoa com Deus no fim dos tempos. CIC 1038–1041."],["Visão beatífica","Contemplação de Deus face a face na bem-aventurança celeste. CIC 1028."],["Arda Maculada","Concepção tolkieniana do mundo marcado pela corrupção de Melkor."],["Arda Curada","Esperança de restauração do mundo desenvolvida em textos do legendário."],["Arda Não Maculada","Concepção do mundo sem a corrupção de Melkor, contrastada com Arda efetiva."],["Segunda Música","Música futura profetizada na Ainulindalë após o fim dos dias."],["Dagor Dagorath","Nome dado à última batalha em determinadas tradições textuais do legendário; detalhes variam."],["Novos céus e nova terra","Expressão bíblica da renovação definitiva da criação na glória de Cristo. CIC 1042–1050."],["Tradição","Transmissão histórica de conhecimentos, práticas e valores; na teologia católica, a Tradição apostólica tem sentido próprio. CIC 75–83."],["Filologia","Estudo histórico e crítico de línguas e textos."],["Legendário","Conjunto de narrativas, línguas e tradições literárias que compõem o mundo imaginário de Tolkien."],["Fonte primária","Documento produzido pelo autor ou testemunho direto pertinente à questão estudada."],["Fonte secundária","Estudo ou comentário que interpreta, organiza ou contextualiza fontes primárias."],["Magistério","Ofício de interpretação autêntica da Palavra de Deus confiado à Igreja. CIC 85–87."],["Eucaristia","Sacramento no qual Cristo se faz presente sob as espécies do pão e do vinho. CIC 1324; 1374."],["Amizade intelectual","Relação de cooperação e crítica recíproca orientada ao conhecimento e à criação."],["Signo","Realidade sensível que remete a outra coisa conhecida; pode ser natural ou convencional. Santo Agostinho, De doctrina christiana II, 1–4."],["Significação","Relação pela qual um sinal remete a um conceito ou realidade."],["Fonologia","Estudo dos sons de uma língua enquanto elementos de seu sistema de contrastes."],["Morfologia","Estudo da estrutura e formação das palavras."],["Etimologia","Investigação da origem e transformação histórica das palavras."],["Transcrição","Representação de formas linguísticas por sinais de outro sistema ou convenção de escrita; não é tradução."],["Tradução","Transmissão de sentidos entre línguas, considerando contexto e registro."],["Retórica","Arte de formular discurso eficaz e adequado; a persuasão não substitui a verdade."]];const glossary=by('atlasFeTerms');function renderTerms(){const list=TERMS.filter(d=>norm(d.join(' ')).includes(norm(by('afTermSearch').value.trim())));termPage=Math.max(0,Math.min(termPage,Math.ceil(list.length/SIZE)-1));glossary.replaceChildren();for(const [term,def] of list.slice(termPage*SIZE,(termPage+1)*SIZE)){const a=el('details',undefined,glossary);el('summary',term,a);el('p',def,a)}by('afTermPage').textContent=(list.length?termPage+1:0)+' / '+Math.ceil(list.length/SIZE);by('afTermPrev').disabled=termPage===0;by('afTermNext').disabled=(termPage+1)*SIZE>=list.length}by('afTermSearch').oninput=()=>{termPage=0;renderTerms()};by('afTermPrev').onclick=()=>{termPage--;renderTerms()};by('afTermNext').onclick=()=>{termPage++;renderTerms()};
@@ -5179,6 +5179,104 @@ async function compartilhar(){
 ['atlasShareHome','atlasShareTop'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',compartilhar)});
 })();
 </script>
+<style id="atlas-estudos-links-css">
+.atlas-study-share{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 12px}
+.atlas-study-share button{font:inherit;min-height:44px;max-width:100%;border:1px solid #bba76e;border-radius:8px;color:#f4eccd;background:#294537;padding:8px 12px;cursor:pointer;text-align:left}
+.atlas-study-share-status{font-size:12px;color:#daddc9}
+.atlas-study-share button:focus-visible{outline:3px solid #ecd18e;outline-offset:2px}
+</style>
+<script id="atlas-estudos-links-js">
+(()=>{
+'use strict';
+const PUBLICO='https://jiomavj-tech.github.io/atlas-terra-media/';
+const fe=window.AtlasFe,literatura=window.AtlasEstudosLiterarios;
+const dialog=document.getElementById('atlasFeDialog'),reader=document.getElementById('afReader'),text=document.getElementById('afReaderText');
+const root=document.getElementById('atlasEstudosLiterarios');
+if(!fe||!literatura||!dialog||!reader||!text||!root)return;
+// IDs públicos opacos e estáveis, independentes da ordem e do título da ficha.
+// O URL não leva consultas, marcações, nomes de arquivos ou páginas lidas.
+function codigo(tipo,id){
+ let h=0xcbf29ce484222325n;
+ for(const c of tipo+':'+id){h^=BigInt(c.codePointAt(0));h=BigInt.asUintN(64,h*0x100000001b3n)}
+ return h.toString(16).padStart(16,'0')
+}
+const cards=[...root.querySelectorAll('.ael-estudo[id^="ael-"]')];
+const litIds=cards.map(c=>c.id.slice(4));
+const mapa=new Map();
+for(const [tipo,ids] of [['fe',fe.ids()],['estudo',litIds]]){
+ for(const id of ids){const key=tipo+'/'+codigo(tipo,id);if(mapa.has(key))throw new Error('Identificador público de estudo repetido');mapa.set(key,{tipo,id})}
+}
+const reconhece=r=>mapa.has(r);
+const chave=(tipo,id)=>{const r=tipo+'/'+codigo(tipo,id);return mapa.has(r)?r:''};
+const notificar=()=>document.dispatchEvent(new CustomEvent('atlas:estudo-rota'));
+let ativo='';
+function estudoAtivo(id){if(ativo!==id){ativo=id;notificar()}}
+const original=literatura.abrir;
+literatura.abrir=function(id){
+ const result=original(id);
+ estudoAtivo(litIds.includes(id)?id:'');
+ return result
+};
+function limparLiteratura(){
+ const c=ativo&&document.getElementById('ael-'+ativo);
+ estudoAtivo('');
+ if(c&&c.open)c.open=false
+}
+for(const card of cards){
+ const id=card.id.slice(4);
+ card.addEventListener('toggle',()=>{
+  if(document.body.dataset.view!=='fontes-tolkien')return;
+  if(card.open)estudoAtivo(id);else if(ativo===id)estudoAtivo('')
+ });
+}
+for(const group of new Set(cards.map(c=>c.parentElement))){
+ group.addEventListener('toggle',()=>{if(!group.open&&ativo&&group.contains(document.getElementById('ael-'+ativo)))limparLiteratura()});
+}
+new MutationObserver(()=>{if(document.body.dataset.view!=='fontes-tolkien'&&ativo)limparLiteratura()})
+ .observe(document.body,{attributes:true,attributeFilter:['data-view']});
+for(const [node,attr] of [[dialog,'open'],[reader,'hidden'],[text,'data-study']]){
+ new MutationObserver(notificar).observe(node,{attributes:true,attributeFilter:[attr]})
+}
+function rota(){
+ if(dialog.open&&!reader.hidden&&text.dataset.study){const r=chave('fe',text.dataset.study);if(r)return r}
+ if(document.body.dataset.view==='fontes-tolkien'&&ativo){const c=document.getElementById('ael-'+ativo);if(c?.open&&c.parentElement.open)return chave('estudo',ativo)}
+ return ''
+}
+function sair(r){
+ if(!r.startsWith('fe/')&&dialog.open)dialog.close();
+ if(r==='fontes-tolkien')limparLiteratura()
+}
+function abrir(r,proteger=true){
+ const target=mapa.get(r);if(!target)return false;
+ if(rota()===r)return true;
+ // Um link que chega de outro leitor não revela enredo automaticamente
+ // a quem está no modo sem spoilers. A leitura só é aberta após autorização.
+ if(proteger&&window.AtlasLeitura?.ativo()&&!window.confirm('Este conteúdo pode revelar acontecimentos ainda não lidos. Abrir mesmo assim?'))return false;
+ if(target.tipo==='fe'){fe.abrirEstudo(target.id);return true}
+ if(dialog.open)dialog.close();
+ literatura.abrir(target.id);return true
+}
+async function copiar(tipo,id,status){
+ const r=chave(tipo,id);if(!r)return false;
+ const url=PUBLICO+'#'+r;
+ if(navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
+  try{await navigator.clipboard.writeText(url);status.textContent='Link deste estudo copiado.';return true}catch(e){}
+ }
+ window.prompt('Copie o endereço do estudo:',url);
+ status.textContent='Endereço disponível para copiar.';return true
+}
+function controles(tipo,idFn,container,antes){
+ const box=document.createElement('div');box.className='atlas-study-share';
+ const btn=document.createElement('button');btn.type='button';btn.textContent='🔗 Copiar link deste estudo';
+ const status=document.createElement('span');status.setAttribute('role','status');status.className='atlas-study-share-status';
+ btn.addEventListener('click',()=>copiar(tipo,idFn(),status));box.append(btn,status);
+ if(antes)container.insertBefore(box,antes);else container.append(box)
+}
+controles('fe',()=>text.dataset.study,reader,text);
+for(const c of cards){const body=c.querySelector('.ael-corpo');if(body)controles('estudo',()=>c.id.slice(4),body,body.querySelector('label'))}
+window.AtlasEstudosLinks={rota,reconhece,abrir,sair,chave};
+})();
+</script>
 <script id="atlas-rotas-script">
 (()=>{'use strict';
 /* v12.55: cada tela e cada ficha de personagem tem o seu endereço (#teia-viva, #pessoa/frodo-bolseiro).
@@ -5189,7 +5287,7 @@ const slug=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 function nomes(){try{return window.atlasRelationsAuditV76().map(p=>p.name)}catch(e){return[]}}
 function nomeDe(s){return nomes().find(n=>slug(n)===s)}
 function perfilAberto(){return document.body.dataset.view==='atlas-portraits'&&perfil&&!perfil.hidden}
-function rotaAtual(){const v=document.body.dataset.view||'atlas-home';if(perfilAberto()){const nome=perfil.dataset.personName;if(nome)return'pessoa/'+slug(nome);const t=perfil.querySelector('h2,h3');if(t&&t.textContent.trim())return'pessoa/'+slug(t.textContent)}return v}
+function rotaAtual(){const estudo=window.AtlasEstudosLinks?.rota();if(estudo)return estudo;const v=document.body.dataset.view||'atlas-home';if(perfilAberto()){const nome=perfil.dataset.personName;if(nome)return'pessoa/'+slug(nome);const t=perfil.querySelector('h2,h3');if(t&&t.textContent.trim())return'pessoa/'+slug(t.textContent)}return v}
 function lerHash(){let r='';try{r=decodeURIComponent(location.hash.slice(1))}catch(e){}return r||'atlas-home'}
 let atual=rotaAtual(),aplicando=0,agendado=0;
 function registrar(){agendado=0;if(aplicando)return;const r=rotaAtual();
@@ -5201,16 +5299,19 @@ function registrar(){agendado=0;if(aplicando)return;const r=rotaAtual();
 function agendar(){if(!agendado){agendado=1;setTimeout(registrar,0)}}
 function aplicar(r){aplicando++;
  try{
-  if(r.startsWith('pessoa/')){const n=nomeDe(r.slice(7));if(n)document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:n}}))}
-  else{if(perfilAberto()&&r==='atlas-portraits'){const b=perfil.querySelector('.atlas-v50-back');if(b)b.click()}
+  if(window.AtlasEstudosLinks?.reconhece(r)){AtlasEstudosLinks.abrir(r,true)}
+  else if(r.startsWith('pessoa/')){window.AtlasEstudosLinks?.sair(r);const n=nomeDe(r.slice(7));if(n)document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:n}}))}
+  else{window.AtlasEstudosLinks?.sair(r);if(perfilAberto()&&r==='atlas-portraits'){const b=perfil.querySelector('.atlas-v50-back');if(b)b.click()}
    if(document.body.dataset.view!==r&&(document.getElementById(r)||[...sel.options].some(o=>o.value===r))){sel.value=r;sel.dispatchEvent(new Event('change'))}}
  }finally{setTimeout(()=>{aplicando--;atual=rotaAtual();history.replaceState({atlas:atual},'','#'+atual)},0)}}
 window.addEventListener('popstate',()=>{const r=lerHash();if(r!==rotaAtual())aplicar(r);else atual=r});
 new MutationObserver(agendar).observe(document.body,{attributes:true,attributeFilter:['data-view']});
+document.addEventListener('atlas:estudo-rota',agendar);
 if(perfil)new MutationObserver(agendar).observe(perfil,{attributes:true,attributeFilter:['hidden'],childList:true});
 /* abriu por um link de ficha: entra no Início e abre a ficha por cima, para o Voltar levar ao Início */
-const inicial=lerHash();
-history.replaceState({atlas:'atlas-home'},'','#'+(inicial.startsWith('pessoa/')?'atlas-home':atual));
+const inicial=lerHash(),estudoInicial=window.AtlasEstudosLinks?.reconhece(inicial);
+history.replaceState({atlas:'atlas-home'},'','#'+(inicial.startsWith('pessoa/')||estudoInicial?'atlas-home':atual));
+if(estudoInicial){atual='atlas-home';setTimeout(()=>AtlasEstudosLinks.abrir(inicial,true),0)}
 if(inicial.startsWith('pessoa/')&&nomeDe(inicial.slice(7))){atual='atlas-home';setTimeout(()=>{document.dispatchEvent(new CustomEvent('atlas:open-person',{detail:{name:nomeDe(inicial.slice(7))}}))},0)}
 window.AtlasRotas={atual:()=>rotaAtual(),slug,nomeDe,ir:r=>{if(r!==rotaAtual())aplicar(r)}};
 })();
