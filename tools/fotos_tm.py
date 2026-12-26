@@ -5,6 +5,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 RAIZ = Path(__file__).resolve().parent.parent
 IDX, OUT = sys.argv[1], Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
+ZM = 1400.0
 SO = set(sys.argv[3].split(',')) if len(sys.argv) > 3 else None
 class Calado(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
@@ -28,7 +29,7 @@ with sync_playwright() as p:
         if SO and nome not in SO: continue
         x, y = (d['x0']+d['x1'])/2, (d['y0']+d['y1'])/2
         span = max(d['x1']-d['x0'], d['y1']-d['y0'])
-        c = {"x": x, "y": y+span*0.08, "z": zf*800/max(span, 8)/1.6, "t": 46, "h": 20}
+        c = {"x": x, "y": y+span*0.08, "z": zf*ZM/max(span, 8), "t": 46, "h": 20}
         for _ in range(8):
             pg.evaluate("c=>AtlasMapa3D.setCam(c)", c); pg.wait_for_timeout(900)
         pg.screenshot(path=str(OUT / f"{i:02d}-{nome}.png"))
