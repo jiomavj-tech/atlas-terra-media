@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.141 — Nogrod de perto
+- Beleriand 3D: novo lugar de perto, Nogrod: o portão dos anões na encosta leste das Montanhas Azuis, com a face de pedra cortada, colunas, a porta escura, um pátio, degraus e a estrada que desce para o leste. O nome no mapa foi para o portão.
+
 ## 12.140 — Lagos do Crepúsculo de perto
 - Beleriand 3D: novo lugar de perto, os Lagos do Crepúsculo (Aelin-uial), onde o Aros encontra o Sirion: as lagoas no curso do rio, mais lagoas rasas e juncos no brejo em volta, e salgueiros na beira da água.
 
