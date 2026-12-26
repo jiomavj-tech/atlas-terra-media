@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.127 — Bocas do Sirion de perto
+- Beleriand 3D: novo lugar de perto, as Bocas do Sirion: o porto na foz do rio onde viveram Elwing e os que escaparam de Doriath e de Gondolin, de onde Eärendil partiu para o Oeste, com molhes, navios, casas e a torre. O nome no mapa foi da água para a margem, junto do porto.
+
 ## 12.126 — Nan-tathren de perto
 - Beleriand 3D: novo lugar de perto, Nan-tathren, a Terra dos Salgueiros, onde o Narog encontra o Sirion. Prados floridos, poças rasas entre os rios e salgueiros na beira da água, onde Tuor e os que escaparam de Gondolin descansaram.
 

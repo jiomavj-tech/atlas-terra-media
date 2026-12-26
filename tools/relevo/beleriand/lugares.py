@@ -17,7 +17,7 @@ P = {
  'AelinUial': (0.452, 0.612), 'TalathDirnen': (0.315, 0.480), 'AmonRudh': (0.355, 0.555), 'Nargothrond': (0.276, 0.585),
  'TaurEnFaroth': (0.232, 0.555), 'Falas': (0.085, 0.560), 'Brithombar': (0.0748, 0.5208), 'Eglarest': (0.0835, 0.6271),
  'BaradNimras': (0.0844, 0.6789), 'Andram': (0.560, 0.668), 'AmonEreb': (0.735, 0.672), 'NanTathren': (0.418, 0.770),
- 'BocasSirion': (0.405, 0.870), 'Balar': (0.282, 0.920), 'BaiaBalar': (0.300, 0.820), 'TaurImDuinath': (0.610, 0.790),
+ 'BocasSirion': (0.4175, 0.867), 'Balar': (0.282, 0.920), 'BaiaBalar': (0.300, 0.820), 'TaurImDuinath': (0.610, 0.790),
  'Ossiriand': (0.860, 0.600), 'SarnAthrad': (0.7898, 0.4737), 'TolGalen': (0.8789, 0.7829), 'Thargelion': (0.850, 0.320),
  'Helevorn': (0.876, 0.282), 'Rerir': (0.885, 0.205), 'EredLuin': (0.945, 0.560), 'Belegost': (0.945, 0.360),
  'Nogrod': (0.955, 0.475), 'Dolmed': (0.940, 0.415), 'Arvernien': (0.345, 0.835),
