@@ -33,6 +33,8 @@ for t in T:
         h = (int(t[0] * 7919 + t[1] * 104729) % 100) / 100.0
         t[2], t[3], t[4] = round(0.60 + 0.12 * h, 2), round(0.50 + 0.10 * h, 2), round(0.20 + 0.04 * h, 2)
 seg = seg[:m.start(1)] + json.dumps(T, separators=(',', ':')) + seg[m.end(1):]
+# no bosque miúdo de perto (mapa_limpo/arvores_perto2.py), copa dourada vira copa redonda: mallorn não é pinheiro
+seg = seg.replace('if((h>>>3)%3)ring(xx,yy,z-0.02,z+0.95*sz,0.28*sz,0,5,c2)', 'if(t[2]<0.5&&(h>>>3)%3)ring(xx,yy,z-0.02,z+0.95*sz,0.28*sz,0,5,c2)')
 s = s[:a] + seg + s[b:]
 open(IDX, 'w', encoding='utf-8').write(s)
 print('árvores do mapa de fora: %d -> %d' % (n0, len(T)))
