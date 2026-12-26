@@ -24,10 +24,10 @@ novo = ('float nz=vn(g*7.0)*0.5+vn(g*17.0)*0.3+vn(g*41.0)*0.2;'
         'float f=vn(g*12.0)*0.45+vn(g*29.0)*0.3+vn(g*71.0)*0.15+vn(g*160.0)*0.1;'
         'float bh=vn(g*26.0)*0.6+vn(g*63.0)*0.4;float bx=vn(g*26.0+vec3(0.025,0.018,0.0))*0.6+vn(g*63.0+vec3(0.025,0.018,0.0))*0.4;'
         'float sh=clamp(0.92+(bh-bx)*3.5,0.75,1.08);'
-        'float rg=pow(1.0-abs(2.0*vn(g*38.0)-1.0),8.0);'
+        'float rg=pow(1.0-abs(2.0*vn(g*38.0)-1.0),14.0);'
         # v12.91: no meio do gelo, sem as manchas fofas (parecia algodão): liso, só com cristas finas
         'float fl=smoothstep(0.45,1.0,ice);'
-        'vec3 ic=mix(vec3(0.76,0.82,0.87),mix(vec3(0.70,0.77,0.83),vec3(0.82,0.86,0.90),smoothstep(0.3,0.7,f)),1.0-0.75*fl)*mix(1.0,sh,0.5-0.35*fl)+vec3(0.05)*rg;'
+        'vec3 ic=mix(vec3(0.76,0.82,0.87),mix(vec3(0.70,0.77,0.83),vec3(0.82,0.86,0.90),smoothstep(0.3,0.7,f)),1.0-0.75*fl)*mix(1.0,sh,0.5-0.35*fl)+vec3(0.03)*rg*(1.0-0.5*fl);'
         # no mar, placas de gelo; na terra, neve leve por cima do desenho (deixa ver o relevo e a costa)
         'vec3 sn=mix(c,vec3(0.86,0.89,0.92),0.55)*sh;'
         'c=mix(c,mix(sn,ic,sea),pk*(0.45+0.45*ice));')

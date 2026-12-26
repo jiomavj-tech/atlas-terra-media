@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.91 — Gelo do polo liso por dentro
+- Globo de Arda: o meio do gelo do polo tinha manchas fofas e parecia algodão. Agora fica liso, de um branco-azulado, só com cristas finas; as placas soltas continuam na borda.
+- Script: `mapa_limpo/globo_gelo.py`.
+
 ## 12.90 — Caradhras, o Chifre Vermelho
 - Mapa 3D, Moria: o Caradhras ficava na borda do lugar e aparecia como um dente de neve liso e branco, o pico do mapa de fora. O lugar agora sobe 12 unidades ao norte, e o Caradhras, o Chifre Vermelho, tem cristas, cume quebrado e rocha vermelha, com neve no alto e nas fendas.
 - Scripts: `relevo/regioes/moria.py`, `relevo/refazer_regioes.py` (acha um lugar cujo retângulo mudou).
