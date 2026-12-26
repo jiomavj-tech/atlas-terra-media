@@ -1,1 +1,1 @@
-[{"n": "me-geral", "x": 492, "y": 456, "z": 0.6, "t": 45, "nomes": true}]
+[{"n": "globo-longe", "globo": true, "arda": [0, 40, 1.0]}, {"n": "globo-norte", "globo": true, "arda": [10, 62, 1.3]}, {"n": "globo-polo", "globo": true, "arda": [-20, 75, 2.2]}]
