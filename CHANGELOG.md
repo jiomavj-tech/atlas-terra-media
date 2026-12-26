@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.118 — Barad Eithel de perto
+- Beleriand 3D: Barad Eithel de perto. A fortaleza de Fingolfin, e depois de Fingon, num terraço da encosta leste das Ered Wethrin, junto à nascente do Sirion: muralha redonda com torrinhas, a torre de vigia e o salão, e a fonte onde o rio brota entre as pedras. O desenho é do Atlas.
+- Projeto: a base comum dos lugares de perto agora pinta a borda e a água do mapa de fora do mesmo jeito que o motor (neve e água por cima da cor com luz), para o mar e os rios não aparecerem como um quadrado. Script do lugar: `relevo/beleriand/perto_barad_eithel.py`.
+
 ## 12.117 — Ivrin de perto
 - Beleriand 3D: Ivrin de perto. A lagoa clara ao pé das Ered Wethrin, com a cascata que desce da montanha em degraus e o Narog saindo para o sul. Túrin bebeu ali e voltou a si. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_ivrin.py`.
