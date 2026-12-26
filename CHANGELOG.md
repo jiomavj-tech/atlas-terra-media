@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.143 — Margens dos Lagos do Crepúsculo
+- Beleriand 3D: nos Lagos do Crepúsculo de perto, as margens voltam à altura do mapa; na primeira versão o brejo afundava e formava paredões em volta do rio.
+
 ## 12.142 — Belegost de perto
 - Beleriand 3D: novo lugar de perto, Belegost, a Grande Fortaleza dos anões, com o mesmo desenho de portão de Nogrod, também na encosta leste das Montanhas Azuis. O nome no mapa foi para o portão.
 
