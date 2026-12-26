@@ -19,7 +19,10 @@ def lagoas(L, xs, ys):
     perto = suave((6.0-d)/2.5)
     return suave((n-0.18)/0.06)*perto*suave((d-0.4)/0.3)
 def relevo(L, xs, ys, base, w, h):
-    hh = base
+    # margens em rampa suave até a água, em vez de barrancos de pé
+    d = dagua(L, xs, ys)
+    hh = np.minimum(base, 0.006+np.maximum(d-0.3, 0)*0.025)
+    hh = np.where(base <= 0.004, base, hh)
     p = lagoas(L, xs, ys)
     return hh*(1-p)+np.minimum(hh, 0.012)*p
 def pinta(L, T):
