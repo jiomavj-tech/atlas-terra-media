@@ -1,6 +1,6 @@
 """Testa a 12.58 a 12.72: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
-Confere nos dados: as 34 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
+Confere nos dados: as 35 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
 as texturas. No navegador (servido por http, como no GitHub Pages): o relevo liga sem erro, o zoom de fora
 vai a 14x e, perto do Condado, o motor pede a textura dobrada.
@@ -47,7 +47,7 @@ dets = []
 for sid in re.findall(r'<script id="atlas-detail-([^"]+)"', s):
     a = s.find('<script id="atlas-detail-%s"' % sid); a = s.find('>', a) + 1; b = s.find('</script>', a)
     body = s[a:b]; d = json.loads(body[body.find('push(') + 5:body.rfind(')')]); d["sid"] = sid; dets.append(d)
-confere(len(dets) == 34, f"34 lugares de perto, com o Passo Alto e Annúminas ({len(dets)})")
+confere(len(dets) == 35, f"35 lugares de perto, com o Passo Alto, Annúminas e Erech ({len(dets)})")
 an = [d for d in dets if d["sid"] == "annuminas"]
 confere(bool(an) and an[0]["rect"] == [214, 134, 249, 174], "Annúminas e o lago em 3D, sem encostar em Fornost")
 confere("// lugares que eram só nome" in s and all(("P." + k) in s for k in ["PedraErech", "Tharbad", "Rhosgobel", "Linhir", "Calembel"]), "construções nos lugares que eram só nome")
