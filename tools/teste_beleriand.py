@@ -77,6 +77,17 @@ with sync_playwright() as p:
                         ("hithlum", {"x": 220, "y": 160, "z": zf * 2.4, "t": 50, "h": -25}), ("ossiriand", {"x": 680, "y": 470, "z": zf * 2.4, "t": 50, "h": 0})]:
             pg.evaluate("c=>AtlasBeleriand.setCam(c)", c); pg.wait_for_timeout(700); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c)
             if FOTOS: pg.screenshot(path=str(FOTOS / f"beleriand-{nome}.png"))
+        g = [p for p in D.get("perto", []) if p["nome"] == "Gondolin"]
+        if g:
+            r = g[0]["rect"]; c = {"x": (r[0] + r[2]) / 2 + 2, "y": (r[1] + r[3]) / 2 + 9, "z": zf * 30, "t": 48, "h": 0}
+            for _ in range(10):
+                pg.evaluate("c=>AtlasBeleriand.setCam(c)", c); pg.wait_for_timeout(800)
+                if pg.evaluate("AtlasBeleriand.detalhes().some(d=>d.loaded)"): break
+            pg.evaluate("c=>AtlasBeleriand.setCam(c)", c); pg.wait_for_timeout(600); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c)
+            confere(pg.evaluate("AtlasBeleriand.detalhes().some(d=>d.loaded)"), "Gondolin de perto carrega o relevo próprio")
+            if FOTOS: pg.screenshot(path=str(FOTOS / "beleriand-gondolin-perto.png"))
+            c2 = dict(c, z=zf * 12, t=40, h=25); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c2); pg.wait_for_timeout(700); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c2)
+            if FOTOS: pg.screenshot(path=str(FOTOS / "beleriand-tumladen.png"))
         pg.evaluate("AtlasBeleriand.rota('beren')"); pg.wait_for_timeout(1300); pg.evaluate("AtlasBeleriand.passo(6)"); pg.wait_for_timeout(1300)
         txt = pg.evaluate("document.getElementById('blrCard').innerText"); d = pg.evaluate("(document.querySelector('#blrSvg .blr-rota-feita')||{getAttribute:()=>''}).getAttribute('d')")
         confere("Beren e Lúthien" in txt and "7 de 9" in txt and d.count("L") > 20, "a rota de Beren e Lúthien aparece no mapa, passo a passo")
