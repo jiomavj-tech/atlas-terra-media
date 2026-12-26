@@ -19,7 +19,7 @@ with sync_playwright() as p:
   pg.goto(FILE+'#obras',wait_until='load',timeout=180000)
   search=pg.locator('#worksSearch');kind=pg.locator('#worksKind');group=pg.locator('#worksGroup');lst=pg.locator('#worksList');detail=pg.locator('#worksDetail')
   kind.select_option('Livro')
-  assert lst.locator('button').count()==30
+  assert lst.locator('button').count()==48
   group.select_option('A História da Terra-média')
   assert lst.locator('button').count()==13 # 12 títulos e índice
   lst.get_by_role('button',name='A História da Terra-média',exact=False).first.click()
