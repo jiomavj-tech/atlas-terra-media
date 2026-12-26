@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.129 — Helevorn de perto
+- Beleriand 3D: novo lugar de perto, o Lago Helevorn, fundo e escuro, com margens altas e matas escuras subindo para o Monte Rerir e a casa fortificada de Caranthir na margem norte. O nome no mapa foi para o meio do lago.
+
 ## 12.128 — Tendas maiores em Mithrim
 - Beleriand 3D: em Mithrim de perto, as tendas dos dois acampamentos ficaram maiores e com mastros e estandartes mais altos, porque de perto elas pareciam pontinhos.
 
