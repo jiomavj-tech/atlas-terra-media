@@ -19,9 +19,7 @@ def lagoas(L, xs, ys):
     perto = suave((6.0-d)/2.5)
     return suave((n-0.18)/0.06)*perto*suave((d-0.4)/0.3)
 def relevo(L, xs, ys, base, w, h):
-    d = dagua(L, xs, ys)
-    brejo = suave((7.0-d)/3.0)
-    hh = base*(1-brejo*0.5)
+    hh = base
     p = lagoas(L, xs, ys)
     return hh*(1-p)+np.minimum(hh, 0.012)*p
 def pinta(L, T):
