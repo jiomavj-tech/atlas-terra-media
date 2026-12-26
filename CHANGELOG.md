@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.122 — Tol Galen de perto
+- Beleriand 3D: Tol Galen de perto. A ilha verde no rio Adurant, em Ossiriand, entre os dois braços do rio, com a grama cheia de flores, árvores e a casinha de madeira de Beren e Lúthien, onde nasceu Dior. O desenho é do Atlas.
+- Script: `relevo/beleriand/perto_tol_galen.py`.
+
 ## 12.121 — Barad Nimras de perto
 - Beleriand 3D: Barad Nimras de perto. O cabo de pedra que entra no mar a oeste de Eglarest e, na ponta, a torre alta e branca que Finrod ergueu para vigiar o mar, com o farol no alto. O nome no mapa foi para a torre, que antes ficava sobre a água. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_barad_nimras.py`.
