@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.73 — Laboratório de estudos literários
+- Laboratório em Fontes com 13 roteiros em quatro trilhas, 20 referências diretas, exercícios, autoavaliação e progresso offline, preservando catálogo anterior.
+- Teste de navegação móvel em 360 e 400 px, armazenamento local e links de referência.
+
 ## 12.72 — Gelo do polo que se mistura ao mar
 - Globo de Arda: na 12.71 o gelo do polo ficou como um disco liso de borda firme. Agora ele afina numa faixa larga de placas soltas no mar, fica translúcido onde é fino e tem relevo leve, com sombra nas cristas.
 - Aman e as ilhas com detalhe fino (bosques miúdos e variação de cor), para não parecerem borrados de perto.

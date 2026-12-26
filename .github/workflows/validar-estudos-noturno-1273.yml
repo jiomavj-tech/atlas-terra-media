@@ -1,0 +1,50 @@
+name: Validar estudos literários noturnos
+on:
+  push:
+    branches: [estudos-noturno-1273]
+    paths: ['tools/**','.github/workflows/validar-estudos-noturno-1273.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar estudos e verificar preservação
+        run: |
+          python tools/revisao_noturna/estudos_integrar.py
+          cp index.html /tmp/index-estudos.html
+          python tools/revisao_noturna/estudos_integrar.py
+          cmp /tmp/index-estudos.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.72'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.72'",b"window.ATLAS_VERSAO='12.73'",1))
+          Path('versao.json').write_text('{"versao":"12.73"}\n')
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar navegador
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar laboratório literário e regressões
+        run: |
+          python tools/revisao_noturna/teste_estudos.py
+          python tools/teste_busca.py
+          python tools/teste_rotas.py
+          python tools/teste_fe_ligada.py
+          python tools/teste_biblioteca_v2.py
+          python tools/teste_sem_spoiler_v2.py
+          python tools/teste_fumaca.py
+      - name: Gravar versão validada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json
+          git diff --cached --quiet || git commit -m 'Gerar Atlas 12.73 com laboratório literário'
+          git push origin HEAD:estudos-noturno-1273
