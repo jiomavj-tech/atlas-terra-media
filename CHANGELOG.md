@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.148 — Haudh-en-Ndengin de perto
+- Beleriand 3D: novo lugar de perto, Haudh-en-Ndengin, o Monte dos Mortos no meio de Anfauglith: o pó cinzento do deserto e o monte coberto de grama verde, a única que voltou a crescer ali. O nome aparece no mapa, com ficha.
+
 ## 12.147 — Portões dos anões na rocha
 - Beleriand 3D: em Nogrod e Belegost de perto, a rocha atrás dos portões ficou bem mais alta e a fachada mais fina, para o portão parecer aberto na montanha e não uma caixa de pedra.
 
