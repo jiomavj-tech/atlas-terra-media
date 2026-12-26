@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.99 — As Thangorodrim de perto
+- Beleriand em 3D: as Thangorodrim de perto. As três torres de escória sobem sobre um monte de cinza, com fendas de fogo, e embaixo ficam os portões de Angband, com duas torres e a boca de fogo.
+- Gondolin e as Thangorodrim: a borda do lugar de perto agora usa a mesma luz do mapa de fora, e não aparece mais como um quadrado mais claro.
+- Scripts: `relevo/beleriand/perto_thangorodrim.py` e `perto_gondolin.py`.
+
 ## 12.98 — Gondolin de perto
 - Beleriand em 3D: Gondolin de perto. Dentro do anel das Echoriath, a planície verde de Tumladen com árvores soltas, a colina de Amon Gwareth e a cidade branca no alto, com muralha, torres, casas, o palácio e a Torre do Rei; no pátio, as imagens das Duas Árvores, Glingal e Belthil.
 - Pode-se aproximar bem mais ali do que no resto de Beleriand, e aparecem os nomes de perto (Tumladen, Amon Gwareth e Torre do Rei), com ficha e capítulo.
