@@ -15,6 +15,7 @@ jobs:
           python-version: '3.12'
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - run: (python -m http.server 8765 >/dev/null 2>&1 &) && sleep 2 && python tools/fotos_mapa.py
+      - run: python tools/teste_beleriand.py fotos-mapa/beleriand || true
       - name: Guardar as fotos num ramo
         run: |
           mkdir /tmp/r && cp -r fotos-mapa /tmp/r/

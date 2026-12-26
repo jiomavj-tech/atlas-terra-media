@@ -1,7 +1,1 @@
-[
-{"n": "g1-geral", "globo": true},
-{"n": "g2-polo-norte", "globo": true, "arda": [0, 72, 1.6]},
-{"n": "g3-polo-borda", "globo": true, "arda": [-20, 66, 4.0]},
-{"n": "g4-polo-perto", "globo": true, "arda": [-20, 80, 4.0]},
-{"n": "g6-polo-sul", "globo": true, "arda": [40, -74, 1.8]}
-]
+[{"n": "me-geral", "x": 492, "y": 456, "z": 0.6, "t": 45, "nomes": true}]
