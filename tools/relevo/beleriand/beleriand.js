@@ -40,7 +40,7 @@ function render(){if(!box||box.hidden||!ok)return;clampCam();R.draw(cam,W,H);pla
 /* nomes: os mais importantes primeiro; um nome que encosta em outro já posto fica escondido */
 function place(){if(!names){return}
   const lvl=cam.z<zFit*1.8?1:cam.z<zFit*4.5?2:3,placed=[];
-  const order=pins.slice().sort((a,b)=>a.p.n-b.p.n||(a.p.tipo==='lug'?-1:1));
+  const rank={reg:0,lug:1,mt:2,agua:3},order=pins.slice().sort((a,b)=>a.p.n-b.p.n||rank[a.p.tipo]-rank[b.p.tipo]);
   for(const q of order){const p=q.p,e=q.e;let show=p.n<=lvl;if(show&&p.tipo==='reg'&&cam.z>zFit*7)show=false;
     if(show){const [x,y]=P[p.k];const s=R.project(x,y,cam,W,H);show=s[2]>0&&s[0]>-40&&s[0]<W+40&&s[1]>-20&&s[1]<H+40;
       if(show){if(e.style.display==='none')e.style.display='';if(!q.w){q.w=e.offsetWidth;q.h=e.offsetHeight}
@@ -51,7 +51,7 @@ function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
 function fly(to,ms,onEnd){cancelAnimationFrame(anim);const from={...cam},t0=performance.now();const tgt={...from,...to};
   {let d=((tgt.h-from.h)%360+540)%360-180;tgt.h=from.h+d}
   const step=now=>{const k=Math.min(1,(now-t0)/(ms||800)),e=ease(k);for(const key of ['x','y','t','h'])cam[key]=from[key]+(tgt[key]-from[key])*e;cam.z=from.z*Math.pow(tgt.z/from.z,e);render();if(k<1)anim=requestAnimationFrame(step);else{anim=0;onEnd&&onEnd()}};anim=requestAnimationFrame(step)}
-function home(){measure();fly({x:MW*0.5,y:MH*0.52,z:zFit*1.05,t:46,h:0},900)}
+function home(){measure();fly({x:MW*0.5,y:MH*0.5,z:zFit*(H>W*1.4?1.45:1.1),t:42,h:0},900)}
 function openCard(k){const p=D.lugares.find(q=>q.k===k);if(!p)return;
   const caps=p.caps.map(c=>'cap. '+c+' ('+esc(D.caps[c])+')').join('; ');
   card.innerHTML=`<button type="button" class="blr-cx" aria-label="Fechar">✕</button><b>${esc(p.nome)}</b>${p.outros?'<i>'+esc(p.outros)+'</i>':''}<p>${esc(p.txt)}</p><small>O Silmarillion: ${caps}</small><button type="button" class="blr-go">Aproximar</button>`;

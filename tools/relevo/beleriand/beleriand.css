@@ -1,4 +1,4 @@
-.blr-box{position:fixed;inset:0;z-index:120;background:#07130f;display:flex;flex-direction:column;padding:8px;gap:6px;color:#f1e2bb}
+.blr-box{position:fixed;inset:0;z-index:100000;background:#07130f;display:flex;flex-direction:column;padding:8px;gap:6px;color:#f1e2bb}
 .blr-box[hidden]{display:none}
 body.blr-on{overflow:hidden}
 .blr-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 4px}

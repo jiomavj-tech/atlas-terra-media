@@ -26,5 +26,10 @@ BT = '<button type="button" id="m3BtnBeleriand" title="Beleriand da Primeira Era
 if 'id="m3BtnBeleriand"' not in s:
     old = '<button type="button" id="m3BtnArda">🌐 Ver Arda</button>'
     assert s.count(old) == 1; s = s.replace(old, old+BT)
+# no globo, a ficha de Beleriand ganha o botão que abre o mapa 3D
+GB = "if(p[0]==='Beleriand'&&window.AtlasBeleriand){const b=document.createElement('button');b.type='button';b.textContent='🌊 Ver Beleriand em 3D';b.style.cssText='margin-top:10px;min-height:42px;padding:8px 14px;border-radius:10px;border:1px solid #8c784b;background:#d4b16a;color:#102b25;font-weight:700';b.onclick=()=>window.AtlasBeleriand.open();card.append(b)}"
+if GB not in s:
+    old = "b.onclick=()=>window.AtlasArdaGo.toME();card.append(b)}"
+    assert s.count(old) == 1; s = s.replace(old, old+GB)
 open(IDX, 'w', encoding='utf-8').write(s)
 print('Beleriand integrado: %d lugares; index.html %.2f MB' % (len(lug), len(s.encode())/1e6))
