@@ -36,3 +36,11 @@ body.blr-on{overflow:hidden}
 .blr-card .blr-cx{position:absolute;right:8px;top:8px;width:36px;height:36px;border-radius:10px;border:1px solid #8c784b;background:#18372e;color:#f1e2bb}
 .blr-card .blr-go{background:#d4b16a;color:#102b25;border:0;border-radius:10px;padding:8px 14px;font-weight:700;min-height:40px}
 .blr-nota{margin:0;font-size:12px;color:#cdbb8f;padding:0 4px}
+.blr-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.blr-rota-feita{fill:none;stroke:#ffcc4d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #000)}
+.blr-rota-falta{fill:none;stroke:#fff3cf;stroke-width:2.5;stroke-dasharray:6 6;stroke-linecap:round;opacity:.75;filter:drop-shadow(0 1px 2px #000)}
+.blr-card .blr-rt{display:block;width:100%;text-align:left;margin:6px 0;background:#18372e;border:1px solid #8c784b;border-radius:10px;color:#f1e2bb;padding:10px 12px;font-size:15px;min-height:44px}
+.blr-card .blr-sair{color:#e8b4a0}
+.blr-nav{display:flex;gap:8px;justify-content:space-between}
+.blr-nav button{flex:1;background:#d4b16a;color:#102b25;border:0;border-radius:10px;padding:8px 10px;font-weight:700;min-height:42px}
+.blr-nav button[disabled]{opacity:.4}

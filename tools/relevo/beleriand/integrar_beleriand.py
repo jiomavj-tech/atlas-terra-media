@@ -5,13 +5,14 @@ import sys, os, json
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 from lugares import P, MW, MH
-from fichas import F, CAPS, EXTRA_P
+from fichas import F, CAPS, EXTRA_P, ROTAS
 ARQ = json.load(open(sys.argv[1]))
 IDX = sys.argv[2] if len(sys.argv) > 2 else os.path.join(AQUI, '..', '..', '..', 'index.html')
 s = open(IDX, encoding='utf-8').read()
 POS = dict(P); POS.update(EXTRA_P)
 lug = [{'k': k, 'nome': n, 'outros': o, 'tipo': t, 'n': nv, 'txt': tx, 'caps': c, 'u': round(POS[k][0], 4), 'v': round(POS[k][1], 4)} for k, n, o, t, nv, tx, c in F]
-dados = {'MW': MW, 'MH': MH, 'arquivos': ARQ, 'caps': {str(k): v for k, v in CAPS.items()}, 'lugares': lug}
+rotas = [{'id': r['id'], 'titulo': r['titulo'], 'caps': r['caps'], 'passos': [{'k': k, 'txt': t, 'via': [[round(u, 4), round(v, 4)] for u, v in via]} for k, t, via in r['passos']]} for r in ROTAS]
+dados = {'MW': MW, 'MH': MH, 'arquivos': ARQ, 'caps': {str(k): v for k, v in CAPS.items()}, 'lugares': lug, 'rotas': rotas}
 js = open(os.path.join(AQUI, 'beleriand.js'), encoding='utf-8').read()
 css = open(os.path.join(AQUI, 'beleriand.css'), encoding='utf-8').read()
 bloco = ('<style id="atlas-beleriand-css">\n' + css + '</style>\n'

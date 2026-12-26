@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.96 — Rotas da Primeira Era em Beleriand
+- Beleriand em 3D: botão 🥾 com quatro rotas da Primeira Era para seguir passo a passo no mapa: a volta dos Noldor (Losgar e o Helcaraxë), Beren e Lúthien, Túrin Turambar e Tuor e a queda de Gondolin.
+- Cada passo tem um texto curto com o capítulo de O Silmarillion; a linha segue o relevo, cheia no caminho já feito e tracejada no que falta.
+- Scripts: `relevo/beleriand/fichas.py` (rotas) e `beleriand.js`.
+
 ## 12.95 — Beleriand em 3D
 - Mapa 3D: Beleriand, as terras da Primeira Era que afundaram no mar, agora em 3D como a Terra-média. Abre pelo botão 🌊 Beleriand no mapa e pela ficha de Beleriand no globo de Arda.
 - Relevo próprio, desenhado pelo Atlas seguindo o mapa de O Silmarillion: as Thangorodrim, as Ered Wethrin, Hithlum, Dorthonion, o anel das Echoriath em volta de Gondolin, Doriath, Ossiriand com os sete rios, a Andram e a Baía de Balar.
