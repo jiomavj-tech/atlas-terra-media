@@ -1,5 +1,10 @@
 # Histórico de mudanças
 
+## 12.79 — Estudos teológico-literários e progresso pessoal de Fé
+- 22 novos estudos aprofundados (229 fichas/229 ensaios), incluindo Mitopeia, Folha de Cisco/Niggle, Beowulf, textos medievais, esperança e graça; links autorais e estudos acadêmicos verificados.
+- Novas referências de artigos e teses também vinculadas aos estudos existentes, sem confundir interpretação com afirmação doutrinária.
+- Marcar estudo concluído, filtrar a estudar/concluído, retomar o último e acompanhar o contador. Progresso fica no navegador e não altera leitura bibliográfica.
+
 ## 12.78 — Bibliografia acadêmica, artística e estudos de Tolkien
 - 20 fichas adicionais com fontes diretas: nove publicações acadêmicas/artísticas com participação de Tolkien e onze estudos de terceiros; 68 fichas bibliográficas incluindo o índice.
 - Mantidas as 48 fichas anteriores, antologias sobrepostas identificadas, seis fontes antigas livres e galerias oficiais para consulta. Três novas trilhas de estudo e filtros de posse/leitura por categoria.
