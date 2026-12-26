@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.121 — Barad Nimras de perto
+- Beleriand 3D: Barad Nimras de perto. O cabo de pedra que entra no mar a oeste de Eglarest e, na ponta, a torre alta e branca que Finrod ergueu para vigiar o mar, com o farol no alto. O nome no mapa foi para a torre, que antes ficava sobre a água. O desenho é do Atlas.
+- Script: `relevo/beleriand/perto_barad_nimras.py`.
+
 ## 12.120 — Mar dos lugares de perto igual ao de fora
 - Mapa 3D: o mar e os rios dos lugares de perto agora brilham e refletem igual aos do mapa em volta. Antes, em volta de Eglarest e de Brithombar, o mar dentro do quadrado de perto saía um pouco diferente e o retângulo aparecia na água. Eglarest e Brithombar foram refeitos com a cor do mar igual à de fora.
 - Script: `relevo/beleriand/agua_detalhe.py` (muda uma linha do motor do relevo).
