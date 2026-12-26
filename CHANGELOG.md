@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.140 — Lagos do Crepúsculo de perto
+- Beleriand 3D: novo lugar de perto, os Lagos do Crepúsculo (Aelin-uial), onde o Aros encontra o Sirion: as lagoas no curso do rio, mais lagoas rasas e juncos no brejo em volta, e salgueiros na beira da água.
+
 ## 12.139 — Verde de volta em Aeluin
 - Beleriand 3D: no Tarn Aeluin, a charneca em volta do lago volta a ter o verde do mapa; as manchas de urze estavam ficando cinzentas porque não acompanhavam a cor de fora.
 
