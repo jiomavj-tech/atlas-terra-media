@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.144 — Margens suaves nos Lagos do Crepúsculo
+- Beleriand 3D: nos Lagos do Crepúsculo de perto, as margens descem em rampa suave até a água, sem os barrancos de pé que apareciam de perto.
+
 ## 12.143 — Margens dos Lagos do Crepúsculo
 - Beleriand 3D: nos Lagos do Crepúsculo de perto, as margens voltam à altura do mapa; na primeira versão o brejo afundava e formava paredões em volta do rio.
 
