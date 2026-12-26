@@ -1,4 +1,4 @@
-"""Testa a 12.58 a 12.71: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
+"""Testa a 12.58 a 12.72: mapa 3D mais nítido e de perto, lugares novos. Uso: python tools/teste_mapa_3d_nitido.py
 
 Confere nos dados: as 34 regiões com textura dobrada em imagens/relevo/ (nome com a impressão digital),
 Cair Andros no Anduin e fora do Portão Negro, zoom 14x fora dos lugares, ajuda que some e o sw.js guardando
@@ -73,7 +73,7 @@ confere("L1,L2=0.075,0.03" in (RAIZ / "tools/relevo/regioes/rauros.py").read_tex
 foz = alt(int(150 / 984 * 491), int(238 / 877 * 437))
 confere(foz < 0.03, f"o Lhûn chega ao golfo quase no nível do mar ({foz:.3f})")
 ardaseg = s[s.index('id="atlas-arda-script"'):]; ardaseg = ardaseg[:ardaseg.index('</script>')]
-confere("GL_FRAGMENT_PRECISION_HIGH" in ardaseg and "(lon+104.0)/208.0" in ardaseg and "abs(lat)-65.5" in ardaseg and "varying vec3 o" in ardaseg, "globo de Arda: cor calculada em cada ponto, gelo do polo desenhado pelo globo")
+confere("GL_FRAGMENT_PRECISION_HIGH" in ardaseg and "(lon+104.0)/208.0" in ardaseg and "abs(lat)-61.0" in ardaseg and "float pk=smoothstep" in ardaseg and "varying vec3 o" in ardaseg, "globo de Arda: cor calculada em cada ponto, gelo do polo desenhado pelo globo, com placas soltas na borda")
 confere("hh[i]/(0.012*HS)" in s, "sem neblina de vale sobre o mar")
 confere("FOGFIX" in s and "a[i]-hh[i]" in s, "a neblina não enche o buraco antigo do lago Vesperturvo")
 pa = [d for d in dets if d["sid"] == "passo-alto"]
