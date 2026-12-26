@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.75 — Gelo do polo preso à costa, sem disco
+- Globo de Arda: o gelo do norte ainda parecia um disco alto com um arco branco em volta (o arco vinha do desenho de Arda, que também pintava gelo perto do topo). Agora só o globo desenha o gelo: a borda tem recortes grandes, desce mais onde há terra perto (gelo preso à costa), atravessa o Helcaraxë entre Araman e a Terra-média e, em cima da terra, vira só uma neve leve que deixa ver o desenho. O mesmo vale para o polo sul.
+- Scripts: `mapa_limpo/globo_gelo.py` (pode rodar de novo sobre si mesmo), `relevo/desenhar_arda.py`.
+
 ## 12.74 — Fé e Filosofia: aprofundamentos e fontes oficiais
 - 48 novos aprofundamentos autorais (67 no total), explicando distinções entre narrativa, analogia literária e tradição católica.
 - 207 fichas preservadas e classificadas; 182 com links ao Catecismo por faixa de parágrafos, além de cartas de Tolkien, Suma e documentos oficiais: 310 referências em 186 fichas.
