@@ -79,3 +79,45 @@ F = [
  ('Teiglin', 'Teiglin', '', 'agua', 3, 'O rio que desce das Ered Wethrin e passa ao norte de Brethil até o Sirion.', [14]),
 ]
 EXTRA_P = {'Sirion': (0.437, 0.545), 'Narog': (0.262, 0.465), 'Gelion': (0.779, 0.565), 'Teiglin': (0.355, 0.437)}
+# Rotas: cada passo é (lugar, texto, pontos do caminho antes de chegar a ele)
+ROTAS = [
+ {'id': 'noldor', 'titulo': 'A volta dos Noldor', 'caps': [9, 13], 'passos': [
+   ('Drengist', 'Fëanor desembarca em Losgar, na boca do fiorde de Drengist, e queima os navios, deixando para trás o povo de Fingolfin.', []),
+   ('Mithrim', 'O povo de Fëanor acampa junto ao lago Mithrim. Fëanor morre pouco depois da primeira batalha contra Morgoth.', [(0.14, 0.17), (0.2, 0.16)]),
+   ('Helcaraxe', 'Fingolfin e os que foram deixados para trás atravessam o Helcaraxë a pé, com muitas mortes.', []),
+   ('Lammoth', 'Chegam pela costa de Lammoth quando a Lua nasce pela primeira vez.', [(0.05, 0.07)]),
+   ('Mithrim', 'Marcham até Mithrim ao primeiro nascer do Sol. Os dois povos ficam cada um de um lado do lago.', [(0.12, 0.12), (0.2, 0.13)]),
+ ]},
+ {'id': 'beren', 'titulo': 'Beren e Lúthien', 'caps': [19], 'passos': [
+   ('Aeluin', 'Beren vive como fora da lei em Dorthonion com o pai, Barahir, até o bando ser traído e morto junto ao Tarn Aeluin.', []),
+   ('EredGorgoroth', 'Sozinho, Beren atravessa as Ered Gorgoroth e o vale de Nan Dungortheb, por onde ninguém passava.', [(0.56, 0.29)]),
+   ('Neldoreth', 'Em Neldoreth ele vê Lúthien dançando e a chama de Tinúviel.', [(0.54, 0.352), (0.52, 0.39)]),
+   ('Menegroth', 'Thingol pede como preço da filha uma Silmaril da coroa de Morgoth.', []),
+   ('Nargothrond', 'Beren procura Finrod, que parte com ele por causa do juramento feito a Barahir.', [(0.45, 0.55), (0.35, 0.58)]),
+   ('TolSirion', 'Presos por Sauron em Tol-in-Gaurhoth, os companheiros morrem e Finrod dá a vida por Beren. Lúthien chega com o cão Huan, vence Sauron e liberta a ilha.', [(0.3, 0.48), (0.36, 0.38)]),
+   ('Angband', 'Disfarçados, Beren e Lúthien entram em Angband; ela faz Morgoth dormir e Beren corta uma Silmaril da coroa.', [(0.43, 0.2)]),
+   ('Menegroth', 'De volta a Doriath, Beren morre na caçada ao lobo Carcharoth. Lúthien morre de tristeza e consegue de Mandos que os dois voltem à vida.', [(0.5, 0.2), (0.52, 0.36)]),
+   ('TolGalen', 'Os dois vão viver em Tol Galen, em Ossiriand, onde nasce Dior.', [(0.65, 0.6), (0.78, 0.7)]),
+ ]},
+ {'id': 'turin', 'titulo': 'Túrin Turambar', 'caps': [21], 'passos': [
+   ('DorLomin', 'Túrin nasce em Dor-lómin, filho de Húrin e Morwen. Depois da Nirnaeth, a mãe o manda para Doriath.', []),
+   ('Menegroth', 'Cresce na corte de Thingol e luta nas fronteiras com Beleg. Depois da morte de Saeros, foge de Doriath.', [(0.3, 0.3), (0.42, 0.42)]),
+   ('AmonRudh', 'Chefe de um bando de foras da lei, mora em Amon Rûdh, na casa de Mîm, até ser traído e levado pelos orcs.', [(0.44, 0.53)]),
+   ('Dorthonion', 'Beleg o segue até a beira de Taur-nu-Fuin e o liberta, mas Túrin, sem reconhecê-lo no escuro, mata o amigo.', [(0.4, 0.4), (0.44, 0.31)]),
+   ('Ivrin', 'Gwindor leva Túrin à lagoa de Ivrin, onde ele chora e volta a si.', [(0.4, 0.3), (0.3, 0.34)]),
+   ('Nargothrond', 'Em Nargothrond, Túrin convence o povo a lutar às claras; a cidade cai diante de Glaurung, e Finduilas é levada pelos orcs.', []),
+   ('DorLomin', 'Enganado pelo dragão, ele volta a Dor-lómin atrás da mãe e da irmã.', [(0.26, 0.4)]),
+   ('Brethil', 'Vive em Brethil com o nome de Turambar e se casa com Níniel, sem saber que ela é sua irmã Nienor.', [(0.3, 0.36), (0.34, 0.42)]),
+   ('CabedEnAras', 'Mata Glaurung em Cabed-en-Aras. Ao saber a verdade, Nienor se lança no desfiladeiro, e depois Túrin morre ali.', []),
+ ]},
+ {'id': 'tuor', 'titulo': 'Tuor e a queda de Gondolin', 'caps': [23], 'passos': [
+   ('DorLomin', 'Tuor, filho de Huor, cresce entre os elfos de Hithlum e depois como escravo dos Lestenses, até fugir.', []),
+   ('EredLomin', 'Seguindo um rio, atravessa as Ered Lómin pela Fenda do Arco-íris e chega ao mar.', [(0.17, 0.2)]),
+   ('Vinyamar', 'Em Vinyamar encontra as armas deixadas por Turgon, e Ulmo vem do mar mandá-lo a Gondolin.', [(0.1, 0.2)]),
+   ('Ivrin', 'Com o elfo Voronwë, segue para o leste ao pé das Ered Wethrin. Ivrin já estava sujo pelo dragão, e ali cruzam com Túrin sem o conhecer.', [(0.12, 0.35), (0.19, 0.36)]),
+   ('Gondolin', 'Chegam a Gondolin no inverno. Tuor se casa com Idril, filha de Turgon, e nasce Eärendil.', [(0.3, 0.34)]),
+   ('Echoriath', 'Quando Morgoth ataca, Tuor e Idril fogem por um caminho secreto; na Fenda das Águias, Glorfindel morre lutando com um balrog.', []),
+   ('NanTathren', 'Os sobreviventes descem o Sirion e descansam em Nan-tathren.', [(0.4, 0.42), (0.43, 0.55), (0.45, 0.68)]),
+   ('BocasSirion', 'Vão viver nas Bocas do Sirion, de onde Eärendil mais tarde parte para o Oeste.', []),
+ ]},
+]

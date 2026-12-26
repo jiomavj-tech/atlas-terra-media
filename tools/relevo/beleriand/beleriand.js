@@ -4,7 +4,7 @@
 const D=window.ATLAS_BELERIAND;if(!D)return;
 const MW=D.MW,MH=D.MH;
 const P={};for(const p of D.lugares)P[p.k]=[p.u*MW,p.v*MH];
-let box=null,stage,pinsEl,card,msg,R=null,ok=false,busy=false,W=360,H=420,zFit=1,anim=0,raf=0,names=true;
+let svg=null,rota=null,passo=0,box=null,stage,pinsEl,card,msg,R=null,ok=false,busy=false,W=360,H=420,zFit=1,anim=0,raf=0,names=true;
 const cam={x:MW*0.5,y:MH*0.5,z:1,t:46,h:0};
 const pins=[];
 function el(t,c,h){const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
@@ -13,13 +13,14 @@ function build(){
   box=el('div','blr-box');box.id='blrBox';box.hidden=true;box.setAttribute('role','dialog');box.setAttribute('aria-label','Beleriand da Primeira Era em 3D');
   box.innerHTML=`<div class="blr-top"><div><b>Beleriand</b><span>Primeira Era · O Silmarillion</span></div><button type="button" class="blr-x" id="blrClose" aria-label="Fechar Beleriand e voltar à Terra-média">✕</button></div>
 <div class="blr-stage" id="blrStage"><div class="blr-pins" id="blrPins"></div>
-<div class="blr-tools"><button type="button" id="blrIn" aria-label="Aproximar">＋</button><button type="button" id="blrOut" aria-label="Afastar">－</button><button type="button" id="blrTilt" aria-label="Alternar visão inclinada ou de cima">⛰</button><button type="button" id="blrNomes" aria-pressed="true" aria-label="Esconder ou mostrar os nomes">🏷️</button><button type="button" id="blrNorte" aria-label="Apontar para o norte"><span>🧭</span></button><button type="button" id="blrHome" aria-label="Ver Beleriand inteira">◎</button></div>
+<div class="blr-tools"><button type="button" id="blrIn" aria-label="Aproximar">＋</button><button type="button" id="blrOut" aria-label="Afastar">－</button><button type="button" id="blrTilt" aria-label="Alternar visão inclinada ou de cima">⛰</button><button type="button" id="blrNomes" aria-pressed="true" aria-label="Esconder ou mostrar os nomes">🏷️</button><button type="button" id="blrNorte" aria-label="Apontar para o norte"><span>🧭</span></button><button type="button" id="blrHome" aria-label="Ver Beleriand inteira">◎</button><button type="button" id="blrRotas" aria-label="Rotas da Primeira Era">🥾</button></div>
+<svg class="blr-svg" id="blrSvg"></svg>
 <div class="blr-msg" id="blrMsg">Carregando Beleriand…</div>
 <p class="blr-help">Arraste para mover; dois dedos para girar, aproximar e inclinar. Toque num nome para ler sobre o lugar.</p>
 <div class="blr-card" id="blrCard" hidden></div></div>
 <p class="blr-nota">Estas terras afundaram no mar no fim da Primeira Era, na Guerra da Ira; só restou Lindon, a leste. As posições seguem o mapa de O Silmarillion; o desenho é do Atlas.</p>`;
   document.body.appendChild(box);
-  stage=box.querySelector('#blrStage');pinsEl=box.querySelector('#blrPins');card=box.querySelector('#blrCard');msg=box.querySelector('#blrMsg');
+  stage=box.querySelector('#blrStage');svg=box.querySelector('#blrSvg');pinsEl=box.querySelector('#blrPins');card=box.querySelector('#blrCard');msg=box.querySelector('#blrMsg');
   for(const p of D.lugares){const e=el('div','blr-pin blr-'+p.tipo+(p.n>1?' blr-n'+p.n:''));e.innerHTML=(p.tipo==='lug'?'<span class="blr-dot"></span>':'')+'<span class="blr-lbl">'+esc(p.nome)+'</span>';e.dataset.k=p.k;pinsEl.appendChild(e);pins.push({p,e,w:0,h:0})}
   box.querySelector('#blrClose').onclick=close;
   box.querySelector('#blrIn').onclick=()=>fly({z:cam.z*1.8},450);
@@ -27,6 +28,7 @@ function build(){
   box.querySelector('#blrTilt').onclick=()=>fly({t:cam.t>20?0:46},550);
   box.querySelector('#blrNorte').onclick=()=>fly({h:0},550);
   box.querySelector('#blrHome').onclick=home;
+  box.querySelector('#blrRotas').onclick=menuRotas;
   const nb=box.querySelector('#blrNomes');nb.onclick=()=>{names=!names;nb.setAttribute('aria-pressed',String(names));stage.classList.toggle('blr-sem-nomes',!names);req()};
   gestures();
   window.addEventListener('resize',()=>{if(!box.hidden){measure();req()}});
@@ -36,7 +38,7 @@ function measure(){W=stage.clientWidth||360;H=stage.clientHeight||420;zFit=Math.
 function zMin(){return Math.min(zFit*0.6,Math.min(W/MW,H/MH)*0.9)}
 function clampCam(){cam.z=Math.max(zMin(),Math.min(zFit*16,cam.z));cam.t=Math.max(0,Math.min(65,cam.t));cam.x=Math.max(0,Math.min(MW,cam.x));cam.y=Math.max(0,Math.min(MH,cam.y))}
 function req(){if(!raf)raf=requestAnimationFrame(()=>{raf=0;render()})}
-function render(){if(!box||box.hidden||!ok)return;clampCam();R.draw(cam,W,H);place();const c=box.querySelector('#blrNorte span');if(c)c.style.transform=`rotate(${cam.h}deg)`}
+function render(){if(!box||box.hidden||!ok)return;clampCam();R.draw(cam,W,H);place();desenhaRota();const c=box.querySelector('#blrNorte span');if(c)c.style.transform=`rotate(${cam.h}deg)`}
 /* nomes: os mais importantes primeiro; um nome que encosta em outro já posto fica escondido */
 function place(){if(!names){return}
   const lvl=cam.z<zFit*1.8?1:cam.z<zFit*4.5?2:3,placed=[];
@@ -56,8 +58,29 @@ function openCard(k){const p=D.lugares.find(q=>q.k===k);if(!p)return;
   const caps=p.caps.map(c=>'cap. '+c+' ('+esc(D.caps[c])+')').join('; ');
   card.innerHTML=`<button type="button" class="blr-cx" aria-label="Fechar">✕</button><b>${esc(p.nome)}</b>${p.outros?'<i>'+esc(p.outros)+'</i>':''}<p>${esc(p.txt)}</p><small>O Silmarillion: ${caps}</small><button type="button" class="blr-go">Aproximar</button>`;
   card.hidden=false;card.querySelector('.blr-cx').onclick=()=>{card.hidden=true};
-  card.querySelector('.blr-go').onclick=()=>{const [x,y]=P[k];fly({x,y,z:Math.max(cam.z,zFit*(p.tipo==='reg'?2.6:5)),t:k==='Gondolin'?22:50},1100)};
+  card.querySelector('.blr-go').onclick=()=>{const [x,y]=P[k];flyAcima(x,y,Math.max(cam.z,zFit*(p.tipo==='reg'?2.6:5)),k==='Gondolin'?22:50,1100)};
   for(const q of pins)q.e.classList.toggle('on',q.p.k===k)}
+/* rotas: a linha segue o chão (cada trecho é dividido em pontos projetados no relevo) */
+const UV=k=>{const p=D.lugares.find(q=>q.k===k);return [p.u,p.v]};
+function caminho(r){const out=[];let a=null;r.passos.forEach((s,i)=>{const pts=[...s.via,UV(s.k)];
+    for(const b of pts){if(!a)out.push([b[0]*MW,b[1]*MH,i]);else if(b[0]!==a[0]||b[1]!==a[1]){for(let t=1;t<=12;t++)out.push([(a[0]+(b[0]-a[0])*t/12)*MW,(a[1]+(b[1]-a[1])*t/12)*MH,i])}a=b}});return out}
+function desenhaRota(){if(!svg)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);if(!rota){svg.replaceChildren();return}
+  const ns='http://www.w3.org/2000/svg',segs=[[],[]];let cur=[];const done=[],todo=[];
+  for(const [x,y,i] of rota.pts){const s=R.project(x,y,cam,W,H);const pt=s[2]>0?s[0].toFixed(1)+','+s[1].toFixed(1):null;(i<=passo?done:todo).push(pt)}
+  const path=(arr,cls)=>{let d='',pen=false;for(const p of arr){if(!p){pen=false;continue}d+=(pen?'L':'M')+p;pen=true}const e=document.createElementNS(ns,'path');e.setAttribute('d',d);e.setAttribute('class',cls);return e};
+  svg.replaceChildren(path(todo,'blr-rota-falta'),path(done,'blr-rota-feita'))}
+function menuRotas(){card.innerHTML='<button type="button" class="blr-cx" aria-label="Fechar">✕</button><b>Rotas da Primeira Era</b><p>Escolha uma história para seguir no mapa, passo a passo.</p>'+D.rotas.map(r=>`<button type="button" class="blr-rt" data-r="${r.id}">${esc(r.titulo)}</button>`).join('')+(rota?'<button type="button" class="blr-rt blr-sair">Tirar a rota do mapa</button>':'');
+  card.hidden=false;card.querySelector('.blr-cx').onclick=()=>{card.hidden=true};
+  card.querySelectorAll('.blr-rt[data-r]').forEach(b=>b.onclick=()=>iniciaRota(b.dataset.r));const s=card.querySelector('.blr-sair');if(s)s.onclick=()=>{rota=null;card.hidden=true;req()}}
+function iniciaRota(id){const r=D.rotas.find(q=>q.id===id);if(!r)return;rota={...r,pts:caminho(r)};passo=0;mostraPasso()}
+function mostraPasso(){const r=rota,s=r.passos[passo],p=D.lugares.find(q=>q.k===s.k);
+  card.innerHTML=`<button type="button" class="blr-cx" aria-label="Fechar">✕</button><b>${esc(r.titulo)}</b><i>${passo+1} de ${r.passos.length} · ${esc(p.nome)}</i><p>${esc(s.txt)}</p><small>O Silmarillion: ${r.caps.map(c=>'cap. '+c+' ('+esc(D.caps[c])+')').join('; ')}</small><div class="blr-nav"><button type="button" class="blr-ant"${passo?'':' disabled'}>‹ Anterior</button><button type="button" class="blr-prox"${passo<r.passos.length-1?'':' disabled'}>Próximo ›</button></div>`;
+  card.hidden=false;card.querySelector('.blr-cx').onclick=()=>{card.hidden=true};
+  card.querySelector('.blr-ant').onclick=()=>{if(passo>0){passo--;mostraPasso()}};card.querySelector('.blr-prox').onclick=()=>{if(passo<r.passos.length-1){passo++;mostraPasso()}};
+  for(const q of pins)q.e.classList.toggle('on',q.p.k===s.k);
+  const [x,y]=P[s.k],z=Math.max(zFit*2.4,Math.min(cam.z,zFit*3.5));flyAcima(x,y,z,46,1000)}
+/* com a ficha aberta embaixo, o lugar fica no alto da tela, acima dela */
+function flyAcima(x,y,z,t,ms){const d=0.2*H/z/Math.max(.45,Math.cos(t*Math.PI/180)),hr=cam.h*Math.PI/180;fly({x:x+Math.sin(hr)*d,y:y+Math.cos(hr)*d,z,t},ms)}
 function gestures(){const pts=new Map();let last=null,moved=false,g0=null,lastTap=null;
   const mid=()=>{const a=[...pts.values()];const x=(a[0].x+a[1].x)/2,y=(a[0].y+a[1].y)/2,d=Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y),ang=Math.atan2(a[1].y-a[0].y,a[1].x-a[0].x)*180/Math.PI;return {x,y,d,ang}};
   const panBy=(dx,dy)=>{const hr=cam.h*Math.PI/180,c=Math.cos(hr),s=Math.sin(hr),dyg=dy/Math.max(.35,Math.cos(cam.t*Math.PI/180));cam.x-=(dx*c+dyg*s)/cam.z;cam.y-=(-dx*s+dyg*c)/cam.z};
@@ -111,6 +134,6 @@ function start(){if(R||busy)return;busy=true;msg.hidden=false;msg.textContent='C
    .catch(e=>{busy=false;R=null;console.warn('beleriand',e);msg.textContent='Não consegui baixar o relevo de Beleriand. Ele precisa da internet na primeira vez, ou do Atlas aberto pelo site.'})}
 function open(k){if(!box)build();box.hidden=false;document.body.classList.add('blr-on');measure();if(ok){render();if(k)openCard(k)}else start()}
 function close(){if(!box)return;box.hidden=true;card.hidden=true;document.body.classList.remove('blr-on');cancelAnimationFrame(anim);anim=0}
-window.AtlasBeleriand={open,close,get ok(){return ok},cam:()=>({...cam}),setCam:c=>{Object.assign(cam,c);render()},fly:(c,ms)=>new Promise(r=>fly(c,ms,r)),zFit:()=>zFit,P,card:k=>openCard(k)};
+window.AtlasBeleriand={rota:id=>iniciaRota(id),passo:n=>{if(rota){passo=n;mostraPasso()}},open,close,get ok(){return ok},cam:()=>({...cam}),setCam:c=>{Object.assign(cam,c);render()},fly:(c,ms)=>new Promise(r=>fly(c,ms,r)),zFit:()=>zFit,P,card:k=>openCard(k)};
 const btn=document.getElementById('m3BtnBeleriand');if(btn)btn.addEventListener('click',()=>open());
 })();
