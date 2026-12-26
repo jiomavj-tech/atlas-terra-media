@@ -7,7 +7,9 @@ import json,re,http.server,threading
 # vazio depois de recarregar a página, e o teste achava 'hobbit:5' (o valor inicial) no lugar da leitura escolhida.
 class Calado(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*a):pass
-srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),partial(Calado,directory=str(Path('.').resolve())))
+class Servidor(http.server.ThreadingHTTPServer):
+ def handle_error(self,*a):pass  # o navegador cancela pedidos no meio (BrokenPipe), sem efeito no teste
+srv=Servidor(('127.0.0.1',0),partial(Calado,directory=str(Path('.').resolve())))
 threading.Thread(target=srv.serve_forever,daemon=True).start()
 FILE='http://127.0.0.1:%d/index.html'%srv.server_address[1]
 BASE=Path('tools/sem_spoiler')
