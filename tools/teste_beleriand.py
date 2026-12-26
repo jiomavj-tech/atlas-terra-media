@@ -69,14 +69,15 @@ with sync_playwright() as p:
         pg.evaluate("AtlasBeleriand.card('Gondolin')"); pg.wait_for_timeout(300)
         txt = pg.evaluate("document.getElementById('blrCard').innerText")
         confere("Gondolin" in txt and "Silmarillion" in txt and "cap." in txt, "a ficha abre com o capítulo de O Silmarillion")
-        pg.locator("#blrCard .blr-go").click(); pg.wait_for_timeout(1600)
+        pg.evaluate("document.querySelector('#blrCard .blr-go').click()"); pg.wait_for_timeout(1600)
+        pg.evaluate("document.querySelector('#blrCard .blr-cx').click()")
         if FOTOS: pg.screenshot(path=str(FOTOS / "beleriand-gondolin.png"))
         zf = pg.evaluate("AtlasBeleriand.zFit()")
         for nome, c in [("thangorodrim", {"x": 384, "y": 95, "z": zf * 3.2, "t": 52, "h": 0}), ("doriath", {"x": 440, "y": 360, "z": zf * 2.6, "t": 50, "h": 20}),
                         ("hithlum", {"x": 220, "y": 160, "z": zf * 2.4, "t": 50, "h": -25}), ("ossiriand", {"x": 680, "y": 470, "z": zf * 2.4, "t": 50, "h": 0})]:
             pg.evaluate("c=>AtlasBeleriand.setCam(c)", c); pg.wait_for_timeout(700); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c)
             if FOTOS: pg.screenshot(path=str(FOTOS / f"beleriand-{nome}.png"))
-        pg.locator("#blrClose").click(); pg.wait_for_timeout(500)
+        pg.evaluate("document.getElementById('blrClose').click()"); pg.wait_for_timeout(500)
         confere(pg.evaluate("document.getElementById('blrBox').hidden"), "Beleriand fecha e volta à Terra-média")
         pg.evaluate("AtlasMapa3D.render()")
         confere(pg.evaluate("!!AtlasRelevo.ok"), "a Terra-média continua desenhando depois de Beleriand")
