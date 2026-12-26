@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.149 — Losgar de perto
+- Beleriand 3D: novo lugar de perto, Losgar, na boca do Estreito de Drengist: os cascos negros dos navios que Fëanor queimou, na água rasa e na areia, e o chão chamuscado na praia. O nome aparece no mapa, com ficha.
+
 ## 12.148 — Haudh-en-Ndengin de perto
 - Beleriand 3D: novo lugar de perto, Haudh-en-Ndengin, o Monte dos Mortos no meio de Anfauglith: o pó cinzento do deserto e o monte coberto de grama verde, a única que voltou a crescer ali. O nome aparece no mapa, com ficha.
 
