@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.120 — Mar dos lugares de perto igual ao de fora
+- Mapa 3D: o mar e os rios dos lugares de perto agora brilham e refletem igual aos do mapa em volta. Antes, em volta de Eglarest e de Brithombar, o mar dentro do quadrado de perto saía um pouco diferente e o retângulo aparecia na água. Eglarest e Brithombar foram refeitos com a cor do mar igual à de fora.
+- Script: `relevo/beleriand/agua_detalhe.py` (muda uma linha do motor do relevo).
+
 ## 12.119 — Travessia do Teiglin de perto
 - Beleriand 3D: Travessia do Teiglin de perto. O vau raso do Teiglin na estrada do sul, com as pedras atravessando o rio e a estrada dos dois lados, e ao lado o morrinho de grama do túmulo de Finduilas, Haudh-en-Elleth, com uma pedra em pé. O nome no mapa foi para o vau. O desenho é do Atlas.
 - Script: `relevo/beleriand/perto_travessia_teiglin.py`.
