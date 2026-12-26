@@ -1,0 +1,24 @@
+"""Lugares de Beleriand (Primeira Era) em coordenadas do mapa 3D de Beleriand (0..1 em largura e altura).
+As posições seguem, de um lugar para o outro, o mapa de Beleriand do livro O Silmarillion; o desenho é do Atlas.
+Usado pelo gerador do relevo (desenhar_beleriand.py) e pelo integrador (integrar_beleriand.py)."""
+MW, MH = 800, 760
+# chave: (u, v)
+P = {
+ 'Thangorodrim': (0.480, 0.068), 'Angband': (0.480, 0.098), 'EredEngrin': (0.70, 0.030),
+ 'Anfauglith': (0.515, 0.150), 'Lothlann': (0.770, 0.130), 'Himring': (0.672, 0.225), 'PassoMaglor': (0.800, 0.200),
+ 'Aglon': (0.648, 0.235), 'Dorthonion': (0.520, 0.245), 'Aeluin': (0.570, 0.252), 'EredGorgoroth': (0.535, 0.322),
+ 'NanDungortheb': (0.540, 0.352), 'Hithlum': (0.270, 0.110), 'Mithrim': (0.272, 0.150), 'DorLomin': (0.210, 0.250),
+ 'EredWethrin': (0.330, 0.205), 'EredLomin': (0.140, 0.110), 'Lammoth': (0.075, 0.100), 'Drengist': (0.090, 0.172),
+ 'Helcaraxe': (0.030, 0.035), 'Nevrast': (0.090, 0.255), 'Vinyamar': (0.050, 0.305), 'Taras': (0.030, 0.320),
+ 'EithelSirion': (0.352, 0.250), 'TolSirion': (0.398, 0.290), 'PassoSirion': (0.385, 0.272), 'Gondolin': (0.355, 0.360),
+ 'Echoriath': (0.330, 0.335), 'Dimbar': (0.452, 0.375), 'Ivrin': (0.250, 0.352), 'Brethil': (0.395, 0.470),
+ 'TravessiaTeiglin': (0.338, 0.418), 'CabedEnAras': (0.392, 0.475), 'Doriath': (0.560, 0.430), 'Menegroth': (0.545, 0.492),
+ 'Neldoreth': (0.500, 0.420), 'Region': (0.590, 0.535), 'NanElmoth': (0.668, 0.510), 'Estolad': (0.715, 0.600),
+ 'AelinUial': (0.452, 0.612), 'TalathDirnen': (0.315, 0.480), 'AmonRudh': (0.355, 0.555), 'Nargothrond': (0.276, 0.585),
+ 'TaurEnFaroth': (0.232, 0.555), 'Falas': (0.085, 0.560), 'Brithombar': (0.068, 0.530), 'Eglarest': (0.085, 0.622),
+ 'BaradNimras': (0.090, 0.672), 'Andram': (0.560, 0.668), 'AmonEreb': (0.735, 0.672), 'NanTathren': (0.418, 0.770),
+ 'BocasSirion': (0.405, 0.870), 'Balar': (0.282, 0.920), 'BaiaBalar': (0.300, 0.820), 'TaurImDuinath': (0.610, 0.790),
+ 'Ossiriand': (0.860, 0.600), 'SarnAthrad': (0.787, 0.468), 'TolGalen': (0.872, 0.787), 'Thargelion': (0.850, 0.320),
+ 'Helevorn': (0.876, 0.282), 'Rerir': (0.885, 0.205), 'EredLuin': (0.945, 0.560), 'Belegost': (0.945, 0.360),
+ 'Nogrod': (0.955, 0.475), 'Dolmed': (0.940, 0.415), 'Arvernien': (0.345, 0.835),
+}

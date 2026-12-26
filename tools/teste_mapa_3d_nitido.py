@@ -126,6 +126,7 @@ for d in dets:
         ruins.append(d["sid"])
 confere(not ruins, f"cada lugar tem a textura dobrada com a impressão digital certa {ruins}")
 sobra = {p.name for p in (RAIZ / "imagens" / "relevo").glob("*.webp")} - {Path(d.get("texHi", "")).name for d in dets}
+sobra = {n for n in sobra if not (n.startswith("beleriand-") and n in s)}  # Beleriand (12.95) usa os próprios arquivos
 confere(not sobra, f"nenhuma textura dobrada sobrando na pasta {sorted(sobra)}")
 P = dict((k, [float(v) for v in xy.split(",")]) for k, xy in re.findall(r"([A-Za-z0-9_]+):\[([^\]]*)\]", s[s.index("const P={Condado:") + 8:s.index("};", s.index("const P={Condado:"))]))
 ca = P["CairAndros"]
