@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.151 — Portões dos anões cavados na montanha
+- Beleriand 3D: os portões de Nogrod e Belegost foram refeitos cavados na montanha. Agora cada portão fica num nicho de paredes a prumo aberto num contraforte arredondado da encosta, com a porta escura numa moldura clara, duas colunas altas meio embutidas na rocha, o lintel com faixa dourada, duas estátuas de anões de guarda, o pátio lajeado e a escadaria descendo para a estrada. Não há mais bloco de pedra solto em cima do morro.
+
 ## 12.150 — Praia de Losgar
 - Beleriand 3D: em Losgar de perto, a praia desce em rampa suave até a água; na primeira versão a margem norte virava um barranco escuro.
 
