@@ -60,7 +60,15 @@ fin=R.light(img);R.save_tex(fin)
 # ================= MODELOS =================
 M=R.MOD;rr=np.random.default_rng(5210)
 z=gz(*STONE)
-M.append(['blobA',STONE[0],STONE[1],z-0.03,[[0.2,0],[0.195,0.05],[0.17,0.11],[0.13,0.16],[0.07,0.195],[0.01,0.205]],14,'#17171b'])   # a Pedra: metade enterrada
+# a Pedra: um globo negro com a metade de cima à mostra (aumentada para se ver de longe: em escala, a altura de um
+# homem seria um ponto)
+M.append(['blobA',STONE[0],STONE[1],z-0.04,[[0.34,0],[0.33,0.08],[0.29,0.18],[0.22,0.26],[0.12,0.32],[0.01,0.34]],16,'#141418'])
+# a saída das Sendas: uma boca escura na encosta, entre duas pedras
+ze=gz(EXIT[0],EXIT[1]-0.2)
+M.append(['boxA',EXIT[0],EXIT[1]-0.25,0.2,0.05,ze-0.05,ze+0.34,0.2,'#0c0c0e',None])
+for dx in (-0.27,0.27):
+    x,y=EXIT[0]+dx*0.98,EXIT[1]-0.25+dx*0.2;zz=gz(x,y);M.append(['boxA',x,y,0.07,0.07,zz-0.05,zz+0.42,0.2,'#5e5a54',None])
+M.append(['boxA',EXIT[0],EXIT[1]-0.2,0.36,0.08,ze+0.34,ze+0.46,0.2,'#5e5a54',None])
 # casas abandonadas do vale, perto do rio
 for cx,cy,n in [(507.0,580.5,5),(500.5,590.0,4),(510.0,595.5,4)]:
     for q in range(n):
