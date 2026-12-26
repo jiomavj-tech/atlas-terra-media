@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.147 — Portões dos anões na rocha
+- Beleriand 3D: em Nogrod e Belegost de perto, a rocha atrás dos portões ficou bem mais alta e a fachada mais fina, para o portão parecer aberto na montanha e não uma caixa de pedra.
+
 ## 12.146 — Amon Ethir
 - Beleriand 3D: Amon Ethir, o Morro dos Espiões, entra no lugar de perto de Nargothrond: o morro a leste do Narog, a uma légua das portas, com nome no mapa e ficha.
 

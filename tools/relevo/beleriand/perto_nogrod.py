@@ -15,9 +15,10 @@ def portao(slug, nome, rect, G, seed):
         H0 = float(L.amostra(cv2.GaussianBlur(L.hgt, (0, 0), 2), np.array([[gx]]), np.array([[gy]]))[0, 0])
         # um pátio plano diante da porta e a face cortada atrás dela
         patio = suave((2.6-np.abs(v))/0.8)*suave((u+0.2)/0.4)*suave((3.2-u)/1.2)
-        face = suave((2.8-np.abs(v))/1.0)*suave((-u)/0.5)*suave((u+2.5)/1.0)
+        face = suave((3.0-np.abs(v))/0.8)*suave((-u-0.1)/0.3)*suave((u+3.5)/1.2)
         hh = base*(1-patio)+H0*patio
-        hh = np.maximum(hh, (H0+0.05)*face+hh*(1-face))
+        # a face cortada fica bem mais alta que a porta, para o portão parecer aberto na rocha
+        hh = np.maximum(hh, (H0+0.085)*face+hh*(1-face))
         return hh
     def pinta(L, T):
         xs, ys, n1 = T['xs'], T['ys'], T['n1']
@@ -36,7 +37,7 @@ def portao(slug, nome, rect, G, seed):
         rot = float(ang)
         # a face de pedra lisa, a porta escura e o lintel
         fx, fy = gx-0.15*ux, gy-0.15*uy
-        MOD.append(['boxA', round(fx, 2), round(fy, 2), 0.18, 2.4, z-0.2, z+2.0, round(rot, 2), PE])
+        MOD.append(['boxA', round(fx, 2), round(fy, 2), 0.1, 2.4, z-0.2, z+1.8, round(rot, 2), PE])
         MOD.append(['boxA', round(gx+0.05*ux, 2), round(gy+0.05*uy, 2), 0.05, 0.7, z-0.05, z+1.25, round(rot, 2), ESC])
         MOD.append(['boxA', round(gx+0.12*ux, 2), round(gy+0.12*uy, 2), 0.12, 1.05, z+1.25, z+1.5, round(rot, 2), PE2])
         # colunas dos dois lados da porta, e mais duas nas pontas da face
