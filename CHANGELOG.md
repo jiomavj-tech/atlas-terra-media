@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.82 — Erech e o vale do Morthond em 3D
+- Mapa 3D: Erech de perto, o 35º lugar. A colina redonda com a Pedra negra no alto (metade enterrada, aumentada para se ver), o vale do Morthond descendo das montanhas, a boca das Sendas dos Mortos no alto do vale, casas e campos do povo que fugiu, e Calembel sobre a sua colina. Fonte: O Retorno do Rei, livro V, cap. 2.
+- Nomes de perto: Colina de Erech, Saída das Sendas dos Mortos e Vale do Morthond. A Pedra de Erech e Calembel continuam com o nome de sempre.
+- Rota nova "A Passagem da Companhia Cinzenta (de perto)": da saída das Sendas à Pedra, na meia-noite de 8 de março, e a Calembel no dia 9 (O Retorno do Rei, Apêndice B).
+- Scripts: `relevo/regioes/erech.py` (novo), `relevo/regioes/integrar_lote12.py` (novo), `relevo/refazer_regioes.py`. Teste do mapa 3D: 35 lugares e Erech.
+
 ## 12.81 — Gelo do polo preso à costa, sem disco
 - Globo de Arda: o gelo do norte ainda parecia um disco alto com um arco branco em volta (o arco vinha do desenho de Arda, que também pintava gelo perto do topo). Agora só o globo desenha o gelo: a borda tem recortes grandes, desce mais onde há terra perto (gelo preso à costa), atravessa o Helcaraxë entre Araman e a Terra-média e, em cima da terra, vira só uma neve leve que deixa ver o desenho. O mesmo vale para o polo sul.
 - Scripts: `mapa_limpo/globo_gelo.py` (pode rodar de novo sobre si mesmo), `relevo/desenhar_arda.py`.
