@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.102 — Nome claro para a filologia
+- Fé e Filosofia: o filtro agora mostra Línguas e textos (Filologia), mantendo a classificação e os estudos existentes.
+
 ## 12.101 — Menegroth de perto
 - Beleriand em 3D: Menegroth de perto. A colina das Mil Cavernas na margem do Esgalduin, com as portas e a ponte de pedra, a única entrada, no meio das faias de Doriath. Novo nome de perto: Ponte de Menegroth, com ficha.
 - Script: `relevo/beleriand/perto_menegroth.py`.
