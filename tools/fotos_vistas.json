@@ -1,8 +1,8 @@
 [
-{"n": "m1-portos", "x": 160, "y": 273, "z": 30, "t": 50, "nomes": false},
-{"n": "m2-portos-oeste", "x": 145, "y": 268, "z": 40, "t": 50, "nomes": false},
-{"n": "m3-portos-sul", "x": 160, "y": 285, "z": 40, "t": 60, "nomes": false},
-{"n": "m4-moria-pico", "x": 442, "y": 352, "z": 40, "t": 55, "nomes": false},
-{"n": "m5-minas-tirith", "x": 574, "y": 576, "z": 16, "t": 55, "nomes": false},
-{"n": "m6-beorn", "x": 517, "y": 178, "z": 24, "t": 55, "nomes": false}
+{"n": "k1-portos", "x": 160, "y": 273, "z": 30, "t": 50, "nomes": false},
+{"n": "k2-portos-oeste", "x": 145, "y": 268, "z": 40, "t": 50, "nomes": false},
+{"n": "k3-portos-sul", "x": 160, "y": 285, "z": 40, "t": 60, "nomes": false},
+{"n": "k4-moria-pico", "x": 442, "y": 352, "z": 40, "t": 55, "nomes": false},
+{"n": "k5-erebor", "x": 660, "y": 150, "z": 26, "t": 55, "nomes": false},
+{"n": "k6-edoras", "x": 475, "y": 520, "z": 30, "t": 55, "nomes": false}
 ]
