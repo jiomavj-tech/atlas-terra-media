@@ -5,7 +5,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 RAIZ = Path(__file__).resolve().parent.parent
 IDX, OUT = sys.argv[1], Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
-VISTAS = {'amon-ethir': (232, 450, 32), 'nogrod': (772, 364, 30), 'belegost': (759, 277, 30), 'haudh-en-ndengin': (400, 126, 36), 'losgar': (58, 134, 32)}
+VISTAS = {'nogrod-a': (772, 364, 26), 'nogrod-topo': (774, 361, 26, 0, 0), 'nogrod-leste': (778, 361, 22, 50, 90), 'nogrod-leste2': (778, 361, 22, 50, 270), 'belegost-a': (759, 277, 26), 'belegost-topo': (760.5, 274, 26, 0, 0)}
 class Calado(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), partial(Calado, directory=str(RAIZ)))
@@ -24,8 +24,9 @@ with sync_playwright() as p:
         if pg.evaluate("!!(window.AtlasBeleriand&&window.AtlasBeleriand.ok)"): break
         pg.wait_for_timeout(1000)
     pg.wait_for_timeout(1500); zf = pg.evaluate("AtlasBeleriand.zFit()")
-    for nome, (x, y, zm) in VISTAS.items():
-        c = {"x": x, "y": y, "z": zf*zm, "t": 46, "h": 20}
+    for nome, v in VISTAS.items():
+        x, y, zm = v[:3]; t = v[3] if len(v) > 3 else 46; hd = v[4] if len(v) > 4 else 20
+        c = {"x": x, "y": y, "z": zf*zm, "t": t, "h": hd}
         for _ in range(8):
             pg.evaluate("c=>AtlasBeleriand.setCam(c)", c); pg.wait_for_timeout(900)
         pg.screenshot(path=str(OUT / f"{nome}.png"))
