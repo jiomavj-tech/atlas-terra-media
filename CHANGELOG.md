@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.139 — Verde de volta em Aeluin
+- Beleriand 3D: no Tarn Aeluin, a charneca em volta do lago volta a ter o verde do mapa; as manchas de urze estavam ficando cinzentas porque não acompanhavam a cor de fora.
+
 ## 12.138 — Ajustes em Aeluin e Amon Ereb
 - Beleriand 3D: ajustes depois da conferência. No Tarn Aeluin, as urzes ficaram mais leves e voltaram mais árvores, porque a charneca estava cinza-arroxeada demais. Em Amon Ereb, a colina volta à cor do mapa e o monte e o círculo de pedras ficaram maiores, porque quase não apareciam.
 
