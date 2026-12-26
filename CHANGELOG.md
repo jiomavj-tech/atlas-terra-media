@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.137 — Amon Ereb de perto
+- Beleriand 3D: novo lugar de perto, Amon Ereb, a colina solitária onde Denethor, senhor dos Elfos Verdes, morreu na primeira batalha de Beleriand, com um monte de pedras no alto e um círculo de pedras em pé em memória dele (desenho do Atlas).
+
 ## 12.136 — Casa de Húrin de perto
 - Beleriand 3D: novo lugar de perto, a Casa de Húrin em Dor-lómin, onde Túrin nasceu: o salão comprido de madeira com base de pedra, dois anexos, a cerca, campos em faixas e um riacho. O nome aparece no mapa, com ficha, e o nome Dor-lómin foi um pouco para noroeste para não ficar em cima.
 
