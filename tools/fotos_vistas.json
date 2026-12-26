@@ -1,5 +1,138 @@
 [
-{"n": "c1-moria", "x": 441, "y": 360, "z": 18, "t": 55, "nomes": false},
-{"n": "c2-caradhras", "x": 443, "y": 355, "z": 40, "t": 55, "nomes": false},
-{"n": "c3-caradhras-perto", "x": 443, "y": 356, "z": 70, "t": 45, "nomes": true}
+{
+"n": "z19-portos-cinzentos",
+"x": 161.0,
+"y": 273.0,
+"z": 22.0,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z20-fornost",
+"x": 266.0,
+"y": 180.0,
+"z": 26.1,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z21-pelargir",
+"x": 555.0,
+"y": 639.0,
+"z": 22.0,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z22-dol-amroth",
+"x": 415.0,
+"y": 649.0,
+"z": 22.0,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z23-barad-dur",
+"x": 734.0,
+"y": 540.0,
+"z": 23.2,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z24-floresta-velha",
+"x": 286.0,
+"y": 289.0,
+"z": 23.2,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z25-thranduil",
+"x": 626.0,
+"y": 129.0,
+"z": 20.9,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z26-beorn",
+"x": 509.0,
+"y": 175.0,
+"z": 22.0,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z27-fano-da-colina",
+"x": 476.0,
+"y": 549.0,
+"z": 26.1,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z28-henneth-annun",
+"x": 615.0,
+"y": 546.0,
+"z": 27.9,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z29-colinas-trolls",
+"x": 376.0,
+"y": 256.0,
+"z": 26.1,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z30-pantanos-mortos",
+"x": 594.5,
+"y": 479.5,
+"z": 17.8,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z31-campos-lis",
+"x": 495.0,
+"y": 292.0,
+"z": 24.6,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z32-emyn-muil",
+"x": 558.0,
+"y": 444.0,
+"z": 13.9,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z33-passo-alto",
+"x": 465.0,
+"y": 232.0,
+"z": 23.2,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z34-annuminas",
+"x": 231.5,
+"y": 154.0,
+"z": 20.9,
+"t": 55,
+"nomes": false
+},
+{
+"n": "z35-erech",
+"x": 507.0,
+"y": 584.0,
+"z": 22.0,
+"t": 55,
+"nomes": false
+}
 ]
