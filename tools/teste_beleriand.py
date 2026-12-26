@@ -97,6 +97,8 @@ with sync_playwright() as p:
             confere(pg.evaluate("n=>AtlasBeleriand.detalhes().some(d=>d.loaded&&d.name===n)", q["nome"]), f"{q['nome']} de perto carrega o relevo próprio")
             pg.evaluate("c=>AtlasBeleriand.setCam(c)", c)
             if FOTOS: pg.screenshot(path=str(FOTOS / f"beleriand-perto-{q['nome'].lower()}.png"))
+            c3 = dict(c, z=zf * 26, t=55, h=-60); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c3); pg.wait_for_timeout(700); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c3)
+            if FOTOS: pg.screenshot(path=str(FOTOS / f"beleriand-perto2-{q['nome'].lower()}.png"))
         pg.evaluate("AtlasBeleriand.rota('beren')"); pg.wait_for_timeout(1300); pg.evaluate("AtlasBeleriand.passo(6)"); pg.wait_for_timeout(1300)
         txt = pg.evaluate("document.getElementById('blrCard').innerText"); d = pg.evaluate("(document.querySelector('#blrSvg .blr-rota-feita')||{getAttribute:()=>''}).getAttribute('d')")
         confere("Beren e Lúthien" in txt and "7 de 9" in txt and d.count("L") > 20, "a rota de Beren e Lúthien aparece no mapa, passo a passo")
