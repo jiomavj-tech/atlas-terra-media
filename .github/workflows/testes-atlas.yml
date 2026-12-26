@@ -45,6 +45,7 @@ jobs:
         run: python tools/revisao_noturna/teste_estudos.py
       - name: Estudos de Fé e fontes oficiais
         run: |
+          python tools/revisao_noturna/teste_fontes_cartas.py
           python tools/teste_fe_teologia.py
           python tools/teste_fe_teologia_2.py
           python tools/teste_fe_teologia_3.py

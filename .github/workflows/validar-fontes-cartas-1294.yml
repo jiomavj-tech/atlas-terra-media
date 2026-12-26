@@ -1,0 +1,63 @@
+name: Validar fontes de correspondência
+on:
+  push:
+    branches: [fontes-cartas-1294]
+    paths: ['tools/**','.github/workflows/validar-fontes-cartas-1294.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar links e verificar preservação
+        run: |
+          python tools/revisao_noturna/fontes_cartas.py
+          cp index.html /tmp/index-biblioteca.html
+          python tools/revisao_noturna/fontes_cartas.py
+          cmp /tmp/index-biblioteca.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.93'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.93'",b"window.ATLAS_VERSAO='12.94'",1))
+          Path('versao.json').write_text('{"versao":"12.94"}\n')
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar navegador
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar endereços e regressões
+        run: |
+          python tools/revisao_noturna/teste_fontes_cartas.py
+          python tools/teste_fe_teologia.py
+          python tools/teste_fe_teologia_4.py
+          python tools/revisao_noturna/teste_estudos_biblioteca.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/teste_compartilhar_atlas.py
+          python tools/revisao_noturna/teste_estudos_busca.py
+          python tools/revisao_noturna/teste_fe_progresso.py
+          python tools/teste_fe_trilhas.py
+          python tools/revisao_noturna/biblioteca_catolica_teste.py
+          python tools/revisao_noturna/biblioteca_academica_teste.py
+          python tools/teste_fe_fontes_legadas.py --browser
+          python tools/revisao_noturna/biblioteca_teste.py
+          python tools/revisao_noturna/teste_estudos.py
+          python tools/teste_busca.py
+          python tools/teste_rotas.py
+          python tools/teste_fe_ligada.py
+          python tools/teste_biblioteca_v2.py
+          python tools/teste_sem_spoiler_v2.py
+          python tools/teste_fumaca.py
+      - name: Gravar versão validada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json
+          git diff --cached --quiet || git commit -m 'Gerar Atlas 12.94 com fontes de correspondência'
+          git push origin HEAD:fontes-cartas-1294

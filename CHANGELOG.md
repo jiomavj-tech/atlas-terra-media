@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.94 — Correspondência de Tolkien: consulta documental
+- 12 fichas de correspondência qualificadas: seleção autoral do espólio, excerto parcial da Carta 43 e sete cartas não disponíveis nessa seleção.
+- Edição comercial brasileira ampliada de 2023 com alternativa Apple Books Brasil nas fichas e na biblioteca; nenhuma transcrição ou PDF integral acrescentado.
+
 ## 12.93 — Leituras conectadas entre Fé, estudos e biblioteca
 - 175 indicações bibliográficas internas para 77 estudos de Fé e 12 roteiros literários; fichas de livros também permitem voltar aos estudos relacionados.
 - As indicações distinguem edições e leituras complementares de citações de página. Conexões inversas ficam recolhidas e são ocultadas no modo leitura protegido.
