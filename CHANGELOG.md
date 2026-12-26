@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.126 — Nan-tathren de perto
+- Beleriand 3D: novo lugar de perto, Nan-tathren, a Terra dos Salgueiros, onde o Narog encontra o Sirion. Prados floridos, poças rasas entre os rios e salgueiros na beira da água, onde Tuor e os que escaparam de Gondolin descansaram.
+
 ## 12.125 — Mithrim de perto
 - Beleriand 3D: novo lugar de perto, o Lago de Mithrim. O lago tem uma praia de seixos em volta e os dois acampamentos dos Noldor: o de Fingolfin na margem norte, com estandartes azuis, e o dos filhos de Fëanor na margem sul, com estandartes vermelhos, com o lago entre os dois povos, como no Silmarillion.
 
