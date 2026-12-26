@@ -88,6 +88,15 @@ with sync_playwright() as p:
             if FOTOS: pg.screenshot(path=str(FOTOS / "beleriand-gondolin-perto.png"))
             c2 = dict(c, z=zf * 12, t=40, h=25); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c2); pg.wait_for_timeout(700); pg.evaluate("c=>AtlasBeleriand.setCam(c)", c2)
             if FOTOS: pg.screenshot(path=str(FOTOS / "beleriand-tumladen.png"))
+        for q in D.get("perto", []):
+            if q["nome"] == "Gondolin": continue
+            r = q["rect"]; c = {"x": (r[0] + r[2]) / 2, "y": (r[1] + r[3]) / 2 + 22, "z": zf * 9, "t": 40, "h": 0}
+            for _ in range(10):
+                pg.evaluate("c=>AtlasBeleriand.setCam(c)", c); pg.wait_for_timeout(800)
+                if pg.evaluate("n=>AtlasBeleriand.detalhes().some(d=>d.loaded&&d.name===n)", q["nome"]): break
+            confere(pg.evaluate("n=>AtlasBeleriand.detalhes().some(d=>d.loaded&&d.name===n)", q["nome"]), f"{q['nome']} de perto carrega o relevo próprio")
+            pg.evaluate("c=>AtlasBeleriand.setCam(c)", c)
+            if FOTOS: pg.screenshot(path=str(FOTOS / f"beleriand-perto-{q['nome'].lower()}.png"))
         pg.evaluate("AtlasBeleriand.rota('beren')"); pg.wait_for_timeout(1300); pg.evaluate("AtlasBeleriand.passo(6)"); pg.wait_for_timeout(1300)
         txt = pg.evaluate("document.getElementById('blrCard').innerText"); d = pg.evaluate("(document.querySelector('#blrSvg .blr-rota-feita')||{getAttribute:()=>''}).getAttribute('d')")
         confere("Beren e Lúthien" in txt and "7 de 9" in txt and d.count("L") > 20, "a rota de Beren e Lúthien aparece no mapa, passo a passo")
