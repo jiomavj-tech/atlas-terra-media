@@ -64,7 +64,8 @@ dist=cv2.distanceTransform((sea>0.5).astype(np.uint8),cv2.DIST_L2,5)
 depth=np.clip(dist/(90*S),0,1)
 hgt=hgt*L-(0.02+0.10*depth)*sea
 # cores
-ice=np.clip(1-(yy/RH)/0.09,0,1)*L
+# v12.73: o gelo do norte é pintado pelo globo (globo_gelo.py); aqui ele fazia um arco branco em volta do polo
+ice=np.zeros_like(L)
 green=np.array([0.36,0.50,0.24]);dry=np.array([0.62,0.55,0.32]);dark=np.array([0.36,0.24,0.17]);forest=np.array([0.18,0.33,0.16]);rock=np.array([0.48,0.44,0.40]);snow=np.array([0.93,0.94,0.96])
 nz=noise(RW,RH,8,5,9)*0.5+0.5;fz=noise(RW,RH,34,4,11)
 col=green[None,None]*(1-nz[...,None])+dry[None,None]*nz[...,None]
@@ -82,7 +83,7 @@ s=cv2.GaussianBlur(np.clip((hgt-1.0-0.3*(1-rid))/0.4,0,1),(0,0),1.5*S)[...,None]
 col=col*(1-ice[...,None])+snow[None,None]*ice[...,None]
 shallow=np.array([0.20,0.48,0.56]);deep=np.array([0.06,0.16,0.33])
 seacol=shallow[None,None]*(1-depth[...,None])+deep[None,None]*depth[...,None]
-ice_s=np.clip(1-(yy/RH)/0.06,0,1)*sea;seacol=seacol*(1-ice_s[...,None]*0.7)+snow[None,None]*ice_s[...,None]*0.7
+ice_s=np.zeros_like(sea);seacol=seacol*(1-ice_s[...,None]*0.7)+snow[None,None]*ice_s[...,None]*0.7
 # relevo sombreado
 gy,gx=np.gradient(hgt*90/S);n=np.dstack([-gx,-gy,np.ones_like(gx)]);n/=np.linalg.norm(n,axis=2,keepdims=True)
 lv=np.array([-0.6,-0.5,0.62]);lv/=np.linalg.norm(lv);sh=np.clip(n@lv,0,1)
