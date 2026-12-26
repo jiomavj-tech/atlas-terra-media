@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.150 — Praia de Losgar
+- Beleriand 3D: em Losgar de perto, a praia desce em rampa suave até a água; na primeira versão a margem norte virava um barranco escuro.
+
 ## 12.149 — Losgar de perto
 - Beleriand 3D: novo lugar de perto, Losgar, na boca do Estreito de Drengist: os cascos negros dos navios que Fëanor queimou, na água rasa e na areia, e o chão chamuscado na praia. O nome aparece no mapa, com ficha.
 

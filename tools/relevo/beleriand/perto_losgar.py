@@ -12,7 +12,10 @@ def dagua(L, xs, ys):
         _D['t'] = cv2.distanceTransform((L.WAT >= 0.5).astype(np.uint8), cv2.DIST_L2, 5).astype(np.float32)/2.0
     return L.amostra(_D['d'], xs, ys)
 def relevo(L, xs, ys, base, w, h):
-    return base
+    # praia em rampa suave até a água, sem barranco
+    d = dagua(L, xs, ys)
+    hh = np.minimum(base, 0.006+np.maximum(d-0.3, 0)*0.011)
+    return np.where(base <= 0.004, base, hh)
 def pinta(L, T):
     xs, ys, n1, n2 = T['xs'], T['ys'], T['n1'], T['n2']
     d = dagua(L, xs, ys)
