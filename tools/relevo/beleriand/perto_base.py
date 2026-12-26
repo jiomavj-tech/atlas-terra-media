@@ -51,8 +51,10 @@ class Lugar:
         inc = np.clip(np.hypot(gx, gy)/1.6, 0, 1)
         n1 = ruido(TW, TH, 30, 4, 7)[..., None]; n2 = ruido(TW, TH, 120, 3, 8)[..., None]
         col = cv2.resize(self.cor[Y0:Y1, X0:X1], (TW, TH), interpolation=cv2.INTER_CUBIC)*(1+n1*0.10+n2*0.06)
-        pedra = np.clip(inc*1.3-0.25, 0, 1)
-        col = col*(1-pedra[..., None])+C(124, 118, 108)*(1+n2*0.10)*pedra[..., None]
+        # pedra só nas encostas bem íngremes, e com um pouco da cor do lugar, para não acinzentar morros inteiros (12.152)
+        pedra = np.clip(inc*1.2-0.42, 0, 1)
+        rocha = C(124, 118, 108)*(1+n2*0.10)*0.55+col*0.9*0.45
+        col = col*(1-pedra[..., None])+rocha*pedra[..., None]
         agua = cv2.resize(self.WAT[Y0*2:Y1*2, X0*2:X1*2], (TW, TH), interpolation=cv2.INTER_CUBIC)
         agua = cv2.GaussianBlur(np.clip((agua-0.45)/0.1, 0, 1), (0, 0), 1.5)
         col = col*(1-agua[..., None])+C(60, 112, 138)*agua[..., None]
@@ -83,7 +85,7 @@ class Lugar:
         bt = bt*(1-aguaL*0.8)+wc*aguaL*0.8
         # o tom geral acompanha o mapa de fora (razão das cores médias, longe da água, da pedra e do que o lugar marcou como próprio)
         proprio = T.get('proprio', np.zeros_like(agua))
-        _wm = ((1-np.clip(agua, 0, 1))*(1-np.clip(pedra, 0, 1))*(1-np.clip(proprio, 0, 1)))[..., None]+1e-3
+        _wm = ((1-np.clip(agua, 0, 1))*(1-0.5*np.clip(pedra, 0, 1))*(1-np.clip(proprio, 0, 1)))[..., None]+1e-3
         _ra = cv2.GaussianBlur((bt*_wm).astype(np.float32), (0, 0), 6*PX)/cv2.GaussianBlur((out*_wm).astype(np.float32), (0, 0), 6*PX)
         out = np.clip(out*np.clip(_ra, 0.7, 1.35), 0, 1)
         # onde o mapa de fora já tem água (mar, rios, lagos), a cor da água é a dele, senão aparece um quadrado no mar
