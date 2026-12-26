@@ -40,7 +40,10 @@ jobs:
       - name: Laboratório literário (offline 360 e 400 px)
         run: python tools/revisao_noturna/teste_estudos.py
       - name: Estudos de Fé e fontes oficiais
-        run: python tools/teste_fe_teologia.py
+        run: |
+          python tools/teste_fe_teologia.py
+          python tools/teste_fe_teologia_2.py
+          python tools/teste_fe_teologia_3.py
       - name: Fé ligada às fichas
         run: python tools/teste_fe_ligada.py
       - name: Teia com todos os personagens
