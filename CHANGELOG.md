@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.128 — Tendas maiores em Mithrim
+- Beleriand 3D: em Mithrim de perto, as tendas dos dois acampamentos ficaram maiores e com mastros e estandartes mais altos, porque de perto elas pareciam pontinhos.
+
 ## 12.127 — Bocas do Sirion de perto
 - Beleriand 3D: novo lugar de perto, as Bocas do Sirion: o porto na foz do rio onde viveram Elwing e os que escaparam de Doriath e de Gondolin, de onde Eärendil partiu para o Oeste, com molhes, navios, casas e a torre. O nome no mapa foi da água para a margem, junto do porto.
 

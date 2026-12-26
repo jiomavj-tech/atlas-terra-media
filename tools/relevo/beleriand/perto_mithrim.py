@@ -22,16 +22,16 @@ def pinta(L, T):
 def acampamento(L, MOD, lado, cor, rng):
     # tendas espalhadas numa faixa de 1,5 a 4 unidades da água, na margem do lado pedido (norte: y menor)
     x0, y0, x1, y1 = RECT; n = 0; t = 0
-    while n < 34 and t < 4000:
+    while n < 26 and t < 4000:
         t += 1; x = rng.uniform(x0+6, x1-6); y = rng.uniform(y0+5, y1-5)
         if (lado == 'norte' and y > 112) or (lado == 'sul' and y < 124): continue
         d = float(dagua(L, np.array([[x]], np.float32), np.array([[y]], np.float32))[0, 0])
         if not (1.5 < d < 4.5): continue
-        z = L.gz(x, y); r = rng.uniform(0.18, 0.28)
+        z = L.gz(x, y); r = rng.uniform(0.38, 0.55)
         MOD.append(['cylA', round(x, 2), round(y, 2), round(z-0.05, 2), round(z+r*2.2, 2), round(r, 2), 0.02, 6, '#e8e2d0' if rng.random() < 0.7 else cor]); n += 1
         if n % 7 == 0:
-            MOD.append(['cylA', round(x+0.4, 2), round(y, 2), round(z-0.05, 2), round(z+1.4, 2), 0.02, 0.02, 4, '#5a4a38'])
-            MOD.append(['boxA', round(x+0.55, 2), round(y, 2), 0.15, 0.02, round(z+1.05, 2), round(z+1.35, 2), 0.0, cor])
+            MOD.append(['cylA', round(x+0.8, 2), round(y, 2), round(z-0.05, 2), round(z+2.4, 2), 0.04, 0.04, 4, '#5a4a38'])
+            MOD.append(['boxA', round(x+1.1, 2), round(y, 2), 0.3, 0.03, round(z+1.8, 2), round(z+2.35, 2), 0.0, cor])
 def modelos(L):
     MOD = []; TOPS = []; rng = np.random.default_rng(23)
     acampamento(L, MOD, 'norte', '#3c5a9a', rng)    # Fingolfin: azul
