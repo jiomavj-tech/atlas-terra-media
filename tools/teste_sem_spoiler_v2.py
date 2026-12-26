@@ -1,16 +1,24 @@
 """Testa modo leitura por obra, links, aliases, buscas e progresso local, offline."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-import json,re
-FILE=Path('index.html').resolve().as_uri()
+from functools import partial
+import json,re,http.server,threading
+# Servido por http (como no GitHub Pages), e não por file://: no Chromium o localStorage de file:// às vezes voltava
+# vazio depois de recarregar a página, e o teste achava 'hobbit:5' (o valor inicial) no lugar da leitura escolhida.
+class Calado(http.server.SimpleHTTPRequestHandler):
+ def log_message(self,*a):pass
+srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),partial(Calado,directory=str(Path('.').resolve())))
+threading.Thread(target=srv.serve_forever,daemon=True).start()
+FILE='http://127.0.0.1:%d/index.html'%srv.server_address[1]
 BASE=Path('tools/sem_spoiler')
 lotr=json.loads((BASE/'lotr_v2.json').read_text())
 silm=json.loads((BASE/'silm_v2.json').read_text())
 with sync_playwright() as p:
  nav=p.chromium.launch()
  for width in (360,400):
-  ctx=nav.new_context(viewport={'width':width,'height':800})
-  ctx.route('http*://**/*',lambda r:r.abort())
+  ctx=nav.new_context(viewport={'width':width,'height':800},service_workers='block')
+  # offline: só o servidor local responde
+  ctx.route('http*://**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:') else r.abort())
   pg=ctx.new_page();errors=[]
   pg.on('pageerror',lambda e:errors.append(str(e)))
   # Simular progresso vindo da versão anterior, antes de qualquer script.
