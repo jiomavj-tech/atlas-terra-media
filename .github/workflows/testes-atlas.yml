@@ -31,6 +31,12 @@ jobs:
         run: python tools/teste_busca.py
       - name: Favoritos e continuar
         run: python tools/teste_favoritos.py
+      - name: Fontes católicas e literárias, Contos e busca dos roteiros
+        run: |
+          python tools/revisao_noturna/teste_fontes_catolicas.py
+          python tools/revisao_noturna/teste_estudos_fontes.py
+          python tools/revisao_noturna/teste_estudos_contos.py
+          python tools/revisao_noturna/teste_estudos_busca.py
       - name: Laboratório literário (offline 360 e 400 px)
         run: python tools/revisao_noturna/teste_estudos.py
       - name: Estudos de Fé e fontes oficiais

@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.76 — Fontes católicas, estudos e Contos Inacabados
+- Nova aba Fontes católicas: 18 documentos e textos clássicos, cinco grupos, indicações de leitura e links institucionais (incluindo PDFs oficiais quando disponíveis). Distingue Magistério, Escritura, teologia clássica e interpretação literária.
+- Catálogo antigo: 12 temas preservados, 13 links diretos de referência secundária e atalhos Teia/História corrigidos.
+- Contos Inacabados: 20 fichas revisadas e 14 capítulos referenciados, 20 links temáticos, 4 complementares e apresentação do editor; aba antes inacessível agora disponível.
+- Busca do Início encontra os 13 roteiros literários e abre o estudo; modo protegido preservado.
+
 ## 12.75 — Biblioteca complementar e coleção pessoal
 - 18 fichas complementares fora da cronologia de Arda; 48 fichas incluindo o índice, sem remover as anteriores. Edições, antologias e textos em comum identificados.
 - Seis trilhas para leitura, 25 referências de estudo e 12 links de fontes medievais e traduções de terceiros em acesso livre, sem divulgar PDFs comerciais de Tolkien.
