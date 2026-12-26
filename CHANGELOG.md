@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 12.87 — Biblioteca de estudos cristãos e católicos de Tolkien
+- 14 estudos de terceiros: 11 de fé católica/contexto, três comparativos identificados; total 82 fichas bibliográficas incluindo índice e 25 estudos de terceiros na categoria própria.
+- Obras de Holly Ordway, Joseph Pearce, Caldecott, Birzer, Kreeft e outros; referências editoriais verificadas, duas amostras parciais autorizadas, três trilhas adicionais.
+- Catálogo Rocco de Harry Potter complementado por referência da edição digital autorizada em português (EPUB comercial, não PDF livre).
+- 68 fichas e dados pessoais anteriores mantidos.
+
 ## 12.86 — Fontes editoriais e culturais verificadas
 - Seis fontes legadas qualificadas com editoras, estúdios e textos originais; oito complementos, duas referências oficiais de edições de Nárnia e Harry Potter; consultas secundárias preservadas.
 - Seis fichas e quatro classificações revistas, distinguindo tradição, ficção, adaptação e evidência autoral.
