@@ -21,7 +21,7 @@ def lagoas(L, xs, ys):
 def relevo(L, xs, ys, base, w, h):
     # margens em rampa suave até a água, em vez de barrancos de pé
     d = dagua(L, xs, ys)
-    hh = np.minimum(base, 0.006+np.maximum(d-0.3, 0)*0.025)
+    hh = np.minimum(base, 0.006+np.maximum(d-0.3, 0)*0.011)
     hh = np.where(base <= 0.004, base, hh)
     p = lagoas(L, xs, ys)
     return hh*(1-p)+np.minimum(hh, 0.012)*p
