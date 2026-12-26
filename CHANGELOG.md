@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.142 — Belegost de perto
+- Beleriand 3D: novo lugar de perto, Belegost, a Grande Fortaleza dos anões, com o mesmo desenho de portão de Nogrod, também na encosta leste das Montanhas Azuis. O nome no mapa foi para o portão.
+
 ## 12.141 — Nogrod de perto
 - Beleriand 3D: novo lugar de perto, Nogrod: o portão dos anões na encosta leste das Montanhas Azuis, com a face de pedra cortada, colunas, a porta escura, um pátio, degraus e a estrada que desce para o leste. O nome no mapa foi para o portão.
 
