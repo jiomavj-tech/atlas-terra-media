@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.162 — Teias de Nan Dungortheb
+- Beleriand 3D: em Nan Dungortheb de perto, as teias ficaram visíveis: além das paredes de teia entre as árvores, há lençóis de teia esticados entre as copas, que se veem de cima, e o chão do vale ficou um pouco menos escuro.
+
 ## 12.161 — Vau de Brithiach de perto
 - Beleriand 3D: novo lugar de perto, o Vau de Brithiach, no Sirion ao norte de Brethil: água larga e rasa sobre pedras, praias de cascalho e o caminho entre Brethil e Dimbar descendo até a beira. O nome aparece no mapa, com ficha.
 

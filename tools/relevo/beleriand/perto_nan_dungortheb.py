@@ -13,7 +13,7 @@ def pinta(L, T):
     vale = suave((ys-258.0)/2.5)*(1-T['agua'])
     # o chão do vale: cinzento, sem vida, com manchas escuras
     manchas = suave((ruido(L.TW, L.TH, 50, 3, 11)+0.05)/0.25)
-    cor = C(70, 68, 64)*(1-manchas[..., None]*0.35)
+    cor = C(92, 88, 80)*(1-manchas[..., None]*0.35)
     T['col'] = T['col']*(1-vale[..., None]*0.7)+cor*(1+n1*0.1)*vale[..., None]*0.7
     T['proprio'] = vale
 def modelos(L):
@@ -39,7 +39,9 @@ def modelos(L):
             if 0.5 < d < 2.2 and rng.random() < 0.45 and n < 70:
                 mx, my = (x+x2)/2, (y+y2)/2; a = float(np.arctan2(y2-y, x2-x))
                 zb = min(z, z2)+0.15; zt = zb+min(hg, h2)*0.7
-                MOD.append(['boxA', round(mx, 2), round(my, 2), round(d/2, 2), 0.004, round(zb, 2), round(zt, 2), round(a, 2), [0.86, 0.86, 0.82, 0.22], None]); n += 1
+                MOD.append(['boxA', round(mx, 2), round(my, 2), round(d/2, 2), 0.004, round(zb, 2), round(zt, 2), round(a, 2), [0.92, 0.92, 0.88, 0.4], None])
+                # e um lençol de teia deitado entre as copas, que se vê de cima (12.162)
+                MOD.append(['boxA', round(mx, 2), round(my, 2), round(d/2, 2), 0.28, round(zt-0.03, 2), round(zt, 2), round(a, 2), [0.95, 0.95, 0.92, 0.35], None]); n += 1
     return MOD, [[435.0, 268.0, 1.0, 1.0]], [435.0, 268.0]
 if __name__ == '__main__':
     L = Lugar(sys.argv[1], sys.argv[2], 'nan-dungortheb', 'Nan Dungortheb', RECT)
