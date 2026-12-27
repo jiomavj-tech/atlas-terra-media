@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.160 — Taur-nu-Fuin de perto
+- Beleriand 3D: novo lugar de perto, Taur-nu-Fuin, a Floresta sob a Noite em que Dorthonion se transformou: pinheiros escuros e cerrados, chão quase preto e clareiras mortas.
+
 ## 12.159 — Nan Dungortheb de perto
 - Beleriand 3D: novo lugar de perto, Nan Dungortheb, o vale escuro ao pé dos paredões de Ered Gorgoroth, onde moravam as aranhas da raça de Ungoliant: chão cinzento sem vida, árvores mortas e teias claras esticadas entre elas.
 
