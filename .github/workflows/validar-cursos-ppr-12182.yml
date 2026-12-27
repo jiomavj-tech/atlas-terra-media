@@ -1,0 +1,51 @@
+name: Validar índice dos cursos de Padre Paulo Ricardo
+on:
+  push:
+    branches: [cursos-ppr-12182]
+    paths: ['tools/**','.github/workflows/validar-cursos-ppr-12182.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar catálogo e preservar dados
+        run: |
+          python tools/revisao_noturna/cursos_ppr.py
+          cp index.html /tmp/atlas-ppr.html
+          python tools/revisao_noturna/cursos_ppr.py
+          cmp /tmp/atlas-ppr.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.181'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.181'",b"window.ATLAS_VERSAO='12.182'",1))
+          Path('versao.json').write_text('{"versao":"12.182"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.182 — Índice dos cursos de Padre Paulo Ricardo\n- Doze aulas de O Senhor dos Anéis e seis de Tolkien e a Imortalidade, com endereços oficiais, indicação de acesso e 18 exercícios originais do Atlas; 54 ligações em 38 estudos de Fé.\n- Índice recolhido, busca, navegação protegida e fontes diretas; sem republicar aulas, vídeos ou textos exclusivos.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar aulas e regressões
+        run: |
+          python tools/revisao_noturna/teste_cursos_ppr.py
+          python tools/revisao_noturna/teste_pesquisas_brasileiras.py
+          python tools/revisao_noturna/teste_fontes_catolicas_ampliadas.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/teste_fumaca.py
+          python tools/teste_arquivo_leve.py
+      - name: Gravar versão validada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md
+          git diff --cached --quiet || git commit -m 'Gerar índice dos cursos no Atlas 12.182'
+          git push origin HEAD:cursos-ppr-12182

@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.182 — Índice dos cursos de Padre Paulo Ricardo
+- Doze aulas de O Senhor dos Anéis e seis de Tolkien e a Imortalidade, com endereços oficiais, indicação de acesso e 18 exercícios originais do Atlas; 54 ligações em 38 estudos de Fé.
+- Índice recolhido, busca, navegação protegida e fontes diretas; sem republicar aulas, vídeos ou textos exclusivos.
+
 ## 12.181 — Vergas retas nas Portas do Sirion
 - Beleriand 3D: nas Portas do Sirion, onde o rio sai de baixo da Andram, as vergas de pedra sobre a boca da caverna perderam o telhado pontudo que fazia parecer uma casa em cima da cachoeira; agora são vergas retas.
 
