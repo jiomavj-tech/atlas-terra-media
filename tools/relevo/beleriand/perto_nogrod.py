@@ -59,11 +59,11 @@ def portao(slug, nome, rect, G, seed):
         def P(du, dv): return gx+du*ux-dv*uy, gy+du*uy+dv*ux
         # a porta escura aberta na rocha (só um palmo para fora da face) e a moldura
         # moldura clara em volta da porta, para ela aparecer mesmo com a face na sombra
-        x, y = P(0.02, 0)
+        x, y = P(0.22, 0)
         MOD.append(['boxA', round(x, 2), round(y, 2), 0.05, 1.05, z-0.05, z+2.95, round(rot, 2), PE2])
-        x, y = P(0.06, 0)
+        x, y = P(0.3, 0)      # a porta escura um pouco mais para fora, para não sumir na rocha vista de lado (12.187)
         MOD.append(['boxA', round(x, 2), round(y, 2), 0.06, 0.82, z-0.05, z+2.7, round(rot, 2), ESC])
-        x, y = P(0.09, 0)
+        x, y = P(0.31, 0)
         MOD.append(['boxA', round(x, 2), round(y, 2), 0.06, 1.05, z+2.6, z+3.0, round(rot, 2), PE2])
         MOD.append(['boxA', round(x, 2), round(y, 2), 0.07, 1.35, z+3.0, z+3.15, round(rot, 2), OURO])
         # duas colunas altas, meio embutidas na rocha
@@ -77,6 +77,13 @@ def portao(slug, nome, rect, G, seed):
             x, y = P(0.6, k)
             MOD.append(['boxA', round(x, 2), round(y, 2), 0.32, 0.32, z-0.05, z+0.45, round(rot, 2), PE])
             MOD.append(['blobA', round(x, 2), round(y, 2), z+0.45, [[0.3, 0], [0.32, 0.5], [0.26, 1.0], [0.18, 1.2], [0.2, 1.35], [0.14, 1.6], [0.0, 1.72]], 8, PE2])
+        # dois braseiros acesos no pátio, dos lados da porta (12.187)
+        for k in (-1.75, 1.75):
+            x, y = P(1.3, k)
+            MOD.append(['cylA', round(x, 2), round(y, 2), z-0.05, z+0.6, 0.12, 0.1, 8, PE])
+            MOD.append(['cylA', round(x, 2), round(y, 2), z+0.6, z+0.78, 0.14, 0.24, 10, '#5a4a38'])
+            MOD.append(['blobA', round(x, 2), round(y, 2), z+0.74, [[0.18, 0], [0.14, 0.18], [0.07, 0.36], [0.0, 0.5]], 8, '#ff8a2a'])
+            MOD.append(['capA', round(x, 2), round(y, 2), z+0.79, 0, 0.22, 10, [1.0, 0.62, 0.2, 1.0]])
         # degraus largos descendo do pátio para a estrada
         for i in range(4):
             x, y = P(2.4+i*0.35, 0); zz = L.gz(x, y)

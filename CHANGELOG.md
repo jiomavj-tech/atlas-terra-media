@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.187 — Braseiros nos portões dos anões
+- Portões de Nogrod e Belegost: dois braseiros acesos no pátio, dos lados da porta.
+- A porta escura e a moldura saem um pouco mais da rocha, para não sumir quando o portão é visto de lado.
+
 ## 12.186 — Cor das velas queimadas de Losgar
 - Beleriand 3D: em Losgar, as velas dos navios queimados agora têm cor de carvão definida; antes a cor delas saía inválida e podia aparecer de jeito diferente em cada celular.
 
