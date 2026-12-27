@@ -3511,7 +3511,7 @@ function placeRelief(){const deep=cam.z>zFit*7;for(const [k,el] of Object.entrie
    /* nomes que se encostam: em vez de sumir, sobem numa haste mais alta (até 3 degraus); só somem se não couberem em nenhum */
    const bate=r=>placed.some(o=>r.left<o.right+3&&r.right>o.left-3&&r.top<o.bottom+2&&r.bottom>o.top-2);
    const semRot=stage.classList.contains('reinos-on');
-   for(const [k,el] of vis){const lb=el.querySelector('.m3-lbl'),st=el.querySelector('.m3-stick');lb.style.visibility='';let r=null,ok=false;if(semRot){if(st)st.style.height='';el.style.opacity='';el.style.pointerEvents='';continue}
+   for(const [k,el] of vis){const lb=el.querySelector('.m3-lbl'),st=el.querySelector('.m3-stick');lb.style.visibility='';let r=null,ok=false;if(semRot){if(st)st.style.height='';const dt=el.querySelector('.m3-dot'),dr=dt?dt.getBoundingClientRect():null,cx=dr?dr.left+dr.width/2:0,cy=dr?dr.top+dr.height/2:0,junto=dr&&placed.some(o=>o.ponto&&Math.abs(o.x-cx)<11&&Math.abs(o.y-cy)<11);el.style.opacity=junto?'0':'';el.style.pointerEvents=junto?'none':'';if(!junto&&dr)placed.push({ponto:1,x:cx,y:cy,left:0,right:0,top:0,bottom:0});continue}
      for(const h of [26,50,74,98]){if(st)st.style.height=h+'px';r=lb.getBoundingClientRect();if(!bate(r)){ok=true;break}if(!st)break}
      if(!ok&&st)st.style.height='';el.style.opacity=ok?'':'0';el.style.pointerEvents=ok?'':'none';if(ok)placed.push(r)}}
   if(travPos){const q=proj(travPos);trav.style.left=q[0]+'px';trav.style.top=q[1]+'px';trav.style.zIndex='4000'}}
