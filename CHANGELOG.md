@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.158 — Pedra de Erech maior
+- Mapa 3D da Terra-média: em Erech de perto, a Pedra de Erech ficou quase do dobro do tamanho, um globo negro meio enterrado no alto do morro, como no livro, com um anel de terra batida em volta; a boca da Senda dos Mortos na encosta também ficou maior, com as duas pedras e o lintel.
+
 ## 12.157 — Ruínas de Annúminas maiores
 - Mapa 3D da Terra-média: em Annúminas de perto, as ruínas ficaram maiores e mais altas: a muralha em arco, as torres partidas e a colunata têm quase o dobro da altura, e no meio surgiu a torre do rei, partida no alto, onde ficava a palantír da cidade.
 

@@ -62,13 +62,17 @@ M=R.MOD;rr=np.random.default_rng(5210)
 z=gz(*STONE)
 # a Pedra: um globo negro com a metade de cima à mostra (aumentada para se ver de longe: em escala, a altura de um
 # homem seria um ponto)
-M.append(['blobA',STONE[0],STONE[1],z-0.04,[[0.34,0],[0.33,0.08],[0.29,0.18],[0.22,0.26],[0.12,0.32],[0.01,0.34]],16,'#141418'])
+M.append(['blobA',STONE[0],STONE[1],z-0.06,[[0.62,0],[0.6,0.15],[0.53,0.33],[0.4,0.48],[0.22,0.58],[0.01,0.62]],18,'#141418'])   # maior desde a 12.158
+# o alto do morro em volta da Pedra fica limpo: um anel de terra batida
+for k in range(14):
+    a=k/14*6.28;x,y=STONE[0]+math.cos(a)*0.95,STONE[1]+math.sin(a)*0.95;zz=gz(x,y)
+    M.append(['boxA',x,y,0.05,0.04,zz-0.03,zz+0.06,a,'#6a6458',None])
 # a saída das Sendas: uma boca escura na encosta, entre duas pedras
 ze=gz(EXIT[0],EXIT[1]-0.2)
-M.append(['boxA',EXIT[0],EXIT[1]-0.25,0.2,0.05,ze-0.05,ze+0.34,0.2,'#0c0c0e',None])
-for dx in (-0.27,0.27):
-    x,y=EXIT[0]+dx*0.98,EXIT[1]-0.25+dx*0.2;zz=gz(x,y);M.append(['boxA',x,y,0.07,0.07,zz-0.05,zz+0.42,0.2,'#5e5a54',None])
-M.append(['boxA',EXIT[0],EXIT[1]-0.2,0.36,0.08,ze+0.34,ze+0.46,0.2,'#5e5a54',None])
+M.append(['boxA',EXIT[0],EXIT[1]-0.25,0.34,0.06,ze-0.05,ze+0.6,0.2,'#0c0c0e',None])
+for dx in (-0.45,0.45):
+    x,y=EXIT[0]+dx*0.98,EXIT[1]-0.25+dx*0.2;zz=gz(x,y);M.append(['boxA',x,y,0.11,0.11,zz-0.05,zz+0.72,0.2,'#5e5a54',None])
+M.append(['boxA',EXIT[0],EXIT[1]-0.2,0.58,0.1,ze+0.6,ze+0.78,0.2,'#5e5a54',None])
 # casas abandonadas do vale, perto do rio
 for cx,cy,n in [(507.0,580.5,5),(500.5,590.0,4),(510.0,595.5,4)]:
     for q in range(n):
