@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.168 — Pesquisas acadêmicas brasileiras em português
+- Nova seção recolhida e pesquisável em Fontes católicas: 11 artigos e dissertações, fontes institucionais, autoria, leitura orientada e distinção entre pesquisa e doutrina.
+- 54 indicações em 41 fichas de Fé e navegação reversa com proteção de spoilers. Nenhum PDF redistribuído.
+
 ## 12.167 — Acervo católico e leituras complementares ampliados
 - 11 documentos oficiais, patrísticos e monásticos adicionados à biblioteca de fontes católicas: 29 referências, seis grupos, 61 novas ligações explícitas em 55 estudos de Fé.
 - Leitura guiada por seções e distinção entre documentos, teologia clássica e interpretação literária; fonte complementar não comprova leitura por Tolkien.
