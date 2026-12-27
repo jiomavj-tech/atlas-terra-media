@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.181 — Vergas retas nas Portas do Sirion
+- Beleriand 3D: nas Portas do Sirion, onde o rio sai de baixo da Andram, as vergas de pedra sobre a boca da caverna perderam o telhado pontudo que fazia parecer uma casa em cima da cachoeira; agora são vergas retas.
+
 ## 12.180 — Portões de Angband com muralha
 - Beleriand 3D: os portões de Angband, ao pé das Thangorodrim, perderam o telhado que fazia a entrada parecer uma casa: agora são uma muralha alta de topo reto com ameias, entre duas torres mais altas, e a boca de fogo do portão ficou maior, com moldura escura.
 
