@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.190 — Rochas, abrigos e juncos no Tarn Aeluin
+- Tarn Aeluin de perto: as pedras em volta do lago viraram rochas baixas e largas, no lugar dos cones cinzentos.
+- Os três abrigos dos proscritos de Barahir ficaram maiores, com uma fogueira pequena no meio, e a margem ganhou tufos de junco.
+
 ## 12.189 — Fontes católicas sobre técnica e dignidade
 - Radiomensagem natalina de Pio XII (1953) discutida no curso Imortalidade, Caritas in Veritate e Redemptor Hominis: fontes diretas da Santa Sé, indicações de leitura e 18 relações temáticas. A aula sobre tecnicismo agora liga ao documento original.
 - 32 documentos católicos; interpretações literárias distinguidas do Magistério, sem atribuir leitura desses textos a Tolkien.
