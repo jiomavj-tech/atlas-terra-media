@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 RAIZ = Path(__file__).resolve().parent.parent
 IDX, OUT = sys.argv[1], Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
 ZM = 1400.0
-SO = set(sys.argv[3].split(',')) if len(sys.argv) > 3 else None
+SO = set(sys.argv[3].split(',')) if len(sys.argv) > 3 else (set(open('tm_so.txt').read().split()) if Path('tm_so.txt').exists() else None)
 class Calado(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), partial(Calado, directory=str(RAIZ)))
