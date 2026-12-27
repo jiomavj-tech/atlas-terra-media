@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.192 — Árvores fora da água em Beleriand
+- Beleriand de perto: as árvores sorteadas não nascem mais dentro de rios e lagos. Valia para 13 lugares, como Cabed-en-Aras, Sarn Athrad, os vaus do Aros e de Brithiach, Menegroth e a Travessia do Teiglin.
+
 ## 12.191 — Muralha e portão do Desfiladeiro de Aglon
 - Desfiladeiro de Aglon de perto: a muralha agora atravessa o desfiladeiro em blocos que sobem as duas encostas, sem sumir dentro do chão.
 - O portão ganhou arco de pedra e porta escura, e as duas torres do portão ficaram maiores.

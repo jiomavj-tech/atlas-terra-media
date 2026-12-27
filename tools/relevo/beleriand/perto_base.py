@@ -108,6 +108,15 @@ class Lugar:
             return o
         d = {'nome': self.nome, 'rect': [X0, Y0, X1, Y1], 'hm': f_h, 'tex': f_t, 'models': _c(MOD), 'trees': [], 'tops': _c(TOPS), 'c': _c(c)}
         d.update(extra or {})
+        # (12.192) as árvores sorteadas no navegador não nascem dentro da água: máscara de 24x24 casas, 1 = pode
+        if d.get('arv'):
+            G = 24; Wr = self.WAT[Y0*2:Y1*2, X0*2:X1*2]
+            if Wr.size and Wr.max() > 0.4:
+                H_, W_ = Wr.shape; rows = []
+                for gy in range(G):
+                    bits = ''.join('0' if Wr[gy*H_//G:max((gy+1)*H_//G, gy*H_//G+1), gx*W_//G:max((gx+1)*W_//G, gx*W_//G+1)].max() > 0.4 else '1' for gx in range(G))
+                    rows.append('%06x' % int(bits, 2))
+                d['arvx'] = ''.join(rows)
         nome_json = self.slug.replace('-', '_')
         json.dump(d, open(os.path.join(self.src, 'perto_%s.json' % nome_json), 'w'), separators=(',', ':'))
         cv2.imwrite(os.path.join(self.src, '%s_prev.jpg' % nome_json), cv2.cvtColor((cv2.resize(out, (int(600*TW/max(TW, TH)), int(600*TH/max(TW, TH))))*255).astype(np.uint8), cv2.COLOR_RGB2BGR))
