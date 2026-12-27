@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.155 — Salões de Thranduil maiores
+- Mapa 3D da Terra-média: nos Salões de Thranduil de perto, a colina dos salões ficou maior e com o alto de gramado ralo, para aparecer no meio da mata; os portões de pedra têm o dobro do tamanho, com face talhada, ombreiras, verga e as folhas abertas, e a ponte sobre o rio ficou mais larga.
+
 ## 12.154 — Dol Guldur maior
 - Mapa 3D da Terra-média: Dol Guldur de perto ficou maior e mais forte. Amon Lanc, a colina nua, é mais alta e larga, com o alto de pedra aplainado; a fortaleza do Necromante tem o dobro do tamanho, com muralha externa quebrada e oito torres, uma segunda muralha, o torreão alto com a luz vermelha e a boca das masmorras; as árvores mortas cercam a colina antes da floresta escura.
 
