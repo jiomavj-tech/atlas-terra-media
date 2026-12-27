@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.154 — Dol Guldur maior
+- Mapa 3D da Terra-média: Dol Guldur de perto ficou maior e mais forte. Amon Lanc, a colina nua, é mais alta e larga, com o alto de pedra aplainado; a fortaleza do Necromante tem o dobro do tamanho, com muralha externa quebrada e oito torres, uma segunda muralha, o torreão alto com a luz vermelha e a boca das masmorras; as árvores mortas cercam a colina antes da floresta escura.
+
 ## 12.153 — Tarn Aeluin sem buraco
 - Beleriand 3D: no Tarn Aeluin de perto, o lago fica quase rente à charneca e a margem desce em rampa suave; antes o lago parecia o fundo de um buraco, com paredes cinzentas em volta.
 
