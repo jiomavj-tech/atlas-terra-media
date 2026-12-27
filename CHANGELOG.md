@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.180 — Portões de Angband com muralha
+- Beleriand 3D: os portões de Angband, ao pé das Thangorodrim, perderam o telhado que fazia a entrada parecer uma casa: agora são uma muralha alta de topo reto com ameias, entre duas torres mais altas, e a boca de fogo do portão ficou maior, com moldura escura.
+
 ## 12.179 — Ponte de Nargothrond até as portas
 - Beleriand 3D: em Nargothrond de perto, a ponte sobre o Narog agora chega até as portas: o terraço diante delas ficou acima da água (antes as portas pareciam dentro do rio e a ponte ficava solta no meio).
 
