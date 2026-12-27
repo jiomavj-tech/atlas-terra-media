@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.177 — Nomes dos reinos legíveis no modo Reinos
+- Mapa da Terra-média, modo Reinos: os nomes dos reinos agora ficam legíveis. Enquanto o modo está ligado, os nomes dos lugares saem da frente (ficam só os pontos), e nomes de reinos que se encostavam, como Erebor e Valle e o Reino da Floresta, ficam um embaixo do outro.
+
 ## 12.176 — Livros e estudos em português
 - Sete fichas bibliográficas de terceiros, uma trilha, quatro e-books integrais na origem editorial e 22 conexões entre obras, estudos de Fé e roteiros. As 89 fichas bibliográficas preservam o acervo particular.
 - Links institucionais/editoriais, autoria e distinção de pesquisas anteriores e traduções; nenhuma cópia de livro publicada.
