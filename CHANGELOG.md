@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.193 — Leitura crítica das pesquisas brasileiras
+- As onze referências acadêmicas nacionais receberam um roteiro original recolhido, com percurso de leitura comparativa e critérios para avaliar hipóteses e limites, sem confundir interpretação com doutrina.
+- Auditoria de 70 endereços dos lotes recentes: 68 responderam com sucesso; dois restringiram requisições automatizadas, confirmados pelas páginas indexadas. Nenhuma fonte substituída sem comprovação, nenhuma obra republicada.
+
 ## 12.192 — Árvores fora da água em Beleriand
 - Beleriand de perto: as árvores sorteadas não nascem mais dentro de rios e lagos. Valia para 13 lugares, como Cabed-en-Aras, Sarn Athrad, os vaus do Aros e de Brithiach, Menegroth e a Travessia do Teiglin.
 
