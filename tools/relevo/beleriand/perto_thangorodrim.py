@@ -98,9 +98,13 @@ DK, FI = '#1e1a1a', [1.0, 0.45, 0.08, 1]
 MOD = []; TOPS = []
 gx_, gy_ = GATE; z = gz(gx_, gy_)
 # os portões de Angband: muralha escura, duas torres e a boca de fogo
-MOD.append(['boxA', round(gx_, 2), round(gy_-0.6, 2), 3.2, 0.7, z-0.5, z+3.4, 0.0, DK, '#2a1612'])
-for sx in (-1, 1): MOD.append(['cylA', round(gx_+sx*3.6, 2), round(gy_-0.6, 2), z-0.5, z+4.6, 0.9, 0.7, 6, DK]); MOD.append(['cylA', round(gx_+sx*3.6, 2), round(gy_-0.6, 2), z+4.6, z+6.0, 0.8, 0.0, 6, DK])
-MOD.append(['boxA', round(gx_, 2), round(gy_+0.12, 2), 1.1, 0.05, z-0.2, z+2.0, 0.0, FI])
+# muralha de topo reto, com ameias, encostada no paredão (antes tinha telhado e parecia uma casa; 12.180)
+MOD.append(['boxA', round(gx_, 2), round(gy_-0.8, 2), 3.2, 1.0, z-0.5, z+4.2, 0.0, DK, None])
+for k in range(9):
+    MOD.append(['boxA', round(gx_-3.0+k*0.75, 2), round(gy_-0.25, 2), 0.18, 0.18, z+4.2, z+4.6, 0.0, DK, None])
+for sx in (-1, 1): MOD.append(['cylA', round(gx_+sx*3.6, 2), round(gy_-0.6, 2), z-0.5, z+5.6, 0.95, 0.75, 6, DK]); MOD.append(['cylA', round(gx_+sx*3.6, 2), round(gy_-0.6, 2), z+5.6, z+7.2, 0.85, 0.0, 6, DK])
+MOD.append(['boxA', round(gx_, 2), round(gy_+0.18, 2), 1.7, 0.06, z-0.2, z+3.1, 0.0, '#0c0a0a', None])
+MOD.append(['boxA', round(gx_, 2), round(gy_+0.24, 2), 1.3, 0.05, z-0.2, z+2.7, 0.0, FI])
 TOPS.append([round(CX, 2), round(CY, 2), 4.0, 9.0])
 TREES = []
 def _c(o):
