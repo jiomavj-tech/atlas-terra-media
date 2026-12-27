@@ -4,6 +4,7 @@ import json
 from playwright.sync_api import sync_playwright,expect
 P=Path(__file__).resolve().parents[2]/'index.html'
 D=json.loads(Path(__file__).with_name('roteiros_complementares.json').read_text())
+LINKS=json.loads(Path(__file__).with_name('estudos_biblioteca.json').read_text())['estudo']
 with sync_playwright() as p:
  browser=p.chromium.launch()
  for width in (360,400):
@@ -20,7 +21,10 @@ with sync_playwright() as p:
    expect(card.locator('.atlas-study-share button')).to_be_visible()
    x=card.locator('.atlas-bib-xref')
    x.locator('summary').click()
-   assert x.get_by_role('link').count()==len(d['books'])
+   expected=LINKS[d['id']]
+   assert set(d['books'])<=set(expected)
+   assert x.get_by_role('link').count()==len(expected)
+   assert set(x.get_by_role('link').evaluate_all('(els)=>els.map(a=>a.getAttribute("href"))'))==set(pg.evaluate('ids=>ids.map(id=>"#"+AtlasEstudosLinks.chave("livro",id))',expected))
    pg.evaluate('id=>AtlasBiblioteca.abrir(id)',d['books'][0])
    det=pg.locator('#worksDetail .atlas-bib-xref')
    det.locator('summary').click()

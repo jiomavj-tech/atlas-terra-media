@@ -1,0 +1,53 @@
+name: Validar livros em português
+on:
+  push:
+    branches: [biblioteca-brasileira-12175]
+    paths: ['tools/**','.github/workflows/validar-biblioteca-brasileira-12175.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar biblioteca e preservar dados
+        run: |
+          python tools/revisao_noturna/biblioteca_brasileira.py
+          cp index.html /tmp/atlas-brbooks.html
+          python tools/revisao_noturna/biblioteca_brasileira.py
+          cmp /tmp/atlas-brbooks.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.175'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.175'",b"window.ATLAS_VERSAO='12.176'",1))
+          Path('versao.json').write_text('{"versao":"12.176"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.176 — Livros e estudos em português\n- Sete fichas bibliográficas de terceiros, uma trilha, quatro e-books integrais na origem editorial e 22 conexões entre obras, estudos de Fé e roteiros. As 89 fichas bibliográficas preservam o acervo particular.\n- Links institucionais/editoriais, autoria e distinção de pesquisas anteriores e traduções; nenhuma cópia de livro publicada.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar biblioteca e regressões
+        run: |
+          python tools/revisao_noturna/teste_biblioteca_brasileira.py
+          python tools/revisao_noturna/biblioteca_catolica_teste.py
+          python tools/revisao_noturna/biblioteca_academica_teste.py
+          python tools/revisao_noturna/teste_estudos_biblioteca.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/revisao_noturna/teste_roteiros_complementares.py
+          python tools/teste_fumaca.py
+          python tools/teste_arquivo_leve.py
+      - name: Gravar versão validada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md tools/revisao_noturna/estudos_biblioteca.json
+          git diff --cached --quiet || git commit -m 'Gerar livros em português no Atlas 12.176'
+          git push origin HEAD:biblioteca-brasileira-12175

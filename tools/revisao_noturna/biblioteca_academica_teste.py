@@ -7,7 +7,8 @@ import runpy
 from playwright.sync_api import sync_playwright
 D=runpy.run_path('tools/revisao_noturna/biblioteca_academica_dados.py')
 ROWS=D['ROWS'];ACA=D['ACA'];SEC=D['SEC'];ROUTES=D['ROUTES'];OPEN=D['OPEN']
-EXTRA=14 if 'const BIBLIO_CATOLICA_NOTURNA=' in Path('index.html').read_text(encoding='utf-8') else 0
+SRC=Path('index.html').read_text(encoding='utf-8')
+EXTRA=(14 if 'const BIBLIO_CATOLICA_NOTURNA=' in SRC else 0)+(7 if 'const BIBLIO_BRASILEIRA=' in SRC else 0)
 PDF=b'%PDF-1.4\n1 0 obj\n<< /Type /Catalog >>\nendobj\n%%EOF\n'
 class Quiet(SimpleHTTPRequestHandler):
  def log_message(self,*args):pass

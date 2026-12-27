@@ -22,7 +22,8 @@
     ],
     "frodo": [
       "lotr",
-      "faith_frodo"
+      "faith_frodo",
+      "br_amizade"
     ],
     "boromir": [
       "lotr",
@@ -39,7 +40,8 @@
     "gollum": [
       "lotr",
       "lettersbook",
-      "faith_frodo"
+      "faith_frodo",
+      "br_amizade"
     ],
     "galadriel": [
       "lotr",
@@ -48,19 +50,23 @@
     ],
     "sam": [
       "lotr",
-      "faith_frodo"
+      "faith_frodo",
+      "br_amizade"
     ],
     "subcriacao": [
       "treeleafbook",
       "monstersbook",
-      "faith_halsall"
+      "faith_halsall",
+      "br_subcriacao",
+      "br_folhas"
     ],
     "finrod": [
       "home10"
     ],
     "eucatastrofe": [
       "treeleafbook",
-      "monstersbook"
+      "monstersbook",
+      "br_subcriacao"
     ],
     "alegoria": [
       "lotr",
@@ -69,7 +75,8 @@
     "bombadil": [
       "lotr",
       "lettersbook",
-      "bombadilbook"
+      "bombadilbook",
+      "br_bombadil"
     ],
     "carta142": [
       "lettersbook",
@@ -103,15 +110,18 @@
     "lewis": [
       "study_inklings",
       "study_carpenter",
-      "lettersbook"
+      "lettersbook",
+      "br_mestres"
     ],
     "dom-homens": [
       "silmarillion",
-      "home10"
+      "home10",
+      "br_finitude"
     ],
     "imortalidade-elfos": [
       "home10",
-      "naturebook"
+      "naturebook",
+      "br_finitude"
     ],
     "fea": [
       "home10",
@@ -171,11 +181,13 @@
     ],
     "inklings": [
       "study_inklings",
-      "study_carpenter"
+      "study_carpenter",
+      "br_mestres"
     ],
     "filologo": [
       "monstersbook",
-      "study_shippey"
+      "study_shippey",
+      "br_explicando"
     ],
     "carta43": [
       "lettersbook",
@@ -197,7 +209,8 @@
       "lotr"
     ],
     "lingua-mito": [
-      "secretvicebook"
+      "secretvicebook",
+      "br_explicando"
     ],
     "secret-vice": [
       "secretvicebook",
@@ -215,7 +228,8 @@
     "addisons-walk": [
       "study_inklings",
       "study_carpenter",
-      "lettersbook"
+      "lettersbook",
+      "br_mestres"
     ],
     "teo-niggle": [
       "treeleafbook",
@@ -310,11 +324,15 @@
     ],
     "genero": [
       "hobbit",
-      "treeleafbook"
+      "treeleafbook",
+      "br_finitude",
+      "br_folhas"
     ],
     "mundo-secundario": [
       "treeleafbook",
-      "hobbit"
+      "hobbit",
+      "br_subcriacao",
+      "br_explicando"
     ],
     "aplicabilidade": [
       "lotr",
@@ -323,7 +341,8 @@
     "filologia": [
       "lotr",
       "monstersbook",
-      "secretvicebook"
+      "secretvicebook",
+      "br_explicando"
     ],
     "variantes-dialetais": [
       "lotr"
@@ -381,12 +400,15 @@
     "roteiro-natureza": [
       "naturebook",
       "home10",
-      "lettersbook"
+      "lettersbook",
+      "br_finitude"
     ],
     "roteiro-bombadil": [
       "bombadilbook",
       "poemsbook",
-      "perilousbook"
+      "perilousbook",
+      "br_bombadil",
+      "br_folhas"
     ],
     "roteiro-inacabados": [
       "unfinished",

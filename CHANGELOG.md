@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.176 — Livros e estudos em português
+- Sete fichas bibliográficas de terceiros, uma trilha, quatro e-books integrais na origem editorial e 22 conexões entre obras, estudos de Fé e roteiros. As 89 fichas bibliográficas preservam o acervo particular.
+- Links institucionais/editoriais, autoria e distinção de pesquisas anteriores e traduções; nenhuma cópia de livro publicada.
+
 ## 12.175 — Os Sete Portões de Gondolin
 - Beleriand 3D: em Gondolin de perto, o Caminho Escondido: um desfiladeiro fundo, o Orfalch Echor, sobe pela serra das Echoriath até a sela no alto, com os Sete Portões em fila (de madeira, de pedra, de bronze, de ferro retorcido, de prata, de ouro e de aço), e desce para a planície de Tumladen. Novo nome no mapa, com ficha. Os nomes dos portões vêm dos Contos Inacabados; o lugar do desfiladeiro é desenho do Atlas.
 

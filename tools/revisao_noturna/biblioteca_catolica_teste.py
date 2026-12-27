@@ -28,9 +28,9 @@ try:
    ctx.route('http*://**/*',route)
    pg.goto(base+'#obras',wait_until='load',timeout=180000)
    k=pg.locator('#worksKind');g=pg.locator('#worksGroup');q=pg.locator('#worksSearch');d=pg.locator('#worksDetail');lst=pg.locator('#worksList')
-   k.select_option('all');assert lst.locator('button').count()==87
+   k.select_option('all');assert lst.locator('button').count()==94
    k.select_option('Livro');assert lst.locator('button').count()==48
-   k.select_option(D['SEC']);assert lst.locator('button').count()==25
+   k.select_option(D['SEC']);assert lst.locator('button').count()==32
    g.select_option(D['CAT']);assert k.input_value()==D['SEC'] and lst.locator('button').count()==11
    q.fill('Holly Ordway');assert lst.locator('button').count()==2;q.fill('')
    g.select_option(D['COMP']);assert lst.locator('button').count()==3
@@ -58,7 +58,7 @@ try:
    assert pg.locator('#worksOwnBook').is_checked()
    assert pg.locator('#worksReadStatus').input_value()=='lendo'
    assert pg.locator('#worksReadPage').input_value()=='17'
-   assert '1 de 25 fichas' in pg.locator('#worksAcervoResumo').inner_text()
+   assert '1 de 32 fichas' in pg.locator('#worksAcervoResumo').inner_text()
    pg.locator('#worksTrilhas summary').click()
    for r in D['ROUTES']:
     pg.locator('#worksTrilhaSelect').select_option(r['id'])
