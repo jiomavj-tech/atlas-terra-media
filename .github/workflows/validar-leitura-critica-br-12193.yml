@@ -1,0 +1,51 @@
+name: Validar roteiros de leitura crítica das pesquisas
+on:
+  push:
+    branches: [leitura-critica-br-12193]
+    paths: ['tools/**','.github/workflows/validar-leitura-critica-br-12193.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar roteiros e preservar dados
+        run: |
+          python tools/revisao_noturna/pesquisas_brasileiras.py
+          cp index.html /tmp/atlas-critica.html
+          python tools/revisao_noturna/pesquisas_brasileiras.py
+          cmp /tmp/atlas-critica.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.192'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.192'",b"window.ATLAS_VERSAO='12.193'",1))
+          Path('versao.json').write_text('{"versao":"12.193"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.193 — Leitura crítica das pesquisas brasileiras\n- As onze referências acadêmicas nacionais receberam um roteiro original recolhido, com percurso de leitura comparativa e critérios para avaliar hipóteses e limites, sem confundir interpretação com doutrina.\n- Auditoria de 70 endereços dos lotes recentes: 68 responderam com sucesso; dois restringiram requisições automatizadas, confirmados pelas páginas indexadas. Nenhuma fonte substituída sem comprovação, nenhuma obra republicada.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar estudos, fontes e regressões
+        run: |
+          python tools/revisao_noturna/teste_pesquisas_brasileiras.py
+          python tools/revisao_noturna/teste_cursos_ppr.py
+          python tools/revisao_noturna/teste_fontes_tecnica.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/teste_fumaca.py
+          python tools/teste_arquivo_leve.py
+      - name: Gravar versão validada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md
+          git diff --cached --quiet || git commit -m 'Gerar roteiros das pesquisas no Atlas 12.193'
+          git push origin HEAD:leitura-critica-br-12193

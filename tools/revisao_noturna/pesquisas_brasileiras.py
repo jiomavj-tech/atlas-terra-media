@@ -12,7 +12,7 @@ rows={r[0]:r for r in getconst(f,'DATA')[0]}
 S=getconst(f,'SOURCES')[0];X=getconst(f,'EXTRA_SOURCES')[0]
 assert len(D)==11 and len({r['id'] for r in D})==11
 for d in D:
-    assert set(d['ids'])<=rows.keys() and d['url'].startswith('https://')
+    assert set(d['ids'])<=rows.keys() and d['url'].startswith('https://') and d['percurso'] and d['criterio']
     key='pesquisa-'+d['id']
     S[key]=[d['autor']+' — '+d['titulo']+' ('+d['tipo']+'; leitura interpretativa em português)',d['url']]
     for study in d['ids']:
@@ -43,7 +43,7 @@ for group,items in groups.items():
     parts.append(f'<details class="apbr-grupo"><summary>{esc(group)} · {len(items)}</summary>')
     for d in items:
         buttons=''.join(f'<button type="button" data-apbr-estudo="{esc(id)}">{esc(rows[id][2])}</button>' for id in d['ids'])
-        parts.append(f'<article class="apbr-card" data-apbr-id="{esc(d["id"])}"><h4>{esc(d["titulo"])}</h4><small>{esc(d["autor"])} · {esc(d["ano"])} · {esc(d["tipo"])} · {esc(d["instituicao"])}</small><p>{esc(d["nota"])}</p><p><b>Como ler:</b> {esc(d["limite"])}</p><a href="{esc(d["url"])}" target="_blank" rel="noopener noreferrer">Consultar publicação na instituição ↗</a><details><summary>Estudos de Fé relacionados ({len(d["ids"])})</summary>{buttons}</details></article>')
+        parts.append(f'<article class="apbr-card" data-apbr-id="{esc(d["id"])}"><h4>{esc(d["titulo"])}</h4><small>{esc(d["autor"])} · {esc(d["ano"])} · {esc(d["tipo"])} · {esc(d["instituicao"])}</small><p>{esc(d["nota"])}</p><p><b>Como ler:</b> {esc(d["limite"])}</p><details class="apbr-roteiro"><summary>Roteiro de leitura crítica do Atlas</summary><p><b>Percurso:</b> {esc(d["percurso"])}</p><p><b>Critério de análise:</b> {esc(d["criterio"])}</p></details><a href="{esc(d["url"])}" target="_blank" rel="noopener noreferrer">Consultar publicação na instituição ↗</a><details><summary>Estudos de Fé relacionados ({len(d["ids"])})</summary>{buttons}</details></article>')
     parts.append('</details>')
 parts.append('''</details>
 <script id="atlas-pesquisas-br-js">

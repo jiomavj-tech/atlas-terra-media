@@ -28,7 +28,10 @@ with sync_playwright() as p:
    if group.get_attribute('open') is None:group.locator(':scope > summary').click()
    expect(card.locator('h4')).to_have_text(d['titulo'])
    assert card.locator('a[href="'+d['url']+'"]').count()==1
-   inner=card.locator('details');inner.locator('summary').click()
+   crit=card.locator('.apbr-roteiro');assert crit.get_attribute('open') is None
+   crit.locator('summary').click();expect(crit).to_contain_text(d['percurso']);expect(crit).to_contain_text(d['criterio'])
+   crit.locator('summary').click();assert crit.get_attribute('open') is None
+   inner=card.locator('details:not(.apbr-roteiro)');inner.locator('summary').click()
    for id in d['ids']:
     pg.evaluate('id=>AtlasFe.abrirEstudo(id)',id)
     expect(pg.locator('#afReaderText a[href="'+d['url']+'"]')).to_be_visible()
@@ -40,7 +43,7 @@ with sync_playwright() as p:
   pg.evaluate("AtlasLeitura.set('hobbit:1')")
   q.fill('Thais de Matos Barbosa')
   card=root.locator('[data-apbr-id="br-galadriel"]')
-  card.locator('details summary').click()
+  card.locator('details:not(.apbr-roteiro) > summary').click()
   dialogs=[]
   def no(dialog):dialogs.append(dialog.message);dialog.dismiss()
   pg.on('dialog',no)
