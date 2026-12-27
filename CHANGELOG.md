@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.172 — Amon Ereb mais visível
+- Beleriand 3D: em Amon Ereb de perto, o monte de pedras e o círculo de pedras em pé no alto da colina ficaram maiores, com o topo de capim pisado em volta, e agora se veem de longe.
+
 ## 12.171 — Portão Negro maior
 - Mapa 3D da Terra-média: o Portão Negro (Morannon) ficou maior e mais fácil de ver: a muralha agora atravessa a passagem inteira e sobe pelos morros até as Torres dos Dentes, que ficaram mais altas, com os olhos de fogo maiores; o portão de ferro e as tochas das sentinelas também cresceram.
 
