@@ -1,0 +1,52 @@
+name: Validar fontes católicas ampliadas
+on:
+  push:
+    branches: [fontes-catolicas-ampliadas-12167]
+    paths: ['tools/**','.github/workflows/validar-fontes-catolicas-ampliadas-12167.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar biblioteca e validar preservação
+        run: |
+          python tools/revisao_noturna/fontes_catolicas_ampliadas.py
+          cp index.html /tmp/atlas-fontes.html
+          python tools/revisao_noturna/fontes_catolicas_ampliadas.py
+          cmp /tmp/atlas-fontes.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.166'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.166'",b"window.ATLAS_VERSAO='12.167'",1))
+          Path('versao.json').write_text('{"versao":"12.167"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.167 — Acervo católico e leituras complementares ampliados\n- 11 documentos oficiais, patrísticos e monásticos adicionados à biblioteca de fontes católicas: 29 referências, seis grupos, 61 novas ligações explícitas em 55 estudos de Fé.\n- Leitura guiada por seções e distinção entre documentos, teologia clássica e interpretação literária; fonte complementar não comprova leitura por Tolkien.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar fontes, fichas e regressões
+        run: |
+          python tools/revisao_noturna/teste_fontes_catolicas_ampliadas.py
+          python tools/revisao_noturna/teste_fontes_catolicas.py
+          python tools/teste_fe_teologia.py
+          python tools/revisao_noturna/teste_fontes_cartas.py
+          python tools/revisao_noturna/teste_estudos_biblioteca.py
+          python tools/teste_fumaca.py
+          python tools/teste_arquivo_leve.py
+      - name: Gravar versão testada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md tools/revisao_noturna
+          git diff --cached --quiet || git commit -m 'Gerar 29 referências católicas e 61 conexões no Atlas 12.167'
+          git push origin HEAD:fontes-catolicas-ampliadas-12167

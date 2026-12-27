@@ -1,0 +1,207 @@
+[
+  {
+    "id": "salvifici-doloris",
+    "grupo": "Esperança, amor e criação",
+    "titulo": "Salvifici Doloris",
+    "autor": "São João Paulo II · 1984",
+    "natureza": "Carta apostólica",
+    "idioma": "Português",
+    "leitura": "Nos. 5–13 (sofrimento humano); 19–24 (sofrimento à luz de Cristo); 28–30 (o próximo que sofre).",
+    "ponte": "Ler a dor e a resistência na ficção sem presumir que todo sofrimento seja punição de culpa pessoal, ou que a coragem narrativa seja idêntica à participação cristã na Paixão. É uma comparação posterior à vida de Tolkien.",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html",
+    "ids": [
+      "hurin",
+      "frodo",
+      "cruz",
+      "teo-pearl",
+      "teo-tomas-esperanca"
+    ],
+    "pdf": "https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.pdf"
+  },
+  {
+    "id": "redemptoris-mater",
+    "grupo": "Fundamentos da fé",
+    "titulo": "Redemptoris Mater",
+    "autor": "São João Paulo II · 1987",
+    "natureza": "Encíclica",
+    "idioma": "Português",
+    "leitura": "Primeira parte: Maria no mistério de Cristo; terceira parte: mediação materna, especialmente nos. 38–40.",
+    "ponte": "Ler a doutrina católica sobre Maria na sua relação com Cristo. Qualidades, imagens ou intercessões de personagens ficcionais podem evocar motivos marianos, mas nenhuma personagem deve ser identificada com a Mãe de Deus. Comparação retrospectiva.",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html",
+    "ids": [
+      "varda",
+      "galadriel-maria",
+      "anunciacao",
+      "carta320",
+      "teo-galadriel-versoes"
+    ]
+  },
+  {
+    "id": "reconciliatio",
+    "grupo": "Filosofia e moral",
+    "titulo": "Reconciliatio et Paenitentia",
+    "autor": "São João Paulo II · 1984",
+    "natureza": "Exortação apostólica",
+    "idioma": "Português",
+    "leitura": "Nos. 13–18 (pecado e reconciliação); 26–31 (penitência e sacramento).",
+    "ponte": "Examinar arrependimento, reparação e possibilidade de retorno em personagens sem chamar um gesto ficcional de absolvição sacramental. Documento posterior à vida de Tolkien.",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html",
+    "ids": [
+      "boromir",
+      "saruman-perdao",
+      "thorin-perdao",
+      "carta320",
+      "teo-niggle"
+    ]
+  },
+  {
+    "id": "dives-misericordia",
+    "grupo": "Esperança, amor e criação",
+    "titulo": "Dives in Misericordia",
+    "autor": "São João Paulo II · 1980",
+    "natureza": "Encíclica",
+    "idioma": "Português",
+    "leitura": "Nos. 5–6 (filho pródigo); 13–14 (misericórdia na vida eclesial e social).",
+    "ponte": "Refletir sobre a misericórdia que não ignora a verdade ou a justiça. O leitor pode comparar a disposição de perdoar com o agir de personagens, preservando a fonte especificamente evangélica do ensinamento. Comparação posterior à vida de Tolkien.",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html",
+    "ids": [
+      "gollum",
+      "misericordia-frodo",
+      "carta246",
+      "caridade",
+      "nerd-demolidor",
+      "nerd-justiceiro"
+    ]
+  },
+  {
+    "id": "ecclesia-eucharistia",
+    "grupo": "Fundamentos da fé",
+    "titulo": "Ecclesia de Eucharistia",
+    "autor": "São João Paulo II · 2003",
+    "natureza": "Encíclica",
+    "idioma": "Português",
+    "leitura": "Nos. 11–20 (mistério da fé); 34–46 (comunhão eclesial); 53–58 (Maria e a Eucaristia).",
+    "ponte": "A Eucaristia é sacramento próprio da Igreja. O pão, a viagem e a comida partilhada na narrativa podem suscitar analogias, mas não são sacramentos. A carta 43 é um documento do autor; esta encíclica posterior não prova influência direta.",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html",
+    "ids": [
+      "lembas",
+      "miruvor",
+      "carta43",
+      "cruz",
+      "carta250"
+    ]
+  },
+  {
+    "id": "sacrosanctum",
+    "grupo": "Fundamentos da fé",
+    "titulo": "Sacrosanctum Concilium",
+    "autor": "Concílio Vaticano II · 1963",
+    "natureza": "Constituição sobre a Sagrada Liturgia",
+    "idioma": "Português",
+    "leitura": "Nos. 5–14 (natureza da liturgia); 112–121 (música sacra).",
+    "ponte": "Distinguir liturgia e oração cristã de símbolos, silêncio e canções ficcionais. Um motivo artístico relacionado à religião não implica a existência de uma liturgia católica em Arda.",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_po.html",
+    "ids": [
+      "religiao-arda",
+      "faramir-oeste",
+      "melodia-palavra",
+      "tolkien-ataremma"
+    ]
+  },
+  {
+    "id": "dignitatis",
+    "grupo": "Filosofia e moral",
+    "titulo": "Dignitatis Humanae",
+    "autor": "Concílio Vaticano II · 1965",
+    "natureza": "Declaração sobre a liberdade religiosa",
+    "idioma": "Português",
+    "leitura": "Nos. 2–4 (imunidade de coerção em matéria religiosa); 10–11 (liberdade do ato de fé).",
+    "ponte": "A liberdade na busca da verdade não é licença para dominar a consciência alheia. Compare a coerção dos poderes ficcionais à reflexão sobre dignidade e responsabilidade, sem transpor o sistema religioso de Arda para a história da Igreja.",
+    "url": "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_po.html",
+    "ids": [
+      "anel",
+      "saruman",
+      "consciencia",
+      "lei-natural",
+      "fala-negra",
+      "palavra-verdade"
+    ]
+  },
+  {
+    "id": "agostinho-doutrina",
+    "grupo": "Padres e Doutores",
+    "titulo": "A doutrina cristã (De doctrina christiana)",
+    "autor": "Santo Agostinho · sécs. IV–V",
+    "natureza": "Patrística · tradução histórica",
+    "idioma": "Inglês",
+    "leitura": "Livros I (coisas e sinais), II (sinais, línguas e interpretação) e III (ambiguidades).",
+    "ponte": "O método cristão de interpretar a Escritura distingue palavra, sentido e gênero. A análise literária de Tolkien usa distinções análogas, mas a ficção não possui o mesmo estatuto da Escritura.",
+    "url": "https://www.newadvent.org/fathers/1202.htm",
+    "ids": [
+      "lingua-mito",
+      "westron",
+      "rohan-lingua",
+      "tengwar-sinais",
+      "melodia-palavra",
+      "alegoria",
+      "teo-mythopoeia"
+    ]
+  },
+  {
+    "id": "atanasio-encarnacao",
+    "grupo": "Padres e Doutores",
+    "titulo": "Sobre a Encarnação do Verbo",
+    "autor": "Santo Atanásio de Alexandria · séc. IV",
+    "natureza": "Patrística · tradução histórica",
+    "idioma": "Inglês",
+    "leitura": "Nos. 1–10 (criação e corrupção); 20–27 (morte e vitória de Cristo).",
+    "ponte": "O Verbo encarnado na fé cristã é distinto de toda entidade ficcional. O estudo ajuda a evitar equiparar os retornos à vida narrados por Tolkien à Encarnação ou à Ressurreição de Cristo.",
+    "url": "https://www.newadvent.org/fathers/2802.htm",
+    "ids": [
+      "criacao",
+      "chama",
+      "gandalf-retorno",
+      "ressurreicao",
+      "teo-old-hope",
+      "teo-mito-evangelho"
+    ]
+  },
+  {
+    "id": "gregorio-alma",
+    "grupo": "Padres e Doutores",
+    "titulo": "Sobre a alma e a ressurreição",
+    "autor": "São Gregório de Nissa · séc. IV",
+    "natureza": "Patrística · diálogo filosófico-teológico; tradução histórica",
+    "idioma": "Inglês",
+    "leitura": "Diálogo com Macrina: natureza da alma, morte e ressurreição; comparar com CIC 988–1019.",
+    "ponte": "Serve para situar as perguntas do leitor sobre corpo, alma e eternidade. Fëa e hröa descrevem seres ficcionais; a relação cristã entre corpo e alma não se reduz a tais categorias.",
+    "url": "https://www.newadvent.org/fathers/2915.htm",
+    "ids": [
+      "finrod",
+      "fea",
+      "hroa",
+      "separacao",
+      "reencorporacao",
+      "ressurreicao",
+      "carta212"
+    ]
+  },
+  {
+    "id": "regra-bento",
+    "grupo": "Tradição monástica",
+    "titulo": "Regra de São Bento — textos e traduções",
+    "autor": "São Bento de Núrsia · séc. VI",
+    "natureza": "Regra monástica · catálogo institucional da Ordem",
+    "idioma": "Vários idiomas",
+    "leitura": "Capítulos 4 (instrumentos das boas obras), 48 (trabalho e leitura), 53 (hospitalidade), 72 (zelo).",
+    "ponte": "Usar a regra como fonte sobre disciplina, serviço e hospitalidade na tradição beneditina. Não atribuir a Tolkien uma adesão à regra monástica nem confundir comunidades fictícias com mosteiros.",
+    "url": "https://osb.org/pt-br/nossas-raizes/a-regra/textos-e-traducoes-da-regra-de-sao-bento/",
+    "ids": [
+      "sam",
+      "caridade",
+      "bem-comum",
+      "teo-ancrene",
+      "teo-niggle"
+    ]
+  }
+]
