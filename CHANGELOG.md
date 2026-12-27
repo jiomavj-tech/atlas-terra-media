@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.178 — Paredão e portas de Menegroth
+- Beleriand 3D: em Menegroth de perto, a colina das Mil Cavernas ficou mais alta e a frente virou um paredão quase em pé sobre o Esgalduin, com as portas abertas nele; a fachada ganhou uma verga com faixa dourada e duas lanternas acesas.
+
 ## 12.177 — Nomes dos reinos legíveis no modo Reinos
 - Mapa da Terra-média, modo Reinos: os nomes dos reinos agora ficam legíveis. Enquanto o modo está ligado, os nomes dos lugares saem da frente (ficam só os pontos), e nomes de reinos que se encostavam, como Erebor e Valle e o Reino da Floresta, ficam um embaixo do outro.
 
