@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.169 — Lírios nos Campos de Lis
+- Mapa 3D da Terra-média: nos Campos de Lis, os lírios amarelos que dão nome ao lugar agora aparecem em manchas pelo brejo, com mais juncos e flores, e o brilho de ouro onde Isildur caiu no Anduin ficou maior.
+
 ## 12.168 — Pesquisas acadêmicas brasileiras em português
 - Nova seção recolhida e pesquisável em Fontes católicas: 11 artigos e dissertações, fontes institucionais, autoria, leitura orientada e distinção entre pesquisa e doutrina.
 - 54 indicações em 41 fichas de Fé e navegação reversa com proteção de spoilers. Nenhum PDF redistribuído.

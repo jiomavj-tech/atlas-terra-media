@@ -47,8 +47,9 @@ lis_w=np.clip((0.08+0.05*sstep(0,20,SL)-DL)/0.025+0.5,0,1)
 wat=np.maximum(water,np.maximum(lis_w,pools))
 img=R.paint(img,np.clip(cv2.dilate(wat,np.ones((5,5),np.uint8))-wat,0,1),C(84,96,60),0.5)
 img=R.paint(img,wat,C(64,96,100)*(1+R.noise(120,3,9)[...,None]*0.05))
-fl=(R.noise(900,1,10)>1.9).astype(np.float32)*sstep(0.25,0.6,mT)*(1-wat)
-img=R.paint(img,cv2.GaussianBlur(fl,(0,0),0.6)*1.6,C(232,196,46),1.0)
+# manchas grandes de lírios amarelos, bem mais visíveis de longe (12.166)
+fl=((R.noise(900,1,10)>1.1).astype(np.float32)*0.7+0.3)*sstep(0.4,0.7,R.noise(70,3,12))*sstep(0.25,0.6,mT)*(1-wat)
+img=R.paint(img,np.clip(cv2.GaussianBlur(fl,(0,0),0.8)*1.0,0,0.6),C(236,198,44),1.0)
 reed=np.clip(1-np.abs(R.noise(500,2,11)*3),0,1)**6*sstep(0.3,0.7,mT)*(1-wat)
 img=R.paint(img,reed,C(150,146,92),0.5)
 fin=R.light(img)
@@ -60,12 +61,12 @@ n_=0
 for _ in range(20000):
     x,y=rr.uniform(R.X0+2,R.X1-2),rr.uniform(R.Y0+2,R.Y1-2)
     m_=R.at(mT,x,y);w_=R.at(wat,x,y)
-    if m_<0.4 or w_>0.3 or rr.random()>0.08: continue
+    if m_<0.4 or w_>0.3 or rr.random()>0.12: continue
     z=gz(x,y)
-    if rr.random()<0.7: M.append(['cylA',round(x,3),round(y,3),z-0.01,z+rr.uniform(0.06,0.12),0.03,0.012,5,'#7e8a48'])
-    else: M.append(['capA',round(x,3),round(y,3),z+0.02,0.025,'#e8c42e'])
+    if rr.random()<0.55: M.append(['cylA',round(x,3),round(y,3),z-0.01,z+rr.uniform(0.08,0.16),0.04,0.014,5,'#7e8a48'])
+    else: M.append(['capA',round(x,3),round(y,3),z+0.02,0.035,'#e8c42e'])
     n_+=1
-    if n_>=260: break
+    if n_>=520: break
 # o barquinho de Déagol e Sméagol, pescando no Anduin
 M.append(['boat',DEAGOL[0],DEAGOL[1],1.5,'#8a6a46','#6a4e34'])
 zb=gz(*DEAGOL)
@@ -74,7 +75,7 @@ for dy,c in ((-0.08,'#6a5a3a'),(0.1,'#5a4e36')):
 M.append(['boxA',DEAGOL[0]+0.12,DEAGOL[1]-0.08,0.003,0.003,zb+0.08,zb+0.3,0,'#4a3a2a',None])     # a vara de pesca
 # onde Isildur caiu: um brilho de ouro debaixo da água
 zi=gz(*ISILDUR)
-M.append(['discA',ISILDUR[0],ISILDUR[1],zi+0.004,0,0,0.018,[1.0,0.84,0.3,0.9]])
+M.append(['discA',ISILDUR[0],ISILDUR[1],zi+0.004,0,0,0.05,[1.0,0.84,0.3,0.9]]);M.append(['discA',ISILDUR[0],ISILDUR[1],zi+0.003,0,0,0.11,[1.0,0.84,0.3,0.25]])
 # salgueiros e amieiros nas margens mais secas
 for _ in range(20000):
     x,y=R.rng.uniform(R.X0,R.X1),R.rng.uniform(R.Y0,R.Y1)
