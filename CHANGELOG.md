@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.194 — Verga de pedra nos portões dos anões
+- Portões de Nogrod e Belegost: uma verga larga de pedra agora se apoia em cima das duas colunas, com um filete de ouro, fechando a moldura da porta.
+
 ## 12.193 — Leitura crítica das pesquisas brasileiras
 - As onze referências acadêmicas nacionais receberam um roteiro original recolhido, com percurso de leitura comparativa e critérios para avaliar hipóteses e limites, sem confundir interpretação com doutrina.
 - Auditoria de 70 endereços dos lotes recentes: 68 responderam com sucesso; dois restringiram requisições automatizadas, confirmados pelas páginas indexadas. Nenhuma fonte substituída sem comprovação, nenhuma obra republicada.
