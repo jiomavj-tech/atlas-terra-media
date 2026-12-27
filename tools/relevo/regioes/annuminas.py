@@ -96,17 +96,23 @@ M=R.MOD;rr=np.random.default_rng(4110);ST='#a8a294';SD='#8e897c'
 for k in range(26):
     if k in (5,6,13,19,20): continue
     a=0.15+k/26*math.pi*0.95;x,y=CITY[0]+math.cos(a)*2.0,CITY[1]+math.sin(a)*1.3+0.1;z=gz(x,y)
-    M.append(['boxA',x,y,0.13,0.035,z-0.05,z+rr.uniform(0.06,0.22),a+1.57,SD,None])
+    M.append(['boxA',x,y,0.14,0.06,z-0.05,z+rr.uniform(0.15,0.45),a+1.57,SD,None])
 # torres partidas, de alturas diferentes
-for (dx,dy,h) in [(-1.9,0.6,0.55),(1.8,0.9,0.4),(0.0,1.35,0.7),(-0.9,0.1,0.3),(1.0,0.2,0.25)]:
+for (dx,dy,h) in [(-1.9,0.6,1.1),(1.8,0.9,0.8),(0.0,1.35,1.3),(-0.9,0.1,0.6),(1.0,0.2,0.5)]:
     x,y=CITY[0]+dx,CITY[1]+dy;z=gz(x,y)
-    M.append(['cylA',x,y,z-0.05,z+h,0.12,0.1,8,ST])
+    M.append(['cylA',x,y,z-0.05,z+h,0.2,0.17,8,ST])
     for q in range(3): M.append(['boxA',x+rr.uniform(-0.25,0.25),y+rr.uniform(-0.25,0.25),0.05,0.03,z-0.02,z+0.04,rr.uniform(0,3),SD,None])
 # colunata de pé e colunas caídas, perto do lago
 for q in range(8):
     x,y=CITY[0]-0.7+q*0.2,CITY[1]-0.45;z=gz(x,y)
     if q in (2,5): M.append(['boxA',x,y-0.12,0.1,0.02,z,z+0.035,0.3,ST,None]);continue
-    M.append(['cylA',x,y,z,z+rr.uniform(0.12,0.3),0.025,0.022,6,ST])
+    M.append(['cylA',x,y,z,z+rr.uniform(0.25,0.55),0.04,0.035,6,ST])
+# a torre do rei no meio das ruínas, onde ficava a palantír de Annúminas, partida no alto (12.157)
+tx,ty=CITY[0]+0.2,CITY[1]+0.55;zt_=gz(tx,ty)
+M.append(['cylA',tx,ty,zt_-0.05,zt_+0.25,0.42,0.42,10,SD])
+M.append(['cylA',tx,ty,zt_+0.25,zt_+2.1,0.3,0.26,10,ST])
+for q in range(5):
+    a=q/5*6.28;M.append(['boxA',tx+math.cos(a)*0.22,ty+math.sin(a)*0.22,0.07,0.05,zt_+2.1,zt_+2.1+rr.uniform(0.1,0.4),a,ST,None])
 # restos de um cais de pedra na margem
 qx,qy=CITY[0]+0.9,CITY[1]-1.1;zq=gz(qx,qy+0.4)
 M.append(['boxA',qx,qy,0.08,0.4,zq-0.06,zq+0.03,-0.5,SD,None])
@@ -117,7 +123,7 @@ for _ in range(14000):
     sh=R.at(shore,x,y)
     if sh>0.2 and R.rng.random()<0.1: R.tree(x,y,R.rng.uniform(0.5,0.7),2,C(96,128,64)*R.rng.uniform(0.85,1.1))
     elif R.rng.random()<0.006: R.tree(x,y,R.rng.uniform(0.55,0.85),1,C(70,100,50)*R.rng.uniform(0.85,1.1))
-R.TOPS=[[CITY[0],CITY[1]+1.35,0.75,0.3]]
+R.TOPS=[[CITY[0],CITY[1]+1.35,1.4,0.5],[CITY[0]+0.2,CITY[1]+0.55,2.6,0.6]]
 R.PL={'RuinasAnnuminas':(CITY[0],CITY[1]+0.5),'LagoVesperturvo':(float(C0[0]),float(C0[1]))}
 print('nível do lago',round(L,3))
 R.save_json()
