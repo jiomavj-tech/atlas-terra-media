@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.159 — Nan Dungortheb de perto
+- Beleriand 3D: novo lugar de perto, Nan Dungortheb, o vale escuro ao pé dos paredões de Ered Gorgoroth, onde moravam as aranhas da raça de Ungoliant: chão cinzento sem vida, árvores mortas e teias claras esticadas entre elas.
+
 ## 12.158 — Pedra de Erech maior
 - Mapa 3D da Terra-média: em Erech de perto, a Pedra de Erech ficou quase do dobro do tamanho, um globo negro meio enterrado no alto do morro, como no livro, com um anel de terra batida em volta; a boca da Senda dos Mortos na encosta também ficou maior, com as duas pedras e o lintel.
 
