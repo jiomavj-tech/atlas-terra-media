@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.189 — Fontes católicas sobre técnica e dignidade
+- Radiomensagem natalina de Pio XII (1953) discutida no curso Imortalidade, Caritas in Veritate e Redemptor Hominis: fontes diretas da Santa Sé, indicações de leitura e 18 relações temáticas. A aula sobre tecnicismo agora liga ao documento original.
+- 32 documentos católicos; interpretações literárias distinguidas do Magistério, sem atribuir leitura desses textos a Tolkien.
+
 ## 12.188 — Bibliografia do curso Tolkien e a Imortalidade
 - Quatro novas fichas de referências editoriais, ligação à edição portuguesa de Pearce sem duplicá-la, uma trilha e 18 relações bibliográficas novas. O Hobbit anotado é identificado como a mesma narrativa com comentários de terceiro; manuais de línguas são reconstruções.
 - 93 fichas bibliográficas, com links institucionais ou editoriais e acesso à versão online autorizada dos cursos de língua; nenhuma cópia de livro publicada.

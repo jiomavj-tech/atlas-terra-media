@@ -1,0 +1,53 @@
+name: Validar fontes católicas de técnica e pessoa
+on:
+  push:
+    branches: [fontes-tecnica-12189]
+    paths: ['tools/**','.github/workflows/validar-fontes-tecnica-12189.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar fontes e preservar dados
+        run: |
+          python tools/revisao_noturna/fontes_tecnica.py
+          cp index.html /tmp/atlas-tecnica.html
+          python tools/revisao_noturna/fontes_tecnica.py
+          cmp /tmp/atlas-tecnica.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.188'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.188'",b"window.ATLAS_VERSAO='12.189'",1))
+          Path('versao.json').write_text('{"versao":"12.189"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.189 — Fontes católicas sobre técnica e dignidade\n- Radiomensagem natalina de Pio XII (1953) discutida no curso Imortalidade, Caritas in Veritate e Redemptor Hominis: fontes diretas da Santa Sé, indicações de leitura e 18 relações temáticas. A aula sobre tecnicismo agora liga ao documento original.\n- 32 documentos católicos; interpretações literárias distinguidas do Magistério, sem atribuir leitura desses textos a Tolkien.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar fontes, cursos e regressões
+        run: |
+          python tools/revisao_noturna/teste_fontes_tecnica.py
+          python tools/revisao_noturna/teste_fontes_catolicas.py
+          python tools/revisao_noturna/teste_fontes_catolicas_ampliadas.py
+          python tools/revisao_noturna/teste_cursos_ppr.py
+          python tools/revisao_noturna/teste_pesquisas_brasileiras.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/teste_fumaca.py
+          python tools/teste_arquivo_leve.py
+      - name: Gravar versão validada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md tools/revisao_noturna/fontes_catolicas.json
+          git diff --cached --quiet || git commit -m 'Gerar fontes católicas sobre técnica no Atlas 12.189'
+          git push origin HEAD:fontes-tecnica-12189

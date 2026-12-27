@@ -10,7 +10,7 @@ for d in D:
     item={k:v for k,v in d.items() if k!='ids'}
     if item['id'] not in prev: rows.append(item)
     else: assert prev[item['id']]==item
-assert len(rows)==29 and len({r['id'] for r in rows})==29
+assert len(rows) in (29,32) and len({r['id'] for r in rows})==len(rows)
 F.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 # Atualiza o gerador existente: contagem visível e seis grupos sem simplificar a fonte.
 g=HERE/'fontes_catolicas.py';s=g.read_text()
