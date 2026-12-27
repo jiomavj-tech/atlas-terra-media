@@ -10,8 +10,10 @@ f= S[a:b]
 faith={r[0] for r in json.loads(re.search(r'const DATA=(.*?);\n',f,re.S)[1])}
 studies={r['id'] for r in json.loads((BASE/'estudos.json').read_text())}
 books={'historybook'}
-for name in ['BIBLIO_V2','BIBLIO_NOTURNA','BIBLIO_ACADEMICA_NOTURNA','BIBLIO_CATOLICA_NOTURNA']:
- books|={r['id'] for r in json.loads(re.search('const '+name+r'=(\[.*?\]);',S,re.S)[1])}
+for name in ['BIBLIO_V2','BIBLIO_NOTURNA','BIBLIO_ACADEMICA_NOTURNA','BIBLIO_CATOLICA_NOTURNA','BIBLIO_BRASILEIRA']:
+ match=re.search('const '+name+r'=(\[.*?\]);',S,re.S)
+ if match: books|={r['id'] for r in json.loads(match[1])}
+ else: assert name=='BIBLIO_BRASILEIRA'
 assert set(D['fe'])<=faith and set(D['estudo'])<=studies
 for group in D.values():
  for ids in group.values():assert len(ids)==len(set(ids)) and set(ids)<=books
