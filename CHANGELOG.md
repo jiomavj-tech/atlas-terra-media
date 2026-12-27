@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.166 — Roteiros de leitura de obras complementares
+- Oito estudos originais de livros: Filhos de Húrin, Beren e Lúthien, Gondolin, Númenor, Natureza, Bombadil, Contos Inacabados e História da Terra-média. 21 roteiros em seis trilhas, 14 novas referências e 28 ligações bibliográficas adicionais.
+- Busca, progresso local, compartilhamento e conexões inversas preservados; sem transcrições protegidas.
+
 ## 12.165 — Fano-da-Colina mais visível
 - Mapa 3D da Terra-média: o Fano-da-Colina ficou mais visível de perto: os homens-Púkel nas curvas da estrada, a fila dupla de pedras erguidas, as tendas de Rohan e o pavilhão do rei com estandarte verde ficaram maiores, e a Porta Escura no Dwimorberg ficou mais alta, com a pedra de aviso na frente.
 
