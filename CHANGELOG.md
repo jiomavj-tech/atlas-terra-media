@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.156 — Ruínas de Amon Sûl maiores
+- Mapa 3D da Terra-média: no Topo do Vento de perto, as ruínas de Amon Sûl ficaram maiores: o anel de pedras da velha torre e o muro externo têm quase o dobro do tamanho, com pedras mais altas, num alto achatado mais largo, e a clareira em volta ficou sem árvores.
+
 ## 12.155 — Salões de Thranduil maiores
 - Mapa 3D da Terra-média: nos Salões de Thranduil de perto, a colina dos salões ficou maior e com o alto de gramado ralo, para aparecer no meio da mata; os portões de pedra têm o dobro do tamanho, com face talhada, ombreiras, verga e as folhas abertas, e a ponte sobre o rio ficou mais larga.
 
