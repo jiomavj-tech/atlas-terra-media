@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.171 — Portão Negro maior
+- Mapa 3D da Terra-média: o Portão Negro (Morannon) ficou maior e mais fácil de ver: a muralha agora atravessa a passagem inteira e sobe pelos morros até as Torres dos Dentes, que ficaram mais altas, com os olhos de fogo maiores; o portão de ferro e as tochas das sentinelas também cresceram.
+
 ## 12.170 — Nan Elmoth de perto
 - Beleriand 3D: novo lugar de perto, Nan Elmoth, a floresta mais escura de Beleriand: árvores altas e cerradas, de copa escura, e numa clareira a casa de pedra de Eöl e a forja, com a brasa acesa.
 
