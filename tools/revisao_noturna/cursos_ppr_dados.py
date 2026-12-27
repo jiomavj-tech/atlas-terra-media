@@ -26,3 +26,6 @@ ROWS=[
  rec('imm',5,'Os Anéis de Poder','os-aneis-de-poder','Arte e responsabilidade','Leia a escolha de um artífice e identifique o objetivo, o método e as consequências do seu trabalho. Compare a busca de beleza com o desejo de controle.',['aule','anel','feanor']),
  rec('imm',6,'Pio XII e os perigos do tecnicismo','pio-xii-e-os-perigos-do-tecnicismo','Ética dos meios técnicos','Escolha uma tecnologia cotidiana. Em que situação ela favorece a dignidade das pessoas e em que situação poderia contrariá-la? Registre um critério prático de uso responsável.',['meios-fins','saruman','bem-comum'],True),
 ]
+
+# Documento discutido na aula, consultado na edição oficial da Santa Sé.
+ROWS[-1]['documento']={'url':'https://www.vatican.va/content/pius-xii/es/speeches/1953/documents/hf_p-xii_spe_19531224_che-abitava.html','rotulo':'Documento original discutido: radiomensagem de Natal de 1953 (Santa Sé, espanhol)'}

@@ -1,0 +1,24 @@
+[
+  {
+    "id":"pio12-tecnica1953","grupo":"Filosofia e moral","titulo":"Il popolo, che abitava — radiomensagem de Natal de 1953","autor":"Venerável Pio XII · 24/12/1953","natureza":"Radiomensagem pontifícia","idioma":"Espanhol (HTML); original italiano (PDF)",
+    "leitura":"Leia as considerações sobre o valor da técnica e o risco de convertê-la em visão exclusiva da realidade, especialmente a relação entre produtividade, trabalho, descanso e vida espiritual.",
+    "ponte":"O progresso técnico pode servir à pessoa; o problema moral aparece quando eficiência passa a determinar todos os fins. Compare com a busca de domínio em Saruman e Sauron e com o exercício responsável da arte em Aulë. É o documento discutido na aula de Pio XII do curso Imortalidade; não há, aqui, prova de que Tolkien o tenha lido.",
+    "url":"https://www.vatican.va/content/pius-xii/es/speeches/1953/documents/hf_p-xii_spe_19531224_che-abitava.html",
+    "pdf":"https://www.vatican.va/content/pius-xii/it/speeches/1953/documents/hf_p-xii_spe_19531224_che-abitava.pdf",
+    "ids":["saruman","soberba","aule","meios-fins","bem-comum","lei-natural"]
+  },
+  {
+    "id":"caritas-in-veritate","grupo":"Filosofia e moral","titulo":"Caritas in Veritate","autor":"Bento XVI · 2009","natureza":"Encíclica","idioma":"Português",
+    "leitura":"Capítulo VI, nos. 68–77: desenvolvimento, responsabilidade humana, autonomia da técnica e dimensão espiritual da pessoa.",
+    "ponte":"A técnica ajuda a vencer limitações materiais, mas deve permanecer subordinada ao desenvolvimento integral da pessoa. Um instrumento eficaz não torna automaticamente correto o objetivo de seu uso. A comparação com os artefatos de Arda é retrospectiva, não uma influência histórica sobre Tolkien.",
+    "url":"https://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html",
+    "ids":["saruman","aule","anel","meios-fins","bem-comum","caridade"]
+  },
+  {
+    "id":"redemptor-hominis","grupo":"Filosofia e moral","titulo":"Redemptor Hominis","autor":"São João Paulo II · 1979","natureza":"Encíclica","idioma":"Português",
+    "leitura":"Nos. 14–16, em particular o n. 15, sobre o homem ameaçado pelas próprias realizações e a prioridade ética.",
+    "ponte":"O critério de progresso não é somente a potência de produzir ou controlar, mas o quanto a realização humana serve à dignidade da pessoa. Use a distinção para examinar os meios de domínio e a responsabilidade de quem governa em Arda. Documento posterior à vida do escritor.",
+    "url":"https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html",
+    "ids":["saruman","anel","meios-fins","justica","bem-comum","soberba"]
+  }
+]

@@ -41,6 +41,7 @@ jobs:
           python tools/revisao_noturna/teste_fontes_catolicas_ampliadas.py
           python tools/revisao_noturna/teste_pesquisas_brasileiras.py
           python tools/revisao_noturna/teste_cursos_ppr.py
+          python tools/revisao_noturna/teste_fontes_tecnica.py
           python tools/revisao_noturna/teste_estudos_fontes.py
           python tools/revisao_noturna/teste_estudos_contos.py
           python tools/revisao_noturna/teste_estudos_busca.py

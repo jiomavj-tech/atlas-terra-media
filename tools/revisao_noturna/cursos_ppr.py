@@ -41,7 +41,9 @@ for c,title,url in D['COURSES']:
  for r in group:
   btns=''.join(f'<button type="button" data-appr-estudo="{esc(id)}">{esc(faith[id][2])}</button>' for id in r['ids'])
   access='Acesso livre na origem' if r['livre'] else 'Conteúdo exclusivo para alunos'
-  parts.append(f'<article data-appr-id="{esc(r["id"])}"><h4>{r["numero"]:02d}. {esc(r["titulo"])}</h4><p><small>{esc(r["tema"])} · {access}</small></p><a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">Abrir aula oficial ↗</a><details><summary>Exercício original do Atlas e estudos relacionados</summary><p>{esc(r["atividade"])}</p>{btns}</details></article>')
+  doc=r.get('documento')
+  official=f'<p><a href="{esc(doc["url"])}" target="_blank" rel="noopener noreferrer">{esc(doc["rotulo"])} ↗</a></p>' if doc else ''
+  parts.append(f'<article data-appr-id="{esc(r["id"])}"><h4>{r["numero"]:02d}. {esc(r["titulo"])}</h4><p><small>{esc(r["tema"])} · {access}</small></p><a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">Abrir aula oficial ↗</a>{official}<details><summary>Exercício original do Atlas e estudos relacionados</summary><p>{esc(r["atividade"])}</p>{btns}</details></article>')
  parts.append('</details>')
 parts.append('''</details>
 <script id="atlas-cursos-ppr-js">
