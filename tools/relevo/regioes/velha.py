@@ -38,13 +38,13 @@ for k in range(10):
     a=k/10*6.28;M.append(['cylA',WILLOW[0]+0.05+math.cos(a)*0.5,WILLOW[1]+math.sin(a)*0.5,zw+0.1,zw+0.72,0.012,0.02,4,'#8a9a50'])
 # a casa de Tom Bombadil: baixa, de pedra, com telhado de palha e luz amarela nas janelas
 zt=gz(*TOM)
-M.append(['house',TOM[0],TOM[1],0.5,0.26,0.2,'#d8cdb0','#a89050',0.2])
-M.append(['house',TOM[0]+0.3,TOM[1]-0.18,0.24,0.18,1.77,'#d8cdb0','#a89050',0.16])
-for k in range(4): M.append(['discA',TOM[0]-0.18+k*0.12,TOM[1]+0.135,zt+0.1,0,1,0.022,[1.0,0.85,0.4,1.0]])
-M.append(['cyl',TOM[0]-0.15,TOM[1]-0.05,0.2,0.42,0.03,0.03,6,'#8a7a66'])
+M.append(['house',TOM[0],TOM[1],0.8,0.42,0.2,'#d8cdb0','#a89050',0.32])   # maior, para se ver (12.183)
+M.append(['house',TOM[0]+0.48,TOM[1]-0.29,0.38,0.29,1.77,'#d8cdb0','#a89050',0.26])
+for k in range(4): M.append(['discA',TOM[0]-0.29+k*0.19,TOM[1]+0.215,zt+0.16,0,1,0.034,[1.0,0.85,0.4,1.0]])
+M.append(['cyl',TOM[0]-0.24,TOM[1]-0.08,0.32,0.66,0.045,0.045,6,'#8a7a66'])
 for k in range(14):
-    a=k/14*6.28;x,y=TOM[0]+math.cos(a)*0.62,TOM[1]+math.sin(a)*0.5
-    M.append(['capA',x,y,gz(x,y)+0.03,0,0.03,6,['#f2e04a','#f0f0f0','#e86a7a','#7a9af0'][k%4]])
+    a=k/14*6.28;x,y=TOM[0]+math.cos(a)*0.98,TOM[1]+math.sin(a)*0.8
+    M.append(['capA',x,y,gz(x,y)+0.03,0,0.045,6,['#f2e04a','#f0f0f0','#e86a7a','#7a9af0'][k%4]])
 # o lago dos lírios de Fruta d'Ouro
 M.append(['capA',TOM[0]-0.5,TOM[1]+0.45,gz(TOM[0]-0.5,TOM[1]+0.45)+0.02,0,0.14,10,[0.4,0.6,0.7,0.2]])
 for k in range(5): M.append(['capA',TOM[0]-0.5+math.cos(k*1.3)*0.08,TOM[1]+0.45+math.sin(k*1.3)*0.08,gz(TOM[0]-0.5,TOM[1]+0.45)+0.03,0,0.018,5,'#f8f8f0'])
