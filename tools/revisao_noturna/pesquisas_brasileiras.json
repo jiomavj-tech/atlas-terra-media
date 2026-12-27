@@ -16,7 +16,9 @@
       "frodo",
       "aragorn-cura",
       "caridade"
-    ]
+    ],
+    "percurso": "Escolha duas cenas de acolhimento já lidas em O Senhor dos Anéis. Compare o que os hóspedes necessitam, a resposta do anfitrião e o que muda no percurso. Leia a análise de Motta sobre as funções simbólicas e procure a sustentação de cada aproximação com os três ofícios de Cristo.",
+    "criterio": "A cena continua compreensível sem a leitura religiosa? A interpretação acrescenta sentido sem transformar a conduta de Gandalf, Frodo ou Aragorn em exercício literal de um sacramento?"
   },
   {
     "id": "br-virtudes",
@@ -36,7 +38,9 @@
       "temperanca",
       "hurin",
       "beren"
-    ]
+    ],
+    "percurso": "Leia a exposição das virtudes cardeais na dissertação e consulte o Catecismo, §§1805–1809. Escolha quatro decisões de personagens do Silmarillion que já conheça e compare a intenção, a escolha e a consequência; procure também um exemplo de falha.",
+    "criterio": "Uma ação corajosa pode não ser prudente ou justa. Distinga virtude moral de habilidade e evite afirmar que a crença pessoal do autor seja demonstrada por uma semelhança isolada."
   },
   {
     "id": "br-alegoria",
@@ -55,7 +59,9 @@
       "carta144",
       "subcriacao",
       "teo-mythopoeia"
-    ]
+    ],
+    "percurso": "Compare o prefácio da segunda edição de O Senhor dos Anéis com a carta 142. Procure no artigo o tratamento da relação entre significado literário e liberdade do leitor. Formule duas interpretações coerentes do mesmo símbolo.",
+    "criterio": "A segunda interpretação é compatível com o texto? Explique a diferença entre significado pretendido pelo autor, analogia e aplicação feita pelo leitor, sem entender liberdade como licença para qualquer interpretação."
   },
   {
     "id": "br-natureza",
@@ -74,7 +80,9 @@
       "arda-maculada",
       "arda-curada",
       "saruman"
-    ]
+    ],
+    "percurso": "Leia a Ainulindalë e a Valaquenta antes do artigo. Identifique quais recursos narrativos fazem o mundo criado parecer carregado de sentido; compare a leitura fenomenológica com o ensinamento cristão sobre a criação. Consulte a errata no periódico.",
+    "criterio": "Reconheça a diferença entre investigar a experiência do sagrado em um texto e afirmar que toda a natureza seja divina. A referência a Eliade é um recurso metodológico do pesquisador, não evidência automática de influência direta."
   },
   {
     "id": "br-germanico",
@@ -93,7 +101,9 @@
       "teo-orfeo",
       "teo-faerie-realismo",
       "dom-homens"
-    ]
+    ],
+    "percurso": "Compare o tratamento da coragem e da mortalidade em Beowulf e em uma passagem de Tolkien, com o ensaio de Tolkien sobre Beowulf como contexto. Verifique como Lopes situa a tensão entre tradições germânicas e cristãs.",
+    "criterio": "Uma imagem de origem pré-cristã pode receber novo sentido literário. Identifique o que é fonte histórica documentada, semelhança estrutural, ou hipótese interpretativa; não use a história dos povos germânicos como substituto da teologia."
   },
   {
     "id": "br-sacrificio",
@@ -112,7 +122,9 @@
       "gandalf",
       "frodo",
       "gandalf-retorno"
-    ]
+    ],
+    "percurso": "Depois de terminar o romance, faça uma tabela dos atos custosos realizados por Gandalf, Frodo e Aragorn: bem buscado, liberdade, limite humano e efeito sobre outros. Compare com os três ofícios de Cristo e o tema da Paixão estudados pela autora.",
+    "criterio": "Na doutrina católica o sacrifício de Cristo é único; o paralelo narrativo não atribui eficácia redentora divina a personagens. Explique onde a comparação esclarece e onde não se aplica."
   },
   {
     "id": "br-intertexto",
@@ -130,7 +142,9 @@
       "alegoria",
       "teo-mito-evangelho",
       "carta142"
-    ]
+    ],
+    "percurso": "Selecione uma relação entre uma passagem bíblica e uma passagem de Tolkien discutida no artigo. Registre a edição e o contexto de ambas; observe se há citação, alusão, motivo comum ou uma analogia construída pelo pesquisador.",
+    "criterio": "Verifique se o elo depende apenas de uma palavra partilhada ou de um conjunto de evidências. Separe leitura intertextual de intenção autoral comprovada e não leia a narrativa ficcional como Escritura."
   },
   {
     "id": "br-galadriel",
@@ -148,7 +162,9 @@
       "galadriel-maria",
       "carta320",
       "teo-galadriel-versoes"
-    ]
+    ],
+    "percurso": "Leia a comparação proposta entre motivos marianos e Galadriel, a carta 320 e os estudos sobre as versões da personagem. Compare uma imagem de acolhimento ou de sabedoria com a natureza das invocações marianas na tradição católica.",
+    "criterio": "O artigo faz leitura simbólica e histórica de uma personagem que passou por versões diversas. Separe analogia estética, penitência ficcional e o ensino da Igreja sobre Maria; a personagem não pode representar literalmente toda invocação."
   },
   {
     "id": "br-mal",
@@ -167,7 +183,9 @@
       "saruman-perdao",
       "teo-orcs-bem",
       "arda-maculada"
-    ]
+    ],
+    "percurso": "Após concluir O Retorno do Rei, compare o regresso ao Condado no livro e na adaptação cinematográfica. Use a hipótese do artigo para discutir a importância do episódio na composição do romance: o que o retorno revela sobre a responsabilidade dos personagens?",
+    "criterio": "Não reduza o mal a uma aparência assustadora ou a uma força exterior. Examine a cooperação das vontades, o uso de poder e as escolhas morais; diferencie o argumento dos autores do que o texto efetivamente afirma."
   },
   {
     "id": "br-amizade",
@@ -186,7 +204,9 @@
       "bem-comum",
       "eucatastrofe",
       "lewis"
-    ]
+    ],
+    "percurso": "Compare os livros VIII–IX da Ética a Nicômaco e a Suma Teológica, II-II, questão 23, com a análise de Casagrande. Escolha dois momentos da amizade entre personagens que mostrem motivos distintos para a ajuda; confronte, quando possível, livro e filme.",
+    "criterio": "Uma relação de utilidade, uma relação agradável e a amizade fundada no bem não são necessariamente a mesma coisa. Distinga a virtude aristotélica e a caridade teologal e explique se a adaptação reforça ou altera sua percepção."
   },
   {
     "id": "br-contos",
@@ -205,6 +225,8 @@
       "subcriacao",
       "teo-mythopoeia",
       "teo-mito-evangelho"
-    ]
+    ],
+    "percurso": "Leia Sobre Histórias de Fadas de Tolkien e os ensaios Sobre Histórias de Lewis. Siga a comparação de Rocha, escolhendo um exemplo de cada universo e examinando o que o maravilhoso permite perceber sobre a experiência cotidiana.",
+    "criterio": "Não atribua aos dois autores uma teoria única. Separe sua reflexão sobre o gênero, a função social proposta pelo pesquisador e os exemplos concretos das histórias; o efeito sobre o leitor não é determinado apenas pela presença de magia."
   }
 ]
