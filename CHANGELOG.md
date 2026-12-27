@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.165 — Fano-da-Colina mais visível
+- Mapa 3D da Terra-média: o Fano-da-Colina ficou mais visível de perto: os homens-Púkel nas curvas da estrada, a fila dupla de pedras erguidas, as tendas de Rohan e o pavilhão do rei com estandarte verde ficaram maiores, e a Porta Escura no Dwimorberg ficou mais alta, com a pedra de aviso na frente.
+
 ## 12.164 — Estolad de perto
 - Beleriand 3D: novo lugar de perto, Estolad, a terra do acampamento dos primeiros Homens: três aldeias de cabanas de madeira e tendas, com fogueiras no meio, terreiros e campos lavrados em faixas em volta.
 

@@ -50,25 +50,25 @@ R.save_tex(fin)
 M=R.MOD;zf=gz(*FIRI)
 # os homens-Púkel: estátuas atarracadas em cada curva da estrada
 for (x,y) in ZZ[1:-1]:
-    z=gz(x,y);M.append(['blobA',x+0.08,y,z-0.02,[[0.05,0],[0.06,0.06],[0.04,0.11],[0.045,0.14],[0,0.18]],6,'#8a867a'])
+    z=gz(x,y);M.append(['blobA',x+0.1,y,z-0.03,[[0.1,0],[0.12,0.12],[0.08,0.22],[0.09,0.28],[0,0.36]],6,'#8a867a'])   # maiores (12.165)
 # a fila dupla de pedras erguidas atravessando o campo até o Dimholt
 for k in range(12):
     t=k/11;x,y=FIRI[0]-0.7+1.5*t,FIRI[1]+0.25*t
-    for s_ in (-1,1): M.append(['cylA',x,y+s_*0.09,gz(x,y)-0.03,gz(x,y)+0.2,0.022,0.015,5,'#8e8a80'])
+    for s_ in (-1,1): M.append(['cylA',x,y+s_*0.12,gz(x,y)-0.03,gz(x,y)+0.42,0.045,0.03,5,'#8e8a80'])
 # o acampamento de Rohan: tendas e o pavilhão do rei
 for q in range(34):
     x,y=FIRI[0]+R.rng.uniform(-0.8,0.8),FIRI[1]+R.rng.uniform(-1.2,1.2)
     if abs(y-FIRI[1]-0.1)<0.22: continue
-    M.append(['blobA',x,y,zf-0.01,[[0.07,0],[0.05,0.06],[0,0.11]],5,['#e8e0c8','#d8ceb0','#c8bea0'][q%3]])
-M.append(['blobA',FIRI[0]-0.2,FIRI[1]-0.45,zf-0.01,[[0.14,0],[0.11,0.1],[0,0.2]],8,'#f0ead8']);M.append(['cylA',FIRI[0]-0.2,FIRI[1]-0.45,zf+0.2,zf+0.4,0.006,0.006,4,'#3a6a3a'])
+    M.append(['blobA',x,y,zf-0.01,[[0.12,0],[0.09,0.1],[0,0.2]],5,['#e8e0c8','#d8ceb0','#c8bea0'][q%3]])
+M.append(['blobA',FIRI[0]-0.2,FIRI[1]-0.45,zf-0.01,[[0.24,0],[0.19,0.17],[0,0.34]],8,'#f0ead8']);M.append(['cylA',FIRI[0]-0.2,FIRI[1]-0.45,zf+0.34,zf+0.7,0.01,0.01,4,'#3a6a3a']);M.append(['boxA',FIRI[0]-0.13,FIRI[1]-0.45,0.06,0.004,zf+0.56,zf+0.68,0,'#2f6a34',None])
 # o Dimholt (bosque escuro), a pedra de aviso e a Porta Escura
 for q in range(46):
     t=R.rng.uniform(0.15,0.9);x=FIRI[0]+0.8+(DOOR[0]-FIRI[0]-0.8)*t;y=FIRI[1]+(DOOR[1]-FIRI[1])*t+R.rng.choice([-1,1])*R.rng.uniform(0.2,0.42)
     R.tree(x,y,R.rng.uniform(0.55,0.85),0,C(22,40,30))
-WS=(DOOR[0]-1.0,DOOR[1]-0.25);M.append(['cylA',WS[0],WS[1],gz(*WS)-0.03,gz(*WS)+0.4,0.04,0.025,5,'#6e6a62'])
+WS=(DOOR[0]-1.0,DOOR[1]-0.25);M.append(['cylA',WS[0],WS[1],gz(*WS)-0.03,gz(*WS)+0.7,0.07,0.045,5,'#6e6a62'])
 zd=gz(DOOR[0]-0.15,DOOR[1])
-M.append(['boxA',DOOR[0],DOOR[1],0.03,0.22,zd-0.1,zd+0.75,0,'#5a5650','#4a4640'])
-M.append(['boxA',DOOR[0]-0.035,DOOR[1],0.008,0.1,zd,zd+0.5,0,'#050505',None]);M.append(['discA',DOOR[0]-0.045,DOOR[1],zd+0.5,-1,0,0.1,'#050505'])
+M.append(['boxA',DOOR[0],DOOR[1],0.05,0.36,zd-0.1,zd+1.1,0,'#5a5650','#4a4640'])
+M.append(['boxA',DOOR[0]-0.055,DOOR[1],0.01,0.17,zd,zd+0.75,0,'#050505',None]);M.append(['discA',DOOR[0]-0.068,DOOR[1],zd+0.75,-1,0,0.17,'#050505'])
 for _ in range(9000):
     x,y=R.rng.uniform(R.X0,R.X1),R.rng.uniform(R.Y0,R.Y1)
     if R.at(water,x,y)>0.05 or R.at(roadm,x,y)>0.05 or R.at(rk,x,y)>0.45 or math.hypot((x-FIRI[0])/1.2,(y-FIRI[1])/1.7)<1: continue
