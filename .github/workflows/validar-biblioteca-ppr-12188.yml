@@ -1,0 +1,53 @@
+name: Validar bibliografia do curso Imortalidade
+on:
+  push:
+    branches: [biblioteca-ppr-12188]
+    paths: ['tools/**','.github/workflows/validar-biblioteca-ppr-12188.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar biblioteca e preservar dados
+        run: |
+          python tools/revisao_noturna/biblioteca_ppr.py
+          cp index.html /tmp/atlas-ppr-bib.html
+          python tools/revisao_noturna/biblioteca_ppr.py
+          cmp /tmp/atlas-ppr-bib.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.187'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.187'",b"window.ATLAS_VERSAO='12.188'",1))
+          Path('versao.json').write_text('{"versao":"12.188"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.188 — Bibliografia do curso Tolkien e a Imortalidade\n- Quatro novas fichas de referências editoriais, ligação à edição portuguesa de Pearce sem duplicá-la, uma trilha e 18 relações bibliográficas novas. O Hobbit anotado é identificado como a mesma narrativa com comentários de terceiro; manuais de línguas são reconstruções.\n- 93 fichas bibliográficas, com links institucionais ou editoriais e acesso à versão online autorizada dos cursos de língua; nenhuma cópia de livro publicada.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar biblioteca e regressões
+        run: |
+          python tools/revisao_noturna/teste_biblioteca_ppr.py
+          python tools/revisao_noturna/biblioteca_catolica_teste.py
+          python tools/revisao_noturna/biblioteca_academica_teste.py
+          python tools/revisao_noturna/teste_biblioteca_brasileira.py
+          python tools/revisao_noturna/teste_estudos_biblioteca.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/teste_fumaca.py
+          python tools/teste_arquivo_leve.py
+      - name: Gravar versão validada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md tools/revisao_noturna/estudos_biblioteca.json
+          git diff --cached --quiet || git commit -m 'Gerar bibliografia de Tolkien e a Imortalidade no Atlas 12.188'
+          git push origin HEAD:biblioteca-ppr-12188

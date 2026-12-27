@@ -73,6 +73,7 @@ jobs:
         run: |
           python tools/revisao_noturna/biblioteca_catolica_teste.py
           python tools/revisao_noturna/teste_biblioteca_brasileira.py
+          python tools/revisao_noturna/teste_biblioteca_ppr.py
       - name: Bibliografia acadêmica/artística e estudos de terceiros
         run: python tools/revisao_noturna/biblioteca_academica_teste.py
       - name: Biblioteca complementar e acervo (offline 360/400 px)

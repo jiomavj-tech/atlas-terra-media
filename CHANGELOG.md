@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.188 — Bibliografia do curso Tolkien e a Imortalidade
+- Quatro novas fichas de referências editoriais, ligação à edição portuguesa de Pearce sem duplicá-la, uma trilha e 18 relações bibliográficas novas. O Hobbit anotado é identificado como a mesma narrativa com comentários de terceiro; manuais de línguas são reconstruções.
+- 93 fichas bibliográficas, com links institucionais ou editoriais e acesso à versão online autorizada dos cursos de língua; nenhuma cópia de livro publicada.
+
 ## 12.187 — Braseiros nos portões dos anões
 - Portões de Nogrod e Belegost: dois braseiros acesos no pátio, dos lados da porta.
 - A porta escura e a moldura saem um pouco mais da rocha, para não sumir quando o portão é visto de lado.

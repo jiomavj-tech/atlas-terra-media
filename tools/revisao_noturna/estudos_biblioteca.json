@@ -70,7 +70,8 @@
     ],
     "alegoria": [
       "lotr",
-      "lettersbook"
+      "lettersbook",
+      "ppr_drout"
     ],
     "bombadil": [
       "lotr",
@@ -187,7 +188,9 @@
     "filologo": [
       "monstersbook",
       "study_shippey",
-      "br_explicando"
+      "br_explicando",
+      "ppr_drout",
+      "ppr_annotated"
     ],
     "carta43": [
       "lettersbook",
@@ -210,11 +213,16 @@
     ],
     "lingua-mito": [
       "secretvicebook",
-      "br_explicando"
+      "br_explicando",
+      "ppr_drout",
+      "ppr_quenya",
+      "ppr_sindarin"
     ],
     "secret-vice": [
       "secretvicebook",
-      "monstersbook"
+      "monstersbook",
+      "ppr_quenya",
+      "ppr_sindarin"
     ],
     "westron": [
       "lotr"
@@ -223,7 +231,8 @@
       "lotr"
     ],
     "tengwar-sinais": [
-      "lotr"
+      "lotr",
+      "ppr_sindarin"
     ],
     "addisons-walk": [
       "study_inklings",
@@ -276,7 +285,8 @@
     ],
     "teo-bilbo-boecio": [
       "hobbit",
-      "faith_bilbo"
+      "faith_bilbo",
+      "ppr_annotated"
     ],
     "teo-tomas-esperanca": [
       "lotr",
@@ -320,7 +330,8 @@
   "estudo": {
     "leitura-atenta": [
       "hobbit",
-      "lotr"
+      "lotr",
+      "ppr_annotated"
     ],
     "genero": [
       "hobbit",
@@ -342,13 +353,19 @@
       "lotr",
       "monstersbook",
       "secretvicebook",
-      "br_explicando"
+      "br_explicando",
+      "ppr_drout",
+      "ppr_quenya",
+      "ppr_sindarin"
     ],
     "variantes-dialetais": [
-      "lotr"
+      "lotr",
+      "ppr_sindarin",
+      "ppr_quenya"
     ],
     "retraducoes": [
-      "hobbit"
+      "hobbit",
+      "ppr_annotated"
     ],
     "medievo": [
       "monstersbook",
@@ -362,7 +379,8 @@
     ],
     "editor": [
       "unfinished",
-      "historybook"
+      "historybook",
+      "ppr_annotated"
     ],
     "cronologia": [
       "lotr",
