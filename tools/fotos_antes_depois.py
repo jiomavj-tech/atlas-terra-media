@@ -5,7 +5,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 RAIZ = Path(__file__).resolve().parent.parent
 IDX, OUT = sys.argv[1], Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
-VISTAS = {'gondolin_portoes': (266.3, 255.9, 60.0, 50, 225), 'menegroth': (431.0, 375.0, 60.0, 50, 240), 'nargothrond': (223.0, 446.0, 70.0, 45, 60)}
+VISTAS = {'angband': (384.0, 80.0, 35.0, 50, 0), 'angband2': (384.0, 78.0, 22.0)}
 class Calado(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), partial(Calado, directory=str(RAIZ)))
