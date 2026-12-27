@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.157 — Ruínas de Annúminas maiores
+- Mapa 3D da Terra-média: em Annúminas de perto, as ruínas ficaram maiores e mais altas: a muralha em arco, as torres partidas e a colunata têm quase o dobro da altura, e no meio surgiu a torre do rei, partida no alto, onde ficava a palantír da cidade.
+
 ## 12.156 — Ruínas de Amon Sûl maiores
 - Mapa 3D da Terra-média: no Topo do Vento de perto, as ruínas de Amon Sûl ficaram maiores: o anel de pedras da velha torre e o muro externo têm quase o dobro do tamanho, com pedras mais altas, num alto achatado mais largo, e a clareira em volta ficou sem árvores.
 
