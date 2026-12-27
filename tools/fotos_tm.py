@@ -34,5 +34,12 @@ with sync_playwright() as p:
             pg.evaluate("c=>AtlasMapa3D.setCam(c)", c); pg.wait_for_timeout(900)
         pg.screenshot(path=str(OUT / f"{i:02d}-{nome}.png"))
         print(i, nome)
+    import os
+    if os.path.exists('tm_vistas.json'):
+        for nome, x, y, zm, t, hd in json.load(open('tm_vistas.json')):
+            c = {"x": x, "y": y, "z": zf*zm, "t": t, "h": hd}
+            for _ in range(8):
+                pg.evaluate("c=>AtlasMapa3D.setCam(c)", c); pg.wait_for_timeout(900)
+            pg.screenshot(path=str(OUT / f"v-{nome}.png")); print(nome)
     nav.close()
 srv.shutdown()
