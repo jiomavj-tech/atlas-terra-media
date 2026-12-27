@@ -22,7 +22,7 @@ with sync_playwright() as p:
         pg.locator('#atlasNavTabs').get_by_text('Fontes católicas',exact=True).click()
         expect(pg.locator('body')).to_have_attribute('data-view','atlasFontes')
         box=pg.locator('#atlasFontesCatolicas');expect(box).to_be_visible()
-        assert box.locator('.af-cat-grupo').count()==5
+        assert box.locator('.af-cat-grupo').count()==len({x['grupo'] for x in rows})
         assert box.locator('article[data-fonte-catolica]').count()==len(rows)
         for x in rows:
             card=box.locator('[data-fonte-catolica="'+x['id']+'"]')

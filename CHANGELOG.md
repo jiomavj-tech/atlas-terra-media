@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.167 — Acervo católico e leituras complementares ampliados
+- 11 documentos oficiais, patrísticos e monásticos adicionados à biblioteca de fontes católicas: 29 referências, seis grupos, 61 novas ligações explícitas em 55 estudos de Fé.
+- Leitura guiada por seções e distinção entre documentos, teologia clássica e interpretação literária; fonte complementar não comprova leitura por Tolkien.
+
 ## 12.166 — Roteiros de leitura de obras complementares
 - Oito estudos originais de livros: Filhos de Húrin, Beren e Lúthien, Gondolin, Númenor, Natureza, Bombadil, Contos Inacabados e História da Terra-média. 21 roteiros em seis trilhas, 14 novas referências e 28 ligações bibliográficas adicionais.
 - Busca, progresso local, compartilhamento e conexões inversas preservados; sem transcrições protegidas.

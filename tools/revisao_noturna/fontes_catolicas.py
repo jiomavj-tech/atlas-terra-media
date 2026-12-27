@@ -6,7 +6,7 @@ import json,re
 root=Path(__file__).parent
 p=Path('index.html');s=p.read_text()
 rows=json.loads((root/'fontes_catolicas.json').read_text())
-assert len(rows)==len({x['id'] for x in rows})==18
+assert len(rows)==len({x['id'] for x in rows})==29
 groups=defaultdict(list)
 for item in rows:
     assert all(item[k] for k in ('titulo','autor','natureza','idioma','leitura','ponte','url'))
@@ -25,7 +25,7 @@ parts=[mark,'''<style id="atlas-fontes-catolicas-css">
 </style>
 <div id="atlasFontesCatolicas" aria-labelledby="atlasFontesCatolicasTitulo">
 <h3 id="atlasFontesCatolicasTitulo">✝ Biblioteca de fontes católicas</h3>
-<p>Dezoito referências institucionais ou de textos clássicos, com indicação precisa de leitura. As fichas e propostas estão disponíveis offline; os textos integrais são consultados nos sites que os disponibilizam legalmente.</p>
+<p>29 referências institucionais ou de textos clássicos, com indicação precisa de leitura. As fichas e propostas estão disponíveis offline; os textos integrais são consultados nos sites que os disponibilizam legalmente.</p>
 <p class="af-warning"><b>Como usar:</b> aqui o Magistério e a Escritura fundamentam a doutrina; Padres e Doutores oferecem teologia clássica. A obra de Tolkien é literatura, não uma fonte magisterial. As pontes com o legendário são propostas de estudo do Atlas, não provas de que o autor tenha lido cada documento. Documentos posteriores à vida de Tolkien são comparações retrospectivas.</p>
 ''']
 for grp,items in groups.items():
@@ -40,7 +40,7 @@ for grp,items in groups.items():
 <p><b>Ponte de estudo:</b> {escape(x['ponte'])}</p>
 <p><a href="{href}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>{pdf}</p></article>''')
     parts.append('</details>')
-parts.append('''<small>Referências verificadas em 25/12/2026. Resumos originais; nenhum texto integral de edição protegida incorporado. Os links externos podem requerer conexão.</small></div>
+parts.append('''<small>Referências verificadas em 25 e 26/12/2026. Resumos originais; nenhum texto integral de edição protegida incorporado. Os links externos podem requerer conexão.</small></div>
 <script id="atlas-fontes-catolicas-nav">(()=>{'use strict';
 const sel=document.getElementById('atlasUxSelect'),id='atlasFontes';
 if(!sel||!document.getElementById(id))return;
