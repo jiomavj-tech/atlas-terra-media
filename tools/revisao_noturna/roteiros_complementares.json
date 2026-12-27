@@ -1,0 +1,234 @@
+[
+  {
+    "id": "roteiro-hurin",
+    "trilha": "5 · Os grandes contos da Primeira Era",
+    "titulo": "Os Filhos de Húrin: tragédia e escolhas",
+    "nivel": "Intermediário",
+    "minutos": 35,
+    "referencia": "Os Filhos de Húrin: narrativa principal e notas de Christopher Tolkien; compare com O Silmarillion, o capítulo sobre Túrin, depois de ler ambos.",
+    "conceito": "A forma trágica permite examinar decisões humanas sob uma pressão externa, sem confundir o que um personagem sabe com o que o leitor sabe. A existência de uma maldição no universo narrativo não torna cada ato inevitável. A leitura moral deve observar intenções, alternativas, informação e consequências, sem culpabilizar quem sofre.",
+    "atividade": "Escolha três decisões de capítulos já lidos. Faça uma tabela com circunstâncias, informação disponível, intenção aparente e alternativas plausíveis naquele momento. Marque em separado os elementos sobrenaturais do mundo ficcional. Discuta em que ponto o narrador permite uma interpretação, mas não uma certeza.",
+    "criterio": "A conclusão deve citar a edição/capítulo e distinguir responsabilidade, ignorância e sofrimento; não transformar um personagem em exemplo mecânico de doutrina nem antecipar o desfecho.",
+    "fontes": [
+      {
+        "tipo": "Comentário autorizado do espólio",
+        "nome": "Tolkien Estate — The Children of Húrin",
+        "url": "https://www.tolkienestate.com/writing/the-children-of-hurin/",
+        "nota": "Contextualiza a montagem editorial e a narrativa da Primeira Era."
+      },
+      {
+        "tipo": "Editora",
+        "nome": "HarperCollins Brasil — Os Filhos de Húrin",
+        "url": "https://harpercollins.com.br/products/os-filhos-de-hurin-jrr-tolkien",
+        "nota": "Registro da edição brasileira; consulta comercial."
+      }
+    ],
+    "books": [
+      "hurinbook",
+      "silmarillion",
+      "unfinished"
+    ]
+  },
+  {
+    "id": "roteiro-beren",
+    "trilha": "5 · Os grandes contos da Primeira Era",
+    "titulo": "Beren e Lúthien: prosa, poesia e amor",
+    "nivel": "Intermediário",
+    "minutos": 35,
+    "referencia": "Beren e Lúthien: escolha uma versão em prosa e uma em verso já lidas; introdução editorial.",
+    "conceito": "O volume acompanha a evolução de uma mesma matéria narrativa, não uma história contínua única. Uma mudança de voz poética pode alterar a experiência do leitor sem mudar o núcleo de uma cena. O amor e a fidelidade reconhecidos na história permitem uma reflexão ética, mas não tornam cada detalhe autobiográfico.",
+    "atividade": "Anote o que se mantém e o que se altera entre dois tratamentos da mesma passagem: ambiente, foco narrativo, descrição e diálogo. Ao lado, descreva uma decisão motivada por amor sem inferir automaticamente intenção religiosa do autor. Use apenas suas próprias palavras e a localização na edição.",
+    "criterio": "Reconheça duas versões como documentos distintos; se mencionar a vida de Tolkien, cite uma fonte documental e explique o que ela permite ou não deduzir.",
+    "fontes": [
+      {
+        "tipo": "Comentário autorizado do espólio",
+        "nome": "Catherine McIlwaine — Beren and Lúthien",
+        "url": "https://www.tolkienestate.com/writing/catherine-mcilwaine-beren-and-luthien/",
+        "nota": "Estudo de contexto autoral e editorial, publicado no site do espólio."
+      },
+      {
+        "tipo": "Editora",
+        "nome": "HarperCollins Brasil — Os Grandes Contos",
+        "url": "https://harpercollins.com.br/products/box-os-grandes-contos-dos-dias-antigos-brinde-jrr-tolkien?variant=46731587682470",
+        "nota": "Edições brasileiras, não texto integral gratuito."
+      }
+    ],
+    "books": [
+      "berenbook",
+      "home03",
+      "silmarillion",
+      "lettersbook"
+    ]
+  },
+  {
+    "id": "roteiro-gondolin",
+    "trilha": "5 · Os grandes contos da Primeira Era",
+    "titulo": "A Queda de Gondolin: testemunhos e revisão",
+    "nivel": "Avançado",
+    "minutos": 40,
+    "referencia": "A Queda de Gondolin: introduções e duas versões já lidas; O Livro dos Contos Perdidos 2 e O Silmarillion, quando concluídos.",
+    "conceito": "Uma cidade imaginada pode ser descrita por narradores em diferentes etapas de composição. A versão mais recente não é necessariamente a mais completa, e o Atlas não deve preencher lacunas com detalhes de uma versão anterior sem identificar a escolha. Observe também a tensão entre segurança, prudência e aconselhamento.",
+    "atividade": "Compare a descrição de um mesmo elemento de Gondolin em dois testemunhos. Registre de que época do processo criativo se trata, o que a edição atribui ao autor e ao editor, e o que foi omitido. Examine o mapa do Atlas separando dados narrativos de desenho interpretativo.",
+    "criterio": "Não faça uma fusão silenciosa de versões. Se o episódio estiver inacabado, registre a lacuna e indique quando uma ilustração apenas propõe uma solução visual.",
+    "fontes": [
+      {
+        "tipo": "Comentário autorizado do espólio",
+        "nome": "Tolkien Estate — Christopher Tolkien sobre O Silmarillion",
+        "url": "https://www.tolkienestate.com/writing/christopher-tolkien-the-silmarillion/",
+        "nota": "Reflexão editorial sobre a origem e evolução do conjunto de narrativas."
+      },
+      {
+        "tipo": "Editora",
+        "nome": "HarperCollins Brasil — Os Grandes Contos",
+        "url": "https://harpercollins.com.br/products/box-os-grandes-contos-dos-dias-antigos-brinde-jrr-tolkien?variant=46731587682470",
+        "nota": "Contexto da edição brasileira de A Queda de Gondolin."
+      }
+    ],
+    "books": [
+      "gondolinbook",
+      "home02",
+      "unfinished",
+      "silmarillion"
+    ]
+  },
+  {
+    "id": "roteiro-numenor",
+    "trilha": "6 · Leituras complementares e história textual",
+    "titulo": "A Queda de Númenor: cronologia e mortalidade",
+    "nivel": "Intermediário",
+    "minutos": 35,
+    "referencia": "A Queda de Númenor, organização de Brian Sibley; Apêndice B de O Senhor dos Anéis; Akallabêth em O Silmarillion.",
+    "conceito": "Uma cronologia editorial organiza textos que não são necessariamente de uma mesma época de escrita. O tema da mortalidade em Númenor exige distinguir a natureza dos Homens no mito de Tolkien de uma doutrina cristã sobre morte e esperança. A Carta 212 explicita essa distinção.",
+    "atividade": "Escolha três datas já lidas. Identifique o texto de origem indicado pelo editor e a relação entre os acontecimentos. Em outra coluna, anote como personagens compreendem sua condição mortal. Compare com a Carta 212 somente depois de ler as passagens relacionadas.",
+    "criterio": "A sequência precisa indicar de onde vem cada dado. Separe a descrição ficcional da reflexão filosófica; não equipare a longevidade númenóreana à vida eterna cristã.",
+    "fontes": [
+      {
+        "tipo": "Editora",
+        "nome": "HarperCollins Brasil — A Queda de Númenor",
+        "url": "https://harpercollins.com.br/products/a-queda-de-numenor-jrr-tolkien?variant=43623107756198",
+        "nota": "Explica a compilação cronológica por Brian Sibley."
+      },
+      {
+        "tipo": "Documento autoral",
+        "nome": "Tolkien Estate — Carta 212 a Rhona Beare",
+        "url": "https://www.tolkienestate.com/letters/letter-to-a-reader-rhona-beare-oct-1958/",
+        "nota": "Seleção autoral sobre a natureza e mortalidade dos povos fictícios."
+      }
+    ],
+    "books": [
+      "numenorbook",
+      "silmarillion",
+      "unfinished",
+      "lettersbook"
+    ]
+  },
+  {
+    "id": "roteiro-natureza",
+    "trilha": "6 · Leituras complementares e história textual",
+    "titulo": "A Natureza da Terra-média: hipóteses e coerência",
+    "nivel": "Avançado",
+    "minutos": 40,
+    "referencia": "A Natureza da Terra-média, organização de Carl F. Hostetter; escolha uma nota sobre tempo, vida, corpo ou espírito e seu comentário editorial.",
+    "conceito": "As notas de Tolkien investigam problemas que surgem quando um mundo imaginado precisa manter relações internas coerentes. Uma hipótese de trabalho, uma revisão de cálculos e uma afirmação narrativa não têm o mesmo nível de evidência. A metafísica ficcional pode ser comparada à filosofia real, sem inferir equivalência.",
+    "atividade": "Escolha uma questão de uma nota já lida. Escreva a pergunta que Tolkien procura resolver, as premissas, uma consequência e o grau de certeza. Verifique se há versão alternativa indicada pelo editor; em caso de divergência, não harmonize à força.",
+    "criterio": "Diferencie a data de redação da época dentro de Arda, a nota do editor do texto autoral, e a hipótese ficcional de um argumento metafísico real.",
+    "fontes": [
+      {
+        "tipo": "Editora",
+        "nome": "HarperCollins Brasil — A Natureza da Terra-média",
+        "url": "https://harpercollins.com.br/collections/livros-de-gabriel-oliva-brum-br/products/a-natureza-da-terra-media-jrr-tolkien",
+        "nota": "Contextualiza os temas e identifica Carl F. Hostetter como editor."
+      },
+      {
+        "tipo": "Documento autoral",
+        "nome": "Tolkien Estate — Carta 212",
+        "url": "https://www.tolkienestate.com/letters/letter-to-a-reader-rhona-beare-oct-1958/",
+        "nota": "Uma referência documental complementar, não substitui as notas do volume."
+      }
+    ],
+    "books": [
+      "naturebook",
+      "home10",
+      "lettersbook"
+    ]
+  },
+  {
+    "id": "roteiro-bombadil",
+    "trilha": "6 · Leituras complementares e história textual",
+    "titulo": "As Aventuras de Tom Bombadil: poesia e voz",
+    "nivel": "Iniciante",
+    "minutos": 25,
+    "referencia": "As Aventuras de Tom Bombadil e outros versos do Livro Vermelho: prefácio e dois poemas escolhidos.",
+    "conceito": "A coletânea adota a brincadeira literária do manuscrito imaginário. O prefácio constrói a impressão de tradições transmitidas, enquanto os poemas podem ter diferentes vozes, ritmos e origens. A poesia não é apenas uma lista de fatos que se somam ao romance.",
+    "atividade": "Leia dois poemas em voz alta, sem copiar versos no caderno. Descreva o efeito do ritmo, do ponto de vista e do cenário. Compare o que o prefácio atribui à tradição fictícia com a história editorial documentada. Se quiser comparar Bombadil no romance, use apenas capítulos concluídos.",
+    "criterio": "Mostre como o poema constrói sua atmosfera. Não use sua voz lírica como depoimento histórico literal nem transforme o mistério de Bombadil em identificação teológica sem evidência.",
+    "fontes": [
+      {
+        "tipo": "Comentário autorizado do espólio",
+        "nome": "Daniel Lauzon — The Adventures of Tom Bombadil and other poetry",
+        "url": "https://www.tolkienestate.com/writing/the-adventures-of-tom-bombadil-and-other-poetry/",
+        "nota": "Explica a gênese da coletânea e a função do prefácio ficcional."
+      }
+    ],
+    "books": [
+      "bombadilbook",
+      "poemsbook",
+      "perilousbook"
+    ]
+  },
+  {
+    "id": "roteiro-inacabados",
+    "trilha": "6 · Leituras complementares e história textual",
+    "titulo": "Contos Inacabados: ler com as notas do editor",
+    "nivel": "Intermediário",
+    "minutos": 30,
+    "referencia": "Contos Inacabados de Númenor e da Terra-média: introdução, um dos contos completos ou fragmentários já lidos e suas notas.",
+    "conceito": "Um conto interrompido pode ser uma fonte valiosa sem ter a forma de uma narrativa terminada. Em obras editadas postumamente, ler as notas ajuda a identificar alternativas, inconsistências e a origem de decisões editoriais. Não é um defeito que o leitor precise registrar uma questão sem resposta.",
+    "atividade": "Marque num quadro três categorias: texto do autor, explicação do editor, inferência sua. Escolha duas afirmações sobre um acontecimento e verifique onde cada uma se encontra. Consulte a ficha de Contos Inacabados no Atlas somente para organizar a comparação.",
+    "criterio": "Sua conclusão deve dizer qual versão sustenta cada afirmação e quando duas versões não podem ser combinadas. Não complete a parte ausente com a imaginação como se fosse texto de Tolkien.",
+    "fontes": [
+      {
+        "tipo": "Comentário autorizado do espólio",
+        "nome": "Christopher Tolkien — Unfinished Tales of Númenor and Middle-earth",
+        "url": "https://www.tolkienestate.com/writing/christopher-tolkien-unfinished-tales-of-numenor-and-middle-earth/",
+        "nota": "Contextualização do editor publicada pelo espólio."
+      }
+    ],
+    "books": [
+      "unfinished",
+      "silmarillion",
+      "historybook"
+    ]
+  },
+  {
+    "id": "roteiro-historia",
+    "trilha": "6 · Leituras complementares e história textual",
+    "titulo": "A História da Terra-média: pesquisar sem fundir versões",
+    "nivel": "Avançado",
+    "minutos": 40,
+    "referencia": "A História da Terra-média, escolha um dos 12 volumes e a nota editorial de Christopher Tolkien; use somente episódios que já leu em obras narrativas.",
+    "conceito": "Os volumes documentam décadas de composição em estágios diferentes, incluindo poemas, anais, rascunhos e revisões. A ordem de publicação não é a cronologia dos acontecimentos de Arda. O pesquisador deve identificar a camada textual antes de usar um detalhe para sustentar uma leitura.",
+    "atividade": "Escolha um tema que apareça em pelo menos duas fontes que já leu. Faça uma ficha com volume, texto ou capítulo, data de composição se indicada, correspondências e divergências. Escreva duas alternativas interpretativas e cite o comentário editorial em vez de resolver tudo por preferência.",
+    "criterio": "Uma boa ficha pode conter juízo suspenso. Distinga o que foi publicado em vida, edição póstuma, versão de trabalho e comentário crítico, preservando as divergências.",
+    "fontes": [
+      {
+        "tipo": "Comentário autorizado do espólio",
+        "nome": "David Bratman — The History of Middle-earth",
+        "url": "https://www.tolkienestate.com/writing/david-bratman-the-history-of-middle-earth/",
+        "nota": "Mapa geral dos doze volumes e das fases de elaboração."
+      },
+      {
+        "tipo": "Editora",
+        "nome": "HarperCollins Brasil — Tolkien",
+        "url": "https://harpercollins.com.br/pages/tolkien",
+        "nota": "Catálogo brasileiro e contexto da coleção."
+      }
+    ],
+    "books": [
+      "historybook",
+      "home01",
+      "home10",
+      "home12"
+    ]
+  }
+]

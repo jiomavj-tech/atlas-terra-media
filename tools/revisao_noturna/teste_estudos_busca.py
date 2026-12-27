@@ -48,7 +48,7 @@ with sync_playwright() as p:
         pg.locator('#atlasBusca').get_by_text('Modo leitura:',exact=False).wait_for(state='visible')
         assert pg.locator('#atlasBusca h3',has_text='Estudos literários').count()==0
         assert not errors,errors
-        print(f'OK — {width}px: busca de todos os 13 estudos, abertura, navegação e proteção sem spoilers.')
+        print(f'OK — {width}px: busca de todos os {len(dados)} estudos, abertura, navegação e proteção sem spoilers.')
         ctx.close()
     browser.close()
 srv.shutdown()

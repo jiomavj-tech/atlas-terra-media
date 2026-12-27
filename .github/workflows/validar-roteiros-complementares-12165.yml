@@ -1,0 +1,52 @@
+name: Validar roteiros complementares
+on:
+  push:
+    branches: [roteiros-complementares-12165]
+    paths: ['tools/**','.github/workflows/validar-roteiros-complementares-12165.yml']
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar roteiros e validar preservação
+        run: |
+          python tools/revisao_noturna/roteiros_complementares.py
+          cp index.html /tmp/atlas-roteiros.html
+          python tools/revisao_noturna/roteiros_complementares.py
+          cmp /tmp/atlas-roteiros.html index.html
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_bytes()
+          assert s.count(b"window.ATLAS_VERSAO='12.165'")==1
+          p.write_bytes(s.replace(b"window.ATLAS_VERSAO='12.165'",b"window.ATLAS_VERSAO='12.166'",1))
+          Path('versao.json').write_text('{"versao":"12.166"}\n')
+          p=Path('CHANGELOG.md');s=p.read_text()
+          p.write_text(s.replace('# Histórico de mudanças\n\n','# Histórico de mudanças\n\n## 12.166 — Roteiros de leitura de obras complementares\n- Oito estudos originais de livros: Filhos de Húrin, Beren e Lúthien, Gondolin, Númenor, Natureza, Bombadil, Contos Inacabados e História da Terra-média. 21 roteiros em seis trilhas, 14 novas referências e 28 ligações bibliográficas adicionais.\n- Busca, progresso local, compartilhamento e conexões inversas preservados; sem transcrições protegidas.\n\n',1))
+          PY
+          python tools/revisao_noturna/validar_preservacao.py HEAD
+      - name: Instalar Chromium
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Testar novos roteiros e regressões
+        run: |
+          python tools/revisao_noturna/teste_roteiros_complementares.py
+          python tools/revisao_noturna/teste_estudos.py
+          python tools/revisao_noturna/teste_estudos_busca.py
+          python tools/revisao_noturna/teste_estudos_links.py
+          python tools/revisao_noturna/teste_estudos_biblioteca.py
+          python tools/teste_fumaca.py
+          python tools/teste_arquivo_leve.py
+      - name: Gravar versão testada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html versao.json CHANGELOG.md tools/revisao_noturna
+          git diff --cached --quiet || git commit -m 'Gerar 21 roteiros e conexões no Atlas 12.166'
+          git push origin HEAD:roteiros-complementares-12165
