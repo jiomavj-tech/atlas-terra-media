@@ -9,7 +9,7 @@ with sync_playwright() as p:
   ctx.route('http*://**/*',lambda r:r.abort())
   pg=ctx.new_page();errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
   pg.goto(URL+'#atlas-home',wait_until='load',timeout=180000)
-  assert pg.evaluate('AtlasBibliotecaConexoes.contagem()')=={'fe':77,'estudo':20,'ligacoes':225}
+  assert pg.evaluate('AtlasBibliotecaConexoes.contagem()')=={'fe':77,'estudo':20,'ligacoes':243}
   pg.evaluate("AtlasFe.abrirEstudo('teo-niggle')")
   fe=pg.locator('#afReaderText')
   expect(fe.locator('.atlas-bib-xref summary')).to_have_text('📚 Obras para aprofundar (2)')
@@ -43,6 +43,6 @@ with sync_playwright() as p:
   expect(book.locator('.atlas-bib-xref summary')).to_be_visible()
   assert pg.evaluate('document.documentElement.scrollWidth')<=width+1
   assert not errs,errs
-  print(f'OK — {width}px: 225 ligações bibliográficas, navegação reversa, proteção de leitura e offline.')
+  print(f'OK — {width}px: 243 ligações bibliográficas, navegação reversa, proteção de leitura e offline.')
   ctx.close()
  browser.close()

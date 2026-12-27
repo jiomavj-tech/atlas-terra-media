@@ -94,8 +94,8 @@ with sync_playwright() as p:
   pg.wait_for_function("location.hash.startsWith('#livro/')")
   livrohash=pg.evaluate('location.hash')
   assert re.fullmatch(r'#livro/[0-9a-f]{16}',livrohash)
-  assert pg.evaluate("AtlasBiblioteca.ids().length")==89
-  assert pg.evaluate("new Set(AtlasBiblioteca.ids().map(id=>AtlasEstudosLinks.chave('livro',id))).size")==89
+  assert pg.evaluate("AtlasBiblioteca.ids().length")==93
+  assert pg.evaluate("new Set(AtlasBiblioteca.ids().map(id=>AtlasEstudosLinks.chave('livro',id))).size")==93
   pg.locator('#worksReadStatus').select_option('lendo')
   pg.locator('#worksReadPage').fill('42');pg.locator('#worksReadPage').dispatch_event('change')
   pg.locator('#worksOwnBook').check()
