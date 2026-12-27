@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.183 — Verga reta na porta de Mîm
+- Beleriand 3D: em Amon Rûdh, a verga de pedra sobre a porta de Mîm perdeu o telhado pontudo que fazia a entrada da caverna parecer uma casinha; agora é uma verga reta.
+
 ## 12.182 — Índice dos cursos de Padre Paulo Ricardo
 - Doze aulas de O Senhor dos Anéis e seis de Tolkien e a Imortalidade, com endereços oficiais, indicação de acesso e 18 exercícios originais do Atlas; 54 ligações em 38 estudos de Fé.
 - Índice recolhido, busca, navegação protegida e fontes diretas; sem republicar aulas, vídeos ou textos exclusivos.
