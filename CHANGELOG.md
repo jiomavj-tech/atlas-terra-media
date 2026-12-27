@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.164 — Estolad de perto
+- Beleriand 3D: novo lugar de perto, Estolad, a terra do acampamento dos primeiros Homens: três aldeias de cabanas de madeira e tendas, com fogueiras no meio, terreiros e campos lavrados em faixas em volta.
+
 ## 12.163 — Vau do Aros de perto
 - Beleriand 3D: novo lugar de perto, o Vau do Aros (Arossiach), na ponta nordeste de Doriath: água rasa sobre pedras, praias de cascalho, o caminho para o leste e a mata de Doriath na margem oeste. O nome aparece no mapa, com ficha.
 
