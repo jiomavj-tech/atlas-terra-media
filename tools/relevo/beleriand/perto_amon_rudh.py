@@ -35,7 +35,7 @@ def modelos(L):
     z = L.gz(PX_, PY_)
     # a porta escura na pedra, virada para o sul, e pedras soltas na saliência
     MOD.append(['boxA', round(PX_, 2), round(PY_-0.45, 2), 0.45, 0.06, z-0.2, z+0.9, 0.0, '#1c1916'])
-    MOD.append(['boxA', round(PX_, 2), round(PY_-0.5, 2), 0.7, 0.25, z+0.85, z+1.15, 0.0, '#77726a', '#77726a'])
+    MOD.append(['boxA', round(PX_, 2), round(PY_-0.5, 2), 0.7, 0.25, z+0.85, z+1.15, 0.0, '#77726a', None])   # verga reta, sem telhado (12.182)
     rng = np.random.default_rng(9)
     for _ in range(6):
         x = PX_+rng.uniform(-1.1, 1.1); y = PY_+rng.uniform(-0.1, 0.7); s = rng.uniform(0.12, 0.25)
