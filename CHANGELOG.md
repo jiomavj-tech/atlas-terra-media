@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.175 — Os Sete Portões de Gondolin
+- Beleriand 3D: em Gondolin de perto, o Caminho Escondido: um desfiladeiro fundo, o Orfalch Echor, sobe pela serra das Echoriath até a sela no alto, com os Sete Portões em fila (de madeira, de pedra, de bronze, de ferro retorcido, de prata, de ouro e de aço), e desce para a planície de Tumladen. Novo nome no mapa, com ficha. Os nomes dos portões vêm dos Contos Inacabados; o lugar do desfiladeiro é desenho do Atlas.
+
 ## 12.174 — Árvores mortas e teias em fios em Nan Dungortheb
 - Beleriand 3D: Nan Dungortheb de perto ficou mais fácil de ler: as árvores mortas ficaram mais altas, escuras e com mais galhos, e as teias agora são fios finos esticados de um tronco a outro, em várias alturas, em vez de placas brancas.
 

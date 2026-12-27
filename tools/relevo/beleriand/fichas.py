@@ -85,6 +85,7 @@ F = [
  ('Tumladen', 'Tumladen', '', 'reg', 4, 'A planície verde e lisa no meio das Echoriath. No centro dela fica a colina de Amon Gwareth, com Gondolin.', [15, 23]),
  ('AmonGwareth', 'Amon Gwareth', 'a Colina da Vigia', 'mt', 4, 'A colina de pedra no meio de Tumladen; Turgon ergueu Gondolin no seu alto.', [15]),
  ('TorreRei', 'Torre do Rei', '', 'lug', 4, 'A torre do palácio de Turgon, a mais alta de Gondolin. No pátio, Turgon fez imagens das Duas Árvores de Valinor: Glingal, de ouro, e Belthil, de prata.', [15]),
+ ('SetePortoes', 'Os Sete Portões', 'Orfalch Echor', 'lug', 4, 'O desfiladeiro do Caminho Escondido para Gondolin, fechado por sete portões em subida: de madeira, de pedra, de bronze, de ferro retorcido, de prata, de ouro e de aço. Tuor passou por eles guiado por Voronwë. Os nomes dos portões vêm dos Contos Inacabados; o lugar do desfiladeiro no mapa é desenho do Atlas.', [23]),
  ('PortasNargothrond', 'Portas de Nargothrond', '', 'lug', 4, 'As portas da fortaleza no paredão do Alto Faroth, sobre o Narog. Túrin mandou fazer a ponte diante delas, e por ela Glaurung entrou.', [21]),
  ('PonteMenegroth', 'Ponte de Menegroth', '', 'lug', 4, 'A ponte de pedra sobre o Esgalduin, diante das portas: era a única entrada das Mil Cavernas.', [4, 10]),
  ('Sirion', 'Sirion', '', 'agua', 2, 'O grande rio de Beleriand. Nasce em Eithel Sirion e corre para o sul até a Baía de Balar; Ulmo tinha nele um poder especial.', [14]),
