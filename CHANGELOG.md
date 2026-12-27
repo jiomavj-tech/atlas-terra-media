@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.185 — Velas brancas nos navios dos portos
+- Beleriand 3D: os navios dos portos de Eglarest, Brithombar, Balar e das Bocas do Sirion saíam com velas pretas por um erro no desenho; agora têm velas brancas, como foi planejado.
+
 ## 12.184 — Casa de Tom Bombadil maior
 - Mapa 3D da Terra-média: na Floresta Velha, a casa de Tom Bombadil ficou maior e mais fácil de ver de perto, com as janelas acesas, a chaminé e o anel de flores em volta também maiores.
 

@@ -43,7 +43,7 @@ def porto(slug, nome, rect, P, seed):
             MOD.append(['cylA', round(x, 2), round(y, 2), z+1.6, z+2.1, 0.26, 0.04, 8, TELHA])
         # navios no porto, de velas brancas
         for x, y, a in P['navios']:
-            MOD.append(['boat', round(x, 2), round(y, 2), a, 1, '#5a4634'])
+            MOD.append(['boat', round(x, 2), round(y, 2), a, '#f2eee4', '#5a4634'])   # a vela é uma cor; com 1 saía preta (12.185)
         # as casas da cidade, brancas de telhado azul-acinzentado, fora da água
         rng = np.random.default_rng(seed); n = 0; t = 0
         while n < P['casas'] and t < 2000:
