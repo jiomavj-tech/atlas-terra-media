@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.163 — Vau do Aros de perto
+- Beleriand 3D: novo lugar de perto, o Vau do Aros (Arossiach), na ponta nordeste de Doriath: água rasa sobre pedras, praias de cascalho, o caminho para o leste e a mata de Doriath na margem oeste. O nome aparece no mapa, com ficha.
+
 ## 12.162 — Teias de Nan Dungortheb
 - Beleriand 3D: em Nan Dungortheb de perto, as teias ficaram visíveis: além das paredes de teia entre as árvores, há lençóis de teia esticados entre as copas, que se veem de cima, e o chão do vale ficou um pouco menos escuro.
 
