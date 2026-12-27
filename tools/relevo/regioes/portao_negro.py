@@ -40,24 +40,25 @@ fin=R.light(img,tint=[0.95,0.9,0.86])
 R.save_tex(fin)
 # ================= MODELOS =================
 M=R.MOD;zg=gz(*G)
-BLACK='#141214';DARK='#221f20'
+BLACK='#1e1a1c';DARK='#3a3436'   # um pouco mais claros que o chão, para se verem (12.168)
 # a muralha do Morannon atravessando a passagem
 for s_ in (-1,1):
-    for k in range(6):
+    for k in range(8):
         t0=0.35+k*0.25;t1=t0+0.25
         x,y=G[0]+nx_*(t0+t1)/2*s_,G[1]+ny_*(t0+t1)/2*s_
         z0=min(gz(x,y),zg)-0.5
-        M.append(['boxA',x,y,0.14,0.12,z0,zg+1.0,math.atan2(ny_,nx_),DARK,BLACK])
+        z0=min(z0,gz(x+nx_*0.12,y+ny_*0.12)-0.3,gz(x-nx_*0.12,y-ny_*0.12)-0.3)
+        M.append(['boxA',x,y,0.14,0.18,z0,max(zg+1.4,gz(x,y)+0.7),math.atan2(ny_,nx_),DARK,BLACK])   # sobe com o morro, até as torres
 # o Portão Negro: duas folhas de ferro
 for s_ in (-1,1):
     x,y=G[0]+nx_*0.17*s_,G[1]+ny_*0.17*s_
-    M.append(['boxA',x,y,0.17,0.05,zg-0.1,zg+0.85,math.atan2(ny_,nx_),'#0c0c0e','#0c0c0e'])
-M.append(['boxA',G[0],G[1],0.38,0.13,zg+0.85,zg+1.05,math.atan2(ny_,nx_),DARK,BLACK])
+    M.append(['boxA',x,y,0.17,0.07,zg-0.1,zg+1.15,math.atan2(ny_,nx_),'#101012','#101012'])
+M.append(['boxA',G[0],G[1],0.4,0.2,zg+1.15,zg+1.55,math.atan2(ny_,nx_),DARK,BLACK])
 # as Torres dos Dentes: Narchost e Carchost
 for tx,ty in TW:
     z=gz(tx,ty)
-    M.append(['cylA',tx,ty,z-0.3,z+2.2,0.32,0.24,8,DARK]);M.append(['cylA',tx,ty,z+2.2,z+2.9,0.26,0.0,8,BLACK])
-    M.append(['discA',tx-ux_*0.25,ty-uy_*0.25,z+1.9,-ux_,-uy_,0.04,[1.0,0.35,0.1,1.0]])
+    M.append(['cylA',tx,ty,z-0.3,z+3.0,0.42,0.3,8,DARK]);M.append(['cylA',tx,ty,z+3.0,z+3.9,0.33,0.0,8,BLACK])
+    M.append(['discA',tx-ux_*0.33,ty-uy_*0.33,z+2.6,-ux_,-uy_,0.08,[1.0,0.35,0.1,1.0]]);M.append(['discA',tx-ux_*0.37,ty-uy_*0.37,z+1.6,-ux_,-uy_,0.05,[1.0,0.45,0.12,1.0]])
 # morros de escória
 for sx,sy in SL:
     M.append(['blobA',sx,sy,gz(sx,sy)-0.05,[[0.6,0],[0.5,0.18],[0.3,0.3],[0,0.36]],12,'#4a4440'])
@@ -72,8 +73,8 @@ ang=math.atan2(ny_,nx_)
 for s_ in (-1,1):
     for k in range(7):
         t=0.45+k*0.22;x,y=G[0]+nx_*t*s_,G[1]+ny_*t*s_
-        M.append(['cylA',x,y,zg+1.0,zg+1.11,0.022,0.018,5,'#0a0a0a'])
-        if k%2==0: M.append(['discA',x-ux_*0.13,y-uy_*0.13,zg+1.08,-ux_,-uy_,0.025,[1.0,0.45,0.12,1.0]])
+        M.append(['cylA',x,y,zg+1.4,zg+1.53,0.026,0.02,5,'#0a0a0a'])
+        if k%2==0: M.append(['discA',x-ux_*0.19,y-uy_*0.19,zg+1.48,-ux_,-uy_,0.04,[1.0,0.45,0.12,1.0]])
 # "a rocha dos morros dos dois lados furada em cem cavernas e buracos de verme" (mesmo capítulo)
 for k in range(22):
     s_=1 if k%2 else -1;t=rr.uniform(2.1,3.4);a_=rr.uniform(-1.4,1.6)
