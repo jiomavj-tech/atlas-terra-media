@@ -8,6 +8,11 @@ HS, EX = 46.0, 1.35
 X0, Y0, X1, Y1 = 249, 238, 319, 309
 CX, CY = 0.355*800, 0.36*760          # centro do anel (o mesmo do desenho de Beleriand)
 GR = 3.5
+OA = 1.25*math.pi                      # direção do Caminho Escondido (noroeste, onde a serra é mais alta; desenho do Atlas)
+R_DENTRO, R_SELA, R_FORA = 16.5, 20.5, 31.0
+Z_SELA, Z_FORA = 0.45, 0.30
+def curva(al):                          # o desfiladeiro serpenteia um pouco
+    return 0.9*np.sin((al-R_SELA)*0.55)
 GW, GH = int((X1-X0)*GR)+1, int((Y1-Y0)*GR)+1
 PX = 20                                 # pontos de textura por unidade
 TW, TH = (X1-X0)*PX, (Y1-Y0)*PX
@@ -44,6 +49,15 @@ def relevo(w, h, seed=1):
     hh = hh*(1-pl)+(0.262+0.004*ruido(w, h, 6, 3, seed+1))*pl
     ag = 1-np.clip((r-3.8)/1.6, 0, 1); ag = ag*ag*(3-2*ag)
     hh = np.maximum(hh, 0.262+0.085*ag)
+    # Orfalch Echor, o desfiladeiro do Caminho Escondido (12.175): sobe pelo noroeste através das Echoriath
+    # até a sela no alto, onde ficava o Sétimo Portão, e desce para Tumladen. A direção é desenho do Atlas.
+    ux, uy = math.cos(OA), math.sin(OA)
+    al = (xs-CX)*ux+(ys-CY)*uy; ac = np.abs(-(xs-CX)*uy+(ys-CY)*ux-curva(al))
+    chao = np.where(al > R_SELA, Z_SELA+(Z_FORA-Z_SELA)*np.clip((al-R_SELA)/(R_FORA-R_SELA), 0, 1),
+                    0.262+(Z_SELA-0.262)*np.clip((al-R_DENTRO)/(R_SELA-R_DENTRO), 0, 1))
+    dentro = (al > R_DENTRO-1.0)*(al < R_FORA+1.0)
+    parede = chao+np.maximum(ac-0.8, 0)*0.16
+    hh = np.where(dentro, np.minimum(hh, parede), hh)
     # emenda: perto da borda, o relevo desce até a altura que o motor usa no mapa de fora (400x380 pontos)
     hb = motor_base(xs, ys)
     bw = np.clip((np.minimum.reduce([xs-X0, X1-xs, ys-Y0, Y1-ys])-0.3)/6.0, 0, 1); bw = bw*bw*(3-2*bw)
@@ -109,6 +123,20 @@ def gz(x, y):
     return float(((hd[j, i]*(1-u)+hd[j, i+1]*u)*(1-v)+(hd[j+1, i]*(1-u)+hd[j+1, i+1]*u)*v)*HS*EX)
 WH, RF, GO = '#e8e4da', '#7f93a8', '#d8b45a'
 MOD = []; TOPS = []
+# os Sete Portões do Orfalch Echor: de madeira, de pedra, de bronze, de ferro retorcido, de prata, de ouro e de aço
+PORT = [('#7a5232', '#5a3c24'), ('#8e8a82', '#6e6a64'), ('#b07a3a', '#8a5a2a'), ('#3a3836', '#24221f'),
+        ('#c8ccd2', '#a8acb2'), ('#d8b04a', '#b08a2a'), ('#8a96a4', '#6a7684')]
+for k, (cp, cl) in enumerate(PORT):
+    rr = R_FORA-1.6-k*(R_FORA-1.6-R_SELA)/6.0
+    rot = OA+math.pi/2; cv_ = float(curva(rr)); x, y = CX+math.cos(OA)*rr+math.cos(rot)*cv_, CY+math.sin(OA)*rr+math.sin(rot)*cv_; z = gz(x, y)
+    for sd in (-1, 1):
+        px, py = x+math.cos(rot)*sd*0.92, y+math.sin(rot)*sd*0.92
+        MOD.append(['boxA', round(px, 2), round(py, 2), 0.3, 0.3, z-0.3, z+1.6+0.1*k, round(OA, 3), '#cfc9bc', '#cfc9bc'])
+    MOD.append(['boxA', round(x, 2), round(y, 2), 0.95, 0.2, z+1.3+0.1*k, z+1.7+0.1*k, round(rot, 3), '#cfc9bc', '#cfc9bc'])
+    for sd in (-1, 1):
+        px, py = x+math.cos(rot)*sd*0.36, y+math.sin(rot)*sd*0.36
+        MOD.append(['boxA', round(px, 2), round(py, 2), 0.35, 0.05, z-0.05, z+1.25+0.1*k, round(rot, 3), cp, cl])
+TOPS.append([round(CX+math.cos(OA)*R_SELA, 2), round(CY+math.sin(OA)*R_SELA, 2), 0.8, 0.8])
 zt = gz(CX, CY)
 rng = np.random.default_rng(23)
 MOD.append(['wall', [[CX+math.cos(a)*4.7, CY+math.sin(a)*4.7] for a in np.linspace(0, 2*math.pi, 49)], 0.9, WH, 0.22])
