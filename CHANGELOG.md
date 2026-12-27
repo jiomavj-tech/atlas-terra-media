@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.195 — Alfinetes sem hastes altas com os reinos ligados
+- Mapa 3D com os reinos ligados (Inclinada ou Reinos): os alfinetes não sobem mais em hastes altas que cobriam o mapa; ficam só como pontos, e pontos que caem um em cima do outro viram um só.
+- Nomes de reinos que se encostam procuram um lugar livre ao lado, acima ou abaixo, com folga, antes de se empilhar.
+
 ## 12.194 — Verga de pedra nos portões dos anões
 - Portões de Nogrod e Belegost: uma verga larga de pedra agora se apoia em cima das duas colunas, com um filete de ouro, fechando a moldura da porta.
 
