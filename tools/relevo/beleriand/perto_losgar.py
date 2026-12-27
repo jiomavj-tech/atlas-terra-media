@@ -36,7 +36,7 @@ def modelos(L):
         dt = float(L.amostra(_D['t'], X, Y)[0, 0])
         if not ((a > 0.5 and dt < 2.0) or (a <= 0.5 and d < 0.8)): continue
         # cascos queimados, sem vela, alguns tortos
-        MOD.append(['boat', round(x, 2), round(y, 2), round(float(rng.uniform(-0.6, 0.6)+(0 if rng.random() < 0.7 else 3.14)), 2), 0, '#1c1816']); n += 1
+        MOD.append(['boat', round(x, 2), round(y, 2), round(float(rng.uniform(-0.6, 0.6)+(0 if rng.random() < 0.7 else 3.14)), 2), '#2a2420', '#1c1816']); n += 1   # vela queimada como cor; o número 0 dava cor inválida (12.186)
     return MOD, [[58.0, 131.0, 0.5, 0.6]], [58.0, 131.0]
 if __name__ == '__main__':
     L = Lugar(sys.argv[1], sys.argv[2], 'losgar', 'Losgar', RECT)

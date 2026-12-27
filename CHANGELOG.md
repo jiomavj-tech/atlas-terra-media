@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.186 — Cor das velas queimadas de Losgar
+- Beleriand 3D: em Losgar, as velas dos navios queimados agora têm cor de carvão definida; antes a cor delas saía inválida e podia aparecer de jeito diferente em cada celular.
+
 ## 12.185 — Velas brancas nos navios dos portos
 - Beleriand 3D: os navios dos portos de Eglarest, Brithombar, Balar e das Bocas do Sirion saíam com velas pretas por um erro no desenho; agora têm velas brancas, como foi planejado.
 
