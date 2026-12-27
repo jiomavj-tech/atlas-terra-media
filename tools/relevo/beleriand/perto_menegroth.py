@@ -43,9 +43,10 @@ def relevo(w, h, seed=1):
     hx, hy = RX[int(round(CY))]+6.0, CY
     d = np.hypot((xs-hx)/1.2, ys-hy)
     col_ = np.clip((6.5-d)/3.0, 0, 1); col_ = col_*col_*(3-2*col_)
-    frente = np.clip((dx-1.8)/1.6, 0, 1)
+    # frente quase em pé, como um paredão onde as portas foram abertas (12.177)
+    frente = np.clip((dx-2.95)/0.45, 0, 1); frente = frente*frente*(3-2*frente)
     rid = (1-np.abs(ruido(w, h, 12, 4, seed)))**2
-    hh = base+col_*frente*(0.05+0.01*rid)
+    hh = base+col_*frente*(0.095+0.012*rid)
     tz = np.exp(-(((xs-(RX[int(round(CY))]+2.4))/1.2)**2+((ys-CY)/1.8)**2))
     hh = hh*(1-tz)+(base+0.008)*tz
     # emenda: perto da borda, o relevo desce até a altura que o motor usa no mapa de fora (400x380 pontos)
@@ -105,12 +106,16 @@ def gz(x, y):
 ST, DK = '#a8a296', '#2a2622'
 MOD = []; TOPS = []
 rx0 = RX[int(round(CY))]
-xd, yd = rx0+3.2, CY; z = gz(rx0+2.4, yd)
+xd, yd = rx0+3.05, CY; z = gz(rx0+2.4, yd)
 # as portas na frente da colina e a ponte de pedra, a única entrada
 MOD.append(['boxA', round(xd, 2), round(yd, 2), 0.35, 1.5, z-0.2, z+2.2, 0.0, ST, ST])
 MOD.append(['boxA', round(xd-0.36, 2), round(yd, 2), 0.04, 0.75, z-0.1, z+1.6, 0.0, DK])
 for sy in (-1, 1): MOD.append(['cylA', round(xd-0.45, 2), round(yd+sy*1.2, 2), z-0.2, z+2.0, 0.22, 0.2, 8, ST])
 MOD.append(['bridge', round(rx0-2.2, 2), round(yd, 2), round(rx0+1.6, 2), round(yd, 2), 0.9, 3, ST])
+# a fachada que os Anões de Belegost ajudaram a lavrar: verga com faixa dourada e lanternas dos lados (12.177)
+MOD.append(['boxA', round(xd-0.4, 2), round(yd, 2), 0.18, 1.55, z+2.0, z+2.45, 0.0, ST, ST])
+MOD.append(['boxA', round(xd-0.585, 2), round(yd, 2), 0.01, 1.4, z+2.12, z+2.24, 0.0, '#c8a040', None])
+for sy in (-1, 1): MOD.append(['capA', round(xd-0.5, 2), round(yd+sy*0.95, 2), z+1.55, 0, 0.06, 8, [1.0, 0.8, 0.45, 1.0]])
 TOPS.append([round(xd-0.4, 2), round(yd, 2), 2.4, 2.5])
 TREES = []
 def _c(o):
