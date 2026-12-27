@@ -168,11 +168,11 @@ MOD = []; TOPS = []
 # a caverna onde o rio some: uma boca escura no pé do paredão, virada para o norte, com blocos caídos
 zb = gz(XG, YG-1.6)
 MOD.append(['boxA', round(XG, 2), round(YG-1.05, 2), 1.45, 0.08, zb-0.3, zb+1.15, 0.0, DK])
-MOD.append(['boxA', round(XG, 2), round(YG-1.0, 2), 1.9, 0.35, zb+1.1, zb+1.75, 0.0, PD, PD])
+MOD.append(['boxA', round(XG, 2), round(YG-1.0, 2), 1.9, 0.35, zb+1.1, zb+1.75, 0.0, PD, None])   # verga reta, sem telhado (12.181)
 # a boca de saída, as Portas: mais larga, no pé da Andram, virada para o sul
 zs = gz(XS, YC+1.0)
 MOD.append(['boxA', round(XS, 2), round(YC+0.25, 2), 1.7, 0.08, zs-0.3, zs+1.5, 0.0, DK])
-MOD.append(['boxA', round(XS, 2), round(YC+0.2, 2), 2.2, 0.4, zs+1.45, zs+2.2, 0.0, PD, PD])
+MOD.append(['boxA', round(XS, 2), round(YC+0.2, 2), 2.2, 0.4, zs+1.45, zs+2.2, 0.0, PD, None])
 for sx in (-1, 1): MOD.append(['boxA', round(XS+sx*1.95, 2), round(YC+0.3, 2), 0.35, 0.4, zs-0.3, zs+1.9, 0.0, PC, PC])
 rng = np.random.default_rng(5)
 def pedras(cx, cy, n, r):
