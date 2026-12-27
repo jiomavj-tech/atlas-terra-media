@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.179 — Ponte de Nargothrond até as portas
+- Beleriand 3D: em Nargothrond de perto, a ponte sobre o Narog agora chega até as portas: o terraço diante delas ficou acima da água (antes as portas pareciam dentro do rio e a ponte ficava solta no meio).
+
 ## 12.178 — Paredão e portas de Menegroth
 - Beleriand 3D: em Menegroth de perto, a colina das Mil Cavernas ficou mais alta e a frente virou um paredão quase em pé sobre o Esgalduin, com as portas abertas nele; a fachada ganhou uma verga com faixa dourada e duas lanternas acesas.
 

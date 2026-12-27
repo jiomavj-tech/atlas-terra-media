@@ -50,7 +50,8 @@ def relevo(w, h, seed=1):
     hh = hh-leito*0.012
     # terraço plano diante das portas
     tz = np.exp(-(((xs-(rx-2.4))/1.4)**2+((ys-CY)/2.2)**2))
-    hh = hh*(1-tz)+(base+0.012)*tz
+    # o terraço diante das portas fica acima da água, para a ponte chegar nele (12.179)
+    hh = hh*(1-tz)+np.maximum(base+0.012, motor_base(xs, ys)+0.03)*tz
     # Amon Ethir, o Morro dos Espiões, que Felagund mandou erguer a uma légua a leste das portas, do outro lado do Narog
     de = np.hypot(xs-AEX, ys-AEY)
     morro = np.clip((AER-de)/1.6, 0, 1); morro = morro*morro*(3-2*morro)
@@ -117,7 +118,7 @@ xd, yd = rx0-3.2, CY; z = gz(rx0-2.4, yd)
 MOD.append(['boxA', round(xd, 2), round(yd, 2), 0.35, 1.6, z-0.2, z+2.4, 0.0, ST, ST])
 MOD.append(['boxA', round(xd+0.36, 2), round(yd, 2), 0.04, 0.8, z-0.1, z+1.7, 0.0, DK])
 for sy in (-1, 1): MOD.append(['cylA', round(xd+0.45, 2), round(yd+sy*1.25, 2), z-0.2, z+2.2, 0.22, 0.2, 8, ST])
-MOD.append(['bridge', round(rx0-1.5, 2), round(yd, 2), round(rx0+2.2, 2), round(yd, 2), 0.9, 3, ST])
+MOD.append(['bridge', round(rx0-2.5, 2), round(yd, 2), round(rx0+2.4, 2), round(yd, 2), 0.9, 3, ST])
 TOPS.append([round(xd+0.4, 2), round(yd, 2), 2.6, 2.5])
 TREES = []
 def _c(o):
