@@ -16,7 +16,17 @@ def pedras(xs, ys):
     for x, y, r in PEDRAS: m = np.maximum(m, suave((r-np.hypot(xs-x, ys-y))/0.6))
     return m
 def relevo(L, xs, ys, base, w, h):
-    return base+0.025*pedras(xs, ys)
+    # a charneca em volta do lago fica mais suave: de perto as encostas da borda viravam paredes cinzentas
+    sg = 2.2*w/(RECT[2]-RECT[0])
+    lisa = cv2.GaussianBlur(base, (0, 0), sg)
+    d = dagua(L, xs, ys)
+    k = suave((14.0-d)/6.0)*suave((d-0.3)/0.4)
+    hh = base*(1-k)+np.minimum(base, lisa)*k
+    # o lago fica no alto da charneca, quase rente ao chão em volta, e a margem desce em rampa contínua até a água
+    L0 = 0.275
+    hh = np.maximum(np.minimum(hh, L0+0.004+np.maximum(d-0.3, 0)*0.012), L0+0.003)
+    hh = np.where(d <= 0.05, L0, hh)
+    return hh+0.025*pedras(xs, ys)
 def pinta(L, T):
     xs, ys, n1, n2 = T['xs'], T['ys'], T['n1'], T['n2']
     lago = T['agua']
