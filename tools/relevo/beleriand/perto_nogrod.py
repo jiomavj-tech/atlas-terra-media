@@ -66,6 +66,10 @@ def portao(slug, nome, rect, G, seed):
         x, y = P(0.31, 0)
         MOD.append(['boxA', round(x, 2), round(y, 2), 0.06, 1.05, z+2.6, z+3.0, round(rot, 2), PE2])
         MOD.append(['boxA', round(x, 2), round(y, 2), 0.07, 1.35, z+3.0, z+3.15, round(rot, 2), OURO])
+        # (12.193) verga larga de pedra apoiada em cima das duas colunas, com faixa de ouro
+        x, y = P(0.16, 0)
+        MOD.append(['boxA', round(x, 2), round(y, 2), 0.34, 1.45, z+3.25, z+3.55, round(rot, 2), PE2, None])
+        MOD.append(['boxA', round(x, 2), round(y, 2), 0.36, 1.5, z+3.55, z+3.6, round(rot, 2), OURO, None])
         # duas colunas altas, meio embutidas na rocha
         for k in (-1.15, 1.15):
             x, y = P(0.12, k)
