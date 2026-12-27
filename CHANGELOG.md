@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## 12.191 — Muralha e portão do Desfiladeiro de Aglon
+- Desfiladeiro de Aglon de perto: a muralha agora atravessa o desfiladeiro em blocos que sobem as duas encostas, sem sumir dentro do chão.
+- O portão ganhou arco de pedra e porta escura, e as duas torres do portão ficaram maiores.
+
 ## 12.190 — Rochas, abrigos e juncos no Tarn Aeluin
 - Tarn Aeluin de perto: as pedras em volta do lago viraram rochas baixas e largas, no lugar dos cones cinzentos.
 - Os três abrigos dos proscritos de Barahir ficaram maiores, com uma fogueira pequena no meio, e a margem ganhou tufos de junco.

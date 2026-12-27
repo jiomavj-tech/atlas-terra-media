@@ -28,12 +28,23 @@ def modelos(L):
     MOD = []; TOPS = []
     y = 173.0; x = float(eixo(np.array([y]))[0])
     # a muralha atravessando o desfiladeiro, com portão e duas torres
-    MOD.append(['wall', [[x-3.2, y], [x-0.5, y]], 0.9, PE, 0.4])
-    MOD.append(['wall', [[x+0.5, y], [x+3.2, y]], 0.9, PE, 0.4])
-    for tx in (x-0.75, x+0.75):
+    # (12.191) a muralha em blocos que sobem as encostas, para não sumir dentro do chão
+    for i in range(-13, 14):
+        bx = x+i*0.2
+        if abs(bx-x) < 0.55: continue
+        za, zb = L.gz(bx-0.12, y), L.gz(bx+0.12, y)
+        z0, z1 = min(za, zb), max(za, zb)
+        MOD.append(['boxA', round(bx, 2), y, 0.24, 0.5, z0-0.3, z1+1.0, 0.0, PE, None])
+        if i % 2 == 0:
+            MOD.append(['boxA', round(bx, 2), y, 0.12, 0.55, z1+1.0, z1+1.18, 0.0, PE, None])
+    # o portão entre as torres: arco de pedra e a porta escura
+    zg = L.gz(x, y)
+    MOD.append(['boxA', round(x, 2), y, 1.15, 0.42, zg+0.95, zg+1.25, 0.0, PE, None])
+    MOD.append(['boxA', round(x, 2), y, 0.85, 0.3, zg-0.05, zg+0.95, 0.0, '#2a2420', None])
+    for tx in (x-0.8, x+0.8):
         z = L.gz(tx, y)
-        MOD.append(['cylA', round(tx, 2), y, z-0.1, z+1.6, 0.34, 0.3, 8, PE])
-        MOD.append(['cylA', round(tx, 2), y, z+1.6, z+2.2, 0.36, 0.03, 8, TE])
+        MOD.append(['cylA', round(tx, 2), y, z-0.1, z+1.9, 0.44, 0.38, 8, PE])
+        MOD.append(['cylA', round(tx, 2), y, z+1.9, z+2.6, 0.46, 0.03, 8, TE])
     # uma torre de vigia no alto, de cada lado
     for tx, ty in ((x-4.6, 168.0), (x+4.6, 178.0)):
         z = L.gz(tx, ty)
