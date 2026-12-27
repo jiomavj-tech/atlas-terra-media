@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.170 — Nan Elmoth de perto
+- Beleriand 3D: novo lugar de perto, Nan Elmoth, a floresta mais escura de Beleriand: árvores altas e cerradas, de copa escura, e numa clareira a casa de pedra de Eöl e a forja, com a brasa acesa.
+
 ## 12.169 — Lírios nos Campos de Lis
 - Mapa 3D da Terra-média: nos Campos de Lis, os lírios amarelos que dão nome ao lugar agora aparecem em manchas pelo brejo, com mais juncos e flores, e o brilho de ouro onde Isildur caiu no Anduin ficou maior.
 
