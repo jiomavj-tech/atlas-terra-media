@@ -26,7 +26,7 @@ def relevo(L, xs, ys, base, w, h):
     L0 = 0.275
     hh = np.maximum(np.minimum(hh, L0+0.004+np.maximum(d-0.3, 0)*0.012), L0+0.003)
     hh = np.where(d <= 0.05, L0, hh)
-    return hh+0.025*pedras(xs, ys)
+    return hh+0.006*pedras(xs, ys)   # o relevo das pedras bem baixo: os blocos de pedra fazem o volume (12.188)
 def pinta(L, T):
     xs, ys, n1, n2 = T['xs'], T['ys'], T['n1'], T['n2']
     lago = T['agua']
@@ -44,12 +44,26 @@ def modelos(L):
     # o abrigo dos proscritos: três abrigos de galhos junto das pedras a nordeste do lago
     for x, y, a in ((460.6, 188.2, 0.4), (461.8, 189.6, 1.2), (459.6, 189.8, 2.2)):
         z = L.gz(x, y)
-        MOD.append(['boxA', x, y, 0.32, 0.22, z-0.05, z+0.32, a, '#6a5a42', '#4a5a34'])
-    # pedras grandes, como blocos soltos
+        MOD.append(['boxA', x, y, 0.62, 0.44, z-0.05, z+0.5, a, '#6a5a42', '#4a5a34'])
+    # a fogueira pequena no meio dos abrigos (12.188)
+    z = L.gz(460.7, 189.3)
+    MOD.append(['blobA', 460.7, 189.3, z-0.02, [[0.14, 0], [0.1, 0.12], [0.05, 0.24], [0.0, 0.32]], 8, '#ff8a2a'])
+    MOD.append(['capA', 460.7, 189.3, z+0.01, 0, 0.26, 10, '#4a3a2a'])
+    # pedras grandes, como blocos soltos: mais baixas e largas, como rochas de charneca (12.188)
     rng = np.random.default_rng(61)
     for x, y, r in PEDRAS:
         z = L.gz(x, y)
-        MOD.append(['blobA', x, y, z-0.05, [[r*0.5, 0], [r*0.45, 0.25], [r*0.25, 0.45], [0, 0.5]], 7, '#8a8780'])
+        MOD.append(['blobA', x, y, z-0.08, [[r*0.55, 0], [r*0.58, 0.12], [r*0.48, 0.24], [r*0.28, 0.33], [0, 0.36]], 7, '#8a8780'])
+    # juncos em tufos na beira da água (12.188)
+    n = 0
+    for _ in range(900):
+        if n >= 70: break
+        x = float(rng.uniform(445, 467)); y = float(rng.uniform(183, 203))
+        d = float(np.ravel(dagua(L, np.array([x]), np.array([y])))[0])
+        if not (0.15 < d < 0.9): continue
+        z = L.gz(x, y); hh = float(rng.uniform(0.22, 0.4))
+        MOD.append(['cylA', round(x, 2), round(y, 2), z-0.03, z+hh, 0.07, 0.015, 5, '#6a7a3a' if n % 3 else '#8a7a4a'])
+        n += 1
     TOPS.append([456.0, 193.0, 0.3, 0.4])
     return MOD, TOPS, [456.0, 193.0]
 if __name__ == '__main__':
