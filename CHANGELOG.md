@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.173 — Teias mais finas em Nan Dungortheb
+- Beleriand 3D: as teias entre as copas em Nan Dungortheb ficaram mais finas e transparentes; antes pareciam folhas de papel brancas espalhadas.
+
 ## 12.172 — Amon Ereb mais visível
 - Beleriand 3D: em Amon Ereb de perto, o monte de pedras e o círculo de pedras em pé no alto da colina ficaram maiores, com o topo de capim pisado em volta, e agora se veem de longe.
 
