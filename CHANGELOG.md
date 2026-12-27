@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.161 — Vau de Brithiach de perto
+- Beleriand 3D: novo lugar de perto, o Vau de Brithiach, no Sirion ao norte de Brethil: água larga e rasa sobre pedras, praias de cascalho e o caminho entre Brethil e Dimbar descendo até a beira. O nome aparece no mapa, com ficha.
+
 ## 12.160 — Taur-nu-Fuin de perto
 - Beleriand 3D: novo lugar de perto, Taur-nu-Fuin, a Floresta sob a Noite em que Dorthonion se transformou: pinheiros escuros e cerrados, chão quase preto e clareiras mortas.
 
