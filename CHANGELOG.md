@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.174 — Árvores mortas e teias em fios em Nan Dungortheb
+- Beleriand 3D: Nan Dungortheb de perto ficou mais fácil de ler: as árvores mortas ficaram mais altas, escuras e com mais galhos, e as teias agora são fios finos esticados de um tronco a outro, em várias alturas, em vez de placas brancas.
+
 ## 12.173 — Teias mais finas em Nan Dungortheb
 - Beleriand 3D: as teias entre as copas em Nan Dungortheb ficaram mais finas e transparentes; antes pareciam folhas de papel brancas espalhadas.
 

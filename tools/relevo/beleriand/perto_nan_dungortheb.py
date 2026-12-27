@@ -24,24 +24,26 @@ def modelos(L):
         t += 1; x = rng.uniform(RECT[0]+3, RECT[2]-3); y = rng.uniform(261, RECT[3]-3)
         X = np.array([[x]], np.float32); Y = np.array([[y]], np.float32)
         if L.amostra(L.WAT, X, Y)[0, 0] > 0.2: continue
-        z = L.gz(x, y); hgt = float(rng.uniform(0.6, 1.1))
+        z = L.gz(x, y); hgt = float(rng.uniform(1.0, 1.8))   # mais altas e escuras, para se verem (12.174)
         # árvore morta: tronco fino e cinzento, com dois galhos
-        MOD.append(['cylA', round(x, 2), round(y, 2), round(z-0.05, 2), round(z+hgt, 2), 0.05, 0.015, 5, '#4a4642'])
-        for a in rng.uniform(0, 6.28, 2):
-            bx, by = x+np.cos(a)*0.18, y+np.sin(a)*0.18
-            MOD.append(['cylA', round(bx, 2), round(by, 2), round(z+hgt*0.55, 2), round(z+hgt*0.85, 2), 0.02, 0.006, 4, '#4a4642'])
+        MOD.append(['cylA', round(x, 2), round(y, 2), round(z-0.05, 2), round(z+hgt, 2), 0.09, 0.02, 5, '#2a2624'])
+        for a in rng.uniform(0, 6.28, 4):
+            r_ = float(rng.uniform(0.18, 0.34)); bx, by = x+np.cos(a)*r_, y+np.sin(a)*r_
+            MOD.append(['cylA', round(bx, 2), round(by, 2), round(z+hgt*float(rng.uniform(0.45, 0.7)), 2), round(z+hgt*float(rng.uniform(0.8, 1.0)), 2), 0.035, 0.008, 4, '#2a2624'])
         mortas.append((x, y, z, hgt))
     # teias: lençóis claros e meio transparentes entre árvores vizinhas
     n = 0
     for i, (x, y, z, hg) in enumerate(mortas):
         for (x2, y2, z2, h2) in mortas[i+1:]:
             d = np.hypot(x2-x, y2-y)
-            if 0.5 < d < 2.2 and rng.random() < 0.45 and n < 70:
+            if 0.5 < d < 2.2 and rng.random() < 0.5 and n < 90:
                 mx, my = (x+x2)/2, (y+y2)/2; a = float(np.arctan2(y2-y, x2-x))
                 zb = min(z, z2)+0.15; zt = zb+min(hg, h2)*0.7
-                MOD.append(['boxA', round(mx, 2), round(my, 2), round(d/2, 2), 0.004, round(zb, 2), round(zt, 2), round(a, 2), [0.92, 0.92, 0.88, 0.3], None])
-                # e um lençol de teia deitado entre as copas, que se vê de cima (12.162)
-                MOD.append(['boxA', round(mx, 2), round(my, 2), round(d/2*0.8, 2), 0.16, round(zt-0.02, 2), round(zt, 2), round(a, 2), [0.9, 0.9, 0.88, 0.16], None]); n += 1
+                # a teia em fios: vários fios finos esticados de um tronco ao outro, em alturas diferentes (12.174)
+                for k in range(5):
+                    zk = zb+(zt-zb)*k/4.0
+                    MOD.append(['boxA', round(mx, 2), round(my, 2), round(d/2, 2), 0.012, round(zk, 3), round(zk+0.014, 3), round(a, 2), [0.94, 0.94, 0.9, 0.55], None])
+                n += 1
     return MOD, [[435.0, 268.0, 1.0, 1.0]], [435.0, 268.0]
 if __name__ == '__main__':
     L = Lugar(sys.argv[1], sys.argv[2], 'nan-dungortheb', 'Nan Dungortheb', RECT)
