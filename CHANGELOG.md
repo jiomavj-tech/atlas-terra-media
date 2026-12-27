@@ -1,5 +1,8 @@
 # Histórico de mudanças
 
+## 12.184 — Casa de Tom Bombadil maior
+- Mapa 3D da Terra-média: na Floresta Velha, a casa de Tom Bombadil ficou maior e mais fácil de ver de perto, com as janelas acesas, a chaminé e o anel de flores em volta também maiores.
+
 ## 12.183 — Verga reta na porta de Mîm
 - Beleriand 3D: em Amon Rûdh, a verga de pedra sobre a porta de Mîm perdeu o telhado pontudo que fazia a entrada da caverna parecer uma casinha; agora é uma verga reta.
 
